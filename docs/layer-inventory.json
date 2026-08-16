@@ -3,8 +3,8 @@
   "measured": "2026-08-16, against WFS 2.0.0 resultType=hits",
   "summary": {
     "merged": {
-      "layers": 90,
-      "features": 15427670
+      "layers": 89,
+      "features": 12135225
     },
     "mirrored": {
       "layers": 34,
@@ -17,6 +17,10 @@
     "omitted-superseded": {
       "layers": 4,
       "features": 3867207
+    },
+    "omitted-derivable": {
+      "layers": 1,
+      "features": 3292445
     }
   },
   "layers": {
@@ -546,9 +550,9 @@
     },
     "maps:lm17_line_roof_outline": {
       "title": "Base map 2017: roof outline",
-      "status": "merged",
+      "status": "omitted-derivable",
       "features": 3292445,
-      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "reason": "The boundary of maps:lm17_area_roof_area, measured rather than assumed. Total outline length is 115,855,383 m against a total roof-polygon perimeter of 115,897,178 m, a ratio of 1.000. Carrying 3.29M line features that ST_Boundary(geometry) reproduces from polygons already in the catalog would add bytes and no information.",
       "merged_into": "maps_base_map_2017"
     },
     "maps:lm17_line_ruin": {

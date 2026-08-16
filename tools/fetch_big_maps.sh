@@ -20,7 +20,6 @@ set -uo pipefail
 
 LAYERS=(
   lm17_area_roof_area
-  lm17_line_roof_outline
   lm17_line_fence
   lm17_point_pole
   lm17_point_spot_height_peak

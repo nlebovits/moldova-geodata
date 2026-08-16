@@ -104,6 +104,24 @@ the ground.
 the 2017 base map supersedes. The same ground is covered by a newer survey in
 this catalog.
 
+**Roof outlines, 3.3 million features.** `maps:lm17_line_roof_outline` is the
+boundary of `maps:lm17_area_roof_area`, which this catalog does carry. That was
+measured rather than assumed: the outlines total 115,855,383 m of length
+against 115,897,178 m of polygon perimeter, a ratio of 1.000. Anyone needing
+the lines can write `ST_Boundary(geometry)` against the roof polygons.
+
+### Features with no geometry cannot be mirrored
+
+Some layers were fetched as bounding-box tiles, because the server cannot page
+them (see the toolchain section). A bbox query never returns a feature that has
+no geometry, so those features are absent here and the shortfall is recorded
+per collection. `maps:lm17_area_roof_area` is the clearest case: the server
+counts 3,293,478 features, and a bounding box spanning -1,000,000 to 2,000,000
+in both axes returns 3,293,472. The six missing carry no location at all.
+
+The parcel layer has no such gap. It holds zero null geometries, so its
+bbox-reachable count and its true count are the same 5,206,686.
+
 The 90 `lm17_*` layers are published here as one collection partitioned on
 `layer_name`, not as 90 collections. They share the schema `gid, layer, z,
 medium, layer_name` and differ only by feature class, so the split is how
