@@ -1,4 +1,4 @@
-# AGENTS.md — Example Catalog
+# AGENTS.md — Date geospațiale naționale ale Republicii Moldova
 
 Guidance for AI agents and automated clients working with this catalog.
 
@@ -10,28 +10,147 @@ downstream catches it.
 
 ## What this catalog holds
 
-TODO(setup): the collections, and what each one covers. Name the public root
-URL so a client that arrived here by another route can orient itself.
+A curated selection from Moldova's national geoportal,
+[geodata.gov.md](https://geodata.gov.md), run by Î.S. INGEOCAD for the Agenția
+Geodezie, Cartografie și Cadastru (AGCC).
 
-## How to read it
+Public root: `https://data.source.coop/nlebovits/moldova-geodata/catalog.json`
 
-TODO(setup): one worked query per format you publish, each one run against the
-published files before it was written down.
+Read [known-issues.md](https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md)
+before trusting any number here. It records what the source gets wrong, what
+this catalog leaves out, and why.
+
+### Data collections
+
+| Group | What |
+|---|---|
+| `cadastru_data_*` | Cadastral parcels, buildings, addresses, streets, cadastral sectors, and the two levels of administrative unit |
+| `maps_base_map_2017` | The 2017 topographic base map, merged from 90 source layers |
+| `maps_*` | Thematic layers from the 1:50 000 map: hydrography, roads, railways, landuse, borders |
+| `corine_*` | CORINE land cover for 2000, 2018, and 2023, plus the change layers |
+| `moldsilva_*` | State forest fund, principal tree species, management boundaries, pest control |
+| `risk_*` | Flood extents at 1%, 0.5%, and 0.1% annual probability, and dam-break scenarios |
+| `rgn_*` | National geodetic network, orders 0, 1, and 2 |
+| `utilities_*` | Water and sewer networks |
+| `caroiaj_*` | Map grids in several projections |
+| `primaria_chisinau_*` | Chișinău historic core and built fund |
+
+### Reference collections carry no data
+
+The eight `wms_*` collections list layers this catalog **cannot** mirror,
+because WFS is disabled for their workspaces or WCS is disabled server-wide.
+Their items carry Web Map Links to the live service and no downloadable asset.
+`wms_orthophoto` and `wms_dtm` are imagery and terrain; `wms_midr` is 43 layers
+of water and sanitation planning.
+
+Do not write a query against a `wms_*` collection. There are no bytes to read.
+
+## The coordinate system will cost you if you ignore it
+
+Every GeoParquet here is in **MOLDREF99 / Moldova TM, EPSG:4026**: projected,
+in metres, and the source's own system. It is deliberately not reprojected,
+because a consumer who needs native coordinates cannot recover them from a
+reprojected file.
+
+Consequences:
+
+- Coordinates are metres, not degrees. An `ST_Within` against a WGS84 envelope
+  silently returns nothing.
+- `ST_Area` and `ST_Length` return square metres and metres directly, with no
+  conversion.
+- To join against WGS84 data, transform explicitly.
+
+```sql
+INSTALL spatial; LOAD spatial;
+
+-- Native: areas in square metres, no conversion
+SELECT gid, ST_Area(geometry) AS area_m2
+FROM read_parquet('cadastru_data_terenuri/*.parquet')
+LIMIT 5;
+
+-- To WGS84, when joining against lat/lon data
+SELECT ST_Transform(geometry, 'EPSG:4026', 'EPSG:4326') AS geom_wgs84
+FROM read_parquet('cadastru_data_uat2/*.parquet');
+```
+
+The PMTiles are Web Mercator, because tiles have to be. That reprojection is in
+the tiles only.
 
 ## Join keys
 
-TODO(setup): the columns that join collections to each other, and their types.
-State which side is unique. If no two collections join, say that instead.
+`UAT2` is the join target for anything you want aggregated by raion or
+municipality. It holds 35 rows, one per second-level administrative unit, and
+is small enough to broadcast.
+
+Spatial joins are the reliable path. The cadastral layers carry `gid` and
+`objectid` values that are unique within a layer, and nothing in the source
+documents them as foreign keys across layers, so do not treat them as such.
+
+```sql
+-- Buildings per raion, joined spatially in the native CRS
+INSTALL spatial; LOAD spatial;
+
+SELECT u.name, count(*) AS buildings
+FROM read_parquet('cadastru_data_cladiri/*.parquet') b
+JOIN read_parquet('cadastru_data_uat2/*.parquet') u
+  ON ST_Within(ST_Centroid(b.geometry), u.geometry)
+GROUP BY u.name
+ORDER BY buildings DESC;
+```
+
+Both sides are EPSG:4026, so this needs no transform. That is the reason the
+source CRS is preserved.
+
+## The base map is one collection with a layer_name column
+
+`maps_base_map_2017` merges 90 source layers that differed only by feature
+class. Filter on `layer_name` for the feature class you want, and on
+`source_layer` for the exact WFS layer a row came from.
+
+```sql
+-- What feature classes exist, and how many rows each
+SELECT layer_name, count(*) AS n
+FROM read_parquet('maps_base_map_2017/base_map_2017_line.parquet')
+GROUP BY layer_name
+ORDER BY n DESC;
+```
+
+Three assets, one per geometry type: `_point`, `_line`, `_area`. Query the one
+matching the geometry you need, or read all three with a glob when you do not
+care.
 
 ## Quirks that produce silently wrong answers
 
-TODO(setup): the traps. A projection that is not WGS84, so lengths come out in
-feet. A column whose name differs from the one the source documentation uses. A
-category field with inconsistent casing. A geometry column that GDAL names
-`geometry_bbox` where the query you copied says `bbox`. These are the entries
-that earn this file, so write them as you find them.
+- **The catalog is curated, not complete.** `docs/layer-inventory.json` lists
+  every source layer with its status. Do not infer that a layer is absent from
+  the portal because it is absent here.
+- **Coded columns are undecoded.** The service publishes no code lists, so
+  `layer_code`, `layer`, and `medium` carry values whose meaning the source
+  never states. Where a style reveals values, this catalog reports the values
+  and not their meaning. `fond_construit.perioada` takes `ante 44`, `44-91`,
+  `post 91`, and `incert`, verified against the data, with the source defining
+  none of them.
+- **Titles preserve source errors.** `Bulildings_polygon`, `building brige`,
+  and `Combatere daunatorilio` are the source's spellings. Only the `title:ro`,
+  `title:ru`, and `title:en` alternates are spelled correctly.
+- **Canonical language varies by collection.** The `maps` workspace publishes
+  English titles and every other workspace publishes Romanian, so `title` is
+  not uniformly one language. Use `title:en`, `title:ro`, or `title:ru` when
+  you need a known language.
+- **Empty geometries exist.** `lm17_point_antenna_mast` carried 72 null
+  geometries out of 1,551. Filter on `geometry IS NOT NULL` before a spatial
+  predicate.
+- **The upstream server is not deterministic.** Its layer list and one title
+  vary between identical requests. The counts in this catalog were verified
+  against the server at extraction time and are recorded in each collection.
 
 ## Structure
 
 Assets and structural links resolve relative to the object that carries them.
 Catalogs here carry no `self` link, so a client tracks its own location.
+
+Metadata lives in a git repository at
+[github.com/nlebovits/moldova-geodata](https://github.com/nlebovits/moldova-geodata),
+linked from the root catalog as `rel: vcs`. Corrections are welcome as pull
+requests, including to the Romanian, Russian, and English term table in
+`docs/terms.json`.

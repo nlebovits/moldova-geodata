@@ -12,6 +12,19 @@
 # complete, which tools/verify_counts.py proves against the server.
 #
 # Re-running skips whatever already landed, so a stopped run resumes.
+#
+# JOBS defaults to 1, and that is a measured choice rather than caution.
+#
+# The server is not the bottleneck: it delivers about 26,000 features/second
+# over plain curl, while a single extraction process manages about 3,200. The
+# limit is client-side Hilbert ordering and Parquet writing. That looks like an
+# invitation to run several extractions at once on a 16-core machine.
+#
+# It is not. At five concurrent processes, 10 of 29 layers died with SIGSEGV,
+# and measured throughput was 6 layers in 180s against roughly 5.4 sequential:
+# an 11% gain, entirely consumed by re-running the 40% that crashed. The
+# extractor has some process-external state that does not survive concurrency
+# (portolan-cli#765). Raise JOBS only if that is fixed upstream.
 
 set -uo pipefail
 
@@ -25,7 +38,9 @@ mkdir -p "$PARTS"
 : > "$LOG"
 
 total=$(wc -l < "$LAYERS")
-i=0; failed=0; skipped=0
+i=0; skipped=0
+
+JOBS=${JOBS:-1}
 
 while read -r layer; do
   [ -z "$layer" ] && continue
@@ -40,16 +55,22 @@ while read -r layer; do
     skipped=$((skipped + 1)); continue
   fi
 
+  while [ "$(jobs -rp | wc -l)" -ge "$JOBS" ]; do wait -n; done
+
   echo "[$i/$total] $layer" >>"$LOG"
-  yes | uv run --project "$CLI" portolan extract wfs \
-    "$URL" "$PARTS/$slug" \
-    --wfs-version 2.0.0 --workers 1 --timeout 1800 --retries 5 \
-    --no-auto-tile --layers "*:${leaf}" >>"$LOG" 2>&1
-  rc=$?
-  if [ "$rc" -ne 0 ] && [ "$rc" -ne 141 ]; then
-    echo "!!! $layer exit=$rc" >>"$LOG"
-    failed=$((failed + 1))
-  fi
+  (
+    yes | uv run --project "$CLI" portolan extract wfs \
+      "$URL" "$PARTS/$slug" \
+      --wfs-version 2.0.0 --workers 1 --timeout 1800 --retries 5 \
+      --no-auto-tile --layers "*:${leaf}" >>"$LOG" 2>&1
+    rc=$?
+    if [ "$rc" -ne 0 ] && [ "$rc" -ne 141 ]; then
+      echo "!!! $layer exit=$rc" >>"$LOG"
+    fi
+  ) &
 done < "$LAYERS"
+
+wait
+failed=$(grep -cE "^!!!" "$LOG" || true)
 
 echo "=== maps done: parquet=$(find "$PARTS" -name '*.parquet' | wc -l) skipped=$skipped failed=$failed" >>"$LOG"
