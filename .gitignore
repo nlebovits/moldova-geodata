@@ -37,3 +37,4 @@ __pycache__/
 # Extraction workspace. Data lives here and is uploaded by tools/upload_data.py,
 # never committed.
 staging/
+.scratch/

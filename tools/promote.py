@@ -64,6 +64,16 @@ PROVIDERS = [
 # sha2-256 in multihash: code 0x12, digest length 0x20.
 MULTIHASH_SHA256_PREFIX = "1220"
 
+# Staging directories that hold work in progress rather than finished
+# collections. `maps_parts` is the per-layer scratch the base map merges from,
+# and `cadastru_big` is where a large layer lands before being moved across.
+NOT_A_WORKSPACE = {"maps_parts", "cadastru_big", "maps_merged"}
+
+
+def _excluded(path: Path) -> bool:
+    relative = path.relative_to(STAGING)
+    return bool(relative.parts) and relative.parts[0] in NOT_A_WORKSPACE
+
 
 def normalize_assets(doc: dict, src: Path) -> None:
     """Rewrite checksums as multihash and fill in missing sizes.
@@ -166,8 +176,20 @@ def main() -> int:
     sources = sorted(
         p.parent
         for p in STAGING.rglob("collection.json")
-        if ".portolan" not in p.parts
+        if ".portolan" not in p.parts and not _excluded(p)
     )
+
+    # Two staging directories can hold a collection of the same name, and
+    # whichever is promoted last silently wins. That happened once: an
+    # abandoned partial extraction shared three collection names with the good
+    # run, so the catalog's contents depended on directory iteration order.
+    seen: dict[str, Path] = {}
+    for src in sources:
+        if src.name in seen:
+            print(f"CONFLICT {src.name}: {seen[src.name]} and {src}")
+            print("  refusing to guess which is current; remove one and rerun")
+            return 1
+        seen[src.name] = src
     if not sources:
         print("nothing to promote: no collection.json under staging/")
         return 1
