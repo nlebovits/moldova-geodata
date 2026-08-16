@@ -50,7 +50,7 @@ from pathlib import Path
 import duckdb
 
 REPO = Path(__file__).resolve().parent.parent
-BBOXES = REPO / "staging" / "uat2_bboxes.json"
+BBOXES = REPO / "staging" / "coverage_bboxes.json"
 OUT = REPO / "staging" / "parcels_tiles"
 LAYER = "cadastru_data:terenuri"
 BASE = "https://geodata.gov.md/geoserver/cadastru_data/wfs"
@@ -170,7 +170,13 @@ def fetch_tile(name: str, bbox: list[float], expected: int, path: Path) -> int:
             break
         chunks.append(features)
         offset += len(features)
-        if len(features) < PAGE:
+
+        # Never stop because a page came back shorter than requested. This
+        # server caps some workspaces below whatever `count` asks for: the maps
+        # workspace returns 5,000 rows every time, so treating a short page as
+        # the last page truncated every tile to 5,000 features. Stop when a
+        # page is empty, or when the tile's known count has been reached.
+        if expected > 0 and offset >= expected:
             break
 
     features = [f for chunk in chunks for f in chunk]
