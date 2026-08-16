@@ -24,9 +24,14 @@ depth that times out. A dense raion is split into quadrants. Output is one
 GeoParquet per tile, deduplicated on merge because bounding boxes of irregular
 shapes overlap at their edges.
 
+Tiles are fetched in parallel. The concurrency crash in portolan-cli#765 lives
+in the extractor's own tiling path, and nothing here goes through it: this is
+plain HTTP into DuckDB, so several tiles at once is safe and turns hours into
+minutes.
+
 Usage:
     python3 tools/fetch_parcels.py --plan
-    python3 tools/fetch_parcels.py
+    python3 tools/fetch_parcels.py --layer cadastru_data:terenuri --workers 6
 """
 
 from __future__ import annotations
@@ -34,7 +39,9 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -47,6 +54,7 @@ BBOXES = REPO / "staging" / "uat2_bboxes.json"
 OUT = REPO / "staging" / "parcels_tiles"
 LAYER = "cadastru_data:terenuri"
 BASE = "https://geodata.gov.md/geoserver/cadastru_data/wfs"
+_print_lock = threading.Lock()
 
 PAGE = 25_000
 SPLIT_ABOVE = 150_000
@@ -67,11 +75,12 @@ def bbox_param(bbox: list[float]) -> str:
     return f"{miny:.3f},{minx:.3f},{maxy:.3f},{maxx:.3f}"
 
 
-def request(params: dict) -> bytes | None:
+def request(params: dict, base: str = "") -> bytes | None:
     query = urllib.parse.urlencode(params)
+    base = base or BASE
     for attempt in range(1, ATTEMPTS + 1):
         try:
-            with urllib.request.urlopen(f"{BASE}?{query}", timeout=TIMEOUT) as response:
+            with urllib.request.urlopen(f"{base}?{query}", timeout=TIMEOUT) as response:
                 return response.read()
         except (urllib.error.HTTPError, urllib.error.URLError, OSError) as exc:
             if attempt == ATTEMPTS:
@@ -188,35 +197,59 @@ def fetch_tile(name: str, bbox: list[float], expected: int, path: Path) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--plan", action="store_true", help="plan tiles and stop")
+    parser.add_argument("--layer", default=LAYER, help="workspace:layer to fetch")
+    parser.add_argument("--out", type=Path, help="output directory")
+    parser.add_argument("--workers", type=int, default=6)
     args = parser.parse_args()
 
+    globals()["LAYER"] = args.layer
+    layer = args.layer
+    workspace = layer.split(":")[0]
+    globals()["BASE"] = f"https://geodata.gov.md/geoserver/{workspace}/wfs"
+    out_dir = args.out or (REPO / "staging" / "tiles" / slug(layer.split(":")[-1]))
+    globals()["OUT"] = out_dir
+
     units = json.loads(BBOXES.read_text())
-    print(f"planning over {len(units)} administrative units")
+    print(f"{layer}: planning over {len(units)} administrative units")
     tiles = plan(units)
     expected = sum(c for _, _, c in tiles if c > 0)
-    print(f"\n{len(tiles)} tile(s), {expected:,} features (layer reports 5,206,686)")
+    print(f"\n{len(tiles)} tile(s), {expected:,} features before dedup")
 
     if args.plan:
         return 0
 
-    OUT.mkdir(parents=True, exist_ok=True)
-    written = failed = 0
-    for index, (name, bbox, count) in enumerate(tiles, 1):
-        path = OUT / f"{slug(name)}.parquet"
-        if path.exists():
-            written += 1
-            continue
-        print(f"[{index}/{len(tiles)}] {name} ({count:,})", flush=True)
-        got = fetch_tile(name, bbox, count, path)
-        if got < 0:
-            failed += 1
-            print("      FAILED")
-        else:
-            written += 1
-            if count > 0 and got != count:
-                print(f"      note: expected {count:,}, got {got:,}")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    pending = [
+        (i, name, bbox, count)
+        for i, (name, bbox, count) in enumerate(tiles, 1)
+        if not (out_dir / f"{slug(name)}.parquet").exists()
+    ]
+    done = len(tiles) - len(pending)
+    print(f"{done} tile(s) already present, {len(pending)} to fetch "
+          f"across {args.workers} workers")
 
-    print(f"\ntiles written: {written}, failed: {failed}")
+    failed = 0
+
+    def work(item):
+        index, name, bbox, count = item
+        path = out_dir / f"{slug(name)}.parquet"
+        got = fetch_tile(name, bbox, count, path)
+        return index, name, count, got
+
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        futures = [pool.submit(work, item) for item in pending]
+        for finished, future in enumerate(as_completed(futures), 1):
+            index, name, count, got = future.result()
+            with _print_lock:
+                if got < 0:
+                    failed += 1
+                    print(f"[{finished}/{len(pending)}] {name}: FAILED", flush=True)
+                else:
+                    note = "" if count <= 0 or got == count else f" (expected {count:,})"
+                    print(f"[{finished}/{len(pending)}] {name}: {got:,}{note}", flush=True)
+
+    total = len(list(out_dir.glob("*.parquet")))
+    print(f"\ntiles on disk: {total}/{len(tiles)}, failed this run: {failed}")
     return 1 if failed else 0
 
 
