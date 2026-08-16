@@ -43,16 +43,18 @@ sys.exit(0 if 'bbox' in pq.ParquetFile('$file').schema_arrow.names else 1)
   echo "=== $name" | tee -a "$LOG"
   # `gpio add bbox` writes the column and the GeoParquet 1.1 covering
   # metadata together, so the separate bbox-metadata step is not needed.
+  # Both intermediates must end in .parquet; gpio rejects any other extension.
+  local boxed="${file%.parquet}.bbox.parquet"
   uv run --project "$CLI" gpio sort hilbert "$file" "$work" >>"$LOG" 2>&1 \
-    && uv run --project "$CLI" gpio add bbox "$work" "$work.bbox" >>"$LOG" 2>&1
+    && uv run --project "$CLI" gpio add bbox "$work" "$boxed" >>"$LOG" 2>&1
 
-  if [ -f "$work.bbox" ]; then
-    mv "$work.bbox" "$file"
+  if [ -f "$boxed" ]; then
+    mv "$boxed" "$file"
     rm -f "$work"
     echo "  $name: Hilbert-sorted, bbox column and covering added" | tee -a "$LOG"
   else
     echo "!!! $name: optimisation failed, left unchanged" | tee -a "$LOG"
-    rm -f "$work" "$work.bbox"
+    rm -f "$work" "$boxed"
   fi
 }
 

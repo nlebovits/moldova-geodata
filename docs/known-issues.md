@@ -127,6 +127,33 @@ The 90 `lm17_*` layers are published here as one collection partitioned on
 medium, layer_name` and differ only by feature class, so the split is how
 GeoServer publishes a CAD drawing rather than how the data is modelled.
 
+## Spatial layout
+
+Every collection is Hilbert-ordered, carries a `bbox` struct column, and
+declares GeoParquet 1.1 covering metadata linking the two. Row groups hold at
+most 150,000 rows and everything is ZSTD-compressed.
+
+**A bounding-box predicate is not optional if you care about speed.** DuckDB
+does not use the covering metadata automatically, even though it is correct and
+readable. Measured on the parcel layer, the same query returning the same
+12,330 rows:
+
+| Query | Time |
+|---|---|
+| `ST_Within` alone | 0.78 s |
+| `bbox` predicate, then `ST_Within` | 0.05 s |
+
+That is 15.6x, and the gain grows with collection size. The catalog and
+per-collection agent guides show the pattern.
+
+One deliberate choice worth recording. `gpio` recommends GeoParquet 2.0, whose
+native `geo_bbox` row-group statistics would give readers pushdown without
+writing the predicate by hand. The Portolan spec permits 1.1 and 2.0 alike.
+This catalog uses 1.1 throughout, because the extractor produces 1.1 and a
+catalog split between two versions is worse for a consumer than one that is
+uniformly older. Moving to 2.0 is a reasonable future change, provided every
+collection moves together.
+
 ## The toolchain
 
 Filed upstream during this build. Each is reproducible.
