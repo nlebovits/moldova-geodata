@@ -52,12 +52,35 @@ GEOMETRY_GROUPS = {
 
 
 def sources(parts: Path, group: str) -> list[Path]:
-    """Every extracted Parquet for one geometry group, sorted for determinism."""
+    """Every base-map Parquet for one geometry group, sorted for determinism.
+
+    Membership is decided by schema, not by name. `lm17_area_delivery10` is
+    named like the rest and is not one of them: a single feature carrying
+    `comuneid`, `photo_numb`, and `name` rather than the CAD linework schema.
+    Merging it in would add three columns populated on one row out of twelve
+    million, so every consumer would see them in `table:columns` and wonder.
+
+    The discriminator is `layer_name`, which every genuine base-map layer
+    carries and that one does not. It keeps its own collection instead.
+    """
     found = []
     for path in sorted(parts.rglob("*.parquet")):
-        name = path.parent.name
-        if f"lm17_{group}_" in name:
+        if f"lm17_{group}_" not in path.parent.name:
+            continue
+        connection = duckdb.connect()
+        try:
+            columns = [
+                d[0]
+                for d in connection.execute(
+                    "SELECT * FROM read_parquet(?) LIMIT 0", [str(path)]
+                ).description
+            ]
+        finally:
+            connection.close()
+        if "layer_name" in columns:
             found.append(path)
+        else:
+            print(f"  skipping {path.parent.name}: no layer_name, not base-map linework")
     return found
 
 
