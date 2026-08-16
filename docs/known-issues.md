@@ -190,12 +190,19 @@ rather than failed. `tools/verify_counts.py` therefore checks every layer
 against the server's own `resultType=hits` and refuses to treat a zero exit
 code as proof. Every published layer matches.
 
-The extractor also crashes under load that is not its own. A sequential run
-over 111 small layers, one process at a time with `--no-auto-tile`, lost 21 to
-SIGSEGV while a separate program of this build was fetching from the same
-server over plain HTTP. Nothing was shared but the host and the server. The
-casualties recovered on a sequential retry once the other work finished, which
-is why `tools/retry_failed.sh` exists.
+The extractor cannot page this server. 21 layers of the `maps` workspace crash
+it with SIGSEGV, and they share exactly one property: every one holds more than
+5,000 features, which is where the server caps a response, so every one needs
+more than a single request. Not one single-page layer has ever crashed. The
+smallest casualty is 7,170 features, or two pages.
+
+Those 21 are fetched by `tools/fetch_tiled_wfs.py` instead, which pages over
+plain HTTP into DuckDB and has pulled 32 layers this way without a crash.
+
+The extractor also crashes under load that is not its own. Concurrency raises the failure rate rather than causing it: the same 21 layers
+crash when run entirely alone, one process at a time, with nothing else
+touching the machine. That is why the failure counts moved between runs of this
+build, and why an early reading of the crash as concurrency-driven was wrong.
 
 `tools/promote.py` re-encodes checksums to multihash on the way into
 `catalog/`. The digest is never recomputed, only reframed.
