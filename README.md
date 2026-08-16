@@ -1,74 +1,70 @@
-# Portolan Catalog Template
+# moldova-geodata
 
-A starting point for a [Portolan](https://www.portolan-sdi.org/) catalog whose
-metadata lives in git. Click **Use this template**, work through
-[SETUP.md](SETUP.md), and you have a repository whose CI validates every change
-before it publishes.
+Metadata for a cloud-native mirror of Moldova's national geoportal,
+[geodata.gov.md](https://geodata.gov.md). The catalog publishes to
+[source.coop/nlebovits/moldova-geodata](https://source.coop/nlebovits/moldova-geodata).
 
-**`catalog/` is the published catalog.** Everything in it is published.
-Everything outside it never is. That boundary is the whole publish contract,
-and `tools/publish.py` has no flag or config key that widens it.
+This repository holds the STAC metadata and the tools that publish it. The data
+lives in object storage and never enters git.
 
-## Three kinds of file
+## What is mirrored
 
-| Kind | Where | Example |
-|---|---|---|
-| Tracked and published | inside `catalog/` | STAC JSON, `README.md`, `AGENTS.md`, thumbnails, logos |
-| Tracked, never published | outside `catalog/` | `tools/`, `tests/`, `docs/`, this README, `catalog.publish.yaml` |
-| Neither | gitignored | GeoParquet, COGs, PMTiles, credentials |
+The geoportal is run by Î.S. INGEOCAD for the Agenția Geodezie, Cartografie și
+Cadastru (AGCC), under Law 254/2016 on the national spatial data infrastructure
+and HG 212/2022.
 
-The data lives in object storage next to the published metadata. The
-repository references it by URL and never stores it.
+Its GeoServer answers WFS 2.0.0 on a per-workspace basis, covering 181 vector
+layers: cadastral parcels, buildings, addresses, the 2017 base map, CORINE land
+cover for 2000, 2018, and 2023, the state forest fund, flood and dam-break
+models, water and sewer networks, the geodetic network, map grids, and
+Chișinău's historic core.
 
-## Layout
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM
+(EPSG:4026), which is projected and metric. Reprojection to Web Mercator
+happens only in the PMTiles, which need it to render.
 
-| Path | What it is |
-|---|---|
-| `catalog/` | The published tree, synced 1:1 to object storage |
-| `catalog.publish.yaml` | Where it publishes, and under what public URL |
-| `tools/publish.py` | The sync. Dry run by default |
-| `tests/` | The gates CI runs on every pull request |
-| `docs/conformance.md` | Any validator finding this catalog accepts, and why |
-| `SETUP.md` | The checklist. Delete it when you are done |
+## What is not mirrored
 
-## Publish
+Roughly 144 layers cannot be downloaded from the public endpoints, and appear
+in the catalog as links to the live WMS rather than as data:
+
+- `midr` — about 50 vector layers on national water and sanitation planning.
+  WFS is disabled for the workspace.
+- `atlase` and `rdgeografic` — thematic atlas layers and geographic names.
+  WFS is disabled.
+- `orthophoto` and `DTM` — 53 orthophoto layers from 2007 through 2021, and 22
+  terrain and hillshade layers. WCS is disabled server-wide, so no raster can
+  be retrieved at source resolution.
+
+The global WFS endpoint at `/geoserver/ows` reports `Service WFS is disabled`.
+Only workspace-scoped endpoints respond.
+
+## Licensing
+
+The catalog is published under CC-BY-4.0, attributed to AGCC and Î.S.
+INGEOCAD.
+
+The source declares `Fees: NONE` and `AccessConstraints: NONE` in its
+GetCapabilities response and publishes no license text anywhere. CC-BY-4.0 is
+therefore this mirror's assertion, not AGCC's. Each collection records that gap
+in its `processing_notes`. Confirmation has been requested from AGCC, and the
+license will be corrected if they state different terms.
+
+The INDS logo identifies the national spatial data infrastructure the source
+portal belongs to. It does not indicate that AGCC endorses this mirror.
+
+## Working on this repository
 
 ```bash
-python3 tools/publish.py            # dry run: what would change
-python3 tools/publish.py --confirm  # upload; needs AWS credentials
-```
-
-It never deletes. Removing a file from `catalog/` does not unpublish it, so
-delete the object yourself if that is what you meant.
-
-## Test
-
-```bash
+python3 -m venv .venv
+.venv/bin/pip install 'rashid==0.1.6' stac-check
 python3 tests/run_all.py
+python3 tools/publish.py             # dry run, uploads nothing
+python3 tools/publish.py --confirm   # needs AWS credentials
 ```
 
-| Gate | What it checks |
-|---|---|
-| `test_setup.py` | Template placeholders are all edited, or all untouched |
-| `test_links.py` | Every relative link and asset href resolves |
-| `test_publish.py` | Nothing outside `catalog/` can be uploaded |
-| `test_stac_valid.py` | Valid STAC 1.1.0, via `stac-check` |
-| `test_conformance.py` | Portolan conformance, via `rashid` |
+Pin the same `rashid` version CI uses. Version 0.1.4 lacks four rules that
+0.1.6 enforces, so an older validator will pass a catalog that CI rejects.
 
-The two validator gates skip when their tools are absent, so a clean checkout
-runs with no setup. CI installs both and enforces them.
-
-## What this template does not decide
-
-How a published catalog points back at the repository that maintains it. Three
-encodings are in use across real catalogs and none is standardized, so this
-template ships none of them rather than freezing one in by default. The
-tradeoffs are in
-[portolan-spec#145](https://github.com/portolan-sdi/portolan-spec/issues/145)
-and in the
-[git-backed catalogs guidance](https://github.com/portolan-sdi/portolan-spec/blob/main/specs/best-practices/git-backed-catalogs.md).
-
-## License
-
-Apache-2.0, covering the tooling in this repository. The data you catalog
-carries its own license, which belongs in `catalog/README.md`.
+Corrections are welcome as pull requests, including to metadata you believe is
+wrong about the source data.
