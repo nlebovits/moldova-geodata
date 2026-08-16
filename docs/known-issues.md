@@ -1,0 +1,140 @@
+# Known issues
+
+What a reader should know before trusting this catalog, and what to check
+before trusting the live service behind it.
+
+Two kinds of problem appear here. Some belong to the source and are recorded
+so you can judge the data. Some belong to the tools that built the catalog and
+are recorded so the next person does not spend an afternoon rediscovering
+them.
+
+## The source
+
+### The server does not answer the same question twice
+
+`geodata.gov.md` answers from several GeoServer backends whose configurations
+disagree. Identical requests, seconds apart, return different metadata.
+
+`primaria_chisinau:nucleul_istoric` returns the title `Nucleul Istoric mun.
+Chisinau` on some requests and `Nucleul istoric min. Chisinau` on others.
+Sampling all 181 layers four times each, it is the only title affected, and
+this catalog carries the `mun.` form.
+
+The layer list varies too, which matters more. `moldsilva:specii_de_baza_mod`
+appeared in four of six capability requests one minute and none of eight the
+next. Asking for it directly still alternates between 82,664 features and
+`Feature type moldsilva:specii_de_baza_mod unknown`.
+
+Feature counts are stable. `UAT2` and `fond_construit` returned identical
+counts on six consecutive requests, and every extracted layer matches the
+server's own `resultType=hits`. The instability is in metadata and in layer
+visibility, not in the data.
+
+A single `GetCapabilities` response is therefore a sample, not an inventory.
+`docs/layer-union.json` holds the union of repeated polls, with the layers that
+proved intermittent marked.
+
+### One layer returns HTTP 500
+
+`maps:archeological_sites` fails with `WFS request failed with HTTP 500`. The
+sibling layer `maps:vw_archeological_sites` is a view over the same material
+and may serve as a substitute, though this catalog does not assert that the
+two are equivalent.
+
+### No license is published anywhere
+
+The service declares `Fees: NONE` and `AccessConstraints: NONE` in its
+capabilities and publishes no license text on the portal, in the metadata, or
+in the catalog record. This catalog asserts CC-BY-4.0 with attribution to AGCC
+and Î.S. INGEOCAD. **That assertion is this mirror's, not AGCC's.** Written
+confirmation has been requested. If AGCC states different terms, the license
+here will be corrected.
+
+The service's contact metadata is still the GeoServer default, "Claudius
+Ptolomaeus" of "The Ancient Geographers", so the publisher cannot be reached
+through the service itself.
+
+### Whole services are switched off
+
+The global WFS endpoint at `/geoserver/ows` reports `Service WFS is disabled`.
+Only workspace-scoped endpoints respond, which is why every URL in this catalog
+names a workspace.
+
+WCS is disabled server-wide, and WFS is disabled for the `midr`, `atlase`, and
+`rdgeografic` workspaces. 147 layers can therefore be looked at and not
+retrieved, including 53 orthophoto layers, 12 terrain layers, and 43 layers of
+national water and sanitation planning. They appear in the `wms_*` collections
+as links to the live service with no downloadable asset.
+
+### Coded columns have no code lists
+
+The service publishes no data dictionaries. Columns whose values are codes,
+including `layer_code` across the base map, are carried through undecoded
+rather than guessed at.
+
+Where a style reveals a column's values, this catalog reports the values and
+not their meaning. `fond_construit.perioada` takes the values `ante 44`,
+`44-91`, `post 91`, and `incert`, verified against the data. The source does
+not define them, so this catalog does not either.
+
+### The source is inconsistent with itself
+
+Diacritics vary between layers of the same workspace: `Inundații cu
+probabilitatea de 1%` sits beside `Inundatii la ruperea barajelor`. Titles
+carry typos, including `Bulildings_polygon`, `building brige`, and
+`Combatere daunatorilio`. Canonical titles preserve all of this verbatim.
+Only the Romanian, Russian, and English alternates are spelled correctly.
+
+## What this catalog leaves out
+
+This is a curated selection, not a one-to-one mirror. `docs/layer-inventory.json`
+records every layer of the `maps` workspace with its status and the reason.
+
+Two omissions are large enough to name here.
+
+**Contour labels, 12.4 million features.** `maps:layer_2001_text` and its three
+siblings hold points whose columns are `objectid`, `text_angle`, `text_size`,
+and `textstring`, where `textstring` is an elevation rendered as a string such
+as `216.00`. A row is a label placement for a renderer: a position, a rotation,
+and a font size. The elevation is already in the contour lines beside it and in
+the DTM. These layers instruct a cartographic pipeline rather than describing
+the ground.
+
+**Linemap 2011, 3.9 million features.** The 2011 edition of the linework that
+the 2017 base map supersedes. The same ground is covered by a newer survey in
+this catalog.
+
+The 90 `lm17_*` layers are published here as one collection partitioned on
+`layer_name`, not as 90 collections. They share the schema `gid, layer, z,
+medium, layer_name` and differ only by feature class, so the split is how
+GeoServer publishes a CAD drawing rather than how the data is modelled.
+
+## The toolchain
+
+Filed upstream during this build. Each is reproducible.
+
+| Issue | What happens |
+|---|---|
+| [portolan-cli#765](https://github.com/portolan-sdi/portolan-cli/issues/765) | `extract wfs` segfaults in the auto-tile path. `--no-auto-tile` succeeds and returns the layer complete. |
+| [portolan-cli#766](https://github.com/portolan-sdi/portolan-cli/issues/766) | `file:checksum` is written as `sha256:<hex>`, which rashid rejects under PTL-AST-004. It must be multihash. |
+| [portolan-cli#767](https://github.com/portolan-sdi/portolan-cli/issues/767) | Extracting into an existing catalog writes the data and styles, then aborts before `collection.json`. |
+| [portolan-cli#768](https://github.com/portolan-sdi/portolan-cli/issues/768) | Layer patterns match the full `workspace:layer` name, so `--exclude-layers terenuri` silently matches nothing. |
+| [portolan-skills#25](https://github.com/portolan-sdi/portolan-skills/issues/25) | The bootstrap skill lists `--license` for `extract`, which `extract wfs` does not accept. |
+
+Two of these shape how this catalog is built, and the shape survives even after
+they are fixed.
+
+Extraction runs with `--no-auto-tile`, so a capped WFS response would be short
+rather than failed. `tools/verify_counts.py` therefore checks every layer
+against the server's own `resultType=hits` and refuses to treat a zero exit
+code as proof. Every published layer matches.
+
+`tools/promote.py` re-encodes checksums to multihash on the way into
+`catalog/`. The digest is never recomputed, only reframed.
+
+## Reporting something else
+
+Open an issue at
+[github.com/nlebovits/moldova-geodata/issues](https://github.com/nlebovits/moldova-geodata/issues).
+Corrections to metadata are welcome as pull requests, including corrections to
+the Romanian, Russian, and English term table in `docs/terms.json`.
