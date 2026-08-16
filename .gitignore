@@ -38,3 +38,6 @@ __pycache__/
 # never committed.
 staging/
 .scratch/
+
+# DuckDB spill files from spatial sorting
+.tmp/

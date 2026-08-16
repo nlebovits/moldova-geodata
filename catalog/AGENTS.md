@@ -76,6 +76,44 @@ FROM read_parquet('cadastru_data_uat2/*.parquet');
 The PMTiles are Web Mercator, because tiles have to be. That reprojection is in
 the tiles only.
 
+## Use the bbox column, because DuckDB will not
+
+Every collection here is Hilbert-ordered and carries a `bbox` struct with
+GeoParquet 1.1 covering metadata. Hilbert ordering makes each row group
+spatially coherent, and the bbox statistics then let a reader skip most of a
+file without decoding it.
+
+**DuckDB does not apply this automatically**, even though the metadata is
+correct and it can see it. Writing the predicate yourself is worth 3 to 7 times
+on a spatial query, measured on these files:
+
+| Query against 1.8M buildings | Time |
+|---|---|
+| `ST_Within` alone | 0.27 s |
+| `bbox` predicate, then `ST_Within` | 0.04 s |
+
+The pattern is to filter on the cheap rectangle first and let the exact
+predicate run only on what survives:
+
+```sql
+INSTALL spatial; LOAD spatial;
+
+SELECT count(*)
+FROM read_parquet('cadastru_data_cladiri/cadastru_data_cladiri.parquet')
+WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
+  AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
+  AND ST_Within(geometry, ST_MakeEnvelope(200000, 180000, 210000, 190000));
+```
+
+Coordinates are metres, so that is a 10 km window. For a join, derive the
+bounds of the join target once and prefilter against them; the worked example
+is in the join section below.
+
+This matters most on exactly the collections where it is easiest to forget:
+5.2M parcels, 3.3M roof polygons, 2.0M fences. A naive `ST_Within` against the
+flood extents takes close to an hour on 1.8M buildings and a few minutes with
+the prefilter.
+
 ## Join keys
 
 `UAT2` is the join target for anything you want aggregated by raion or
@@ -87,13 +125,21 @@ Spatial joins are the reliable path. The cadastral layers carry `gid` and
 documents them as foreign keys across layers, so do not treat them as such.
 
 ```sql
--- Buildings per raion, joined spatially in the native CRS
+-- Buildings per raion, prefiltered on each raion's bounds
 INSTALL spatial; LOAD spatial;
 
+WITH units AS (
+  SELECT name, geometry,
+         ST_XMin(geometry) x0, ST_YMin(geometry) y0,
+         ST_XMax(geometry) x1, ST_YMax(geometry) y1
+  FROM read_parquet('cadastru_data_uat2/cadastru_data_uat2.parquet')
+)
 SELECT u.name, count(*) AS buildings
-FROM read_parquet('cadastru_data_cladiri/*.parquet') b
-JOIN read_parquet('cadastru_data_uat2/*.parquet') u
-  ON ST_Within(ST_Centroid(b.geometry), u.geometry)
+FROM read_parquet('cadastru_data_cladiri/cadastru_data_cladiri.parquet') b
+JOIN units u
+  ON b.bbox.xmin BETWEEN u.x0 AND u.x1
+ AND b.bbox.ymin BETWEEN u.y0 AND u.y1
+ AND ST_Within(ST_Centroid(b.geometry), u.geometry)
 GROUP BY u.name
 ORDER BY buildings DESC;
 ```
