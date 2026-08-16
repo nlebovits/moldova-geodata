@@ -137,10 +137,26 @@ Filed upstream during this build. Each is reproducible.
 | [portolan-cli#766](https://github.com/portolan-sdi/portolan-cli/issues/766) | `file:checksum` is written as `sha256:<hex>`, which rashid rejects under PTL-AST-004. It must be multihash. |
 | [portolan-cli#767](https://github.com/portolan-sdi/portolan-cli/issues/767) | Extracting into an existing catalog writes the data and styles, then aborts before `collection.json`. |
 | [portolan-cli#768](https://github.com/portolan-sdi/portolan-cli/issues/768) | Layer patterns match the full `workspace:layer` name, so `--exclude-layers terenuri` silently matches nothing. |
+| [portolan-cli#769](https://github.com/portolan-sdi/portolan-cli/issues/769) | `--bbox` is accepted and never applied. A request for X 185357-213794 returned features spanning 125439-289324. |
 | [portolan-skills#25](https://github.com/portolan-sdi/portolan-skills/issues/25) | The bootstrap skill lists `--license` for `extract`, which `extract wfs` does not accept. |
 
-Two of these shape how this catalog is built, and the shape survives even after
-they are fixed.
+Three of these shape how this catalog is built, and the shape survives even
+after they are fixed.
+
+The largest layers are not extracted by the CLI at all. This server does not
+reject a deep `startIndex`, it slows down: 25,000 features return in 3.4 s at
+offset 0 and 105 s at offset 4,000,000, until a request exceeds the gateway
+timeout and returns HTTP 504. Auto-tiling exists for exactly this and never
+engages, because its probe waits for a rejection that never arrives, and
+`--bbox` would be the manual workaround but is ignored. `tools/fetch_tiled_wfs.py`
+therefore talks to the WFS directly for those layers, one administrative unit
+at a time.
+
+That path has its own trap, recorded here because it cost hours. WFS 2.0.0
+mandates **(y, x) axis order** for a URN-form CRS, and these layers declare
+`urn:ogc:def:crs:EPSG::4026`. A bounding box in (x, y) order returns zero
+features and no error. A silent zero is the worst failure mode a spatial
+filter can have.
 
 Extraction runs with `--no-auto-tile`, so a capped WFS response would be short
 rather than failed. `tools/verify_counts.py` therefore checks every layer
