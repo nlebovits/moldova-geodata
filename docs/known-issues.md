@@ -190,13 +190,19 @@ rather than failed. `tools/verify_counts.py` therefore checks every layer
 against the server's own `resultType=hits` and refuses to treat a zero exit
 code as proof. Every published layer matches.
 
-The extractor cannot page this server. 21 layers of the `maps` workspace crash
-it with SIGSEGV, and they share exactly one property: every one holds more than
-5,000 features, which is where the server caps a response, so every one needs
-more than a single request. Not one single-page layer has ever crashed. The
-smallest casualty is 7,170 features, or two pages.
+The extractor crashes on roughly half of all multi-page fetches. Of the 45
+`lm17` layers needing more than one request, 21 died with SIGSEGV and 24
+succeeded; of the 45 that fit in a single request, none failed. The server caps
+a response at 5,000 features, so that is where the boundary sits, and the
+smallest casualty holds 7,170.
 
-Those 21 are fetched by `tools/fetch_tiled_wfs.py` instead, which pages over
+It is a coin-flip rather than an inability. The same extractor pulled
+`cadastru_data_cladiri` at 1,838,203 features across 19 pages without
+complaint. Three collections here genuinely required a different path:
+`terenuri`, `lm17_area_roof_area`, and `lm17_line_fence`, where paging failed
+for a separate reason (deep offsets time out on this server).
+
+The 21 casualties are fetched by `tools/fetch_tiled_wfs.py`, which pages over
 plain HTTP into DuckDB and has pulled 32 layers this way without a crash.
 
 The extractor also crashes under load that is not its own. Concurrency raises the failure rate rather than causing it: the same 21 layers
