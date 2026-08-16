@@ -1,0 +1,906 @@
+{
+  "_about": "Every layer the maps workspace publishes, and what this catalog did with it. A curated catalog owes the reader an account of what it left out.",
+  "measured": "2026-08-16, against WFS 2.0.0 resultType=hits",
+  "summary": {
+    "merged": {
+      "layers": 90,
+      "features": 15427670
+    },
+    "mirrored": {
+      "layers": 34,
+      "features": 1658305
+    },
+    "omitted-labels": {
+      "layers": 4,
+      "features": 12417172
+    },
+    "omitted-superseded": {
+      "layers": 4,
+      "features": 3867207
+    }
+  },
+  "layers": {
+    "maps:Border_APL_polygon": {
+      "title": "Map 1:50 000: Administrative borders (polygon)",
+      "status": "mirrored",
+      "features": 35,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:Border_RM_poligon": {
+      "title": "Map 1:50 000: State border (polygon)",
+      "status": "mirrored",
+      "features": 1,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:Bulildings_polygon": {
+      "title": "Map 1:50 000: Bulildings (polygon)",
+      "status": "mirrored",
+      "features": 38975,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:Hydrography_line": {
+      "title": "Map 1:50 000: Hydrography (line)",
+      "status": "mirrored",
+      "features": 18461,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:Hydrography_point": {
+      "title": "Map 1:50 000: Hydrography (point)",
+      "status": "mirrored",
+      "features": 5761,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:Hydrography_polygon": {
+      "title": "Map 1:50 000: Hydrography (polygon)",
+      "status": "mirrored",
+      "features": 6585,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:Landuse_line": {
+      "title": "Map 1:50 000: Landuse (line)",
+      "status": "mirrored",
+      "features": 105048,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:Landuse_point": {
+      "title": "Map 1:50 000: Landuse (point)",
+      "status": "mirrored",
+      "features": 16963,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:Landuse_polygon": {
+      "title": "Map 1:50 000: Landuse (area)",
+      "status": "mirrored",
+      "features": 40529,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:Road_line": {
+      "title": "Map 1:50 000: Road (line)",
+      "status": "mirrored",
+      "features": 301356,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:Road_polygon": {
+      "title": "Map 1:50 000: Road (polygon)",
+      "status": "mirrored",
+      "features": 1,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:airport_line": {
+      "title": "Map 1:50 000: Airport (line)",
+      "status": "mirrored",
+      "features": 24,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:airport_point": {
+      "title": "Map 1:50 000: Airport (point)",
+      "status": "mirrored",
+      "features": 9,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:archeological_sites": {
+      "title": "Situri arheologice",
+      "status": "mirrored",
+      "features": null,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:building_point": {
+      "title": "Map 1:50 000: Building (point)",
+      "status": "mirrored",
+      "features": 86453,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:construction_line": {
+      "title": "Map 1:50 000: Construction (line)",
+      "status": "mirrored",
+      "features": 11121,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:construction_point": {
+      "title": "Map 1:50 000: Construction (point)",
+      "status": "mirrored",
+      "features": 18056,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:control_point": {
+      "title": "Map 1:50 000: Control (point)",
+      "status": "mirrored",
+      "features": 723,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:hidro_line_names": {
+      "title": "Map 1:50 000: Hydrography names",
+      "status": "mirrored",
+      "features": 631,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:layer_2001_line": {
+      "title": "Curbe de nivel",
+      "status": "mirrored",
+      "features": 835559,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:layer_2001_text": {
+      "title": "Inscripţiile curbelor de nivel",
+      "status": "omitted-labels",
+      "features": 12208517,
+      "reason": "Cartographic label placement, not data. Each row is a point carrying a rotation angle, a font size, and an elevation as a text string. The elevation is already available in the contour line layers and in the DTM, so these rows add rendering instructions rather than information."
+    },
+    "maps:layer_2003_line": {
+      "title": "Curbe de depresie",
+      "status": "mirrored",
+      "features": 45931,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:layer_2003_text": {
+      "title": "Inscripţiile curbelor de depresie",
+      "status": "omitted-labels",
+      "features": 165394,
+      "reason": "Cartographic label placement, not data. Each row is a point carrying a rotation angle, a font size, and an elevation as a text string. The elevation is already available in the contour line layers and in the DTM, so these rows add rendering instructions rather than information."
+    },
+    "maps:layer_2101_text": {
+      "title": "Cote de nivel",
+      "status": "omitted-labels",
+      "features": 22263,
+      "reason": "Cartographic label placement, not data. Each row is a point carrying a rotation angle, a font size, and an elevation as a text string. The elevation is already available in the contour line layers and in the DTM, so these rows add rendering instructions rather than information."
+    },
+    "maps:layer_2102_text": {
+      "title": "Cote de depresie",
+      "status": "omitted-labels",
+      "features": 20998,
+      "reason": "Cartographic label placement, not data. Each row is a point carrying a rotation angle, a font size, and an elevation as a text string. The elevation is already available in the contour line layers and in the DTM, so these rows add rendering instructions rather than information."
+    },
+    "maps:linemap2011_area": {
+      "title": "linemap2011_area",
+      "status": "omitted-superseded",
+      "features": 1,
+      "reason": "The 2011 edition of the linework that the 2017 base map supersedes. Carried neither as data nor as a WMS reference, because the same ground is covered by a newer survey in this catalog."
+    },
+    "maps:linemap2011_line": {
+      "title": "linemap2011_line",
+      "status": "omitted-superseded",
+      "features": 2844340,
+      "reason": "The 2011 edition of the linework that the 2017 base map supersedes. Carried neither as data nor as a WMS reference, because the same ground is covered by a newer survey in this catalog."
+    },
+    "maps:linemap2011_point": {
+      "title": "Linemap 2011: points",
+      "status": "omitted-superseded",
+      "features": 386982,
+      "reason": "The 2011 edition of the linework that the 2017 base map supersedes. Carried neither as data nor as a WMS reference, because the same ground is covered by a newer survey in this catalog."
+    },
+    "maps:linemap2011_polygon": {
+      "title": "Linemap 2011: polygons",
+      "status": "omitted-superseded",
+      "features": 635884,
+      "reason": "The 2011 edition of the linework that the 2017 base map supersedes. Carried neither as data nor as a WMS reference, because the same ground is covered by a newer survey in this catalog."
+    },
+    "maps:lm17_area_bridge_area": {
+      "title": "Base map 2017: bridge area",
+      "status": "merged",
+      "features": 6859,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_area_canal_ditch_area": {
+      "title": "Base map 2017: canal ditch area",
+      "status": "merged",
+      "features": 4084,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_area_delivery10": {
+      "title": "Base map 2017: area delivery",
+      "status": "merged",
+      "features": 1,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_area_lake_area": {
+      "title": "Base map 2017: lake area",
+      "status": "merged",
+      "features": 19464,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_area_landuse_area": {
+      "title": "Base map 2017: landuse area",
+      "status": "merged",
+      "features": 5,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_area_river_brook_area": {
+      "title": "Base map 2017: river brook area",
+      "status": "merged",
+      "features": 3600,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_area_roof_area": {
+      "title": "Base map 2017: roof area",
+      "status": "merged",
+      "features": 3293478,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_aerial_cableway": {
+      "title": "Base map 2017: aerial cableway",
+      "status": "merged",
+      "features": 11,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_brick_wall": {
+      "title": "Base map 2017: brick wall",
+      "status": "merged",
+      "features": 9124,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_bridge_outline": {
+      "title": "Base map 2017: bridge outline",
+      "status": "merged",
+      "features": 10,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_building_brige": {
+      "title": "Base map 2017: building brige",
+      "status": "merged",
+      "features": 258,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_building_without_walls": {
+      "title": "Base map 2017: building without walls",
+      "status": "merged",
+      "features": 22116,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_canal_ditch_centre": {
+      "title": "Base map 2017: canal ditch centre",
+      "status": "merged",
+      "features": 28158,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_canal_ditch_edge": {
+      "title": "Base map 2017: canal ditch edge",
+      "status": "merged",
+      "features": 7170,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_chimney_edge": {
+      "title": "Base map 2017: chimney edge",
+      "status": "merged",
+      "features": 405,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_closing_line_road_area": {
+      "title": "Base map 2017: closing line road area",
+      "status": "merged",
+      "features": 28893,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_contour_line": {
+      "title": "Base map 2017: contour line",
+      "status": "merged",
+      "features": 839870,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_contour_line_main": {
+      "title": "Base map 2017: contour line main",
+      "status": "merged",
+      "features": 208700,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_culvert": {
+      "title": "Base map 2017: culvert",
+      "status": "merged",
+      "features": 27799,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_curb": {
+      "title": "Base map 2017: curb",
+      "status": "merged",
+      "features": 29395,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_cutting_edge": {
+      "title": "Base map 2017: cutting edge",
+      "status": "merged",
+      "features": 4307,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_dam_outline": {
+      "title": "Base map 2017: dam outline",
+      "status": "merged",
+      "features": 21399,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_ditch_along_road": {
+      "title": "Base map 2017: ditch along road",
+      "status": "merged",
+      "features": 15531,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_drive_way": {
+      "title": "Base map 2017: drive way",
+      "status": "merged",
+      "features": 139986,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_embankment_boundary": {
+      "title": "Base map 2017: embankment boundary",
+      "status": "merged",
+      "features": 38477,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_fence": {
+      "title": "Base map 2017: fence",
+      "status": "merged",
+      "features": 2020593,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_fictitious_outline_building": {
+      "title": "Base map 2017: fictitious outline building",
+      "status": "merged",
+      "features": 2543,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_footpath": {
+      "title": "Base map 2017: footpath",
+      "status": "merged",
+      "features": 13473,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_foundation_wall_outline": {
+      "title": "Base map 2017: foundation wall outline",
+      "status": "merged",
+      "features": 32990,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_free_standing_stair": {
+      "title": "Base map 2017: free standing stair",
+      "status": "merged",
+      "features": 1217,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_grandstand_tribune": {
+      "title": "Base map 2017: grandstand tribune",
+      "status": "merged",
+      "features": 178,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_lake_edge": {
+      "title": "Base map 2017: lake edge",
+      "status": "merged",
+      "features": 22896,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_lake_edge_regulated": {
+      "title": "Base map 2017: lake edge regulated",
+      "status": "merged",
+      "features": 19178,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_lake_river_barrier": {
+      "title": "Base map 2017: lake river barrier",
+      "status": "merged",
+      "features": 297,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_landuse_boundary": {
+      "title": "Base map 2017: landuse boundary",
+      "status": "merged",
+      "features": 66,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_noise_deflection_wall": {
+      "title": "Base map 2017: noise deflection wall",
+      "status": "merged",
+      "features": 1,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_old_river_edge_course": {
+      "title": "Base map 2017: old river edge course",
+      "status": "merged",
+      "features": 24650,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_pedestrian_crossing": {
+      "title": "Base map 2017: pedestrian crossing",
+      "status": "merged",
+      "features": 38,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_pipeline": {
+      "title": "Base map 2017: pipeline",
+      "status": "merged",
+      "features": 47171,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_platform_railway": {
+      "title": "Base map 2017: platform railway",
+      "status": "merged",
+      "features": 390,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_power_line_hv": {
+      "title": "Base map 2017: power line hv",
+      "status": "merged",
+      "features": 35555,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_pylon_power_line": {
+      "title": "Base map 2017: pylon power line",
+      "status": "merged",
+      "features": 5235,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_railway_centre_line": {
+      "title": "Base map 2017: railway centre line",
+      "status": "merged",
+      "features": 7280,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_river_brook_barrier": {
+      "title": "Base map 2017: river brook barrier",
+      "status": "merged",
+      "features": 163,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_river_brook_centre": {
+      "title": "Base map 2017: river brook centre",
+      "status": "merged",
+      "features": 55175,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_river_brook_edge": {
+      "title": "Base map 2017: river brook edge",
+      "status": "merged",
+      "features": 9036,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_river_embankment_outline": {
+      "title": "Base map 2017: river embankment outline",
+      "status": "merged",
+      "features": 715,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_road_barrier": {
+      "title": "Base map 2017: road barrier",
+      "status": "merged",
+      "features": 424,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_road_centre_line": {
+      "title": "Base map 2017: road centre line",
+      "status": "merged",
+      "features": 461568,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_road_edge": {
+      "title": "Base map 2017: road edge",
+      "status": "merged",
+      "features": 426325,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_roof_outline": {
+      "title": "Base map 2017: roof outline",
+      "status": "merged",
+      "features": 3292445,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_ruin": {
+      "title": "Base map 2017: ruin",
+      "status": "merged",
+      "features": 40886,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_runway_outline": {
+      "title": "Base map 2017: runway outline",
+      "status": "merged",
+      "features": 51,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_safety_barrier": {
+      "title": "Base map 2017: safety barrier",
+      "status": "merged",
+      "features": 5208,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_sidewalk_outer_edge": {
+      "title": "Base map 2017: sidewalk outer edge",
+      "status": "merged",
+      "features": 41563,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_sign_board": {
+      "title": "Base map 2017: sign board",
+      "status": "merged",
+      "features": 2113,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_sign_board_portal": {
+      "title": "Base map 2017: sign board portal",
+      "status": "merged",
+      "features": 590,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_sloping_retaining_wall": {
+      "title": "Base map 2017: sloping retaining wall",
+      "status": "merged",
+      "features": 2067,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_sports_ground_facility": {
+      "title": "Base map 2017: sports ground facility",
+      "status": "merged",
+      "features": 2723,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_staircase_building": {
+      "title": "Base map 2017: staircase building",
+      "status": "merged",
+      "features": 2426,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_stone_wall": {
+      "title": "Base map 2017: stone wall",
+      "status": "merged",
+      "features": 265,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_swimming_pool": {
+      "title": "Base map 2017: swimming pool",
+      "status": "merged",
+      "features": 1878,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_tank_outline": {
+      "title": "Base map 2017: tank outline",
+      "status": "merged",
+      "features": 16992,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_terrace": {
+      "title": "Base map 2017: terrace",
+      "status": "merged",
+      "features": 153,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_track4wd_centre_line": {
+      "title": "Base map 2017: track4wd centre line",
+      "status": "merged",
+      "features": 600568,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_traffic_island": {
+      "title": "Base map 2017: traffic island",
+      "status": "merged",
+      "features": 764,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_traffic_lane_area": {
+      "title": "Base map 2017: traffic lane area",
+      "status": "merged",
+      "features": 1577,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_transformer": {
+      "title": "Base map 2017: transformer",
+      "status": "merged",
+      "features": 2985,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_unspecified_construction": {
+      "title": "Base map 2017: unspecified construction",
+      "status": "merged",
+      "features": 94496,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_unspecified_limits": {
+      "title": "Base map 2017: unspecified limits",
+      "status": "merged",
+      "features": 527679,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_veranda": {
+      "title": "Base map 2017: veranda",
+      "status": "merged",
+      "features": 499,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_vertical_retaining_wall": {
+      "title": "Base map 2017: vertical retaining wall",
+      "status": "merged",
+      "features": 7994,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_line_walkway_centre_line": {
+      "title": "Base map 2017: walkway centre line",
+      "status": "merged",
+      "features": 96,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_antenna_mast": {
+      "title": "Base map 2017: antenna mast",
+      "status": "merged",
+      "features": 1551,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_construction_site": {
+      "title": "Base map 2017: construction site",
+      "status": "merged",
+      "features": 4,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_disposal_area": {
+      "title": "Base map 2017: disposal area",
+      "status": "merged",
+      "features": 12,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_distribution_cabinet": {
+      "title": "Base map 2017: distribution cabinet",
+      "status": "merged",
+      "features": 1910,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_graveyard": {
+      "title": "Base map 2017: graveyard",
+      "status": "merged",
+      "features": 35,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_lamp_post": {
+      "title": "Base map 2017: lamp post",
+      "status": "merged",
+      "features": 65078,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_manhole": {
+      "title": "Base map 2017: manhole",
+      "status": "merged",
+      "features": 33176,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_monument": {
+      "title": "Base map 2017: monument",
+      "status": "merged",
+      "features": 1866,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_park": {
+      "title": "Base map 2017: park",
+      "status": "merged",
+      "features": 11,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_pole": {
+      "title": "Base map 2017: pole",
+      "status": "merged",
+      "features": 1273928,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_pole_power_line": {
+      "title": "Base map 2017: pole power line",
+      "status": "merged",
+      "features": 529332,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_sand_gravel_pit": {
+      "title": "Base map 2017: sand gravel pit",
+      "status": "merged",
+      "features": 3,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_signal_light_railway": {
+      "title": "Base map 2017: signal light railway",
+      "status": "merged",
+      "features": 923,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_sport_arena": {
+      "title": "Base map 2017: sport arena",
+      "status": "merged",
+      "features": 8,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_spot_height_peak": {
+      "title": "Base map 2017: spot height peak",
+      "status": "merged",
+      "features": 925860,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_traffic_signal_light": {
+      "title": "Base map 2017: traffic signal light",
+      "status": "merged",
+      "features": 313,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:lm17_point_transformer_mounted_in_top_of_poles": {
+      "title": "Base map 2017: transformer mounted in top of poles",
+      "status": "merged",
+      "features": 11385,
+      "reason": "Part of the 2017 base map. These 90 layers share one schema and differ only by feature class, so they are published here as a single collection partitioned on layer_name rather than as 90 near-identical collections.",
+      "merged_into": "maps_base_map_2017"
+    },
+    "maps:localit_names": {
+      "title": "Map 1:50 000: Locality names",
+      "status": "mirrored",
+      "features": 1680,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:orheiul_vechi_teren": {
+      "title": "Orheiul Vechi - Teren",
+      "status": "mirrored",
+      "features": 1,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:orheiul_vechi_zona_protectie": {
+      "title": "Orheiul Vechi - Zona Protectie",
+      "status": "mirrored",
+      "features": 1,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:railway_line": {
+      "title": "Map 1:50 000: Railway (line)",
+      "status": "mirrored",
+      "features": 455,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:railway_point": {
+      "title": "Map 1:50 000: Railway (point)",
+      "status": "mirrored",
+      "features": 112,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:roads_small_scale": {
+      "title": "Map 1:50 000: Road (line, small scale)",
+      "status": "mirrored",
+      "features": 4632,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:terrain_line": {
+      "title": "Map 1:50 000: Terrain (line)",
+      "status": "mirrored",
+      "features": 64742,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:terrain_point": {
+      "title": "Map 1:50 000: Terrain (point)",
+      "status": "mirrored",
+      "features": 16916,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:terrain_poly": {
+      "title": "Map 1:50 000: Utility (polygon)",
+      "status": "mirrored",
+      "features": 254,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:utility_line": {
+      "title": "Map 1:50 000: Utility (line)",
+      "status": "mirrored",
+      "features": 12769,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:utility_point": {
+      "title": "Map 1:50 000: Utility (point)",
+      "status": "mirrored",
+      "features": 13056,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:utility_poly": {
+      "title": "Map 1:50 000: Utility (polygon)",
+      "status": "mirrored",
+      "features": 1163,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    },
+    "maps:vw_archeological_sites": {
+      "title": "Situri arheologice new wiew",
+      "status": "mirrored",
+      "features": 10302,
+      "reason": "Extracted to GeoParquet and published as its own collection."
+    }
+  }
+}
