@@ -163,6 +163,13 @@ rather than failed. `tools/verify_counts.py` therefore checks every layer
 against the server's own `resultType=hits` and refuses to treat a zero exit
 code as proof. Every published layer matches.
 
+The extractor also crashes under load that is not its own. A sequential run
+over 111 small layers, one process at a time with `--no-auto-tile`, lost 21 to
+SIGSEGV while a separate program of this build was fetching from the same
+server over plain HTTP. Nothing was shared but the host and the server. The
+casualties recovered on a sequential retry once the other work finished, which
+is why `tools/retry_failed.sh` exists.
+
 `tools/promote.py` re-encodes checksums to multihash on the way into
 `catalog/`. The digest is never recomputed, only reframed.
 
