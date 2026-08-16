@@ -26,9 +26,47 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
+import re
+import urllib.parse
+import urllib.request
+
 import duckdb
 
 SOURCE_CRS = "EPSG:4026"
+MATCHED = re.compile(rb'numberMatched="(\d+)"')
+
+
+def server_counts(layer: str) -> tuple[int | None, int | None]:
+    """The layer's total count, and the count any bounding box can reach.
+
+    These differ, and the difference is the point. A bbox query never returns a
+    feature with no geometry, so a tiled fetch is complete when it matches the
+    reachable count rather than the total. maps:lm17_line_fence reports 2,020,593
+    features and 2,019,954 inside a box spanning -1,000,000 to 2,000,000: the
+    639 missing carry no location.
+    """
+    workspace = layer.split(":")[0]
+    base = f"https://geodata.gov.md/geoserver/{workspace}/wfs"
+
+    def ask(bbox: str | None) -> int | None:
+        params = {
+            "service": "WFS",
+            "version": "2.0.0",
+            "request": "GetFeature",
+            "typeNames": layer,
+            "resultType": "hits",
+        }
+        if bbox:
+            params["bbox"] = bbox
+        try:
+            url = f"{base}?{urllib.parse.urlencode(params)}"
+            with urllib.request.urlopen(url, timeout=180) as response:
+                match = MATCHED.search(response.read())
+        except OSError:
+            return None
+        return int(match.group(1)) if match else None
+
+    return ask(None), ask("-1000000,-1000000,2000000,2000000")
 
 
 def main() -> int:
@@ -39,10 +77,8 @@ def main() -> int:
     parser.add_argument("--key", default="id", help="column that identifies a feature")
     parser.add_argument("--expect", type=int, help="required distinct count")
     parser.add_argument(
-        "--allow-missing",
-        type=int,
-        default=0,
-        help="features the server counts but no bbox can reach, because they carry no geometry",
+        "--layer",
+        help="workspace:layer to verify against; the tool asks the server for both counts",
     )
     args = parser.parse_args()
 
@@ -70,20 +106,25 @@ def main() -> int:
         ).fetchone()
         print(f"{len(tiles)} tiles: {raw:,} rows, {distinct:,} distinct by {args.key}")
 
-        if args.expect and distinct != args.expect:
-            shortfall = args.expect - distinct
+        expected = args.expect
+        if args.layer:
+            total, reachable = server_counts(args.layer)
+            if reachable is not None:
+                expected = reachable
+                gap = (total - reachable) if total is not None else 0
+                print(f"server: {total:,} total, {reachable:,} reachable by bbox"
+                      + (f", {gap:,} with no geometry" if gap else ""))
+
+        if expected and distinct != expected:
+            shortfall = expected - distinct
             # A bbox-tiled fetch cannot reach a feature with no geometry, so
             # some layers legitimately fall short of the server's unfiltered
             # count. maps:lm17_area_roof_area reports 3,293,478 rows and only
             # 3,293,472 inside a bbox spanning -1,000,000 to 2,000,000. Those
             # six carry no location and no spatial query will ever return them.
-            if 0 < shortfall <= args.allow_missing:
-                print(f"note: {shortfall} feature(s) short of {args.expect:,}, "
-                      f"within the declared null-geometry allowance")
-            else:
-                print(f"REFUSING: expected {args.expect:,} distinct, found {distinct:,}")
-                print("  a merge that quietly drops features is worse than no merge")
-                return 1
+            print(f"REFUSING: expected {expected:,} reachable, found {distinct:,}")
+            print("  a merge that quietly drops features is worse than no merge")
+            return 1
 
         keep = [c for c in columns if c != geometry]
         select = ", ".join(f'"{c}"' for c in keep)
