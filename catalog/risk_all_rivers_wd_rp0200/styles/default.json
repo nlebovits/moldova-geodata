@@ -1,0 +1,21 @@
+{
+  "version": 8,
+  "name": "Inundatii200",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "risk_all_rivers_wd_rp0200",
+      "paint": {
+        "fill-color": "#4457ff",
+        "fill-opacity": 1.0
+      }
+    }
+  ]
+}

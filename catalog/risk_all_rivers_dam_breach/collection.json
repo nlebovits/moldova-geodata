@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "risk_all_rivers_dam_breach",
+  "stac_version": "1.1.0",
+  "description": "Inundatii in rezultatul ruperii barajelor",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Risk"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Risk"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/risk/wfs?service=WFS&request=GetFeature&typename=risk%3AAll_Rivers_Dam_Breach",
+      "type": "text/html",
+      "title": "Source WFS layer: risk:All_Rivers_Dam_Breach"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Polygon",
+  "geoparquet:feature_count": 17,
+  "table:row_count": 17,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "river",
+      "type": "string"
+    },
+    {
+      "name": "shape_length",
+      "type": "double"
+    },
+    {
+      "name": "shape_area",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "portolan:total_size_bytes": 3126259,
+  "portolan:asset_count": 1,
+  "title": "Inundatii la ruperea barajelor",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.01750062028026,
+          45.72152607487992,
+          29.777588751348247,
+          48.460035170704444
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "risk_all_rivers_dam_breach": {
+      "href": "./risk_all_rivers_dam_breach.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 3126259,
+      "file:checksum": "sha256:9ffe91af720e75598252e0df1b4b5c125dc2a662c777f754de62905c372e321b",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "baraj_inundatie",
+      "roles": [
+        "style"
+      ]
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ]
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ]
+}

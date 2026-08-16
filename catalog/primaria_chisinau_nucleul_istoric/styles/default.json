@@ -1,0 +1,22 @@
+{
+  "version": 8,
+  "name": "Nucleul istoric",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "primaria_chisinau_nucleul_istoric",
+      "paint": {
+        "line-color": "#ff6b01",
+        "line-width": 4.0,
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

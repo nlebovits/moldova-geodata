@@ -1,0 +1,78 @@
+{
+  "version": 8,
+  "name": "pctgeo",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "rgn_pgtgeo_old",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "codclasne9"
+          ],
+          50,
+          "#ffffff",
+          51,
+          "#ffffff",
+          52,
+          "#ffffff",
+          53,
+          "#ffffff",
+          54,
+          "#ffffff",
+          "#cccccc"
+        ],
+        "circle-radius": [
+          "match",
+          [
+            "get",
+            "codclasne9"
+          ],
+          50,
+          25.0,
+          51,
+          21.0,
+          52,
+          18.0,
+          53,
+          18.0,
+          54,
+          11.0,
+          5.0
+        ],
+        "circle-opacity": 1.0
+      }
+    },
+    {
+      "id": "categorical-circle-labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "rgn_pgtgeo_old",
+      "layout": {
+        "text-field": [
+          "get",
+          "nrserv"
+        ],
+        "text-size": 12.0,
+        "text-anchor": "top-left",
+        "text-font": [
+          "Noto Sans Regular"
+        ]
+      },
+      "paint": {
+        "text-color": "#323232",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.0
+      }
+    }
+  ]
+}

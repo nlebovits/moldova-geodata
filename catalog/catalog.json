@@ -69,6 +69,114 @@
       "href": "https://geodata.gov.md/",
       "type": "text/html",
       "title": "geodata.gov.md — geoportalul național (AGCC / Î.S. INGEOCAD)"
+    },
+    {
+      "rel": "child",
+      "href": "./corine_change_2018_2000_aggregate/collection.json",
+      "type": "application/json",
+      "title": "Corine Change 2018 2000 Aggregate"
+    },
+    {
+      "rel": "child",
+      "href": "./corine_change_2018_2023_aggregate/collection.json",
+      "type": "application/json",
+      "title": "Land Cover Change 2018-2023"
+    },
+    {
+      "rel": "child",
+      "href": "./corine_clc_2000_aggregate/collection.json",
+      "type": "application/json",
+      "title": "Corine Clc 2000 Aggregate"
+    },
+    {
+      "rel": "child",
+      "href": "./corine_clc_2000_aggregate_pilot/collection.json",
+      "type": "application/json",
+      "title": "Corine Land Cover 2000 Pilot"
+    },
+    {
+      "rel": "child",
+      "href": "./corine_clc_2018_aggregate/collection.json",
+      "type": "application/json",
+      "title": "Corine Land Cover 2018"
+    },
+    {
+      "rel": "child",
+      "href": "./corine_clc_2018_aggregate_pilot/collection.json",
+      "type": "application/json",
+      "title": "Corine Land Cover 2018 Pilot"
+    },
+    {
+      "rel": "child",
+      "href": "./corine_clc_2023_aggregate/collection.json",
+      "type": "application/json",
+      "title": "Corine Land Cover 2023"
+    },
+    {
+      "rel": "child",
+      "href": "./primaria_chisinau_fond_construit/collection.json",
+      "type": "application/json",
+      "title": "Primaria Chisinau Fond Construit"
+    },
+    {
+      "rel": "child",
+      "href": "./primaria_chisinau_nucleul_istoric/collection.json",
+      "type": "application/json",
+      "title": "Nucleul Istoric mun. Chisinau"
+    },
+    {
+      "rel": "child",
+      "href": "./rgn_pgtgeo/collection.json",
+      "type": "application/json",
+      "title": "Rgn Pgtgeo"
+    },
+    {
+      "rel": "child",
+      "href": "./rgn_pgtgeo_old/collection.json",
+      "type": "application/json",
+      "title": "Rgn Pgtgeo Old"
+    },
+    {
+      "rel": "child",
+      "href": "./rgn_rgn0_newview_v2/collection.json",
+      "type": "application/json",
+      "title": "Puncte ale retelei geodezice nationale de ordinul 0"
+    },
+    {
+      "rel": "child",
+      "href": "./rgn_rgn1_newview_v2/collection.json",
+      "type": "application/json",
+      "title": "Puncte ale retelei geodezice nationale de ordinul 1"
+    },
+    {
+      "rel": "child",
+      "href": "./rgn_rgn2_newview_v2/collection.json",
+      "type": "application/json",
+      "title": "Puncte ale retelei geodezice nationale de ordinul 2"
+    },
+    {
+      "rel": "child",
+      "href": "./risk_all_rivers_dam_breach/collection.json",
+      "type": "application/json",
+      "title": "Inundatii la ruperea barajelor"
+    },
+    {
+      "rel": "child",
+      "href": "./risk_all_rivers_wd_rp0100/collection.json",
+      "type": "application/json",
+      "title": "Inundații cu probabilitatea de 1%"
+    },
+    {
+      "rel": "child",
+      "href": "./risk_all_rivers_wd_rp0200/collection.json",
+      "type": "application/json",
+      "title": "Inundații cu probabilitatea de 0,5%"
+    },
+    {
+      "rel": "child",
+      "href": "./risk_all_rivers_wd_rp1000/collection.json",
+      "type": "application/json",
+      "title": "Inundații cu probabilitatea de 0,1%"
     }
   ]
 }

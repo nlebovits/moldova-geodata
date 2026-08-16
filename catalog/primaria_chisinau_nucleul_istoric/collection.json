@@ -1,0 +1,148 @@
+{
+  "type": "Collection",
+  "id": "primaria_chisinau_nucleul_istoric",
+  "stac_version": "1.1.0",
+  "description": "Nucleul Istoric mun. Chisinau",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Primaria Chisinau"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Primaria Chisinau"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/primaria_chisinau/wfs?service=WFS&request=GetFeature&typename=primaria_chisinau%3Anucleul_istoric",
+      "type": "text/html",
+      "title": "Source WFS layer: primaria_chisinau:nucleul_istoric"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "MultiPolygon",
+  "geoparquet:feature_count": 1,
+  "table:row_count": 1,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "fid",
+      "type": "int64"
+    },
+    {
+      "name": "mi_prinx",
+      "type": "string"
+    },
+    {
+      "name": "area",
+      "type": "int64"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "portolan:total_size_bytes": 17702,
+  "portolan:asset_count": 1,
+  "title": "Nucleul Istoric mun. Chisinau",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          28.815267088449474,
+          47.007910128829465,
+          28.856431574224104,
+          47.040837398055714
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "primaria_chisinau_nucleul_istoric": {
+      "href": "./primaria_chisinau_nucleul_istoric.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 17702,
+      "file:checksum": "sha256:b28df6c2eb911710dfa567fa0cdcd9d407cf69340817a8a6f7bcd490c81bf1d9",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Nucleul istoric",
+      "roles": [
+        "style"
+      ]
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ]
+    },
+    "sources/nucleul_istoric.sld": {
+      "href": "./sources/nucleul_istoric.sld",
+      "type": "application/vnd.ogc.sld+xml",
+      "title": "Source SLD for primaria_chisinau:nucleul_istoric, from the geodata.gov.md GeoServer",
+      "roles": [
+        "metadata",
+        "style-source"
+      ]
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ]
+}

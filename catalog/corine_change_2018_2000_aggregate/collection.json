@@ -1,0 +1,147 @@
+{
+  "type": "Collection",
+  "id": "corine_change_2018_2000_aggregate",
+  "stac_version": "1.1.0",
+  "description": "Corine Change 2018 2000 Aggregate",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Corine"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Corine"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/corine/wfs?service=WFS&request=GetFeature&typename=corine%3Achange_2018_2000_aggregate",
+      "type": "text/html",
+      "title": "Source WFS layer: corine:change_2018_2000_aggregate"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Polygon",
+  "geoparquet:feature_count": 4867,
+  "table:row_count": 4867,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "id",
+      "type": "int64"
+    },
+    {
+      "name": "code",
+      "type": "int64"
+    },
+    {
+      "name": "level_1",
+      "type": "string"
+    },
+    {
+      "name": "level_2",
+      "type": "string"
+    },
+    {
+      "name": "level_3",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "portolan:total_size_bytes": 1552242,
+  "portolan:asset_count": 1,
+  "title": "Corine Change 2018 2000 Aggregate",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          26.635352402751494,
+          45.476463488340414,
+          30.092507389322236,
+          48.447416510393595
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "corine_change_2018_2000_aggregate": {
+      "href": "./corine_change_2018_2000_aggregate.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 1552242,
+      "file:checksum": "sha256:56a619f53ae3a2f806991b0c86e8831ba18cd3d21ffbd3391dad93dbfa925d68",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "clc_legend_test",
+      "roles": [
+        "style"
+      ]
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ]
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ]
+}

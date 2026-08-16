@@ -1,0 +1,183 @@
+{
+  "type": "Collection",
+  "id": "rgn_rgn2_newview_v2",
+  "stac_version": "1.1.0",
+  "description": "Puncte ale retelei geodezice nationale de ordinul 2",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Rgn"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Rgn"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/rgn/wfs?service=WFS&request=GetFeature&typename=rgn%3Argn2_newview_v2",
+      "type": "text/html",
+      "title": "Source WFS layer: rgn:rgn2_newview_v2"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 394,
+  "table:row_count": 394,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "id",
+      "type": "int64"
+    },
+    {
+      "name": "Nr. d/o",
+      "type": "int64"
+    },
+    {
+      "name": "Denumirea",
+      "type": "string"
+    },
+    {
+      "name": "Număr de lucru",
+      "type": "string"
+    },
+    {
+      "name": "Ordinului rețelei",
+      "type": "int64"
+    },
+    {
+      "name": "Numărul mărcii",
+      "type": "string"
+    },
+    {
+      "name": "Tipul centrului",
+      "type": "string"
+    },
+    {
+      "name": "Starea punctului",
+      "type": "string"
+    },
+    {
+      "name": "N99",
+      "type": "double"
+    },
+    {
+      "name": "E99",
+      "type": "double"
+    },
+    {
+      "name": "Cota ellipsoidală",
+      "type": "double"
+    },
+    {
+      "name": "Cota Baltică  a.1977",
+      "type": "double"
+    },
+    {
+      "name": "Ordinul nivelmentului",
+      "type": "string"
+    },
+    {
+      "name": "descriere",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "portolan:total_size_bytes": 69518,
+  "portolan:asset_count": 1,
+  "title": "Puncte ale retelei geodezice nationale de ordinul 2",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          26.639152493131064,
+          45.519503259077666,
+          30.02914237610429,
+          48.47817693219883
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "rgn_rgn2_newview_v2": {
+      "href": "./rgn_rgn2_newview_v2.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 69518,
+      "file:checksum": "sha256:7d6d36a7ea7a00a6f443ae570bb2e4a009428c7029849d6a420dc14de8e4c2f8",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "rgn2",
+      "roles": [
+        "style"
+      ]
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ]
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ]
+}

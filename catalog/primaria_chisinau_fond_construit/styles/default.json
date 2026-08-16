@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "polygon",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "primaria_chisinau_fond_construit",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "perioada"
+          ],
+          "44-91",
+          "#ce5468",
+          "ante 44",
+          "#1182d9",
+          "incert",
+          "#c4c928",
+          "post 91",
+          "#70c985",
+          "#cccccc"
+        ],
+        "fill-opacity": 1.0,
+        "fill-outline-color": "#232323"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "rgn1",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "circle-0",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "rgn_rgn1_newview_v2",
+      "paint": {
+        "circle-color": "#ffffff",
+        "circle-radius": 10.5,
+        "circle-opacity": 1.0
+      }
+    },
+    {
+      "id": "circle-1",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "rgn_rgn1_newview_v2",
+      "paint": {
+        "circle-color": "#1f78b4",
+        "circle-radius": 2.0,
+        "circle-opacity": 1.0
+      }
+    }
+  ]
+}

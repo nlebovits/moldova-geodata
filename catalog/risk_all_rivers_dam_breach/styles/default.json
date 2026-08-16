@@ -1,0 +1,21 @@
+{
+  "version": 8,
+  "name": "baraj_inundatie",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "risk_all_rivers_dam_breach",
+      "paint": {
+        "fill-color": "#b92bff",
+        "fill-opacity": 1.0
+      }
+    }
+  ]
+}

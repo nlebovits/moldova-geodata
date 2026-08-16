@@ -1,0 +1,147 @@
+{
+  "type": "Collection",
+  "id": "corine_change_2018_2023_aggregate",
+  "stac_version": "1.1.0",
+  "description": "Land Cover Change 2018-2023",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Corine"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Corine"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/corine/wfs?service=WFS&request=GetFeature&typename=corine%3Achange_2018_2023_aggregate",
+      "type": "text/html",
+      "title": "Source WFS layer: corine:change_2018_2023_aggregate"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "MultiPolygon",
+  "geoparquet:feature_count": 1308,
+  "table:row_count": 1308,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "id",
+      "type": "int64"
+    },
+    {
+      "name": "code",
+      "type": "int64"
+    },
+    {
+      "name": "level_1",
+      "type": "string"
+    },
+    {
+      "name": "level_2",
+      "type": "string"
+    },
+    {
+      "name": "level_3",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "portolan:total_size_bytes": 362023,
+  "portolan:asset_count": 1,
+  "title": "Land Cover Change 2018-2023",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          26.850508566792115,
+          45.5216023182203,
+          30.155468301411446,
+          48.465839421517465
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "corine_change_2018_2023_aggregate": {
+      "href": "./corine_change_2018_2023_aggregate.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 362023,
+      "file:checksum": "sha256:eeaf7acaba96687005db7cef3fb39bd1e06a71be940671414b5798dad5c90ec2",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "clc_legend_test",
+      "roles": [
+        "style"
+      ]
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ]
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ]
+}
