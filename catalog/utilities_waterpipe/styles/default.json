@@ -1,0 +1,22 @@
+{
+  "version": 8,
+  "name": "WaterPipe",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "utilities_waterpipe",
+      "paint": {
+        "line-color": "#3a82e0",
+        "line-width": 2.0,
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

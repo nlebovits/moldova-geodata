@@ -1,0 +1,21 @@
+{
+  "version": 8,
+  "name": "road_poly",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_road_polygon",
+      "paint": {
+        "fill-color": "#ffffff",
+        "fill-opacity": 1.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "id": "midr_apeducte_magistrale_op1",
+  "collection": "wms_midr",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          26.799303644657645,
+          45.560100113586664
+        ],
+        [
+          29.786124567707336,
+          45.560100113586664
+        ],
+        [
+          29.786124567707336,
+          48.485940915618166
+        ],
+        [
+          26.799303644657645,
+          48.485940915618166
+        ],
+        [
+          26.799303644657645,
+          45.560100113586664
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    26.799303644657645,
+    45.560100113586664,
+    29.786124567707336,
+    48.485940915618166
+  ],
+  "properties": {
+    "title": "apeducte_magistrale_op1",
+    "description": "apeducte_magistrale_op1",
+    "datetime": null,
+    "start_datetime": "2007-01-01T00:00:00Z",
+    "end_datetime": "2026-08-16T00:00:00Z"
+  },
+  "links": [
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "wms",
+      "href": "https://geodata.gov.md/geoserver/ows",
+      "type": "image/png",
+      "title": "WMS service for midr:apeducte_magistrale_op1",
+      "wms:layers": [
+        "midr:apeducte_magistrale_op1"
+      ],
+      "wms:styles": [
+        ""
+      ],
+      "wms:transparent": true
+    }
+  ],
+  "assets": {
+    "preview": {
+      "href": "https://geodata.gov.md/geoserver/ows?service=WMS&version=1.1.1&request=GetMap&layers=midr%3Aapeducte_magistrale_op1&styles=&srs=EPSG%3A4326&bbox=26.6%2C45.4%2C30.2%2C48.5&width=600&height=400&format=image%2Fpng",
+      "type": "image/png",
+      "title": "WMS GetMap preview of midr:apeducte_magistrale_op1",
+      "roles": [
+        "overview"
+      ]
+    }
+  }
+}

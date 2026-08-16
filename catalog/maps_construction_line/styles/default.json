@@ -1,0 +1,76 @@
+{
+  "version": 8,
+  "name": "construction_line",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "maps_construction_line",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          6005,
+          "#9d5100",
+          6102,
+          "#888888",
+          6104,
+          "#888888",
+          6108,
+          "#00ADEF",
+          6109,
+          "#00ADEF",
+          6110,
+          "#888888",
+          6111,
+          "#888888",
+          6112,
+          "#888888",
+          6113,
+          "#888888",
+          6114,
+          "#888888",
+          "#cccccc"
+        ],
+        "line-width": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          6005,
+          0.25,
+          6102,
+          4.0,
+          6104,
+          5.0,
+          6108,
+          1,
+          6109,
+          2.0,
+          6110,
+          1,
+          6111,
+          2.0,
+          6112,
+          1,
+          6113,
+          1,
+          6114,
+          1,
+          1.0
+        ],
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

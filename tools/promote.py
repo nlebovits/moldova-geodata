@@ -61,6 +61,34 @@ PROVIDERS = [
 ]
 
 
+# sha2-256 in multihash: code 0x12, digest length 0x20.
+MULTIHASH_SHA256_PREFIX = "1220"
+
+
+def normalize_assets(doc: dict, src: Path) -> None:
+    """Rewrite checksums as multihash and fill in missing sizes.
+
+    The extractor writes `file:checksum` as `sha256:<hex>`, which rashid
+    rejects under PTL-AST-004: the field is multihash-encoded, so a sha2-256
+    digest carries the `1220` prefix rather than an algorithm name. The digest
+    itself is the same, so this is a re-encoding and not a recomputation.
+
+    `file:size` is filled from the staged file where the extractor left it
+    unset, which clears the PTL-AST-003 warning without trusting a number
+    nobody measured.
+    """
+    for asset in doc.get("assets", {}).values():
+        checksum = asset.get("file:checksum")
+        if isinstance(checksum, str) and checksum.startswith("sha256:"):
+            asset["file:checksum"] = MULTIHASH_SHA256_PREFIX + checksum.split(":", 1)[1]
+
+        href = asset.get("href", "")
+        if "file:size" not in asset and href.startswith("./"):
+            candidate = src / href[2:]
+            if candidate.is_file():
+                asset["file:size"] = candidate.stat().st_size
+
+
 def promote_collection(src: Path, dst: Path, dry_run: bool) -> None:
     """Copy one collection's metadata, dropping data files and push state."""
     if dry_run:
@@ -90,19 +118,27 @@ def promote_collection(src: Path, dst: Path, dry_run: bool) -> None:
     doc = json.loads((dst / "collection.json").read_text())
     doc["providers"] = PROVIDERS
     doc["license"] = LICENSE
+    normalize_assets(doc, src)
     (dst / "collection.json").write_text(
         json.dumps(doc, indent=2, ensure_ascii=False) + "\n"
     )
     print(f"PROMOTED {src.name}")
 
 
-def rewrite_child_links(collection_ids: list[str], dry_run: bool) -> None:
-    """Replace the root catalog's child links with exactly these collections."""
+def rewrite_child_links(_promoted: list[str], dry_run: bool) -> None:
+    """Rebuild the root catalog's child links from every collection on disk.
+
+    Built from `catalog/` rather than from what was just promoted. The WMS
+    reference collections are generated straight into `catalog/` and never pass
+    through staging, so keying this on the promoted list would silently drop
+    them on the next run.
+    """
     path = CATALOG / "catalog.json"
     doc = json.loads(path.read_text())
     kept = [link for link in doc["links"] if link.get("rel") != "child"]
 
-    for collection_id in sorted(collection_ids):
+    collection_ids = sorted(p.parent.name for p in CATALOG.glob("*/collection.json"))
+    for collection_id in collection_ids:
         collection_path = CATALOG / collection_id / "collection.json"
         title = json.loads(collection_path.read_text())["title"] if collection_path.exists() else collection_id
         kept.append(

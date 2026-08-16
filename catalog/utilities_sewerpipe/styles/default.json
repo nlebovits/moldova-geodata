@@ -1,0 +1,22 @@
+{
+  "version": 8,
+  "name": "SewerPipe",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "utilities_sewerpipe",
+      "paint": {
+        "line-color": "#bf5f00",
+        "line-width": 4.0,
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

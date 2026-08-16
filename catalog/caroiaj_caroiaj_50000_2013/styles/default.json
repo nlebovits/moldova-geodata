@@ -1,0 +1,42 @@
+{
+  "version": 8,
+  "name": "style_caroiaj_50k_2013",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "caroiaj_caroiaj_50000_2013",
+      "paint": {
+        "fill-color": "rgba(0, 0, 0, 0)",
+        "fill-opacity": 1.0,
+        "fill-outline-color": "#232323"
+      }
+    },
+    {
+      "id": "fill-0-labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "caroiaj_caroiaj_50000_2013",
+      "layout": {
+        "text-field": [
+          "get",
+          "sheet_id"
+        ],
+        "text-size": 13.0,
+        "text-anchor": "center",
+        "text-font": [
+          "Noto Sans Regular"
+        ]
+      },
+      "paint": {
+        "text-color": "#ff0000"
+      }
+    }
+  ]
+}

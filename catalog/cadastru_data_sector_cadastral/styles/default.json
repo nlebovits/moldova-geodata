@@ -1,0 +1,44 @@
+{
+  "version": 8,
+  "name": "Sector_cadastral",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cadastru_data_sector_cadastral",
+      "paint": {
+        "fill-color": "#888888",
+        "fill-opacity": 1.0,
+        "fill-outline-color": "#EBBD05"
+      }
+    },
+    {
+      "id": "fill-0-labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "cadastru_data_sector_cadastral",
+      "layout": {
+        "text-field": [
+          "get",
+          "codcadastral"
+        ],
+        "text-size": 11.0,
+        "text-anchor": "left",
+        "text-font": [
+          "Noto Sans Regular"
+        ]
+      },
+      "paint": {
+        "text-color": "#EBBD05",
+        "text-halo-color": "#000000",
+        "text-halo-width": 1.0
+      }
+    }
+  ]
+}

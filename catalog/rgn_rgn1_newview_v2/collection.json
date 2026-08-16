@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "rgn_rgn1_newview_v2",
   "stac_version": "1.1.0",
-  "description": "Puncte ale retelei geodezice nationale de ordinul 1",
+  "description": "Puncte ale retelei geodezice nationale de ordinul 1. Conține 77 puncte extrase din spațiul de lucru `rgn` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
   "links": [
     {
       "rel": "root",
@@ -32,7 +32,9 @@
   "stac_extensions": [
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "Point",
@@ -134,7 +136,7 @@
       "href": "./rgn_rgn1_newview_v2.parquet",
       "type": "application/vnd.apache.parquet",
       "file:size": 28238,
-      "file:checksum": "sha256:04c2f3335aad766983c7dfe76e3aaa7e138f7bef1e7632b9fb6834ee97f66628",
+      "file:checksum": "122004c2f3335aad766983c7dfe76e3aaa7e138f7bef1e7632b9fb6834ee97f66628",
       "roles": [
         "data"
       ]
@@ -145,7 +147,8 @@
       "title": "rgn1",
       "roles": [
         "style"
-      ]
+      ],
+      "file:size": 618
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -153,7 +156,8 @@
       "title": "source Legend",
       "roles": [
         "legend"
-      ]
+      ],
+      "file:size": 788
     }
   },
   "portolan:styles": [
@@ -162,6 +166,27 @@
   "portolan:legends": [
     "legends/source"
   ],
+  "title:ro": "Puncte ale retelei geodezice nationale de ordinul 1",
+  "description:ro": "Puncte ale retelei geodezice nationale de ordinul 1. Conține 77 puncte extrase din spațiul de lucru `rgn` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Пункты национальной геодезической сети 1 класса",
+  "description:ru": "Пункты национальной геодезической сети 1 класса. Содержит 77 точек, извлечённых из рабочего пространства `rgn` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "National geodetic network points, order 1",
+  "description:en": "National geodetic network points, order 1. Holds 77 points extracted from the `rgn` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

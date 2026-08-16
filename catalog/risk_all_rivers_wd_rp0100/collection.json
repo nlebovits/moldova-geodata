@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "risk_all_rivers_wd_rp0100",
   "stac_version": "1.1.0",
-  "description": "Extinderea inundațiilor pentru\r\nprobabilitatea de 1%",
+  "description": "Inundații cu probabilitatea de 1%. Conține 19 poligoane extrase din spațiul de lucru `risk` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
   "links": [
     {
       "rel": "root",
@@ -31,7 +31,9 @@
   "stac_extensions": [
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "MultiPolygon",
@@ -93,7 +95,7 @@
       "href": "./risk_all_rivers_wd_rp0100.parquet",
       "type": "application/vnd.apache.parquet",
       "file:size": 5942805,
-      "file:checksum": "sha256:c8ed6600796d11a414e0180059ed7865024fbdc6fc3d1478b6a19a7d34491a6c",
+      "file:checksum": "1220c8ed6600796d11a414e0180059ed7865024fbdc6fc3d1478b6a19a7d34491a6c",
       "roles": [
         "data"
       ]
@@ -104,7 +106,8 @@
       "title": "Inundatii100",
       "roles": [
         "style"
-      ]
+      ],
+      "file:size": 343
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -112,7 +115,8 @@
       "title": "source Legend",
       "roles": [
         "legend"
-      ]
+      ],
+      "file:size": 90
     }
   },
   "portolan:styles": [
@@ -121,6 +125,27 @@
   "portolan:legends": [
     "legends/source"
   ],
+  "title:ro": "Inundații cu probabilitatea de 1%",
+  "description:ro": "Inundații cu probabilitatea de 1%. Conține 19 poligoane extrase din spațiul de lucru `risk` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Затопление с вероятностью 1%",
+  "description:ru": "Затопление с вероятностью 1%. Содержит 19 полигонов, извлечённых из рабочего пространства `risk` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Flooding, 1% annual probability",
+  "description:en": "Flooding, 1% annual probability. Holds 19 polygons extracted from the `risk` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

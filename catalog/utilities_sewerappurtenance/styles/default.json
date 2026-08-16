@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "SewerAppurtenance",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "utilities_sewerappurtenance",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "appurtenanceType"
+          ],
+          "catchBasin",
+          "#3bcc64",
+          "cleanOut",
+          "#9814d5",
+          "dischargeStructure",
+          "#5da4e6",
+          "pump",
+          "#dd142c",
+          "#cccccc"
+        ],
+        "circle-radius": 25.0,
+        "circle-opacity": 1.0
+      }
+    }
+  ]
+}

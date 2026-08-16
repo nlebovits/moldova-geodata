@@ -1,0 +1,39 @@
+{
+  "version": 8,
+  "name": "WaterAppurtenance",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "utilities_water_appurtenance",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "appurtenanceType"
+          ],
+          "pumpStation",
+          "#e818de",
+          "storageBasin",
+          "#6aed70",
+          "treatmentPlant",
+          "#e79f41",
+          "fountain",
+          "#e79f41",
+          "well",
+          "#e79f41",
+          "#cccccc"
+        ],
+        "circle-radius": 25.0,
+        "circle-opacity": 1.0
+      }
+    }
+  ]
+}

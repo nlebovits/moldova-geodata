@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "corine_clc_2000_aggregate",
   "stac_version": "1.1.0",
-  "description": "Corine Clc 2000 Aggregate",
+  "description": "Corine Land Cover 2000. Conține 15 581 poligoane extrase din spațiul de lucru `corine` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
   "links": [
     {
       "rel": "root",
@@ -31,7 +31,9 @@
   "stac_extensions": [
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "MultiPolygon",
@@ -97,7 +99,7 @@
       "href": "./corine_clc_2000_aggregate.parquet",
       "type": "application/vnd.apache.parquet",
       "file:size": 10140263,
-      "file:checksum": "sha256:7faf817d743268e221cefb6fc894725ec21b05d5c11b762887ae467f5df9b8c9",
+      "file:checksum": "12207faf817d743268e221cefb6fc894725ec21b05d5c11b762887ae467f5df9b8c9",
       "roles": [
         "data"
       ]
@@ -108,7 +110,8 @@
       "title": "clc_legend_test",
       "roles": [
         "style"
-      ]
+      ],
+      "file:size": 2080
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -116,7 +119,8 @@
       "title": "source Legend",
       "roles": [
         "legend"
-      ]
+      ],
+      "file:size": 10520
     }
   },
   "portolan:styles": [
@@ -125,6 +129,27 @@
   "portolan:legends": [
     "legends/source"
   ],
+  "title:ro": "Corine Land Cover 2000",
+  "description:ro": "Corine Land Cover 2000. Conține 15 581 poligoane extrase din spațiul de lucru `corine` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Corine Land Cover 2000",
+  "description:ru": "Corine Land Cover 2000. Содержит 15 581 полигонов, извлечённых из рабочего пространства `corine` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Corine Land Cover 2000",
+  "description:en": "Corine Land Cover 2000. Holds 15 581 polygons extracted from the `corine` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

@@ -1,0 +1,48 @@
+{
+  "version": 8,
+  "name": "hydro_point",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "maps_hydrography_point",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          3034,
+          "#00aeef",
+          3035,
+          "#888888",
+          3036,
+          "#ffffff",
+          "#cccccc"
+        ],
+        "circle-radius": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          3034,
+          4.0,
+          3035,
+          9.6,
+          3036,
+          8.0,
+          5.0
+        ],
+        "circle-opacity": 1.0
+      }
+    }
+  ]
+}

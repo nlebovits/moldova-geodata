@@ -39,6 +39,12 @@ REPO = Path(__file__).resolve().parent.parent
 STAGING = REPO / "staging"
 TERMS = json.loads((REPO / "docs" / "terms.json").read_text())
 
+PORTOLAN_SCHEMA = "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+LANGUAGE_SCHEMA = "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+
+# The run that produced this catalog. A mirror has to say when it last synced.
+SYNCED_AT = "2026-08-16T00:00:00Z"
+
 CONTACT = {"name": "Nissim Lebovits", "email": "nlebovits@pm.me"}
 LICENSE = "CC-BY-4.0"
 ATTRIBUTION = (
@@ -239,9 +245,13 @@ def enrich(collection_dir: Path, dry_run: bool) -> bool:
         return True
 
     extensions = doc.setdefault("stac_extensions", [])
-    language_ext = "https://stac-extensions.github.io/language/v1.0.0/schema.json"
-    if language_ext not in extensions:
-        extensions.append(language_ext)
+    for uri in (PORTOLAN_SCHEMA, LANGUAGE_SCHEMA):
+        if uri not in extensions:
+            extensions.append(uri)
+
+    # A mirror has to say when it last synced, or a reader cannot tell how far
+    # it has drifted from the live service.
+    doc["updated"] = SYNCED_AT
 
     for lang in ("ro", "ru", "en"):
         doc[f"title:{lang}"] = titles[lang]

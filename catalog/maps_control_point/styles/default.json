@@ -1,0 +1,84 @@
+{
+  "version": 8,
+  "name": "control_point",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "maps_control_point",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          2101,
+          "#888888",
+          2102,
+          "#888888",
+          2103,
+          "#888888",
+          2106,
+          "#888888",
+          2107,
+          "#888888",
+          2108,
+          "#888888",
+          2109,
+          "#888888",
+          "#cccccc"
+        ],
+        "circle-radius": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          2101,
+          18.0,
+          2102,
+          24.0,
+          2103,
+          18.0,
+          2106,
+          12.0,
+          2107,
+          15.0,
+          2108,
+          12.0,
+          2109,
+          15.0,
+          5.0
+        ],
+        "circle-opacity": 1.0
+      }
+    },
+    {
+      "id": "categorical-circle-labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "maps_control_point",
+      "layout": {
+        "text-field": [
+          "get",
+          ""
+        ],
+        "text-size": 12.0,
+        "text-anchor": "top-left",
+        "text-font": [
+          "Noto Sans Regular"
+        ]
+      },
+      "paint": {
+        "text-color": "#000000"
+      }
+    }
+  ]
+}

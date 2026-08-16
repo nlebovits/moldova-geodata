@@ -1,0 +1,89 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "id": "maps_moldova_400_000_2025_cut_300dpi_rgb",
+  "collection": "wms_maps",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          26.6,
+          45.4
+        ],
+        [
+          30.2,
+          45.4
+        ],
+        [
+          30.2,
+          48.5
+        ],
+        [
+          26.6,
+          48.5
+        ],
+        [
+          26.6,
+          45.4
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    26.6,
+    45.4,
+    30.2,
+    48.5
+  ],
+  "properties": {
+    "title": "Moldova_400 000_2025_cut_300dpi_RGB",
+    "description": "Moldova_400 000_2025_cut_300dpi_RGB",
+    "datetime": null,
+    "start_datetime": "2007-01-01T00:00:00Z",
+    "end_datetime": "2026-08-16T00:00:00Z"
+  },
+  "links": [
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "wms",
+      "href": "https://geodata.gov.md/geoserver/ows",
+      "type": "image/png",
+      "title": "WMS service for maps:Moldova_400 000_2025_cut_300dpi_RGB",
+      "wms:layers": [
+        "maps:Moldova_400 000_2025_cut_300dpi_RGB"
+      ],
+      "wms:styles": [
+        ""
+      ],
+      "wms:transparent": true
+    }
+  ],
+  "assets": {
+    "preview": {
+      "href": "https://geodata.gov.md/geoserver/ows?service=WMS&version=1.1.1&request=GetMap&layers=maps%3AMoldova_400+000_2025_cut_300dpi_RGB&styles=&srs=EPSG%3A4326&bbox=26.6%2C45.4%2C30.2%2C48.5&width=600&height=400&format=image%2Fpng",
+      "type": "image/png",
+      "title": "WMS GetMap preview of maps:Moldova_400 000_2025_cut_300dpi_RGB",
+      "roles": [
+        "overview"
+      ]
+    }
+  }
+}

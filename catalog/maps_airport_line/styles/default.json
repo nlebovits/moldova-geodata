@@ -1,0 +1,52 @@
+{
+  "version": 8,
+  "name": "airport_line",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "maps_airport_line",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          7903,
+          "#888888",
+          7904,
+          "#888888",
+          7903,
+          "#ffffff",
+          7904,
+          "#ffffff",
+          "#cccccc"
+        ],
+        "line-width": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          7903,
+          5.0,
+          7904,
+          7.0,
+          7903,
+          3.0,
+          7904,
+          5.0,
+          1.0
+        ],
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

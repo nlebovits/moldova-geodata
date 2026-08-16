@@ -1,0 +1,55 @@
+{
+  "version": 8,
+  "name": "strada2",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cadastru_data_strazi_rm",
+      "paint": {
+        "line-color": "#333333",
+        "line-width": 6.0,
+        "line-opacity": 1.0
+      }
+    },
+    {
+      "id": "line-1",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cadastru_data_strazi_rm",
+      "paint": {
+        "line-color": "#B0C4DE",
+        "line-width": 4.0,
+        "line-opacity": 1.0
+      }
+    },
+    {
+      "id": "line-1-labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "cadastru_data_strazi_rm",
+      "layout": {
+        "text-field": [
+          "get",
+          "streetname"
+        ],
+        "text-size": 14.0,
+        "text-anchor": "center",
+        "text-font": [
+          "Noto Sans Regular"
+        ]
+      },
+      "paint": {
+        "text-color": "#000000",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.0
+      }
+    }
+  ]
+}

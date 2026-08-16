@@ -1,0 +1,22 @@
+{
+  "version": 8,
+  "name": "WaterManhole",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "circle-0",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "utilities_watermanhole",
+      "paint": {
+        "circle-color": "#3a82e0",
+        "circle-radius": 5.5,
+        "circle-opacity": 1.0
+      }
+    }
+  ]
+}

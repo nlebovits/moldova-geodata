@@ -1,0 +1,22 @@
+{
+  "version": 8,
+  "name": "icas_fondsilvic",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "moldsilva_hotarul_fondului_silvic_de_stat_corectat",
+      "paint": {
+        "fill-color": "#2f8000",
+        "fill-opacity": 1.0,
+        "fill-outline-color": "#23570a"
+      }
+    }
+  ]
+}

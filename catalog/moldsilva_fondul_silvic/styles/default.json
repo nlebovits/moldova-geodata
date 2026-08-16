@@ -1,0 +1,98 @@
+{
+  "version": 8,
+  "name": "icas_fondsilvic",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "moldsilva_fondul_silvic",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "intreprinderea_silvica"
+          ],
+          "Balti",
+          "#18d4b2",
+          "Calarasi",
+          "#45bcee",
+          "Chisinau",
+          "#7bd145",
+          "Cimislia",
+          "#db13e1",
+          "Comrat",
+          "#d63039",
+          "Edinet",
+          "#76abe6",
+          "Glodeni",
+          "#6d4cd2",
+          "Hincesti-Silva",
+          "#d54f97",
+          "Iargara",
+          "#60dce4",
+          "Manta-V",
+          "#dfa020",
+          "Nisporeni-Silva",
+          "#ce742f",
+          "Orhei",
+          "#a745ca",
+          "RN Codrii",
+          "#6ad775",
+          "RN Pad Domneasca",
+          "#97ea10",
+          "RN Plaiul Fagului",
+          "#bfd733",
+          "RN Prutul de Jos",
+          "#20ed65",
+          "Sil-Razeni",
+          "#2b4dc8",
+          "Silva-Centru Ungheni",
+          "#d5597c",
+          "Silva-Sud Cahul",
+          "#9159c8",
+          "Soldanesti",
+          "#6866cc",
+          "Soroca",
+          "#dd8774",
+          "Straseni",
+          "#dad076",
+          "Telenesti",
+          "#ef60ce",
+          "Tighina",
+          "#6fe55d",
+          "#cccccc"
+        ],
+        "fill-opacity": 1.0
+      }
+    },
+    {
+      "id": "categorical-fill-labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "moldsilva_fondul_silvic",
+      "layout": {
+        "text-field": [
+          "get",
+          "intreprinderea_silvica"
+        ],
+        "text-size": 13.0,
+        "text-anchor": "left",
+        "text-font": [
+          "Noto Sans Regular"
+        ]
+      },
+      "paint": {
+        "text-color": "#005b00",
+        "text-halo-color": "#ffffff",
+        "text-halo-width": 2.0
+      }
+    }
+  ]
+}

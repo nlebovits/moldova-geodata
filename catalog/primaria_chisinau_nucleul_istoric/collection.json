@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "primaria_chisinau_nucleul_istoric",
   "stac_version": "1.1.0",
-  "description": "Nucleul Istoric mun. Chisinau",
+  "description": "Nucleul Istoric mun. Chisinau. Conține 1 poligoane extrase din spațiul de lucru `primaria_chisinau` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
   "links": [
     {
       "rel": "root",
@@ -32,7 +32,9 @@
   "stac_extensions": [
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "MultiPolygon",
@@ -90,7 +92,7 @@
       "href": "./primaria_chisinau_nucleul_istoric.parquet",
       "type": "application/vnd.apache.parquet",
       "file:size": 17702,
-      "file:checksum": "sha256:b28df6c2eb911710dfa567fa0cdcd9d407cf69340817a8a6f7bcd490c81bf1d9",
+      "file:checksum": "1220b28df6c2eb911710dfa567fa0cdcd9d407cf69340817a8a6f7bcd490c81bf1d9",
       "roles": [
         "data"
       ]
@@ -101,7 +103,8 @@
       "title": "Nucleul istoric",
       "roles": [
         "style"
-      ]
+      ],
+      "file:size": 381
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -109,7 +112,8 @@
       "title": "source Legend",
       "roles": [
         "legend"
-      ]
+      ],
+      "file:size": 218
     },
     "sources/nucleul_istoric.sld": {
       "href": "./sources/nucleul_istoric.sld",
@@ -118,7 +122,8 @@
       "roles": [
         "metadata",
         "style-source"
-      ]
+      ],
+      "file:size": 1461
     }
   },
   "portolan:styles": [
@@ -127,6 +132,27 @@
   "portolan:legends": [
     "legends/source"
   ],
+  "title:ro": "Nucleul Istoric mun. Chisinau",
+  "description:ro": "Nucleul Istoric mun. Chisinau. Conține 1 poligoane extrase din spațiul de lucru `primaria_chisinau` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Исторический центр мун. Кишинёв",
+  "description:ru": "Исторический центр мун. Кишинёв. Содержит 1 полигонов, извлечённых из рабочего пространства `primaria_chisinau` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Historic core, Chișinău municipality",
+  "description:en": "Historic core, Chișinău municipality. Holds 1 polygons extracted from the `primaria_chisinau` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

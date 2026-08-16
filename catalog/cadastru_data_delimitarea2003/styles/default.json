@@ -1,0 +1,44 @@
+{
+  "version": 8,
+  "name": "delimitare2003",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cadastru_data_delimitarea2003",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "type_style"
+          ],
+          1,
+          "#ffff00",
+          2,
+          "#dcdcff",
+          "#cccccc"
+        ],
+        "fill-opacity": 1.0,
+        "fill-outline-color": [
+          "match",
+          [
+            "get",
+            "type_style"
+          ],
+          1,
+          "#ff0000",
+          2,
+          "#0000ff",
+          "#000000"
+        ]
+      }
+    }
+  ]
+}

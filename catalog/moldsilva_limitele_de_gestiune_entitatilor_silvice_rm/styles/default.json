@@ -1,0 +1,22 @@
+{
+  "version": 8,
+  "name": "polygon",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "moldsilva_limitele_de_gestiune_entitatilor_silvice_rm",
+      "paint": {
+        "fill-color": "#888888",
+        "fill-opacity": 1.0,
+        "fill-outline-color": "#F57C00"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": 8,
+  "name": "caroiaj10k63",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "caroiaj_caroiaj_10k_gk63",
+      "paint": {
+        "line-color": "#ff7f00",
+        "line-width": 1,
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

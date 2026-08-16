@@ -1,0 +1,52 @@
+{
+  "version": 8,
+  "name": "landuse_line",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "maps_landuse_line",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          4001,
+          "#888888",
+          4014,
+          "#888888",
+          4026,
+          "#888888",
+          4027,
+          "#888888",
+          "#cccccc"
+        ],
+        "line-width": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          4001,
+          1,
+          4014,
+          0.2,
+          4026,
+          1,
+          4027,
+          1,
+          1.0
+        ],
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": 8,
+  "name": "caroiaj_5K_MOLDREF",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "caroiaj_caroiaj_moldref99_grs80_2500m",
+      "paint": {
+        "line-color": "#888888",
+        "line-width": 0.5,
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}
