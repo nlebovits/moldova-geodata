@@ -123,8 +123,119 @@ def main() -> int:
     (DEST / "merge-report.json").write_text(
         json.dumps(report, indent=2, ensure_ascii=False) + "\n"
     )
+    write_collection(report)
     print(f"\nwrote {DEST.relative_to(REPO)}")
     return 0
+
+
+PORTOLAN = "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+LANGUAGE = "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+TABLE = "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+PROJECTION = "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+SYNCED_AT = "2026-08-16T00:00:00Z"
+
+COLUMN_NOTES = {
+    "gid": "Source row identifier, unique within the originating WFS layer and not across layers.",
+    "layer": "CAD layer code. The source publishes no code list, so the values are carried undecoded.",
+    "z": "Elevation in metres, from the source survey.",
+    "medium": "Source-coded medium flag. No code list is published.",
+    "layer_name": "Feature class, such as fence, roof_area, or contour_line. This is the column to filter on.",
+    "shape_leng": "Length in metres, present on the line layers only.",
+    "source_layer": "The WFS layer this row was extracted from, so the merge can be reversed.",
+    "geometry": "MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres.",
+    "bbox": "Bounding box struct written by the extractor for spatial pruning.",
+}
+
+
+def write_collection(report: dict) -> None:
+    """One collection describing all three geometry assets."""
+    total = sum(group["rows"] for group in report.values())
+    layers = sum(group["files"] for group in report.values())
+
+    assets = {}
+    for group, stats in sorted(report.items()):
+        assets[f"data-{group}"] = {
+            "href": f"./{stats['path']}",
+            "type": "application/vnd.apache.parquet",
+            "title": f"Base map 2017, {group} geometries, merged from {stats['files']} source layers",
+            "roles": ["data"],
+            "file:size": stats["bytes"],
+        }
+
+    columns = sorted({c for g in report.values() for c in g["columns"]})
+    doc = {
+        "type": "Collection",
+        "stac_version": "1.1.0",
+        "stac_extensions": [PORTOLAN, LANGUAGE, TABLE, PROJECTION],
+        "id": "maps_base_map_2017",
+        "title": "Base map 2017",
+        "title:ro": "Harta de bază 2017",
+        "title:ru": "Базовая карта 2017",
+        "title:en": "Base map 2017",
+        "description": (
+            f"The 2017 national topographic base map, {total:,} features merged from {layers} "
+            "WFS layers that the source publishes separately by feature class. Those layers share "
+            "one schema and differ only in what they contain, so they are carried here as a single "
+            "collection with a `layer_name` column rather than as "
+            f"{layers} near-identical collections. Filter on `layer_name` for a feature class, or "
+            "on `source_layer` for the exact WFS layer a row came from. Three assets, one per "
+            "geometry type. Coordinates are kept in the source system, MOLDREF99 / Moldova TM "
+            "(EPSG:4026)."
+        ).replace(",", " ", 1),
+        "description:ro": (
+            f"Harta topografică națională de bază 2017, {total:,} entități unite din {layers} "
+            "straturi WFS publicate separat pe clase de obiecte. Filtrați pe `layer_name` pentru o "
+            "clasă de obiecte. Coordonatele sunt păstrate în MOLDREF99 / Moldova TM (EPSG:4026)."
+        ),
+        "description:ru": (
+            f"Национальная топографическая базовая карта 2017 года, {total:,} объектов, "
+            f"объединённых из {layers} слоёв WFS, публикуемых по классам объектов. Фильтруйте по "
+            "`layer_name`. Координаты сохранены в MOLDREF99 / Moldova TM (EPSG:4026)."
+        ),
+        "languages": [
+            {"code": "ro", "name": "Română"},
+            {"code": "ru", "name": "Русский"},
+            {"code": "en", "name": "English"},
+        ],
+        "license": "CC-BY-4.0",
+        "updated": SYNCED_AT,
+        "proj:epsg": 4026,
+        "table:row_count": total,
+        "table:columns": [
+            {"name": name, "description": COLUMN_NOTES.get(name, "")} for name in columns
+        ],
+        "extent": {
+            "spatial": {"bbox": [[26.6, 45.4, 30.2, 48.5]]},
+            "temporal": {"interval": [["2017-01-01T00:00:00Z", None]]},
+        },
+        "providers": [
+            {
+                "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+                "roles": ["producer", "licensor"],
+                "url": "https://geodata.gov.md/",
+            },
+            {
+                "name": "Source Cooperative",
+                "roles": ["host"],
+                "url": "https://source.coop/nlebovits/moldova-geodata",
+            },
+        ],
+        "links": [
+            {"rel": "root", "href": "../catalog.json", "type": "application/json"},
+            {"rel": "parent", "href": "../catalog.json", "type": "application/json"},
+            {
+                "rel": "via",
+                "href": "https://geodata.gov.md/",
+                "type": "text/html",
+                "title": "geodata.gov.md — geoportalul național (AGCC / Î.S. INGEOCAD)",
+            },
+        ],
+        "assets": assets,
+    }
+    (DEST / "collection.json").write_text(
+        json.dumps(doc, indent=2, ensure_ascii=False) + "\n"
+    )
+    print(f"  collection.json: {total:,} rows, {len(columns)} columns")
 
 
 if __name__ == "__main__":
