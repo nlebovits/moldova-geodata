@@ -232,6 +232,8 @@ def main() -> int:
         extensions = doc.setdefault("stac_extensions", [])
         if LANGUAGE_SCHEMA not in extensions:
             extensions.append(LANGUAGE_SCHEMA)
+        # Required by the Language Extension: the language this metadata is in.
+        properties["language"] = {"code": "ro", "name": "Română"}
         properties["languages"] = [
             {"code": "ro", "name": "Română"},
             {"code": "ru", "name": "Русский"},

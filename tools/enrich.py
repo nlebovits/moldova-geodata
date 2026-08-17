@@ -41,6 +41,11 @@ TERMS = json.loads((REPO / "docs" / "terms.json").read_text())
 
 PORTOLAN_SCHEMA = "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
 LANGUAGE_SCHEMA = "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+LANGUAGE_NAMES = {
+    "ro": {"code": "ro", "name": "Română"},
+    "ru": {"code": "ru", "name": "Русский"},
+    "en": {"code": "en", "name": "English"},
+}
 
 # The run that produced this catalog. A mirror has to say when it last synced.
 SYNCED_AT = "2026-08-16T00:00:00Z"
@@ -287,6 +292,10 @@ def enrich(collection_dir: Path, dry_run: bool) -> bool:
     # canonical title rather than a fixed choice of Romanian.
     canonical = "en" if layer.startswith("maps:") else "ro"
     doc["description"] = descriptions[canonical]
+    # The Language Extension requires `language`: the language this metadata is
+    # written in. `languages` alone does not satisfy it, and declaring the
+    # extension without it makes every document fail schema validation.
+    doc["language"] = LANGUAGE_NAMES[canonical]
     doc["languages"] = [
         {"code": "ro", "name": "Română"},
         {"code": "ru", "name": "Русский"},
