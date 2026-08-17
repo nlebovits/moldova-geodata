@@ -251,14 +251,9 @@ def main() -> int:
                 }
             )
 
-        note = (
-            f"{text['why']} The layers are listed here with links to the live service so the "
-            "catalog reflects what the portal actually holds, but no data is mirrored and no "
-            "asset in this collection is downloadable."
-        )
         description_en = (
-            f"{text['en']}. {len(layers)} layers published by geodata.gov.md over WMS "
-            f"only. {note}"
+            f"{text['en']}. {len(layers)} layers published by geodata.gov.md over WMS only. "
+            "The collection links to the live services; it contains no mirrored data."
         )
         collection = {
             "type": "Collection",
@@ -277,11 +272,11 @@ def main() -> int:
             "description:en": description_en,
             "description:ro": (
                 f"{text['ro']}. {len(layers)} straturi publicate de geodata.gov.md doar prin "
-                "WMS. Serviciile sunt indicate prin legături, dar datele nu sunt oglindite."
+                "WMS. Colecția conține legături către serviciile active, nu date oglindite."
             ),
             "description:ru": (
-                f"{text['ru']}. {len(layers)} слоёв, публикуемых geodata.gov.md только через "
-                "WMS. Приведены ссылки на службы, но данные не зеркалируются."
+                f"{text['ru']}. {len(layers)} слоёв опубликованы geodata.gov.md только через "
+                "WMS. Коллекция содержит ссылки на действующие службы, а не зеркальные данные."
             ),
             "license": "CC-BY-4.0",
             "updated": SYNCED_AT,

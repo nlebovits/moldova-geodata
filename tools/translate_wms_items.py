@@ -33,6 +33,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import subprocess
 import time
@@ -82,6 +83,52 @@ def translate(title: str) -> tuple[dict[str, str], str]:
     return {"ro": title, "ru": title, "en": title}, "UNMATCHED"
 
 
+# OGC's standardised pixel size. A scale denominator is defined against it, so
+# it is what turns a bbox and an image width into the scale GeoServer compares
+# against a layer's limits.
+OGC_PIXEL_M = 0.00028
+SCALE_MARGIN = 0.8
+
+_SCALE_CACHE: dict[str, dict[str, float]] = {}
+
+
+def max_scales(workspace: str) -> dict[str, float]:
+    """`MaxScaleDenominator` per layer, from the workspace's WMS capabilities.
+
+    Eight of this catalog's WMS layers draw nothing when asked for their whole
+    extent, and it is not the server being flaky: they declare a maximum scale
+    denominator between 20 000 and 50 000, and a request coarser than that is
+    correctly answered with an empty image. The scanned 1:5 000 sheets are the
+    clearest case — they exist to be looked at closely, and asking for the
+    country returns exactly what the publisher configured.
+
+    Note that a workspace-scoped endpoint publishes layer names without the
+    workspace prefix, so these are keyed on the leaf name.
+    """
+    if workspace in _SCALE_CACHE:
+        return _SCALE_CACHE[workspace]
+
+    import xml.etree.ElementTree as ET
+
+    url = (f"https://geodata.gov.md/geoserver/{workspace}/wms"
+           "?service=WMS&version=1.3.0&request=GetCapabilities")
+    out: dict[str, float] = {}
+    try:
+        with urllib.request.urlopen(url, timeout=120) as response:
+            root = ET.fromstring(response.read())
+        tag = "{http://www.opengis.net/wms}"
+        for layer in root.iter(tag + "Layer"):
+            name = (layer.findtext(tag + "Name") or "").split(":")[-1]
+            value = layer.findtext(tag + "MaxScaleDenominator")
+            if name and value:
+                out[name] = float(value)
+    except Exception as error:  # noqa: BLE001 - a missing limit is not fatal
+        print(f"    could not read scale limits for {workspace}: {error}")
+
+    _SCALE_CACHE[workspace] = out
+    return out
+
+
 def framed_getmap(item: dict, width: int = 900) -> str | None:
     """A GetMap URL over the item's own extent, framed 3:2.
 
@@ -98,7 +145,6 @@ def framed_getmap(item: dict, width: int = 900) -> str | None:
 
     # Pad, then grow the short axis to 3:2. Latitude is scaled by cos(lat) so
     # the frame is 3:2 on screen rather than 3:2 in degrees.
-    import math
     pad_x, pad_y = (east - west) * 0.05, (north - south) * 0.05
     west, east, south, north = west - pad_x, east + pad_x, south - pad_y, north + pad_y
     mid = math.radians((south + north) / 2)
@@ -118,6 +164,22 @@ def framed_getmap(item: dict, width: int = 900) -> str | None:
     if not layers:
         return None
     name = layers[0] if isinstance(layers, list) else layers
+
+    # Shrink to fit the layer's declared maximum scale. The scanned sheet
+    # series exist to be read closely: `harta_topografica_5k_sc1942` stops
+    # drawing past 1:25 000, so a request for its whole extent is answered with
+    # an empty image, correctly and with no error. Zooming in until the scale
+    # is legal is the difference between a thumbnail and a blank.
+    workspace = name.split(":")[0] if ":" in name else ""
+    limit = max_scales(workspace).get(name.split(":")[-1]) if workspace else None
+    if limit:
+        ground_m = (east - west) * 111_320 * math.cos(mid)
+        denominator = ground_m / (width * OGC_PIXEL_M)
+        if denominator > limit:
+            shrink = (limit * SCALE_MARGIN) / denominator
+            cx, cy = (west + east) / 2, (south + north) / 2
+            half_x, half_y = (east - west) * shrink / 2, (north - south) * shrink / 2
+            west, east, south, north = cx - half_x, cx + half_x, cy - half_y, cy + half_y
 
     params = {
         "service": "WMS", "version": "1.1.1", "request": "GetMap",
@@ -242,13 +304,29 @@ def main() -> int:
 
         assets = doc.setdefault("assets", {})
         if not args.skip_thumbnails and ("thumbnail" not in assets or args.refetch):
-            preview = framed_getmap(doc) or assets.get("preview", {}).get("href")
-            if preview:
+            # Two requests, in order of quality. The framed one shows the layer
+            # at a useful size and is right whenever the declared extent is.
+            #
+            # It is not always. `orthophoto_ortochis_2014` declares a bounding
+            # box of [1.95, 1.72, 2.31, 2.04], which is in the Gulf of Guinea,
+            # and the Edineț and Rîșcani orthophotos are declared tens of
+            # kilometres from the towns they are named after. Framing on those
+            # renders empty ground. The national view is coarse but covers the
+            # real location, so it is the fallback rather than the default.
+            national = assets.get("preview", {}).get("href")
+            candidates = [url for url in (framed_getmap(doc), national) if url]
+            if candidates:
                 out = path.parent / f"{doc['id']}.thumb.png"
                 if args.refetch and out.exists():
                     out.unlink()
-                verdict = "ok" if out.exists() else fetch_thumbnail(
-                    preview, out, args.attempts)
+                verdict = "ok" if out.exists() else "FAIL-blank"
+                for index, url in enumerate(candidates):
+                    if out.exists():
+                        break
+                    verdict = fetch_thumbnail(url, out, args.attempts)
+                    if verdict == "ok" and index:
+                        print(f"  {doc['id']}: framed request was empty, "
+                              "fell back to the national extent")
                 thumbs[verdict] = thumbs.get(verdict, 0) + 1
                 if verdict == "ok":
                     assets["thumbnail"] = {
@@ -259,7 +337,20 @@ def main() -> int:
                         "file:size": out.stat().st_size,
                     }
                 else:
+                    # Drop a thumbnail asset left by an earlier run. A blank
+                    # response deletes the file but used to leave the asset
+                    # pointing at it, so five items advertised a thumbnail that
+                    # was not there — a broken href that no gate caught,
+                    # because the checkers that resolve local paths skip image
+                    # suffixes under CI_LIGHT.
+                    assets.pop("thumbnail", None)
                     print(f"  {doc['id']}: thumbnail {verdict}")
+
+        # A stale asset can also survive a run that never reached the fetch,
+        # so verify the file every time rather than only on failure.
+        thumb = (doc.get("assets") or {}).get("thumbnail")
+        if thumb and not (path.parent / thumb["href"].lstrip("./")).is_file():
+            doc["assets"].pop("thumbnail")
 
         path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
         touched += 1

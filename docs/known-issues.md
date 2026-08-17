@@ -103,6 +103,43 @@ carry typos, including `Bulildings_polygon`, `building brige`, and
 `Combatere daunatorilio`. Canonical titles preserve all of this verbatim.
 Only the Romanian, Russian, and English alternates are spelled correctly.
 
+### Five WMS layers declare a bounding box in the wrong place
+
+The extent a layer advertises is not always the extent it covers. Three of the
+147 reference items point off the continent, and two name a town and describe
+somewhere else:
+
+| Item | Declared | Actual |
+|---|---|---|
+| `orthophoto_ortochis_2014` | `[1.95, 1.72, 2.31, 2.04]` | Gulf of Guinea |
+| `atlase_ruteaerienesegmente` | `[0.69, 0.68, 2.87, 3.32]` | Gulf of Guinea |
+| `atlase_spatiuaerian` | `[0, 0, 0, 0]` | nowhere |
+| `orthophoto_edinet_2007_20cm` | 47.52–47.60 N | Edineț is at 48.16 N, 70 km north |
+| `orthophoto_riscani_2007_20cm` | 28.09–28.19 E | Rîșcani is at 27.56 E, 40 km west |
+
+The declared values are carried through unchanged, because they are what the
+service publishes and correcting them would mean inventing an extent. The
+thumbnail generator works around them instead: it frames on the declared box,
+and falls back to the national extent when that renders nothing.
+
+The last two were found by matching each `Ortoimagini <place>` title against
+this catalog's own `cadastru_data_uat1`, which carries 895 localities with
+geometry. 47 named items could be located that way and 45 were consistent. Note
+that Moldova has three settlements called Taraclia, so a name alone does not
+identify a place: check every candidate before concluding a box is wrong.
+
+### One geodetic point sits in the Arctic Ocean
+
+`rgn_pgtgeo` declares a northern edge of 77.078° N. Exactly one of its 45,259
+points carries that latitude; the rest fall between 45.4 and 48.5, where
+Moldova is. A single corrupt row stretches the collection's bounding box across
+3,000 km.
+
+The row is kept and the bounding box still covers it, because STAC requires an
+extent that contains the data and dropping the point would be a repair this
+catalog cannot justify. Filter on latitude before using this collection's
+extent for anything.
+
 ## What this catalog leaves out
 
 This is a curated selection, not a one-to-one mirror. `docs/layer-inventory.json`

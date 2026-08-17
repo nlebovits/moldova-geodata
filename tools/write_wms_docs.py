@@ -7,11 +7,7 @@ is disabled server-wide, so 147 layers can be looked at and not retrieved. Each
 appears as an item carrying a Web Map Link to the live service and nothing
 downloadable.
 
-They still need documentation, and arguably need it more than the data
-collections do. A reader who lands on `wms_orthophoto` expecting 53 orthophoto
-layers should learn in the first sentence that there are no bytes here and
-where the bytes actually live, rather than working it out from an empty asset
-list.
+Their documentation must state that they contain service links rather than data files.
 
 The generator for data collections cannot serve them: it profiles a Parquet
 file that does not exist.
@@ -113,9 +109,8 @@ for the material behind these layers.
 
 ## Why it is listed at all
 
-Omitting these layers would misrepresent what the portal holds. Listing them as
-mirrored would be worse. Recording them as visible-but-unavailable is the only
-honest option, and it tells a reader where to look next.
+These entries show that the layers exist while making their access limits
+explicit. Use the linked WMS service for rendered images.
 
 See
 [known-issues.md](https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md)
@@ -126,8 +121,7 @@ for the full account of what this catalog could not retrieve.
 def agents(collection_id: str, doc: dict, items: int) -> str:
     return f"""# AGENTS.md — {doc['title:en']}
 
-**Do not write a query against this collection.** It contains no Parquet, no
-COG, and no downloadable asset of any kind. {items} items each carry a Web Map
+This collection contains no Parquet, COG, or other downloadable data asset. {items} items each carry a Web Map
 Link and a preview URL, and nothing else.
 
 ## Why there is no data
@@ -177,7 +171,7 @@ for its URN-form CRS.
 ## Related collections
 
 The data collections in this catalog are all EPSG:4026 GeoParquet with real
-assets. If you want data rather than pictures, use those. The catalog's
+assets. Use those collections when downloadable data is required. The catalog's
 [AGENTS.md](../AGENTS.md) lists them.
 """
 

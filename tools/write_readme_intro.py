@@ -1,21 +1,12 @@
 #!/usr/bin/env python3
-"""Replace each README's opening with a trilingual one.
+"""Write a Romanian-first identity block in each collection README.
 
-`portolan readme` writes a good README in exactly one language. It takes the
-collection's canonical `description`, which for this catalog is Romanian almost
-everywhere, and drops it under an English heading. The result reads as a
-Romanian catalog with English furniture, and a Russian speaker gets nothing at
-all — even though `description:ru` has been sitting in the collection.json since
-`enrich.py` ran.
+`portolan readme` uses the canonical description. This catalog also publishes
+Romanian, Russian, and English descriptions. This tool writes them in that
+order and keeps the generated badges. It owns the region before the first
+generated section and is idempotent.
 
-This owns the region between the title and the first section: the heading, the
-badges the generator emits, and one paragraph per language. Everything below the
-first `##` is left alone, because that is the schema table, the file list and
-the hand-written prose, and none of it is language-specific enough to triple.
-
-Run it after `portolan readme`, which overwrites READMEs wholesale. Running it
-twice is safe: it recognises and replaces its own output rather than stacking a
-second copy.
+Run it after a collection-scoped `portolan readme` command.
 
 Usage:
     python3 tools/write_readme_intro.py --dry-run
@@ -32,7 +23,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 CATALOG = REPO / "catalog"
 
-HEADING = "## Ce este aici / Что здесь / What is here"
+HEADING = "## Despre date / О данных / About the data"
 LANGS = ("ro", "ru", "en")
 LABELS = {"ro": "**RO.**", "ru": "**RU.**", "en": "**EN.**"}
 
@@ -91,9 +82,9 @@ def split_readme(text: str) -> tuple[str, list[str], str]:
 def drop_old_intro(rest: str) -> str:
     """Remove a previous trilingual section so re-runs do not stack copies."""
     pattern = re.compile(
-        r"^## Ce este aici[^\n]*\n(?:(?!^## ).*\n?)*", re.MULTILINE
+        r"^## (?:Ce este aici|Despre date)[^\n]*\n(?:(?!^## ).*\n?)*", re.MULTILINE
     )
-    return pattern.sub("", rest, count=1)
+    return pattern.sub("", rest)
 
 
 def build(doc: dict, badges: list[str]) -> str:

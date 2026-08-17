@@ -206,15 +206,10 @@ def write_collection(report: dict) -> None:
 
     columns = sorted({c for g in report.values() for c in g["columns"]})
     description_en = (
-        f"The 2017 national topographic base map, {total:,} features merged from {layers} "
-        "WFS layers that the source publishes separately by feature class. Those layers share "
-        "one schema and differ only in what they contain, so they are carried here as a single "
-        "collection with a `layer_name` column rather than as "
-        f"{layers} near-identical collections. Filter on `layer_name` for a feature class, or "
-        "on `source_layer` for the exact WFS layer a row came from. Three assets, one per "
-        "geometry type. Coordinates are kept in the source system, MOLDREF99 / Moldova TM "
-        "(EPSG:4026)."
-    ).replace(",", " ", 1)
+        f"The 2017 national topographic base map contains {total:,} features merged from "
+        f"{layers} WFS layers. Filter by `layer_name`. Coordinates remain in MOLDREF99 / "
+        "Moldova TM (EPSG:4026)."
+    )
     doc = {
         "type": "Collection",
         "stac_version": "1.1.0",

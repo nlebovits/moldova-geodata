@@ -696,33 +696,33 @@
     },
     "Caroiaj geografic la scara 1:10 000, GK42": {
       "ro": "Caroiaj geografic la scara 1:10 000, GK42",
-      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1942",
-      "en": "Geographic grid 1:10 000, Gauss-Krüger 1942"
+      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера GK42",
+      "en": "Geographic grid 1:10 000, Gauss–Krüger GK42"
     },
     "Caroiaj geografic la scara 1:10 000, GK42, VISHAGI": {
       "ro": "Caroiaj geografic la scara 1:10 000, GK42, VISHAGI",
-      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1942, VISHAGI",
-      "en": "Geographic grid 1:10 000, Gauss-Krüger 1942, VISHAGI"
+      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера GK42, VISHAGI",
+      "en": "Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI"
     },
     "Caroiaj geografic la scara 1:10 000, GK63": {
       "ro": "Caroiaj geografic la scara 1:10 000, GK63",
-      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1963",
-      "en": "Geographic grid 1:10 000, Gauss-Krüger 1963"
+      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера GK63",
+      "en": "Geographic grid 1:10 000, Gauss–Krüger GK63"
     },
     "Caroiaj geografic la scara 1:10 000, GK63, VISHAGI": {
       "ro": "Caroiaj geografic la scara 1:10 000, GK63, VISHAGI",
-      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1963, VISHAGI",
-      "en": "Geographic grid 1:10 000, Gauss-Krüger 1963, VISHAGI"
+      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера GK63, VISHAGI",
+      "en": "Geographic grid 1:10 000, Gauss–Krüger GK63, VISHAGI"
     },
     "Caroiaj geografic la scara 1:5 000, GK42": {
       "ro": "Caroiaj geografic la scara 1:5 000, GK42",
-      "ru": "Географическая сетка 1:5 000, Гаусса-Крюгера 1942",
-      "en": "Geographic grid 1:5 000, Gauss-Krüger 1942"
+      "ru": "Географическая сетка 1:5 000, Гаусса-Крюгера GK42",
+      "en": "Geographic grid 1:5 000, Gauss–Krüger GK42"
     },
     "Caroiaj geografic la scara 1:5 000, GK63": {
       "ro": "Caroiaj geografic la scara 1:5 000, GK63",
-      "ru": "Географическая сетка 1:5 000, Гаусса-Крюгера 1963",
-      "en": "Geographic grid 1:5 000, Gauss-Krüger 1963"
+      "ru": "Географическая сетка 1:5 000, Гаусса-Крюгера GK63",
+      "en": "Geographic grid 1:5 000, Gauss–Krüger GK63"
     }
   },
   "slug_titles": {

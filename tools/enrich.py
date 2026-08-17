@@ -243,7 +243,7 @@ def processing_notes(layer: str, date: str) -> str:
 KNOWN_ISSUES = (
     "The geodata.gov.md GeoServer answers from several backends whose configurations "
     "disagree, so a single GetCapabilities request is a sample rather than an inventory. "
-    "The layer list published here is the union of repeated polls; see docs/layer-union.json. "
+    "The catalog uses the union of repeated polls; see `docs/layer-union.json`. "
     "The service publishes no code lists for its coded columns, so any column whose values "
     "are codes is carried through undecoded rather than guessed at. WFS is disabled for the "
     "midr, atlase, and rdgeografic workspaces and WCS is disabled server-wide, so those "

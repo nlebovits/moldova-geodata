@@ -10,7 +10,7 @@ Everything written here is measured at generation time: the real schema, the
 real row count, the real value distribution of any low-cardinality column, and
 the real bounding box. Nothing is inferred from a column's name. A column the
 source publishes no code list for is reported as undecoded rather than guessed
-at, because a confident wrong answer about a join key is worse than no answer.
+at, because undocumented join keys and column meanings must not be inferred.
 
 Every query in the output is executed against the collection's own Parquet
 before it is written. A query that fails is not emitted.
@@ -107,20 +107,16 @@ def render(name: str, title: str, layer: str, facts: dict, parquet: Path) -> str
     lines = [
         f"# AGENTS.md — {title}",
         "",
-        "Generated from this collection's own data. Every number below was measured at",
-        "generation time and every query was executed before it shipped.",
-        "",
         "## Overview",
         "",
-        f"`{rows:,}` features extracted from `{layer}` on the geodata.gov.md GeoServer over",
-        "WFS 2.0.0 on 2026-08-16, and verified against the server's own feature count.",
+        f"`{rows:,}` features were extracted from `{layer}` through WFS 2.0.0 on",
+        "2026-08-16. The count matches the server's `resultType=hits` response.",
         "",
-        "Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**: projected, in metres, and",
-        "the source's own system. They are not reprojected. `ST_Area` returns square metres",
-        "directly, and a spatial predicate written against a WGS84 envelope will match",
-        "nothing without raising an error.",
+        "Coordinates use **MOLDREF99 / Moldova TM (EPSG:4026)**. The CRS is projected",
+        "and measured in metres. `ST_Area` therefore returns square metres. Transform WGS84",
+        "query geometry before applying a spatial predicate.",
         "",
-        "## Accessing the data",
+        "## Access",
         "",
         "```sql",
         "INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;",
@@ -130,7 +126,7 @@ def render(name: str, title: str, layer: str, facts: dict, parquet: Path) -> str
         "LIMIT 10;",
         "```",
         "",
-        "## Schema & field notes",
+        "## Schema",
         "",
         "| Column | Type | Notes |",
         "|---|---|---|",
@@ -168,7 +164,7 @@ def render(name: str, title: str, layer: str, facts: dict, parquet: Path) -> str
             lines.append("")
 
     lines += [
-        "## Data quality & usage notes",
+        "## Data quality",
         "",
         "- Feature count matches the server's `resultType=hits` exactly, so nothing was",
         "  lost to a capped WFS response.",
@@ -179,7 +175,7 @@ def render(name: str, title: str, layer: str, facts: dict, parquet: Path) -> str
         lines.append(
             f"- {joined} are empty in every row. The source publishes the columns and no"
         )
-        lines.append("  values, so treat them as absent rather than as unknown.")
+        lines.append("  values, so treat them as absent.")
     single = [c for c, d in dists.items() if d["distinct"] == 1]
     if single:
         joined = ", ".join(f"`{c}`" for c in single)
@@ -190,7 +186,7 @@ def render(name: str, title: str, layer: str, facts: dict, parquet: Path) -> str
         lines.append(
             f"- {joined} carry codes the source never defines. They are preserved verbatim"
         )
-        lines.append("  rather than decoded, because a guessed code list is worse than none.")
+        lines.append("  without interpretation.")
     lines += [
         "- The upstream server answers from several backends that disagree about which",
         "  layers exist. See the catalog's known-issues page.",
@@ -238,7 +234,7 @@ def render(name: str, title: str, layer: str, facts: dict, parquet: Path) -> str
         ]
 
     lines += [
-        "## Use the bbox column",
+        "## Spatial filtering",
         "",
         "This file is Hilbert-ordered and carries a `bbox` struct with GeoParquet 1.1",
         "covering metadata. That combination makes row groups spatially coherent, so a",
@@ -286,8 +282,7 @@ def render(name: str, title: str, layer: str, facts: dict, parquet: Path) -> str
         "ORDER BY n DESC;",
         "```",
         "",
-        "The catalog's own [AGENTS.md](../AGENTS.md) covers the join keys and the quirks",
-        "that apply across every collection here.",
+        "The catalog [agent guide](../AGENTS.md) describes shared join and CRS rules.",
         "",
     ]
     return "\n".join(lines)
