@@ -21,198 +21,1303 @@
     }
   },
   "qualifiers": {
-    "point": { "ro": "punct", "ru": "точка" },
-    "line": { "ro": "linie", "ru": "линия" },
-    "polygon": { "ro": "poligon", "ru": "полигон" },
-    "area": { "ro": "suprafață", "ru": "площадь" },
-    "points": { "ro": "puncte", "ru": "точки" },
-    "polygons": { "ro": "poligoane", "ru": "полигоны" },
-    "line, small scale": { "ro": "linie, scară mică", "ru": "линия, мелкий масштаб" }
+    "point": {
+      "ro": "punct",
+      "ru": "точка"
+    },
+    "line": {
+      "ro": "linie",
+      "ru": "линия"
+    },
+    "polygon": {
+      "ro": "poligon",
+      "ru": "полигон"
+    },
+    "area": {
+      "ro": "suprafață",
+      "ru": "площадь"
+    },
+    "points": {
+      "ro": "puncte",
+      "ru": "точки"
+    },
+    "polygons": {
+      "ro": "poligoane",
+      "ru": "полигоны"
+    },
+    "line, small scale": {
+      "ro": "linie, scară mică",
+      "ru": "линия, мелкий масштаб"
+    }
   },
   "terms": {
-    "aerial cableway": { "ro": "Telecabină", "ru": "Канатная дорога" },
-    "antenna mast": { "ro": "Pilon de antenă", "ru": "Антенная мачта" },
-    "area delivery": { "ro": "Suprafață de livrare", "ru": "Зона поставки" },
-    "brick wall": { "ro": "Zid de cărămidă", "ru": "Кирпичная стена" },
-    "bridge area": { "ro": "Suprafața podului", "ru": "Площадь моста" },
-    "bridge outline": { "ro": "Conturul podului", "ru": "Контур моста" },
-    "building brige": { "ro": "Pasaj între clădiri", "ru": "Переход между зданиями" },
-    "building without walls": { "ro": "Construcție fără pereți", "ru": "Строение без стен" },
-    "canal ditch area": { "ro": "Suprafața canalului", "ru": "Площадь канала" },
-    "canal ditch centre": { "ro": "Axa canalului", "ru": "Ось канала" },
-    "canal ditch edge": { "ro": "Malul canalului", "ru": "Край канала" },
-    "chimney edge": { "ro": "Conturul coșului de fum", "ru": "Контур дымовой трубы" },
-    "closing line road area": { "ro": "Linia de închidere a suprafeței drumului", "ru": "Замыкающая линия дорожного полотна" },
-    "construction site": { "ro": "Șantier de construcții", "ru": "Строительная площадка" },
-    "contour line": { "ro": "Curbă de nivel", "ru": "Горизонталь" },
-    "contour line main": { "ro": "Curbă de nivel principală", "ru": "Основная горизонталь" },
-    "culvert": { "ro": "Podeț", "ru": "Водопропускная труба" },
-    "curb": { "ro": "Bordură", "ru": "Бордюр" },
-    "cutting edge": { "ro": "Muchia debleului", "ru": "Бровка выемки" },
-    "dam outline": { "ro": "Conturul barajului", "ru": "Контур плотины" },
-    "disposal area": { "ro": "Depozit de deșeuri", "ru": "Свалка" },
-    "distribution cabinet": { "ro": "Cutie de distribuție", "ru": "Распределительный шкаф" },
-    "ditch along road": { "ro": "Șanț de-a lungul drumului", "ru": "Придорожная канава" },
-    "drive way": { "ro": "Alee de acces", "ru": "Подъездной путь" },
-    "embankment boundary": { "ro": "Limita rambleului", "ru": "Граница насыпи" },
-    "fence": { "ro": "Gard", "ru": "Ограда" },
-    "fictitious outline building": { "ro": "Contur fictiv de clădire", "ru": "Условный контур здания" },
-    "footpath": { "ro": "Potecă", "ru": "Тропа" },
-    "foundation wall outline": { "ro": "Conturul fundației", "ru": "Контур фундамента" },
-    "free standing stair": { "ro": "Scară exterioară", "ru": "Отдельно стоящая лестница" },
-    "grandstand tribune": { "ro": "Tribună", "ru": "Трибуна" },
-    "graveyard": { "ro": "Cimitir", "ru": "Кладбище" },
-    "lake area": { "ro": "Suprafața lacului", "ru": "Площадь озера" },
-    "lake edge": { "ro": "Malul lacului", "ru": "Берег озера" },
-    "lake edge regulated": { "ro": "Malul regularizat al lacului", "ru": "Регулируемый берег озера" },
-    "lake river barrier": { "ro": "Barieră lac-râu", "ru": "Барьер озеро-река" },
-    "lamp post": { "ro": "Stâlp de iluminat", "ru": "Фонарный столб" },
-    "landuse area": { "ro": "Suprafața de folosință a terenului", "ru": "Площадь землепользования" },
-    "landuse boundary": { "ro": "Limita folosinței terenului", "ru": "Граница землепользования" },
-    "manhole": { "ro": "Cămin de vizitare", "ru": "Смотровой колодец" },
-    "monument": { "ro": "Monument", "ru": "Памятник" },
-    "noise deflection wall": { "ro": "Perete fonoabsorbant", "ru": "Шумозащитная стена" },
-    "old river edge course": { "ro": "Vechiul curs al râului", "ru": "Старое русло реки" },
-    "park": { "ro": "Parc", "ru": "Парк" },
-    "pedestrian crossing": { "ro": "Trecere de pietoni", "ru": "Пешеходный переход" },
-    "pipeline": { "ro": "Conductă", "ru": "Трубопровод" },
-    "platform railway": { "ro": "Peron de cale ferată", "ru": "Железнодорожная платформа" },
-    "pole": { "ro": "Stâlp", "ru": "Столб" },
-    "pole power line": { "ro": "Stâlp de linie electrică", "ru": "Опора линии электропередачи" },
-    "power line hv": { "ro": "Linie electrică de înaltă tensiune", "ru": "Линия электропередачи высокого напряжения" },
-    "pylon power line": { "ro": "Pilon de linie electrică", "ru": "Пилон линии электропередачи" },
-    "railway centre line": { "ro": "Axa căii ferate", "ru": "Ось железнодорожного пути" },
-    "river brook area": { "ro": "Suprafața râului sau pârâului", "ru": "Площадь реки или ручья" },
-    "river brook barrier": { "ro": "Barieră pe râu sau pârâu", "ru": "Барьер на реке или ручье" },
-    "river brook centre": { "ro": "Axa râului sau pârâului", "ru": "Ось реки или ручья" },
-    "river brook edge": { "ro": "Malul râului sau pârâului", "ru": "Берег реки или ручья" },
-    "river embankment outline": { "ro": "Conturul digului de râu", "ru": "Контур речной набережной" },
-    "road barrier": { "ro": "Parapet de drum", "ru": "Дорожное ограждение" },
-    "road centre line": { "ro": "Axa drumului", "ru": "Ось дороги" },
-    "road edge": { "ro": "Marginea drumului", "ru": "Край дороги" },
-    "roof area": { "ro": "Suprafața acoperișului", "ru": "Площадь крыши" },
-    "roof outline": { "ro": "Conturul acoperișului", "ru": "Контур крыши" },
-    "ruin": { "ro": "Ruină", "ru": "Руины" },
-    "runway outline": { "ro": "Conturul pistei", "ru": "Контур взлётно-посадочной полосы" },
-    "safety barrier": { "ro": "Barieră de siguranță", "ru": "Защитное ограждение" },
-    "sand gravel pit": { "ro": "Carieră de nisip și pietriș", "ru": "Песчано-гравийный карьер" },
-    "sidewalk outer edge": { "ro": "Marginea exterioară a trotuarului", "ru": "Внешний край тротуара" },
-    "sign board": { "ro": "Panou indicator", "ru": "Указательный щит" },
-    "sign board portal": { "ro": "Portal de panouri indicatoare", "ru": "Портал дорожных указателей" },
-    "signal light railway": { "ro": "Semafor de cale ferată", "ru": "Железнодорожный светофор" },
-    "sloping retaining wall": { "ro": "Zid de sprijin înclinat", "ru": "Наклонная подпорная стена" },
-    "sport arena": { "ro": "Arenă sportivă", "ru": "Спортивная арена" },
-    "sports ground facility": { "ro": "Teren de sport", "ru": "Спортивная площадка" },
-    "spot height peak": { "ro": "Cotă de vârf", "ru": "Отметка вершины" },
-    "staircase building": { "ro": "Casa scării", "ru": "Лестничная клетка" },
-    "stone wall": { "ro": "Zid de piatră", "ru": "Каменная стена" },
-    "swimming pool": { "ro": "Bazin de înot", "ru": "Бассейн" },
-    "tank outline": { "ro": "Conturul rezervorului", "ru": "Контур резервуара" },
-    "terrace": { "ro": "Terasă", "ru": "Терраса" },
-    "track4wd centre line": { "ro": "Axa drumului de teren", "ru": "Ось внедорожной дороги" },
-    "traffic island": { "ro": "Insulă de dirijare a traficului", "ru": "Островок безопасности" },
-    "traffic lane area": { "ro": "Suprafața benzii de circulație", "ru": "Площадь полосы движения" },
-    "traffic signal light": { "ro": "Semafor rutier", "ru": "Светофор" },
-    "transformer": { "ro": "Transformator", "ru": "Трансформатор" },
-    "transformer mounted in top of poles": { "ro": "Transformator montat pe stâlpi", "ru": "Трансформатор на опорах" },
-    "unspecified construction": { "ro": "Construcție nespecificată", "ru": "Неуточнённое сооружение" },
-    "unspecified limits": { "ro": "Limite nespecificate", "ru": "Неуточнённые границы" },
-    "veranda": { "ro": "Verandă", "ru": "Веранда" },
-    "vertical retaining wall": { "ro": "Zid de sprijin vertical", "ru": "Вертикальная подпорная стена" },
-    "walkway centre line": { "ro": "Axa aleii pietonale", "ru": "Ось пешеходной дорожки" },
-
-    "Administrative borders": { "ro": "Limite administrative", "ru": "Административные границы" },
-    "Airport": { "ro": "Aeroport", "ru": "Аэропорт" },
-    "Building": { "ro": "Clădire", "ru": "Здание" },
-    "Bulildings": { "ro": "Clădiri", "ru": "Здания" },
-    "Construction": { "ro": "Construcție", "ru": "Сооружение" },
-    "Control": { "ro": "Punct de control", "ru": "Контрольный пункт" },
-    "Hydrography": { "ro": "Hidrografie", "ru": "Гидрография" },
-    "Hydrography names": { "ro": "Denumiri hidrografice", "ru": "Названия гидрографических объектов" },
-    "Landuse": { "ro": "Folosința terenului", "ru": "Землепользование" },
-    "Locality names": { "ro": "Denumiri de localități", "ru": "Названия населённых пунктов" },
-    "Railway": { "ro": "Cale ferată", "ru": "Железная дорога" },
-    "Road": { "ro": "Drum", "ru": "Дорога" },
-    "State border": { "ro": "Frontiera de stat", "ru": "Государственная граница" },
-    "Terrain": { "ro": "Relief", "ru": "Рельеф" },
-    "Utility": { "ro": "Rețele edilitare", "ru": "Инженерные сети" }
+    "aerial cableway": {
+      "ro": "Telecabină",
+      "ru": "Канатная дорога"
+    },
+    "antenna mast": {
+      "ro": "Pilon de antenă",
+      "ru": "Антенная мачта"
+    },
+    "area delivery": {
+      "ro": "Suprafață de livrare",
+      "ru": "Зона поставки"
+    },
+    "brick wall": {
+      "ro": "Zid de cărămidă",
+      "ru": "Кирпичная стена"
+    },
+    "bridge area": {
+      "ro": "Suprafața podului",
+      "ru": "Площадь моста"
+    },
+    "bridge outline": {
+      "ro": "Conturul podului",
+      "ru": "Контур моста"
+    },
+    "building brige": {
+      "ro": "Pasaj între clădiri",
+      "ru": "Переход между зданиями"
+    },
+    "building without walls": {
+      "ro": "Construcție fără pereți",
+      "ru": "Строение без стен"
+    },
+    "canal ditch area": {
+      "ro": "Suprafața canalului",
+      "ru": "Площадь канала"
+    },
+    "canal ditch centre": {
+      "ro": "Axa canalului",
+      "ru": "Ось канала"
+    },
+    "canal ditch edge": {
+      "ro": "Malul canalului",
+      "ru": "Край канала"
+    },
+    "chimney edge": {
+      "ro": "Conturul coșului de fum",
+      "ru": "Контур дымовой трубы"
+    },
+    "closing line road area": {
+      "ro": "Linia de închidere a suprafeței drumului",
+      "ru": "Замыкающая линия дорожного полотна"
+    },
+    "construction site": {
+      "ro": "Șantier de construcții",
+      "ru": "Строительная площадка"
+    },
+    "contour line": {
+      "ro": "Curbă de nivel",
+      "ru": "Горизонталь"
+    },
+    "contour line main": {
+      "ro": "Curbă de nivel principală",
+      "ru": "Основная горизонталь"
+    },
+    "culvert": {
+      "ro": "Podeț",
+      "ru": "Водопропускная труба"
+    },
+    "curb": {
+      "ro": "Bordură",
+      "ru": "Бордюр"
+    },
+    "cutting edge": {
+      "ro": "Muchia debleului",
+      "ru": "Бровка выемки"
+    },
+    "dam outline": {
+      "ro": "Conturul barajului",
+      "ru": "Контур плотины"
+    },
+    "disposal area": {
+      "ro": "Depozit de deșeuri",
+      "ru": "Свалка"
+    },
+    "distribution cabinet": {
+      "ro": "Cutie de distribuție",
+      "ru": "Распределительный шкаф"
+    },
+    "ditch along road": {
+      "ro": "Șanț de-a lungul drumului",
+      "ru": "Придорожная канава"
+    },
+    "drive way": {
+      "ro": "Alee de acces",
+      "ru": "Подъездной путь"
+    },
+    "embankment boundary": {
+      "ro": "Limita rambleului",
+      "ru": "Граница насыпи"
+    },
+    "fence": {
+      "ro": "Gard",
+      "ru": "Ограда"
+    },
+    "fictitious outline building": {
+      "ro": "Contur fictiv de clădire",
+      "ru": "Условный контур здания"
+    },
+    "footpath": {
+      "ro": "Potecă",
+      "ru": "Тропа"
+    },
+    "foundation wall outline": {
+      "ro": "Conturul fundației",
+      "ru": "Контур фундамента"
+    },
+    "free standing stair": {
+      "ro": "Scară exterioară",
+      "ru": "Отдельно стоящая лестница"
+    },
+    "grandstand tribune": {
+      "ro": "Tribună",
+      "ru": "Трибуна"
+    },
+    "graveyard": {
+      "ro": "Cimitir",
+      "ru": "Кладбище"
+    },
+    "lake area": {
+      "ro": "Suprafața lacului",
+      "ru": "Площадь озера"
+    },
+    "lake edge": {
+      "ro": "Malul lacului",
+      "ru": "Берег озера"
+    },
+    "lake edge regulated": {
+      "ro": "Malul regularizat al lacului",
+      "ru": "Регулируемый берег озера"
+    },
+    "lake river barrier": {
+      "ro": "Barieră lac-râu",
+      "ru": "Барьер озеро-река"
+    },
+    "lamp post": {
+      "ro": "Stâlp de iluminat",
+      "ru": "Фонарный столб"
+    },
+    "landuse area": {
+      "ro": "Suprafața de folosință a terenului",
+      "ru": "Площадь землепользования"
+    },
+    "landuse boundary": {
+      "ro": "Limita folosinței terenului",
+      "ru": "Граница землепользования"
+    },
+    "manhole": {
+      "ro": "Cămin de vizitare",
+      "ru": "Смотровой колодец"
+    },
+    "monument": {
+      "ro": "Monument",
+      "ru": "Памятник"
+    },
+    "noise deflection wall": {
+      "ro": "Perete fonoabsorbant",
+      "ru": "Шумозащитная стена"
+    },
+    "old river edge course": {
+      "ro": "Vechiul curs al râului",
+      "ru": "Старое русло реки"
+    },
+    "park": {
+      "ro": "Parc",
+      "ru": "Парк"
+    },
+    "pedestrian crossing": {
+      "ro": "Trecere de pietoni",
+      "ru": "Пешеходный переход"
+    },
+    "pipeline": {
+      "ro": "Conductă",
+      "ru": "Трубопровод"
+    },
+    "platform railway": {
+      "ro": "Peron de cale ferată",
+      "ru": "Железнодорожная платформа"
+    },
+    "pole": {
+      "ro": "Stâlp",
+      "ru": "Столб"
+    },
+    "pole power line": {
+      "ro": "Stâlp de linie electrică",
+      "ru": "Опора линии электропередачи"
+    },
+    "power line hv": {
+      "ro": "Linie electrică de înaltă tensiune",
+      "ru": "Линия электропередачи высокого напряжения"
+    },
+    "pylon power line": {
+      "ro": "Pilon de linie electrică",
+      "ru": "Пилон линии электропередачи"
+    },
+    "railway centre line": {
+      "ro": "Axa căii ferate",
+      "ru": "Ось железнодорожного пути"
+    },
+    "river brook area": {
+      "ro": "Suprafața râului sau pârâului",
+      "ru": "Площадь реки или ручья"
+    },
+    "river brook barrier": {
+      "ro": "Barieră pe râu sau pârâu",
+      "ru": "Барьер на реке или ручье"
+    },
+    "river brook centre": {
+      "ro": "Axa râului sau pârâului",
+      "ru": "Ось реки или ручья"
+    },
+    "river brook edge": {
+      "ro": "Malul râului sau pârâului",
+      "ru": "Берег реки или ручья"
+    },
+    "river embankment outline": {
+      "ro": "Conturul digului de râu",
+      "ru": "Контур речной набережной"
+    },
+    "road barrier": {
+      "ro": "Parapet de drum",
+      "ru": "Дорожное ограждение"
+    },
+    "road centre line": {
+      "ro": "Axa drumului",
+      "ru": "Ось дороги"
+    },
+    "road edge": {
+      "ro": "Marginea drumului",
+      "ru": "Край дороги"
+    },
+    "roof area": {
+      "ro": "Suprafața acoperișului",
+      "ru": "Площадь крыши"
+    },
+    "roof outline": {
+      "ro": "Conturul acoperișului",
+      "ru": "Контур крыши"
+    },
+    "ruin": {
+      "ro": "Ruină",
+      "ru": "Руины"
+    },
+    "runway outline": {
+      "ro": "Conturul pistei",
+      "ru": "Контур взлётно-посадочной полосы"
+    },
+    "safety barrier": {
+      "ro": "Barieră de siguranță",
+      "ru": "Защитное ограждение"
+    },
+    "sand gravel pit": {
+      "ro": "Carieră de nisip și pietriș",
+      "ru": "Песчано-гравийный карьер"
+    },
+    "sidewalk outer edge": {
+      "ro": "Marginea exterioară a trotuarului",
+      "ru": "Внешний край тротуара"
+    },
+    "sign board": {
+      "ro": "Panou indicator",
+      "ru": "Указательный щит"
+    },
+    "sign board portal": {
+      "ro": "Portal de panouri indicatoare",
+      "ru": "Портал дорожных указателей"
+    },
+    "signal light railway": {
+      "ro": "Semafor de cale ferată",
+      "ru": "Железнодорожный светофор"
+    },
+    "sloping retaining wall": {
+      "ro": "Zid de sprijin înclinat",
+      "ru": "Наклонная подпорная стена"
+    },
+    "sport arena": {
+      "ro": "Arenă sportivă",
+      "ru": "Спортивная арена"
+    },
+    "sports ground facility": {
+      "ro": "Teren de sport",
+      "ru": "Спортивная площадка"
+    },
+    "spot height peak": {
+      "ro": "Cotă de vârf",
+      "ru": "Отметка вершины"
+    },
+    "staircase building": {
+      "ro": "Casa scării",
+      "ru": "Лестничная клетка"
+    },
+    "stone wall": {
+      "ro": "Zid de piatră",
+      "ru": "Каменная стена"
+    },
+    "swimming pool": {
+      "ro": "Bazin de înot",
+      "ru": "Бассейн"
+    },
+    "tank outline": {
+      "ro": "Conturul rezervorului",
+      "ru": "Контур резервуара"
+    },
+    "terrace": {
+      "ro": "Terasă",
+      "ru": "Терраса"
+    },
+    "track4wd centre line": {
+      "ro": "Axa drumului de teren",
+      "ru": "Ось внедорожной дороги"
+    },
+    "traffic island": {
+      "ro": "Insulă de dirijare a traficului",
+      "ru": "Островок безопасности"
+    },
+    "traffic lane area": {
+      "ro": "Suprafața benzii de circulație",
+      "ru": "Площадь полосы движения"
+    },
+    "traffic signal light": {
+      "ro": "Semafor rutier",
+      "ru": "Светофор"
+    },
+    "transformer": {
+      "ro": "Transformator",
+      "ru": "Трансформатор"
+    },
+    "transformer mounted in top of poles": {
+      "ro": "Transformator montat pe stâlpi",
+      "ru": "Трансформатор на опорах"
+    },
+    "unspecified construction": {
+      "ro": "Construcție nespecificată",
+      "ru": "Неуточнённое сооружение"
+    },
+    "unspecified limits": {
+      "ro": "Limite nespecificate",
+      "ru": "Неуточнённые границы"
+    },
+    "veranda": {
+      "ro": "Verandă",
+      "ru": "Веранда"
+    },
+    "vertical retaining wall": {
+      "ro": "Zid de sprijin vertical",
+      "ru": "Вертикальная подпорная стена"
+    },
+    "walkway centre line": {
+      "ro": "Axa aleii pietonale",
+      "ru": "Ось пешеходной дорожки"
+    },
+    "Administrative borders": {
+      "ro": "Limite administrative",
+      "ru": "Административные границы"
+    },
+    "Airport": {
+      "ro": "Aeroport",
+      "ru": "Аэропорт"
+    },
+    "Building": {
+      "ro": "Clădire",
+      "ru": "Здание"
+    },
+    "Bulildings": {
+      "ro": "Clădiri",
+      "ru": "Здания"
+    },
+    "Construction": {
+      "ro": "Construcție",
+      "ru": "Сооружение"
+    },
+    "Control": {
+      "ro": "Punct de control",
+      "ru": "Контрольный пункт"
+    },
+    "Hydrography": {
+      "ro": "Hidrografie",
+      "ru": "Гидрография"
+    },
+    "Hydrography names": {
+      "ro": "Denumiri hidrografice",
+      "ru": "Названия гидрографических объектов"
+    },
+    "Landuse": {
+      "ro": "Folosința terenului",
+      "ru": "Землепользование"
+    },
+    "Locality names": {
+      "ro": "Denumiri de localități",
+      "ru": "Названия населённых пунктов"
+    },
+    "Railway": {
+      "ro": "Cale ferată",
+      "ru": "Железная дорога"
+    },
+    "Road": {
+      "ro": "Drum",
+      "ru": "Дорога"
+    },
+    "State border": {
+      "ro": "Frontiera de stat",
+      "ru": "Государственная граница"
+    },
+    "Terrain": {
+      "ro": "Relief",
+      "ru": "Рельеф"
+    },
+    "Utility": {
+      "ro": "Rețele edilitare",
+      "ru": "Инженерные сети"
+    }
   },
   "titles": {
     "_about": "Layers whose source title is not formulaic. Keyed by the source title exactly as published. Where the source title is a bare slug, the canonical title is the humanized form the CLI derives and 'ro' records what the layer actually is.",
-
-    "Cote de depresie": { "ro": "Cote de depresie", "ru": "Отметки впадин", "en": "Depression spot heights" },
-    "Cote de nivel": { "ro": "Cote de nivel", "ru": "Высотные отметки", "en": "Spot heights" },
-    "Curbe de depresie": { "ro": "Curbe de depresie", "ru": "Горизонтали впадин", "en": "Depression contour lines" },
-    "Curbe de nivel": { "ro": "Curbe de nivel", "ru": "Горизонтали", "en": "Contour lines" },
-    "Inscripţiile curbelor de depresie": { "ro": "Inscripţiile curbelor de depresie", "ru": "Подписи горизонталей впадин", "en": "Depression contour labels" },
-    "Inscripţiile curbelor de nivel": { "ro": "Inscripţiile curbelor de nivel", "ru": "Подписи горизонталей", "en": "Contour line labels" },
-    "Orheiul Vechi - Teren": { "ro": "Orheiul Vechi - Teren", "ru": "Старый Орхей — территория", "en": "Orheiul Vechi — grounds" },
-    "Orheiul Vechi - Zona Protectie": { "ro": "Orheiul Vechi - Zona Protectie", "ru": "Старый Орхей — охранная зона", "en": "Orheiul Vechi — protection zone" },
-    "Situri arheologice": { "ro": "Situri arheologice", "ru": "Археологические памятники", "en": "Archaeological sites" },
-    "Situri arheologice new wiew": { "ro": "Situri arheologice new wiew", "ru": "Археологические памятники (новое представление)", "en": "Archaeological sites (new view)" },
-
-    "Adrese (punct de referinta)": { "ro": "Adrese (punct de referinta)", "ru": "Адреса (опорная точка)", "en": "Addresses (reference point)" },
-    "Cladiri (constructii)": { "ro": "Cladiri (constructii)", "ru": "Здания (сооружения)", "en": "Buildings (structures)" },
-    "Delimitarea (anul 2003)": { "ro": "Delimitarea (anul 2003)", "ru": "Разграничение (2003 год)", "en": "Delimitation (2003)" },
-    "Sectoare cadastrale": { "ro": "Sectoare cadastrale", "ru": "Кадастровые кварталы", "en": "Cadastral sectors" },
-    "Strazi (segmentele strazilor)": { "ro": "Strazi (segmentele strazilor)", "ru": "Улицы (сегменты улиц)", "en": "Streets (street segments)" },
-    "Terenuri (parcele cadastrale)": { "ro": "Terenuri (parcele cadastrale)", "ru": "Земельные участки (кадастровые парцеллы)", "en": "Land parcels (cadastral parcels)" },
-    "UAT-1 (intravelanul localitatii)": { "ro": "UAT-1 (intravelanul localitatii)", "ru": "АТЕ-1 (границы населённого пункта)", "en": "ATU-1 (locality built-up area)" },
-    "UAT-1 (oraşele, comune şi sate)": { "ro": "UAT-1 (oraşele, comune şi sate)", "ru": "АТЕ-1 (города, коммуны и сёла)", "en": "ATU-1 (towns, communes and villages)" },
-    "UAT-2 (raioane si municipii)": { "ro": "UAT-2 (raioane si municipii)", "ru": "АТЕ-2 (районы и муниципии)", "en": "ATU-2 (raions and municipalities)" },
-
-    "Corine Land Cover 2000 Pilot": { "ro": "Corine Land Cover 2000, proiect-pilot", "ru": "Corine Land Cover 2000, пилотный проект", "en": "Corine Land Cover 2000 Pilot" },
-    "Corine Land Cover 2018": { "ro": "Corine Land Cover 2018", "ru": "Corine Land Cover 2018", "en": "Corine Land Cover 2018" },
-    "Corine Land Cover 2018 Pilot": { "ro": "Corine Land Cover 2018, proiect-pilot", "ru": "Corine Land Cover 2018, пилотный проект", "en": "Corine Land Cover 2018 Pilot" },
-    "Corine Land Cover 2023": { "ro": "Corine Land Cover 2023", "ru": "Corine Land Cover 2023", "en": "Corine Land Cover 2023" },
-    "Land Cover Change 2018-2023": { "ro": "Schimbarea acoperirii terenurilor 2018-2023", "ru": "Изменение земельного покрова 2018-2023", "en": "Land Cover Change 2018-2023" },
-
-    "Combatere daunatorilio pentru 2020 (aerian)": { "ro": "Combatere daunatorilio pentru 2020 (aerian)", "ru": "Борьба с вредителями, 2020 (с воздуха)", "en": "Pest control, 2020 (aerial)" },
-    "Fondul Silvic (ICAS)": { "ro": "Fondul Silvic (ICAS)", "ru": "Лесной фонд (ICAS)", "en": "Forest fund (ICAS)" },
-    "Specii de baza (Fond silvic)": { "ro": "Specii de baza (Fond silvic)", "ru": "Основные породы (лесной фонд)", "en": "Principal tree species (forest fund)" },
-    "Specii de bază": { "ro": "Specii de bază", "ru": "Основные породы", "en": "Principal tree species" },
-
-    "Inundatii la ruperea barajelor": { "ro": "Inundatii la ruperea barajelor", "ru": "Затопление при прорыве плотин", "en": "Dam-break flooding" },
-    "Inundații cu probabilitatea de 0,1%": { "ro": "Inundații cu probabilitatea de 0,1%", "ru": "Затопление с вероятностью 0,1%", "en": "Flooding, 0.1% annual probability" },
-    "Inundații cu probabilitatea de 0,5%": { "ro": "Inundații cu probabilitatea de 0,5%", "ru": "Затопление с вероятностью 0,5%", "en": "Flooding, 0.5% annual probability" },
-    "Inundații cu probabilitatea de 1%": { "ro": "Inundații cu probabilitatea de 1%", "ru": "Затопление с вероятностью 1%", "en": "Flooding, 1% annual probability" },
-
-    "Puncte ale retelei geodezice nationale de ordinul 0": { "ro": "Puncte ale retelei geodezice nationale de ordinul 0", "ru": "Пункты национальной геодезической сети 0 класса", "en": "National geodetic network points, order 0" },
-    "Puncte ale retelei geodezice nationale de ordinul 1": { "ro": "Puncte ale retelei geodezice nationale de ordinul 1", "ru": "Пункты национальной геодезической сети 1 класса", "en": "National geodetic network points, order 1" },
-    "Puncte ale retelei geodezice nationale de ordinul 2": { "ro": "Puncte ale retelei geodezice nationale de ordinul 2", "ru": "Пункты национальной геодезической сети 2 класса", "en": "National geodetic network points, order 2" },
-
-    "Sewer Pipe": { "ro": "Conductă de canalizare", "ru": "Канализационная труба", "en": "Sewer Pipe" },
-    "SewerAppurtenance": { "ro": "Accesoriu de canalizare", "ru": "Арматура канализации", "en": "Sewer appurtenance" },
-    "SewerManhole": { "ro": "Cămin de canalizare", "ru": "Канализационный колодец", "en": "Sewer manhole" },
-    "Water Manhole": { "ro": "Cămin de apă", "ru": "Водопроводный колодец", "en": "Water Manhole" },
-    "WaterAppurtenance": { "ro": "Accesoriu de apă", "ru": "Арматура водопровода", "en": "Water appurtenance" },
-    "WaterPipe": { "ro": "Conductă de apă", "ru": "Водопроводная труба", "en": "Water pipe" },
-
-    "Nucleul istoric min. Chisinau": { "ro": "Nucleul istoric min. Chisinau", "ru": "Исторический центр мун. Кишинёв", "en": "Historic core, Chișinău municipality" },
-    "Nucleul Istoric mun. Chisinau": { "ro": "Nucleul Istoric mun. Chisinau", "ru": "Исторический центр мун. Кишинёв", "en": "Historic core, Chișinău municipality" },
-
-    "Caroiaj MOLDREF99-GRS80 2500m": { "ro": "Caroiaj MOLDREF99-GRS80 2500m", "ru": "Координатная сетка MOLDREF99-GRS80, 2500 м", "en": "Grid MOLDREF99-GRS80, 2500 m" },
-    "Caroiaj geografic la scara 1:10 000, GK42": { "ro": "Caroiaj geografic la scara 1:10 000, GK42", "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1942", "en": "Geographic grid 1:10 000, Gauss-Krüger 1942" },
-    "Caroiaj geografic la scara 1:10 000, GK42, VISHAGI": { "ro": "Caroiaj geografic la scara 1:10 000, GK42, VISHAGI", "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1942, VISHAGI", "en": "Geographic grid 1:10 000, Gauss-Krüger 1942, VISHAGI" },
-    "Caroiaj geografic la scara 1:10 000, GK63": { "ro": "Caroiaj geografic la scara 1:10 000, GK63", "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1963", "en": "Geographic grid 1:10 000, Gauss-Krüger 1963" },
-    "Caroiaj geografic la scara 1:10 000, GK63, VISHAGI": { "ro": "Caroiaj geografic la scara 1:10 000, GK63, VISHAGI", "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1963, VISHAGI", "en": "Geographic grid 1:10 000, Gauss-Krüger 1963, VISHAGI" },
-    "Caroiaj geografic la scara 1:5 000, GK42": { "ro": "Caroiaj geografic la scara 1:5 000, GK42", "ru": "Географическая сетка 1:5 000, Гаусса-Крюгера 1942", "en": "Geographic grid 1:5 000, Gauss-Krüger 1942" },
-    "Caroiaj geografic la scara 1:5 000, GK63": { "ro": "Caroiaj geografic la scara 1:5 000, GK63", "ru": "Географическая сетка 1:5 000, Гаусса-Крюгера 1963", "en": "Geographic grid 1:5 000, Gauss-Krüger 1963" }
+    "Cote de depresie": {
+      "ro": "Cote de depresie",
+      "ru": "Отметки впадин",
+      "en": "Depression spot heights"
+    },
+    "Cote de nivel": {
+      "ro": "Cote de nivel",
+      "ru": "Высотные отметки",
+      "en": "Spot heights"
+    },
+    "Curbe de depresie": {
+      "ro": "Curbe de depresie",
+      "ru": "Горизонтали впадин",
+      "en": "Depression contour lines"
+    },
+    "Curbe de nivel": {
+      "ro": "Curbe de nivel",
+      "ru": "Горизонтали",
+      "en": "Contour lines"
+    },
+    "Inscripţiile curbelor de depresie": {
+      "ro": "Inscripţiile curbelor de depresie",
+      "ru": "Подписи горизонталей впадин",
+      "en": "Depression contour labels"
+    },
+    "Inscripţiile curbelor de nivel": {
+      "ro": "Inscripţiile curbelor de nivel",
+      "ru": "Подписи горизонталей",
+      "en": "Contour line labels"
+    },
+    "Orheiul Vechi - Teren": {
+      "ro": "Orheiul Vechi - Teren",
+      "ru": "Старый Орхей — территория",
+      "en": "Orheiul Vechi — grounds"
+    },
+    "Orheiul Vechi - Zona Protectie": {
+      "ro": "Orheiul Vechi - Zona Protectie",
+      "ru": "Старый Орхей — охранная зона",
+      "en": "Orheiul Vechi — protection zone"
+    },
+    "Situri arheologice": {
+      "ro": "Situri arheologice",
+      "ru": "Археологические памятники",
+      "en": "Archaeological sites"
+    },
+    "Situri arheologice new wiew": {
+      "ro": "Situri arheologice new wiew",
+      "ru": "Археологические памятники (новое представление)",
+      "en": "Archaeological sites (new view)"
+    },
+    "Adrese (punct de referinta)": {
+      "ro": "Adrese (punct de referinta)",
+      "ru": "Адреса (опорная точка)",
+      "en": "Addresses (reference point)"
+    },
+    "Cladiri (constructii)": {
+      "ro": "Cladiri (constructii)",
+      "ru": "Здания (сооружения)",
+      "en": "Buildings (structures)"
+    },
+    "Delimitarea (anul 2003)": {
+      "ro": "Delimitarea (anul 2003)",
+      "ru": "Разграничение (2003 год)",
+      "en": "Delimitation (2003)"
+    },
+    "Sectoare cadastrale": {
+      "ro": "Sectoare cadastrale",
+      "ru": "Кадастровые кварталы",
+      "en": "Cadastral sectors"
+    },
+    "Strazi (segmentele strazilor)": {
+      "ro": "Strazi (segmentele strazilor)",
+      "ru": "Улицы (сегменты улиц)",
+      "en": "Streets (street segments)"
+    },
+    "Terenuri (parcele cadastrale)": {
+      "ro": "Terenuri (parcele cadastrale)",
+      "ru": "Земельные участки (кадастровые парцеллы)",
+      "en": "Land parcels (cadastral parcels)"
+    },
+    "UAT-1 (intravelanul localitatii)": {
+      "ro": "UAT-1 (intravelanul localitatii)",
+      "ru": "АТЕ-1 (границы населённого пункта)",
+      "en": "ATU-1 (locality built-up area)"
+    },
+    "UAT-1 (oraşele, comune şi sate)": {
+      "ro": "UAT-1 (oraşele, comune şi sate)",
+      "ru": "АТЕ-1 (города, коммуны и сёла)",
+      "en": "ATU-1 (towns, communes and villages)"
+    },
+    "UAT-2 (raioane si municipii)": {
+      "ro": "UAT-2 (raioane si municipii)",
+      "ru": "АТЕ-2 (районы и муниципии)",
+      "en": "ATU-2 (raions and municipalities)"
+    },
+    "Corine Land Cover 2000 Pilot": {
+      "ro": "Corine Land Cover 2000, proiect-pilot",
+      "ru": "Corine Land Cover 2000, пилотный проект",
+      "en": "Corine Land Cover 2000 Pilot"
+    },
+    "Corine Land Cover 2018": {
+      "ro": "Corine Land Cover 2018",
+      "ru": "Corine Land Cover 2018",
+      "en": "Corine Land Cover 2018"
+    },
+    "Corine Land Cover 2018 Pilot": {
+      "ro": "Corine Land Cover 2018, proiect-pilot",
+      "ru": "Corine Land Cover 2018, пилотный проект",
+      "en": "Corine Land Cover 2018 Pilot"
+    },
+    "Corine Land Cover 2023": {
+      "ro": "Corine Land Cover 2023",
+      "ru": "Corine Land Cover 2023",
+      "en": "Corine Land Cover 2023"
+    },
+    "Land Cover Change 2018-2023": {
+      "ro": "Schimbarea acoperirii terenurilor 2018-2023",
+      "ru": "Изменение земельного покрова 2018-2023",
+      "en": "Land Cover Change 2018-2023"
+    },
+    "Combatere daunatorilio pentru 2020 (aerian)": {
+      "ro": "Combatere daunatorilio pentru 2020 (aerian)",
+      "ru": "Борьба с вредителями, 2020 (с воздуха)",
+      "en": "Pest control, 2020 (aerial)"
+    },
+    "Fondul Silvic (ICAS)": {
+      "ro": "Fondul Silvic (ICAS)",
+      "ru": "Лесной фонд (ICAS)",
+      "en": "Forest fund (ICAS)"
+    },
+    "Specii de baza (Fond silvic)": {
+      "ro": "Specii de baza (Fond silvic)",
+      "ru": "Основные породы (лесной фонд)",
+      "en": "Principal tree species (forest fund)"
+    },
+    "Specii de bază": {
+      "ro": "Specii de bază",
+      "ru": "Основные породы",
+      "en": "Principal tree species"
+    },
+    "Inundatii la ruperea barajelor": {
+      "ro": "Inundatii la ruperea barajelor",
+      "ru": "Затопление при прорыве плотин",
+      "en": "Dam-break flooding"
+    },
+    "Inundații cu probabilitatea de 0,1%": {
+      "ro": "Inundații cu probabilitatea de 0,1%",
+      "ru": "Затопление с вероятностью 0,1%",
+      "en": "Flooding, 0.1% annual probability"
+    },
+    "Inundații cu probabilitatea de 0,5%": {
+      "ro": "Inundații cu probabilitatea de 0,5%",
+      "ru": "Затопление с вероятностью 0,5%",
+      "en": "Flooding, 0.5% annual probability"
+    },
+    "Inundații cu probabilitatea de 1%": {
+      "ro": "Inundații cu probabilitatea de 1%",
+      "ru": "Затопление с вероятностью 1%",
+      "en": "Flooding, 1% annual probability"
+    },
+    "Puncte ale retelei geodezice nationale de ordinul 0": {
+      "ro": "Puncte ale retelei geodezice nationale de ordinul 0",
+      "ru": "Пункты национальной геодезической сети 0 класса",
+      "en": "National geodetic network points, order 0"
+    },
+    "Puncte ale retelei geodezice nationale de ordinul 1": {
+      "ro": "Puncte ale retelei geodezice nationale de ordinul 1",
+      "ru": "Пункты национальной геодезической сети 1 класса",
+      "en": "National geodetic network points, order 1"
+    },
+    "Puncte ale retelei geodezice nationale de ordinul 2": {
+      "ro": "Puncte ale retelei geodezice nationale de ordinul 2",
+      "ru": "Пункты национальной геодезической сети 2 класса",
+      "en": "National geodetic network points, order 2"
+    },
+    "Sewer Pipe": {
+      "ro": "Conductă de canalizare",
+      "ru": "Канализационная труба",
+      "en": "Sewer Pipe"
+    },
+    "SewerAppurtenance": {
+      "ro": "Accesoriu de canalizare",
+      "ru": "Арматура канализации",
+      "en": "Sewer appurtenance"
+    },
+    "SewerManhole": {
+      "ro": "Cămin de canalizare",
+      "ru": "Канализационный колодец",
+      "en": "Sewer manhole"
+    },
+    "Water Manhole": {
+      "ro": "Cămin de apă",
+      "ru": "Водопроводный колодец",
+      "en": "Water Manhole"
+    },
+    "WaterAppurtenance": {
+      "ro": "Accesoriu de apă",
+      "ru": "Арматура водопровода",
+      "en": "Water appurtenance"
+    },
+    "WaterPipe": {
+      "ro": "Conductă de apă",
+      "ru": "Водопроводная труба",
+      "en": "Water pipe"
+    },
+    "Nucleul istoric min. Chisinau": {
+      "ro": "Nucleul istoric min. Chisinau",
+      "ru": "Исторический центр мун. Кишинёв",
+      "en": "Historic core, Chișinău municipality"
+    },
+    "Nucleul Istoric mun. Chisinau": {
+      "ro": "Nucleul Istoric mun. Chisinau",
+      "ru": "Исторический центр мун. Кишинёв",
+      "en": "Historic core, Chișinău municipality"
+    },
+    "Caroiaj MOLDREF99-GRS80 2500m": {
+      "ro": "Caroiaj MOLDREF99-GRS80 2500m",
+      "ru": "Координатная сетка MOLDREF99-GRS80, 2500 м",
+      "en": "Grid MOLDREF99-GRS80, 2500 m"
+    },
+    "Caroiaj geografic la scara 1:10 000, GK42": {
+      "ro": "Caroiaj geografic la scara 1:10 000, GK42",
+      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1942",
+      "en": "Geographic grid 1:10 000, Gauss-Krüger 1942"
+    },
+    "Caroiaj geografic la scara 1:10 000, GK42, VISHAGI": {
+      "ro": "Caroiaj geografic la scara 1:10 000, GK42, VISHAGI",
+      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1942, VISHAGI",
+      "en": "Geographic grid 1:10 000, Gauss-Krüger 1942, VISHAGI"
+    },
+    "Caroiaj geografic la scara 1:10 000, GK63": {
+      "ro": "Caroiaj geografic la scara 1:10 000, GK63",
+      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1963",
+      "en": "Geographic grid 1:10 000, Gauss-Krüger 1963"
+    },
+    "Caroiaj geografic la scara 1:10 000, GK63, VISHAGI": {
+      "ro": "Caroiaj geografic la scara 1:10 000, GK63, VISHAGI",
+      "ru": "Географическая сетка 1:10 000, Гаусса-Крюгера 1963, VISHAGI",
+      "en": "Geographic grid 1:10 000, Gauss-Krüger 1963, VISHAGI"
+    },
+    "Caroiaj geografic la scara 1:5 000, GK42": {
+      "ro": "Caroiaj geografic la scara 1:5 000, GK42",
+      "ru": "Географическая сетка 1:5 000, Гаусса-Крюгера 1942",
+      "en": "Geographic grid 1:5 000, Gauss-Krüger 1942"
+    },
+    "Caroiaj geografic la scara 1:5 000, GK63": {
+      "ro": "Caroiaj geografic la scara 1:5 000, GK63",
+      "ru": "Географическая сетка 1:5 000, Гаусса-Крюгера 1963",
+      "en": "Geographic grid 1:5 000, Gauss-Krüger 1963"
+    }
   },
   "slug_titles": {
     "_about": "Layers whose source title is a bare machine slug. The CLI humanizes the slug for the canonical title. These entries say what the layer holds, which the slug does not.",
-
-    "fond_construit": { "ro": "Fond construit, mun. Chișinău", "ru": "Застроенный фонд, мун. Кишинёв", "en": "Built fund, Chișinău municipality" },
-    "clc_2000_aggregate": { "ro": "Corine Land Cover 2000", "ru": "Corine Land Cover 2000", "en": "Corine Land Cover 2000" },
-    "change_2018_2000_aggregate": { "ro": "Schimbarea acoperirii terenurilor 2000-2018", "ru": "Изменение земельного покрова 2000-2018", "en": "Land cover change 2000-2018" },
-    "Hotarul Fondului Silvic de Stat_corectat": { "ro": "Hotarul Fondului Silvic de Stat, corectat", "ru": "Граница Государственного лесного фонда, исправленная", "en": "State Forest Fund boundary, corrected" },
-    "limitele de gestiune entitatilor silvice RM": { "ro": "Limitele de gestiune ale entităților silvice din RM", "ru": "Границы управления лесохозяйственных единиц РМ", "en": "Management boundaries of Moldovan forestry entities" },
-    "specii_de _baza2025": { "ro": "Specii de bază, 2025", "ru": "Основные породы, 2025", "en": "Principal tree species, 2025" },
-    "pgtgeo": { "ro": "pgtgeo", "ru": "pgtgeo", "en": "pgtgeo" },
-    "pgtgeo-old": { "ro": "pgtgeo-old", "ru": "pgtgeo-old", "en": "pgtgeo-old" },
-    "Caroiaj_MR99_Retea_500_LCh": { "ro": "Caroiaj MOLDREF99, rețea 500 m", "ru": "Координатная сетка MOLDREF99, шаг 500 м", "en": "Grid MOLDREF99, 500 m spacing" },
-    "caroiaj_50000_2013": { "ro": "Caroiaj 1:50 000, 2013", "ru": "Координатная сетка 1:50 000, 2013", "en": "Grid 1:50 000, 2013" },
-    "linemap2011_area": { "ro": "Linemap 2011, suprafețe", "ru": "Linemap 2011, площади", "en": "Linemap 2011, areas" },
-    "linemap2011_line": { "ro": "Linemap 2011, linii", "ru": "Linemap 2011, линии", "en": "Linemap 2011, lines" }
+    "fond_construit": {
+      "ro": "Fond construit, mun. Chișinău",
+      "ru": "Застроенный фонд, мун. Кишинёв",
+      "en": "Built fund, Chișinău municipality"
+    },
+    "clc_2000_aggregate": {
+      "ro": "Corine Land Cover 2000",
+      "ru": "Corine Land Cover 2000",
+      "en": "Corine Land Cover 2000"
+    },
+    "change_2018_2000_aggregate": {
+      "ro": "Schimbarea acoperirii terenurilor 2000-2018",
+      "ru": "Изменение земельного покрова 2000-2018",
+      "en": "Land cover change 2000-2018"
+    },
+    "Hotarul Fondului Silvic de Stat_corectat": {
+      "ro": "Hotarul Fondului Silvic de Stat, corectat",
+      "ru": "Граница Государственного лесного фонда, исправленная",
+      "en": "State Forest Fund boundary, corrected"
+    },
+    "limitele de gestiune entitatilor silvice RM": {
+      "ro": "Limitele de gestiune ale entităților silvice din RM",
+      "ru": "Границы управления лесохозяйственных единиц РМ",
+      "en": "Management boundaries of Moldovan forestry entities"
+    },
+    "specii_de _baza2025": {
+      "ro": "Specii de bază, 2025",
+      "ru": "Основные породы, 2025",
+      "en": "Principal tree species, 2025"
+    },
+    "pgtgeo": {
+      "ro": "pgtgeo",
+      "ru": "pgtgeo",
+      "en": "pgtgeo"
+    },
+    "pgtgeo-old": {
+      "ro": "pgtgeo-old",
+      "ru": "pgtgeo-old",
+      "en": "pgtgeo-old"
+    },
+    "Caroiaj_MR99_Retea_500_LCh": {
+      "ro": "Caroiaj MOLDREF99, rețea 500 m",
+      "ru": "Координатная сетка MOLDREF99, шаг 500 м",
+      "en": "Grid MOLDREF99, 500 m spacing"
+    },
+    "caroiaj_50000_2013": {
+      "ro": "Caroiaj 1:50 000, 2013",
+      "ru": "Координатная сетка 1:50 000, 2013",
+      "en": "Grid 1:50 000, 2013"
+    },
+    "linemap2011_area": {
+      "ro": "Linemap 2011, suprafețe",
+      "ru": "Linemap 2011, площади",
+      "en": "Linemap 2011, areas"
+    },
+    "linemap2011_line": {
+      "ro": "Linemap 2011, linii",
+      "ru": "Linemap 2011, линии",
+      "en": "Linemap 2011, lines"
+    }
+  },
+  "wms_patterns": {
+    "_about": "Regex-driven titles. {place} is carried through verbatim, because a Moldovan place name is the same string in all three catalogues of record; only the surrounding words are translated.",
+    "ortoimagini": {
+      "match": "^Ortoimagini (?P<place>.+), (?P<year>\\d{4}), (?P<res>\\d+) cm$",
+      "ro": "Ortoimagini {place}, {year}, {res} cm",
+      "ru": "Ортоснимки {place}, {year}, {res} см",
+      "en": "Orthoimagery {place}, {year}, {res} cm"
+    },
+    "plan_topografic": {
+      "match": "^(?P<place>.+?), plan topografic(?: la scara)? (?P<scale>1:[\\d  ]+)$",
+      "ro": "{place}, plan topografic la scara {scale}",
+      "ru": "{place}, топографический план масштаба {scale}",
+      "en": "{place}, topographic plan at {scale}"
+    }
+  },
+  "wms_titles": {
+    "_about": "Keyed on the exact Title the WMS capabilities document publishes. Where the source key is a bare layer slug or carries a typo, the Romanian value is the corrected human form and `source_note` says so.",
+    "Izoliniil seismicitate": {
+      "ro": "Izolinii de seismicitate",
+      "ru": "Изолинии сейсмичности",
+      "en": "Seismicity isolines",
+      "source_note": "Source reads 'Izoliniil seismicitate'."
+    },
+    "Regionarea Pedologică": {
+      "ro": "Regionarea pedologică",
+      "ru": "Почвенное районирование",
+      "en": "Pedological regionalisation"
+    },
+    "RuteAerieneSegmenteTest": {
+      "ro": "Rute aeriene, segmente (test)",
+      "ru": "Воздушные трассы, сегменты (тест)",
+      "en": "Air routes, segments (test)",
+      "source_note": "A test layer, published unseparated as 'RuteAerieneSegmenteTest'."
+    },
+    "Rutele Aeriene R. Moldova": {
+      "ro": "Rutele aeriene ale R. Moldova",
+      "ru": "Воздушные трассы Республики Молдова",
+      "en": "Air routes of the Republic of Moldova"
+    },
+    "SpatiuAerianTest": {
+      "ro": "Spațiu aerian (test)",
+      "ru": "Воздушное пространство (тест)",
+      "en": "Airspace (test)",
+      "source_note": "A test layer, published unseparated as 'SpatiuAerianTest'."
+    },
+    "Spațiu Aerian R.Moldova": {
+      "ro": "Spațiul aerian al R. Moldova",
+      "ru": "Воздушное пространство Республики Молдова",
+      "en": "Airspace of the Republic of Moldova"
+    },
+    "vw regionarea pedologica": {
+      "ro": "Regionarea pedologică (vizualizare)",
+      "ru": "Почвенное районирование (представление)",
+      "en": "Pedological regionalisation (view)",
+      "source_note": "'vw' is the publisher's database view prefix."
+    },
+    "Zone seismice R. Moldova": {
+      "ro": "Zone seismice ale R. Moldova",
+      "ru": "Сейсмические зоны Республики Молдова",
+      "en": "Seismic zones of the Republic of Moldova"
+    },
+    "DTM Moldova 2007 (cu umbre)": {
+      "ro": "MDT Moldova 2007 (cu umbrire)",
+      "ru": "ЦМР Молдовы 2007 (с отмывкой)",
+      "en": "DTM Moldova 2007 (hillshaded)"
+    },
+    "DTM 2020, Centru": {
+      "ro": "MDT 2020, Centru",
+      "ru": "ЦМР 2020, Центр",
+      "en": "DTM 2020, Centre"
+    },
+    "DTM 2021, Sud": {
+      "ro": "MDT 2021, Sud",
+      "ru": "ЦМР 2021, Юг",
+      "en": "DTM 2021, South"
+    },
+    "DTM Moldova 2007, (5m)": {
+      "ro": "MDT Moldova 2007 (5 m)",
+      "ru": "ЦМР Молдовы 2007 (5 м)",
+      "en": "DTM Moldova 2007 (5 m)"
+    },
+    "Modelul digital al terenului": {
+      "ro": "Modelul digital al terenului",
+      "ru": "Цифровая модель рельефа",
+      "en": "Digital terrain model"
+    },
+    "DTM LineMap 2011": {
+      "ro": "MDT LineMap 2011",
+      "ru": "ЦМР LineMap 2011",
+      "en": "DTM LineMap 2011"
+    },
+    "DTM LineMap2011 shadow": {
+      "ro": "MDT LineMap 2011, umbrire",
+      "ru": "ЦМР LineMap 2011, отмывка",
+      "en": "DTM LineMap 2011, hillshade"
+    },
+    "DTM shadow (approximated)": {
+      "ro": "MDT, umbrire (aproximativă)",
+      "ru": "ЦМР, отмывка (приближённая)",
+      "en": "DTM hillshade (approximated)"
+    },
+    "DTM shadow (detailed)": {
+      "ro": "MDT, umbrire (detaliată)",
+      "ru": "ЦМР, отмывка (детальная)",
+      "en": "DTM hillshade (detailed)"
+    },
+    "DTM 2007 cm (umbre suri)": {
+      "ro": "MDT 2007, umbrire gri",
+      "ru": "ЦМР 2007, серая отмывка",
+      "en": "DTM 2007, grey hillshade",
+      "source_note": "Source reads 'DTM 2007 cm (umbre suri)'."
+    },
+    "DTM LineMap 2011 (cu umbre)": {
+      "ro": "MDT LineMap 2011 (cu umbrire)",
+      "ru": "ЦМР LineMap 2011 (с отмывкой)",
+      "en": "DTM LineMap 2011 (hillshaded)"
+    },
+    "DTM rez. Plaiul Fagului": {
+      "ro": "MDT, rezervația Plaiul Fagului",
+      "ru": "ЦМР, заповедник Плаюл Фагулуй",
+      "en": "DTM, Plaiul Fagului reserve"
+    },
+    "Harta liniara 2011 (LineMap), relief": {
+      "ro": "Harta liniară 2011 (LineMap), relief",
+      "ru": "Линейная карта 2011 (LineMap), рельеф",
+      "en": "Line map 2011 (LineMap), relief"
+    },
+    "Harta topografică la scara 1:10 000 (SC 1942)": {
+      "ro": "Harta topografică la scara 1:10 000 (SC 1942)",
+      "ru": "Топографическая карта масштаба 1:10 000 (СК 1942)",
+      "en": "Topographic map at 1:10 000 (CS 1942)"
+    },
+    "Harta topografică la scara 1:10 000 (SC 1963)": {
+      "ro": "Harta topografică la scara 1:10 000 (SC 1963)",
+      "ru": "Топографическая карта масштаба 1:10 000 (СК 1963)",
+      "en": "Topographic map at 1:10 000 (CS 1963)"
+    },
+    "Harta topografică la scara 1:10 000 VISHAGI (SC 1942)": {
+      "ro": "Harta topografică la scara 1:10 000 VISHAGI (SC 1942)",
+      "ru": "Топографическая карта масштаба 1:10 000 VISHAGI (СК 1942)",
+      "en": "Topographic map at 1:10 000 VISHAGI (CS 1942)"
+    },
+    "Harta topografică la scara 1:10 000 VISHAGI (SC 1963)": {
+      "ro": "Harta topografică la scara 1:10 000 VISHAGI (SC 1963)",
+      "ru": "Топографическая карта масштаба 1:10 000 VISHAGI (СК 1963)",
+      "en": "Topographic map at 1:10 000 VISHAGI (CS 1963)"
+    },
+    "Harta topografică la scara 1:50 000, 1982": {
+      "ro": "Harta topografică la scara 1:50 000, 1982",
+      "ru": "Топографическая карта масштаба 1:50 000, 1982",
+      "en": "Topographic map at 1:50 000, 1982"
+    },
+    "Harta topografică la scara 1:50 000, 2013": {
+      "ro": "Harta topografică la scara 1:50 000, 2013",
+      "ru": "Топографическая карта масштаба 1:50 000, 2013",
+      "en": "Topographic map at 1:50 000, 2013"
+    },
+    "Harta topografică la scara 1:5 000 (SC 1942)": {
+      "ro": "Harta topografică la scara 1:5 000 (SC 1942)",
+      "ru": "Топографическая карта масштаба 1:5 000 (СК 1942)",
+      "en": "Topographic map at 1:5 000 (CS 1942)"
+    },
+    "Harta topografică la scara 1:5 000 (SC 1963)": {
+      "ro": "Harta topografică la scara 1:5 000 (SC 1963)",
+      "ru": "Топографическая карта масштаба 1:5 000 (СК 1963)",
+      "en": "Topographic map at 1:5 000 (CS 1963)"
+    },
+    "Hărți topografice la scara 1:2000": {
+      "ro": "Hărți topografice la scara 1:2 000",
+      "ru": "Топографические карты масштаба 1:2 000",
+      "en": "Topographic maps at 1:2 000"
+    },
+    "Hărți topografice la scara 1:50 000": {
+      "ro": "Hărți topografice la scara 1:50 000",
+      "ru": "Топографические карты масштаба 1:50 000",
+      "en": "Topographic maps at 1:50 000"
+    },
+    "Hărți topografice la scara 1:5 000": {
+      "ro": "Hărți topografice la scara 1:5 000",
+      "ru": "Топографические карты масштаба 1:5 000",
+      "en": "Topographic maps at 1:5 000"
+    },
+    "Hotare administrative si denumiri": {
+      "ro": "Hotare administrative și denumiri",
+      "ru": "Административные границы и названия",
+      "en": "Administrative boundaries and names"
+    },
+    "Harta liniara 2017 (LineMap)": {
+      "ro": "Harta liniară 2017 (LineMap)",
+      "ru": "Линейная карта 2017 (LineMap)",
+      "en": "Line map 2017 (LineMap)"
+    },
+    "Map of Moldova 1:50 000 (2013, vectoriala)": {
+      "ro": "Harta Moldovei 1:50 000 (2013, vectorială)",
+      "ru": "Карта Молдовы 1:50 000 (2013, векторная)",
+      "en": "Map of Moldova 1:50 000 (2013, vector)"
+    },
+    "Moldova_400 000_2025_cut_300dpi_RGB": {
+      "ro": "Moldova 1:400 000, 2025, decupată, 300 dpi RGB",
+      "ru": "Молдова 1:400 000, 2025, обрезанная, 300 dpi RGB",
+      "en": "Moldova 1:400 000, 2025, cut, 300 dpi RGB",
+      "source_note": "Source publishes the production filename."
+    },
+    "Moldova_400 000_2025_v3.7_300dpi_RGB": {
+      "ro": "Moldova 1:400 000, 2025, versiunea 3.7, 300 dpi RGB",
+      "ru": "Молдова 1:400 000, 2025, версия 3.7, 300 dpi RGB",
+      "en": "Moldova 1:400 000, 2025, version 3.7, 300 dpi RGB",
+      "source_note": "Source publishes the production filename."
+    },
+    "Compartimenul sanitatie": {
+      "ro": "Compartimentul sanitație",
+      "ru": "Раздел «Санитария»",
+      "en": "Sanitation section",
+      "source_note": "Source reads 'Compartimenul sanitatie'."
+    },
+    "Subbazine hidrografice": {
+      "ro": "Subbazine hidrografice",
+      "ru": "Гидрографические подбассейны",
+      "en": "Hydrographic sub-basins"
+    },
+    "apeduct": {
+      "ro": "Apeduct",
+      "ru": "Водопровод",
+      "en": "Aqueduct"
+    },
+    "apeducte_magistrale_op1": {
+      "ro": "Apeducte magistrale (opțiunea 1)",
+      "ru": "Магистральные водоводы (вариант 1)",
+      "en": "Trunk water mains (option 1)"
+    },
+    "apeducte_magistrale_op2": {
+      "ro": "Apeducte magistrale (opțiunea 2)",
+      "ru": "Магистральные водоводы (вариант 2)",
+      "en": "Trunk water mains (option 2)"
+    },
+    "castel_apa": {
+      "ro": "Castel de apă",
+      "ru": "Водонапорная башня",
+      "en": "Water tower"
+    },
+    "cluster_local_tip_4_scenariu2": {
+      "ro": "Cluster local tip 4 (scenariul 2)",
+      "ru": "Локальный кластер типа 4 (сценарий 2)",
+      "en": "Local cluster type 4 (scenario 2)"
+    },
+    "cluster_regional_scenariu3": {
+      "ro": "Cluster regional (scenariul 3)",
+      "ru": "Региональный кластер (сценарий 3)",
+      "en": "Regional cluster (scenario 3)"
+    },
+    "conducte_brute_nistru_op1": {
+      "ro": "Conducte de apă brută, Nistru (opțiunea 1)",
+      "ru": "Трубопроводы сырой воды, Днестр (вариант 1)",
+      "en": "Raw water pipelines, Dniester (option 1)"
+    },
+    "conducte_brute_nistru_op2": {
+      "ro": "Conducte de apă brută, Nistru (opțiunea 2)",
+      "ru": "Трубопроводы сырой воды, Днестр (вариант 2)",
+      "en": "Raw water pipelines, Dniester (option 2)"
+    },
+    "conducte_brute_prut_op1": {
+      "ro": "Conducte de apă brută, Prut (opțiunea 1)",
+      "ru": "Трубопроводы сырой воды, Прут (вариант 1)",
+      "en": "Raw water pipelines, Prut (option 1)"
+    },
+    "conducte_brute_prut_op2": {
+      "ro": "Conducte de apă brută, Prut (opțiunea 2)",
+      "ru": "Трубопроводы сырой воды, Прут (вариант 2)",
+      "en": "Raw water pipelines, Prut (option 2)"
+    },
+    "conducte_grup_se_emisar_sc1": {
+      "ro": "Conducte grup stații de epurare – emisar (scenariul 1)",
+      "ru": "Трубопроводы группы очистных сооружений — водоприёмник (сценарий 1)",
+      "en": "Treatment-plant group to outfall pipelines (scenario 1)"
+    },
+    "districte_hidrografice": {
+      "ro": "Districte hidrografice",
+      "ru": "Гидрографические округа",
+      "en": "River basin districts"
+    },
+    "grup_localitati_optiunea_prioritara": {
+      "ro": "Grup de localități (opțiunea prioritară)",
+      "ru": "Группа населённых пунктов (приоритетный вариант)",
+      "en": "Settlement group (priority option)"
+    },
+    "grup_localitati_scenariu1": {
+      "ro": "Grup de localități (scenariul 1)",
+      "ru": "Группа населённых пунктов (сценарий 1)",
+      "en": "Settlement group (scenario 1)"
+    },
+    "limite_intravilan_compartiment_apa_final": {
+      "ro": "Limitele intravilanului (compartimentul apă, final)",
+      "ru": "Границы застроенной территории (раздел «Вода», итоговый)",
+      "en": "Built-up area limits (water section, final)"
+    },
+    "localitati_consum_apa": {
+      "ro": "Localități, consum de apă",
+      "ru": "Населённые пункты, водопотребление",
+      "en": "Settlements, water consumption"
+    },
+    "localitati_optiunea_prioritara": {
+      "ro": "Localități (opțiunea prioritară)",
+      "ru": "Населённые пункты (приоритетный вариант)",
+      "en": "Settlements (priority option)"
+    },
+    "localititati_compartiment_apa_final": {
+      "ro": "Localități (compartimentul apă, final)",
+      "ru": "Населённые пункты (раздел «Вода», итоговый)",
+      "en": "Settlements (water section, final)",
+      "source_note": "Source reads 'localititati'."
+    },
+    "puncte_bransament_op1": {
+      "ro": "Puncte de branșament (opțiunea 1)",
+      "ru": "Точки подключения (вариант 1)",
+      "en": "Connection points (option 1)"
+    },
+    "puncte_bransament_op2": {
+      "ro": "Puncte de branșament (opțiunea 2)",
+      "ru": "Точки подключения (вариант 2)",
+      "en": "Connection points (option 2)"
+    },
+    "puncte_colectoare_grup_sp_sc1": {
+      "ro": "Puncte colectoare, grup stații de pompare (scenariul 1)",
+      "ru": "Коллекторные точки, группа насосных станций (сценарий 1)",
+      "en": "Collector points, pumping-station group (scenario 1)"
+    },
+    "puncte_grup_emisar_sc1": {
+      "ro": "Puncte grup emisar (scenariul 1)",
+      "ru": "Точки группы водоприёмника (сценарий 1)",
+      "en": "Outfall group points (scenario 1)"
+    },
+    "puncte_grup_se_sc1": {
+      "ro": "Puncte grup stații de epurare (scenariul 1)",
+      "ru": "Точки группы очистных сооружений (сценарий 1)",
+      "en": "Treatment-plant group points (scenario 1)"
+    },
+    "retea_canalizare": {
+      "ro": "Rețea de canalizare",
+      "ru": "Канализационная сеть",
+      "en": "Sewerage network"
+    },
+    "rezervoare": {
+      "ro": "Rezervoare",
+      "ru": "Резервуары",
+      "en": "Reservoirs"
+    },
+    "rezervoare_nistru_op1": {
+      "ro": "Rezervoare, Nistru (opțiunea 1)",
+      "ru": "Резервуары, Днестр (вариант 1)",
+      "en": "Reservoirs, Dniester (option 1)"
+    },
+    "rezervoare_nistru_op2": {
+      "ro": "Rezervoare, Nistru (opțiunea 2)",
+      "ru": "Резервуары, Днестр (вариант 2)",
+      "en": "Reservoirs, Dniester (option 2)"
+    },
+    "rezervoare_prut_op1": {
+      "ro": "Rezervoare, Prut (opțiunea 1)",
+      "ru": "Резервуары, Прут (вариант 1)",
+      "en": "Reservoirs, Prut (option 1)"
+    },
+    "rezervoare_prut_op2": {
+      "ro": "Rezervoare, Prut (opțiunea 2)",
+      "ru": "Резервуары, Прут (вариант 2)",
+      "en": "Reservoirs, Prut (option 2)"
+    },
+    "sonde": {
+      "ro": "Sonde",
+      "ru": "Скважины",
+      "en": "Boreholes"
+    },
+    "sonde_moldova_ehgeom": {
+      "ro": "Sonde, Moldova",
+      "ru": "Скважины, Молдова",
+      "en": "Boreholes, Moldova",
+      "source_note": "'ehgeom' is the publisher's table suffix."
+    },
+    "sonde_orhei": {
+      "ro": "Sonde, Orhei",
+      "ru": "Скважины, Орхей",
+      "en": "Boreholes, Orhei"
+    },
+    "sp_se_grup_sc1": {
+      "ro": "Stații de pompare și de epurare, grup (scenariul 1)",
+      "ru": "Насосные и очистные станции, группа (сценарий 1)",
+      "en": "Pumping and treatment stations, group (scenario 1)"
+    },
+    "sp_sp2_grup_sc1": {
+      "ro": "Stații de pompare SP2, grup (scenariul 1)",
+      "ru": "Насосные станции НС2, группа (сценарий 1)",
+      "en": "Pumping stations PS2, group (scenario 1)"
+    },
+    "statie_dezinfectare_apei": {
+      "ro": "Stație de dezinfectare a apei",
+      "ru": "Станция обеззараживания воды",
+      "en": "Water disinfection plant"
+    },
+    "statie_tratarea_apei": {
+      "ro": "Stație de tratare a apei",
+      "ru": "Станция водоподготовки",
+      "en": "Water treatment plant"
+    },
+    "statii_captare": {
+      "ro": "Stații de captare",
+      "ru": "Водозаборные станции",
+      "en": "Water intake stations"
+    },
+    "statii_epurare": {
+      "ro": "Stații de epurare",
+      "ru": "Очистные сооружения",
+      "en": "Wastewater treatment plants"
+    },
+    "statii_pompare": {
+      "ro": "Stații de pompare",
+      "ru": "Насосные станции",
+      "en": "Pumping stations"
+    },
+    "statii_pompare_ape_uzate": {
+      "ro": "Stații de pompare a apelor uzate",
+      "ru": "Канализационные насосные станции",
+      "en": "Wastewater pumping stations"
+    },
+    "sursa_irigare": {
+      "ro": "Sursă de irigare",
+      "ru": "Источник орошения",
+      "en": "Irrigation source"
+    },
+    "2020, ortofoto Moldova, centru": {
+      "ro": "2020, ortofoto Moldova, centru",
+      "ru": "2020, ортофото Молдовы, центр",
+      "en": "2020, orthophoto of Moldova, centre"
+    },
+    "2021, ortofoto Moldova, sud": {
+      "ro": "2021, ortofoto Moldova, sud",
+      "ru": "2021, ортофото Молдовы, юг",
+      "en": "2021, orthophoto of Moldova, south"
+    },
+    "2011, Ortofoto Chisinau": {
+      "ro": "2011, ortofoto Chișinău",
+      "ru": "2011, ортофото Кишинёва",
+      "en": "2011, orthophoto of Chișinău"
+    },
+    "Moldova_2016_ratio5_transparent": {
+      "ro": "Moldova 2016, raport 5, transparent",
+      "ru": "Молдова 2016, соотношение 5, прозрачный",
+      "en": "Moldova 2016, ratio 5, transparent",
+      "source_note": "Source publishes the production filename."
+    },
+    "2011 Ortofoto LineMap": {
+      "ro": "2011, ortofoto LineMap",
+      "ru": "2011, ортофото LineMap",
+      "en": "2011, orthophoto LineMap"
+    },
+    "2000, Ortofoto, or. Chisinau": {
+      "ro": "2000, ortofoto, or. Chișinău",
+      "ru": "2000, ортофото, г. Кишинёв",
+      "en": "2000, orthophoto, Chișinău city"
+    },
+    "2006, Ortofoto, or. Chisinau": {
+      "ro": "2006, ortofoto, or. Chișinău",
+      "ru": "2006, ортофото, г. Кишинёв",
+      "en": "2006, orthophoto, Chișinău city"
+    },
+    "2014 Ortofoto Chisinau": {
+      "ro": "2014, ortofoto Chișinău",
+      "ru": "2014, ортофото Кишинёва",
+      "en": "2014, orthophoto of Chișinău"
+    },
+    "Ortofoto (R. Moldova)": {
+      "ro": "Ortofoto (R. Moldova)",
+      "ru": "Ортофото (Республика Молдова)",
+      "en": "Orthophoto (Republic of Moldova)"
+    },
+    "2007 Ortofoto RM": {
+      "ro": "2007, ortofoto R. Moldova",
+      "ru": "2007, ортофото Республики Молдова",
+      "en": "2007, orthophoto of the Republic of Moldova"
+    },
+    "Ortofoto 2007 20 cm pentru 38 localități": {
+      "ro": "Ortofoto 2007, 20 cm, pentru 38 de localități",
+      "ru": "Ортофото 2007, 20 см, для 38 населённых пунктов",
+      "en": "Orthophoto 2007, 20 cm, for 38 settlements"
+    },
+    "2016 Ortofoto RM": {
+      "ro": "2016, ortofoto R. Moldova",
+      "ru": "2016, ортофото Республики Молдова",
+      "en": "2016, orthophoto of the Republic of Moldova"
+    },
+    "Ortofoto zona Centru și Sud a RM": {
+      "ro": "Ortofoto, zona Centru și Sud a R. Moldova",
+      "ru": "Ортофото, центральная и южная зона Республики Молдова",
+      "en": "Orthophoto, central and southern Moldova"
+    },
+    "rezervatia Plaiul fagului (fragment)": {
+      "ro": "Rezervația Plaiul Fagului (fragment)",
+      "ru": "Заповедник Плаюл Фагулуй (фрагмент)",
+      "en": "Plaiul Fagului reserve (fragment)"
+    },
+    "2003, Ortofoto, Ialoveni Aneni-Noi": {
+      "ro": "2003, ortofoto, Ialoveni și Anenii Noi",
+      "ru": "2003, ортофото, Яловень и Анений Ной",
+      "en": "2003, orthophoto, Ialoveni and Anenii Noi"
+    },
+    "geonames_test_wiew_Anna33": {
+      "ro": "Denumiri geografice (vizualizare de test)",
+      "ru": "Географические названия (тестовое представление)",
+      "en": "Geographic names (test view)",
+      "source_note": "Source reads 'geonames_test_wiew_Anna33', a developer's test view."
+    },
+    "named_place_labels_mview": {
+      "ro": "Etichete ale locurilor denumite (vizualizare materializată)",
+      "ru": "Подписи именованных мест (материализованное представление)",
+      "en": "Named place labels (materialised view)"
+    },
+    "Probabilitate de inundație": {
+      "ro": "Probabilitate de inundație",
+      "ru": "Вероятность затопления",
+      "en": "Flood probability"
+    },
+    "Riscuri de inundatie": {
+      "ro": "Riscuri de inundație",
+      "ru": "Риски затопления",
+      "en": "Flood risks",
+      "source_note": "Source reads 'Riscuri de inundatie', without diacritics."
+    },
+    "utilities:apeduct_canalizare": {
+      "ro": "Apeduct și canalizare",
+      "ru": "Водопровод и канализация",
+      "en": "Water supply and sewerage",
+      "source_note": "Source publishes the qualified layer name as the title."
+    }
   }
 }

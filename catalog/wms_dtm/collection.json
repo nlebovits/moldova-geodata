@@ -12,6 +12,7 @@
   "title:ru": "Цифровая модель рельефа и отмывка",
   "title:en": "Digital terrain model and hillshades",
   "description": "Digital terrain model and hillshades. 12 layers published by geodata.gov.md over WMS only. WCS is disabled server-wide, so the elevation rasters cannot be retrieved. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
+  "description:en": "Digital terrain model and hillshades. 12 layers published by geodata.gov.md over WMS only. WCS is disabled server-wide, so the elevation rasters cannot be retrieved. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
   "description:ro": "Model digital al terenului și umbriri. 12 straturi publicate de geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.",
   "description:ru": "Цифровая модель рельефа и отмывка. 12 слоёв, публикуемых geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не зеркалируются.",
   "license": "CC-BY-4.0",
@@ -168,7 +169,9 @@
       "title": "WMS rendering of DTM:DTMLineMap2011",
       "roles": [
         "thumbnail"
-      ]
+      ],
+      "file:size": 50368,
+      "file:checksum": "12202c5146ebce715b3cec3ae2d73674395fd4efc642c394c74c68512d9e32a6c4ff"
     }
   }
 }

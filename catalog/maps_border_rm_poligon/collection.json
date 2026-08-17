@@ -128,8 +128,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 10005,
-      "file:checksum": "12200a546c5ee3b5fa2e841ad4baf0d331823b92584d150b1235b014c7c453d88ba5"
+      "file:size": 65958,
+      "file:checksum": "1220a9bda5d1904b72544dce33014c9d9eaf2071db36c3239feaa07335dbb36b3cf0"
     },
     "styles/default": {
       "href": "./styles/default.json",

@@ -2,7 +2,8 @@
   "type": "Feature",
   "stac_version": "1.1.0",
   "stac_extensions": [
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
   ],
   "id": "orthophoto_2020_ortofoto_moldova_centru",
   "collection": "wms_orthophoto",
@@ -41,10 +42,32 @@
   ],
   "properties": {
     "title": "2020, ortofoto Moldova, centru",
-    "description": "2020, ortofoto Moldova, centru",
+    "description": "2020, ortofoto Moldova, centru. Strat publicat de geodata.gov.md doar prin WMS. Nu există date descărcabile: se pot obține numai imagini randate prin GetMap.",
     "datetime": null,
     "start_datetime": "2007-01-01T00:00:00Z",
-    "end_datetime": "2026-08-16T00:00:00Z"
+    "end_datetime": "2026-08-16T00:00:00Z",
+    "title:ro": "2020, ortofoto Moldova, centru",
+    "description:ro": "2020, ortofoto Moldova, centru. Strat publicat de geodata.gov.md doar prin WMS. Nu există date descărcabile: se pot obține numai imagini randate prin GetMap.",
+    "title:ru": "2020, ортофото Молдовы, центр",
+    "description:ru": "2020, ортофото Молдовы, центр. Слой, публикуемый geodata.gov.md только через WMS. Загружаемых данных нет: доступны только изображения, отрисованные через GetMap.",
+    "title:en": "2020, orthophoto of Moldova, centre",
+    "description:en": "2020, orthophoto of Moldova, centre. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
+    "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "languages": [
+      {
+        "code": "ro",
+        "name": "Română"
+      },
+      {
+        "code": "ru",
+        "name": "Русский"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "wms:source_title": "2020, ortofoto Moldova, centru"
   },
   "links": [
     {
@@ -81,6 +104,16 @@
       "roles": [
         "overview"
       ]
+    },
+    "thumbnail": {
+      "href": "./orthophoto_2020_ortofoto_moldova_centru.thumb.png",
+      "type": "image/png",
+      "title": "Thumbnail for 2020, ortofoto Moldova, centru",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 89469,
+      "file:checksum": "12200af409d9cb5616983d635e9d7c4f85fcc9d7b1eda67c105b6cd923e6248e9019"
     }
   }
 }

@@ -1,8 +1,22 @@
-# Map 1:50 000: State border (polygon)
-
-Map 1:50 000: State border (polygon). Holds 1 polygons extracted from the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
+# Harta 1:50 000: Frontiera de stat (poligon) / Карта 1:50 000: Государственная граница (полигон) / Map 1:50 000: State border (polygon)
 
 ![features](https://img.shields.io/badge/features-blue) ![international](https://img.shields.io/badge/international-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Harta 1:50 000: Frontiera de stat (poligon). Conține 1 poligoane
+extrase din spațiul de lucru `maps` al serverului geodata.gov.md prin WFS
+2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**RU.** Карта 1:50 000: Государственная граница (полигон). Содержит 1
+полигонов, извлечённых из рабочего пространства `maps` сервера geodata.gov.md
+через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Map 1:50 000: State border (polygon). Holds 1 polygons extracted from
+the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

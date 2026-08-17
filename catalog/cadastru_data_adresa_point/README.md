@@ -1,8 +1,22 @@
-# Adrese (punct de referinta)
-
-Adrese (punct de referinta). Conține 855 851 puncte extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Adrese (punct de referinta) / Адреса (опорная точка) / Addresses (reference point)
 
 ![features](https://img.shields.io/badge/features-blue) ![adrese](https://img.shields.io/badge/adrese-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Adrese (punct de referinta). Conține 855 851 puncte extrase din
+spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0
+la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99
+/ Moldova TM (EPSG:4026).
+
+**RU.** Адреса (опорная точка). Содержит 855 851 точек, извлечённых из
+рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0
+от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**EN.** Addresses (reference point). Holds 855 851 points extracted from the
+`cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

@@ -41,3 +41,4 @@ staging/
 
 # DuckDB spill files from spatial sorting
 .tmp/
+.serena

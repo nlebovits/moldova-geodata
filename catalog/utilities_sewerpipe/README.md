@@ -1,8 +1,21 @@
-# Sewer Pipe
-
-Conductă de canalizare. Conține 10 614 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Conductă de canalizare / Канализационная труба / Sewer Pipe
 
 ![features](https://img.shields.io/badge/features-blue) ![SewerPipe](https://img.shields.io/badge/SewerPipe-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Conductă de canalizare. Conține 10 614 puncte extrase din spațiul de
+lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de
+2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova
+TM (EPSG:4026).
+
+**RU.** Канализационная труба. Содержит 10 614 точек, извлечённых из рабочего
+пространства `utilities` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16.
+Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Sewer Pipe. Holds 10 614 points extracted from the `utilities`
+workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept
+in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

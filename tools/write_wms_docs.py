@@ -143,8 +143,10 @@ Each item has:
 - a `preview` asset whose href is a `GetMap` request returning a PNG
 - a bounding box, taken from the service's own declaration where it was usable
 
-The collection's `thumbnail` asset is a rendering of its first layer, fetched
-from the same service.
+The collection's `thumbnail` asset is one of its item thumbnails, promoted
+because it carries the most visual variation. The asset's `description` names
+the layer it came from. A national collection may therefore be pictured by a
+single town, which is a limit of the source rather than a claim about coverage.
 
 ## Using these layers
 

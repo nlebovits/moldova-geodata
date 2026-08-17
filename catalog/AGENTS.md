@@ -1,6 +1,32 @@
-# AGENTS.md — Date geospațiale naționale ale Republicii Moldova
+# AGENTS.md — Date geospațiale naționale ale Republicii Moldova / Национальные геопространственные данные Республики Молдова / National geospatial data of the Republic of Moldova
 
 Guidance for AI agents and automated clients working with this catalog.
+
+## Ce este / Что это / What this is
+
+**RO.** O selecție curatorială din geoportalul național al Republicii Moldova,
+geodata.gov.md, operat de Î.S. INGEOCAD pentru Agenția Geodezie, Cartografie și
+Cadastru. 75 de colecții: 67 cu date în GeoParquet și 8 de referință, care
+trimit la servicii WMS fără date descărcabile. Toate coordonatele sunt în
+MOLDREF99 / Moldova TM (EPSG:4026), proiectate, în metri. Româna este limba
+autoritativă; rusa și engleza sunt traduceri derivate. Secțiunile de mai jos —
+interogări, scheme, chei de îmbinare — sunt în engleză.
+
+**RU.** Кураторская выборка из национального геопортала Республики Молдова
+geodata.gov.md, которым управляет Î.S. INGEOCAD для Агентства геодезии,
+картографии и кадастра. 75 коллекций: 67 с данными в GeoParquet и 8
+справочных, ссылающихся на службы WMS без загружаемых данных. Все координаты —
+в MOLDREF99 / Moldova TM (EPSG:4026), проекционные, в метрах. Румынский —
+авторитетный язык; русский и английский являются производными переводами.
+Разделы ниже — запросы, схемы, ключи связи — на английском языке.
+
+**EN.** A curated selection from Moldova's national geoportal,
+geodata.gov.md, run by Î.S. INGEOCAD for the Agenția Geodezie, Cartografie și
+Cadastru. 75 collections: 67 carrying GeoParquet data and 8 reference
+collections that link WMS services with nothing downloadable. Every coordinate
+is MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres. Romanian is
+authoritative; Russian and English are derived translations. The sections
+below — queries, schemas, join keys — are in English.
 
 **One rule survives every edit to this file.** Every claim here is either quoted
 from a source or measured from the data. If you cannot point at where a fact

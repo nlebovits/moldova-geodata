@@ -69,8 +69,29 @@ def group_digits(value: int) -> str:
     return f"{value:,}".replace(",", " ")
 
 
+# Collections assembled outside `portolan extract`, whose via link is a bare
+# workspace endpoint with no typename to read a layer off. Without an entry here
+# they are skipped silently and ship with a slug for a title.
+#
+# `terenuri` is the case that proved it: 5.2M parcels went out titled "Cadastru
+# Data Terenuri" with no trilingual fields at all, because the tiled fetch that
+# built it never wrote the `.portolan/` directory the extractor would have. The
+# titles below are attested — they are the Title elements of the workspace's own
+# WFS 2.0.0 GetCapabilities, re-fetched 2026-08-17.
+#
+# The merged base map and the WMS reference collections also lack a typename.
+# They are deliberately absent here: both carry hand-written trilingual metadata
+# from their own generators, and enrich.py would overwrite it with a formula.
+SOURCE_OVERRIDES = {
+    "cadastru_data_terenuri": ("cadastru_data:terenuri", "Terenuri (parcele cadastrale)"),
+}
+
+
 def source_layer(collection_dir: Path) -> str | None:
     """The `workspace:layer` this collection came from, read from the via link."""
+    override = SOURCE_OVERRIDES.get(collection_dir.name)
+    if override:
+        return override[0]
     doc = json.loads((collection_dir / "collection.json").read_text())
     for link in doc.get("links", []):
         if link.get("rel") != "via":
@@ -233,7 +254,12 @@ def enrich(collection_dir: Path, dry_run: bool) -> bool:
 
     collection_path = collection_dir / "collection.json"
     doc = json.loads(collection_path.read_text())
-    source_title = doc.get("title", "")
+    override = SOURCE_OVERRIDES.get(collection_dir.name)
+    # A collection built outside the extractor has the slug for a title, which
+    # matches nothing in terms.json and would translate to itself three times.
+    source_title = override[1] if override else doc.get("title", "")
+    if override:
+        doc["title"] = source_title
 
     titles = translate_title(source_title, layer)
     facts = measure(collection_dir)

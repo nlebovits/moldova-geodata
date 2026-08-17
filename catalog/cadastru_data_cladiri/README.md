@@ -1,8 +1,22 @@
-# Cladiri (constructii)
-
-Cladiri (constructii). Conține 1 838 203 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Cladiri (constructii) / Здания (сооружения) / Buildings (structures)
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Cladiri (constructii). Conține 1 838 203 poligoane extrase din spațiul
+de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data
+de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**RU.** Здания (сооружения). Содержит 1 838 203 полигонов, извлечённых из
+рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0
+от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**EN.** Buildings (structures). Holds 1 838 203 polygons extracted from the
+`cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

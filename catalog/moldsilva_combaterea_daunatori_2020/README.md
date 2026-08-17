@@ -1,8 +1,22 @@
-# Combatere daunatorilio pentru 2020 (aerian)
-
-Combatere daunatorilio pentru 2020 (aerian). Conține 91 poligoane extrase din spațiul de lucru `moldsilva` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Combatere daunatorilio pentru 2020 (aerian) / Борьба с вредителями, 2020 (с воздуха) / Pest control, 2020 (aerial)
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Combatere daunatorilio pentru 2020 (aerian). Conține 91 poligoane
+extrase din spațiul de lucru `moldsilva` al serverului geodata.gov.md prin WFS
+2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**RU.** Борьба с вредителями, 2020 (с воздуха). Содержит 91 полигонов,
+извлечённых из рабочего пространства `moldsilva` сервера geodata.gov.md через
+WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**EN.** Pest control, 2020 (aerial). Holds 91 polygons extracted from the
+`moldsilva` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

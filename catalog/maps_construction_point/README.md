@@ -1,8 +1,22 @@
-# Map 1:50 000: Construction (point)
-
-Map 1:50 000: Construction (point). Holds 18 056 points extracted from the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
+# Harta 1:50 000: Construcție (punct) / Карта 1:50 000: Сооружение (точка) / Map 1:50 000: Construction (point)
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Harta 1:50 000: Construcție (punct). Conține 18 056 puncte extrase din
+spațiul de lucru `maps` al serverului geodata.gov.md prin WFS 2.0.0 la data de
+2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova
+TM (EPSG:4026).
+
+**RU.** Карта 1:50 000: Сооружение (точка). Содержит 18 056 точек, извлечённых
+из рабочего пространства `maps` сервера geodata.gov.md через WFS 2.0.0 от
+2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**EN.** Map 1:50 000: Construction (point). Holds 18 056 points extracted from
+the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

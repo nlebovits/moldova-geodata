@@ -1,8 +1,23 @@
-# Caroiaj geografic la scara 1:5 000, GK63
-
-Caroiaj geografic la scara 1:5 000, GK63. Conține 2 772 poligoane extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Caroiaj geografic la scara 1:5 000, GK63 / Географическая сетка 1:5 000, Гаусса-Крюгера 1963 / Geographic grid 1:5 000, Gauss-Krüger 1963
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Caroiaj geografic la scara 1:5 000, GK63. Conține 2 772 poligoane
+extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS
+2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**RU.** Географическая сетка 1:5 000, Гаусса-Крюгера 1963. Содержит 2 772
+полигонов, извлечённых из рабочего пространства `caroiaj` сервера
+geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной
+системе MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Geographic grid 1:5 000, Gauss-Krüger 1963. Holds 2 772 polygons
+extracted from the `caroiaj` workspace of geodata.gov.md over WFS 2.0.0 on
+2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM
+(EPSG:4026).
 
 ## Spatial Coverage
 

@@ -1,21 +1,20 @@
-# Risk layers available over WMS only
-
-**This collection holds no downloadable data.** 2 layers are listed here
-with links to the live service that publishes them.
-
-These layers are not offered over WFS even though the `risk` workspace has WFS enabled and its other layers are mirrored here.
+# Straturi de risc disponibile doar prin WMS / Слои риска, доступные только через WMS / Risk layers available over WMS only
 
 ## Ce este aici / Что здесь / What is here
 
-**RO.** Straturi de risc disponibile doar prin WMS. 2 straturi publicate de geodata.gov.md doar
-prin WMS. Colecția conține legături către serviciul activ, nu date descărcabile.
+**RO.** Straturi de risc disponibile doar prin WMS. 2 straturi publicate de
+geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar
+datele nu sunt oglindite.
 
-**RU.** Слои риска, доступные только через WMS. 2 слоёв, публикуемых geodata.gov.md только
-через WMS. Коллекция содержит ссылки на действующую службу, а не загружаемые
-данные.
+**RU.** Слои риска, доступные только через WMS. 2 слоёв, публикуемых
+geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не
+зеркалируются.
 
-**EN.** Risk layers available over WMS only. 2 layers published by geodata.gov.md over WMS
-only. This collection carries links to the live service rather than data.
+**EN.** Risk layers available over WMS only. 2 layers published by
+geodata.gov.md over WMS only. These layers are not offered over WFS even
+though the workspace has WFS enabled. The layers are listed here with links to
+the live service so the catalog reflects what the portal actually holds, but
+no data is mirrored and no asset in this collection is downloadable.
 
 ## Getting the imagery anyway
 

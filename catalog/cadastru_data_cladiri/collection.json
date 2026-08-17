@@ -173,8 +173,8 @@
     "documentation": {
       "href": "./README.md",
       "type": "text/markdown",
-      "file:size": 2978,
-      "file:checksum": "122052c36112091dd7e6ece88184c8433818ac8ed1922528f2d7794a0f1e2c0762cf",
+      "file:size": 3685,
+      "file:checksum": "12202a2f359045eb410f7491eee1fd89e46738b2bacc9be52eba7aa62ae931b7162b",
       "roles": [
         "documentation"
       ]
@@ -197,7 +197,7 @@
         "thumbnail"
       ],
       "file:size": 406480,
-      "file:checksum": "1220d7e9587351416f5a16379f61cc4b3201e52b4cbc770dcf036939b6a55664f964"
+      "file:checksum": "1220f4545be8a6366ef85d8070cac1c1b76b5ceb84bc11becb3753ad831f314d28bb"
     }
   },
   "providers": [

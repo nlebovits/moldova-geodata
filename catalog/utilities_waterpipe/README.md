@@ -1,8 +1,21 @@
-# WaterPipe
-
-Conductă de apă. Conține 13 493 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Conductă de apă / Водопроводная труба / Water pipe
 
 ![features](https://img.shields.io/badge/features-blue) ![WaterPipe](https://img.shields.io/badge/WaterPipe-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Conductă de apă. Conține 13 493 puncte extrase din spațiul de lucru
+`utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16.
+Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**RU.** Водопроводная труба. Содержит 13 493 точек, извлечённых из рабочего
+пространства `utilities` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16.
+Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Water pipe. Holds 13 493 points extracted from the `utilities`
+workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept
+in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

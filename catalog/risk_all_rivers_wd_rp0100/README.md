@@ -1,8 +1,22 @@
-# Inundații cu probabilitatea de 1%
-
-Inundații cu probabilitatea de 1%. Conține 19 poligoane extrase din spațiul de lucru `risk` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Inundații cu probabilitatea de 1% / Затопление с вероятностью 1% / Flooding, 1% annual probability
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Inundații cu probabilitatea de 1%. Conține 19 poligoane extrase din
+spațiul de lucru `risk` al serverului geodata.gov.md prin WFS 2.0.0 la data de
+2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova
+TM (EPSG:4026).
+
+**RU.** Затопление с вероятностью 1%. Содержит 19 полигонов, извлечённых из
+рабочего пространства `risk` сервера geodata.gov.md через WFS 2.0.0 от
+2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**EN.** Flooding, 1% annual probability. Holds 19 polygons extracted from the
+`risk` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates
+are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

@@ -4,6 +4,25 @@
 COG, and no downloadable asset of any kind. 26 items each carry a Web Map
 Link and a preview URL, and nothing else.
 
+## Ce este / Что это / What this is
+
+**RO.** Hărți topografice și straturi rasterizate. 26 straturi publicate de
+geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar
+datele nu sunt oglindite. Secțiunile de mai jos — interogări, schemă, note —
+sunt în engleză.
+
+**RU.** Топографические карты и растровые слои. 26 слоёв, публикуемых
+geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не
+зеркалируются. Разделы ниже — запросы, схема, примечания — на английском
+языке.
+
+**EN.** Topographic maps and raster layers. 26 layers published by
+geodata.gov.md over WMS only. These layers are published as rasters or layer
+groups and are not offered over WFS. The layers are listed here with links to
+the live service so the catalog reflects what the portal actually holds, but
+no data is mirrored and no asset in this collection is downloadable. The
+sections below — queries, schema, notes — are in English.
+
 ## Why there is no data
 
 These layers are published as rasters or as layer groups rather than as feature types, so WFS does not serve them even though the workspace has WFS enabled. They include the scanned topographic map series from 1:2 000 to 1:50 000.

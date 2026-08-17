@@ -166,8 +166,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 13922,
-      "file:checksum": "12208214c386a368db0ec36ba2d52659816f3559ab3312c248e869216a30e239e29f"
+      "file:size": 83684,
+      "file:checksum": "122056bac921517cf712f84f41075e38d007bf131b8b74e4fb51ad20b40829123467"
     },
     "styles/default": {
       "href": "./styles/default.json",

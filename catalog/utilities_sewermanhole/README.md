@@ -1,8 +1,21 @@
-# SewerManhole
-
-Cămin de canalizare. Conține 8 654 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Cămin de canalizare / Канализационный колодец / Sewer manhole
 
 ![features](https://img.shields.io/badge/features-blue) ![SewerManhole](https://img.shields.io/badge/SewerManhole-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Cămin de canalizare. Conține 8 654 puncte extrase din spațiul de lucru
+`utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16.
+Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**RU.** Канализационный колодец. Содержит 8 654 точек, извлечённых из рабочего
+пространства `utilities` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16.
+Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Sewer manhole. Holds 8 654 points extracted from the `utilities`
+workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept
+in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

@@ -1,8 +1,23 @@
-# Map 1:50 000: Administrative borders (polygon)
-
-Map 1:50 000: Administrative borders (polygon). Holds 35 polygons extracted from the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
+# Harta 1:50 000: Limite administrative (poligon) / Карта 1:50 000: Административные границы (полигон) / Map 1:50 000: Administrative borders (polygon)
 
 ![features](https://img.shields.io/badge/features-blue) ![district](https://img.shields.io/badge/district-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Harta 1:50 000: Limite administrative (poligon). Conține 35 poligoane
+extrase din spațiul de lucru `maps` al serverului geodata.gov.md prin WFS
+2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**RU.** Карта 1:50 000: Административные границы (полигон). Содержит 35
+полигонов, извлечённых из рабочего пространства `maps` сервера geodata.gov.md
+через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Map 1:50 000: Administrative borders (polygon). Holds 35 polygons
+extracted from the `maps` workspace of geodata.gov.md over WFS 2.0.0 on
+2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM
+(EPSG:4026).
 
 ## Spatial Coverage
 

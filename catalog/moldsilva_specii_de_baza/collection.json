@@ -123,8 +123,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 3686,
-      "file:checksum": "12209f4fda87fdb7f98f19564720e833ff2e13b308974773632238789a79347befed"
+      "file:size": 3745,
+      "file:checksum": "1220eba8b970d8841795e94d0d66c427d6dd3ecc3cd3aef4a86a6f88536c851480f3"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -153,8 +153,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 11488,
-      "file:checksum": "12207c5516e37f33bbc4580fd29848181f8ed66e322b5ef863a4ef469b6801417468"
+      "file:size": 77841,
+      "file:checksum": "12209aeee5441060c73193e02565de334becceacaddbb1ed27ee517f6b27b908dfc7"
     }
   },
   "portolan:styles": [

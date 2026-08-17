@@ -2,7 +2,8 @@
   "type": "Feature",
   "stac_version": "1.1.0",
   "stac_extensions": [
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
   ],
   "id": "dtm_plaiulfagului_dtm",
   "collection": "wms_dtm",
@@ -40,11 +41,33 @@
     47.291653632336846
   ],
   "properties": {
-    "title": "DTM rez. Plaiul Fagului",
-    "description": "DTM rez. Plaiul Fagului",
+    "title": "MDT, rezervația Plaiul Fagului",
+    "description": "MDT, rezervația Plaiul Fagului. Strat publicat de geodata.gov.md doar prin WMS. Nu există date descărcabile: se pot obține numai imagini randate prin GetMap.",
     "datetime": null,
     "start_datetime": "2007-01-01T00:00:00Z",
-    "end_datetime": "2026-08-16T00:00:00Z"
+    "end_datetime": "2026-08-16T00:00:00Z",
+    "title:ro": "MDT, rezervația Plaiul Fagului",
+    "description:ro": "MDT, rezervația Plaiul Fagului. Strat publicat de geodata.gov.md doar prin WMS. Nu există date descărcabile: se pot obține numai imagini randate prin GetMap.",
+    "title:ru": "ЦМР, заповедник Плаюл Фагулуй",
+    "description:ru": "ЦМР, заповедник Плаюл Фагулуй. Слой, публикуемый geodata.gov.md только через WMS. Загружаемых данных нет: доступны только изображения, отрисованные через GetMap.",
+    "title:en": "DTM, Plaiul Fagului reserve",
+    "description:en": "DTM, Plaiul Fagului reserve. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
+    "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "languages": [
+      {
+        "code": "ro",
+        "name": "Română"
+      },
+      {
+        "code": "ru",
+        "name": "Русский"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "wms:source_title": "DTM rez. Plaiul Fagului"
   },
   "links": [
     {
@@ -81,6 +104,16 @@
       "roles": [
         "overview"
       ]
+    },
+    "thumbnail": {
+      "href": "./dtm_plaiulfagului_dtm.thumb.png",
+      "type": "image/png",
+      "title": "Thumbnail for MDT, rezervația Plaiul Fagului",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 3049,
+      "file:checksum": "1220a5e086515f0d179966bf544fa7c51790a55641c7fcc45de0edb7a84449d280d7"
     }
   }
 }

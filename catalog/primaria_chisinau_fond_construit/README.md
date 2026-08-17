@@ -1,8 +1,23 @@
-# Primaria Chisinau Fond Construit
-
-Fond construit, mun. Chișinău. Conține 630 poligoane extrase din spațiul de lucru `primaria_chisinau` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Fond construit, mun. Chișinău / Застроенный фонд, мун. Кишинёв / Built fund, Chișinău municipality
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Fond construit, mun. Chișinău. Conține 630 poligoane extrase din
+spațiul de lucru `primaria_chisinau` al serverului geodata.gov.md prin WFS
+2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**RU.** Застроенный фонд, мун. Кишинёв. Содержит 630 полигонов, извлечённых из
+рабочего пространства `primaria_chisinau` сервера geodata.gov.md через WFS
+2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**EN.** Built fund, Chișinău municipality. Holds 630 polygons extracted from
+the `primaria_chisinau` workspace of geodata.gov.md over WFS 2.0.0 on
+2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM
+(EPSG:4026).
 
 ## Spatial Coverage
 

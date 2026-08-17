@@ -1,8 +1,22 @@
-# Caroiaj MOLDREF99-GRS80 2500m
-
-Caroiaj MOLDREF99-GRS80 2500m. Conține 25 600 poligoane extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Caroiaj MOLDREF99-GRS80 2500m / Координатная сетка MOLDREF99-GRS80, 2500 м / Grid MOLDREF99-GRS80, 2500 m
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Caroiaj MOLDREF99-GRS80 2500m. Conține 25 600 poligoane extrase din
+spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS 2.0.0 la data
+de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**RU.** Координатная сетка MOLDREF99-GRS80, 2500 м. Содержит 25 600 полигонов,
+извлечённых из рабочего пространства `caroiaj` сервера geodata.gov.md через
+WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**EN.** Grid MOLDREF99-GRS80, 2500 m. Holds 25 600 polygons extracted from the
+`caroiaj` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

@@ -16,8 +16,11 @@
         "fill-color": [
           "match",
           [
-            "get",
-            "specia"
+            "to-string",
+            [
+              "get",
+              "specia"
+            ]
           ],
           "AR",
           "#fdffca",
@@ -97,7 +100,7 @@
           "#a9db8e",
           "VIT",
           "#a6da8d",
-          0,
+          "0",
           "#a3d98c",
           "ALT",
           "#a1d88b",

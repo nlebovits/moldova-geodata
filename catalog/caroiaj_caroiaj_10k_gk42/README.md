@@ -1,8 +1,23 @@
-# Caroiaj geografic la scara 1:10 000, GK42
-
-Caroiaj geografic la scara 1:10 000, GK42. Conține 475 poligoane extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Caroiaj geografic la scara 1:10 000, GK42 / Географическая сетка 1:10 000, Гаусса-Крюгера 1942 / Geographic grid 1:10 000, Gauss-Krüger 1942
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Caroiaj geografic la scara 1:10 000, GK42. Conține 475 poligoane
+extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS
+2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**RU.** Географическая сетка 1:10 000, Гаусса-Крюгера 1942. Содержит 475
+полигонов, извлечённых из рабочего пространства `caroiaj` сервера
+geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной
+системе MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Geographic grid 1:10 000, Gauss-Krüger 1942. Holds 475 polygons
+extracted from the `caroiaj` workspace of geodata.gov.md over WFS 2.0.0 on
+2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM
+(EPSG:4026).
 
 ## Spatial Coverage
 

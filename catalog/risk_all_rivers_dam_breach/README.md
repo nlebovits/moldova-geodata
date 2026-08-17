@@ -1,8 +1,22 @@
-# Inundatii la ruperea barajelor
-
-Inundatii la ruperea barajelor. Conține 17 poligoane extrase din spațiul de lucru `risk` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Inundatii la ruperea barajelor / Затопление при прорыве плотин / Dam-break flooding
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Inundatii la ruperea barajelor. Conține 17 poligoane extrase din
+spațiul de lucru `risk` al serverului geodata.gov.md prin WFS 2.0.0 la data de
+2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova
+TM (EPSG:4026).
+
+**RU.** Затопление при прорыве плотин. Содержит 17 полигонов, извлечённых из
+рабочего пространства `risk` сервера geodata.gov.md через WFS 2.0.0 от
+2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**EN.** Dam-break flooding. Holds 17 polygons extracted from the `risk`
+workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept
+in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

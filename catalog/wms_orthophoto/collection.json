@@ -12,6 +12,7 @@
   "title:ru": "Национальные ортофотопланы",
   "title:en": "National orthophotos",
   "description": "National orthophotos. 53 layers published by geodata.gov.md over WMS only. WCS is disabled server-wide, so the imagery cannot be retrieved at source resolution. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
+  "description:en": "National orthophotos. 53 layers published by geodata.gov.md over WMS only. WCS is disabled server-wide, so the imagery cannot be retrieved at source resolution. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
   "description:ro": "Ortofotoplanuri naționale. 53 straturi publicate de geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.",
   "description:ru": "Национальные ортофотопланы. 53 слоёв, публикуемых geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не зеркалируются.",
   "license": "CC-BY-4.0",
@@ -414,7 +415,9 @@
       "title": "WMS rendering of orthophoto:Ortofoto",
       "roles": [
         "thumbnail"
-      ]
+      ],
+      "file:size": 227985,
+      "file:checksum": "1220725c6e0371e9a3f63622e93f659960c16d84ee4171beef1ad32b1cadea466710"
     }
   }
 }

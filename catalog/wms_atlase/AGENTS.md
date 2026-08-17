@@ -4,6 +4,22 @@
 COG, and no downloadable asset of any kind. 8 items each carry a Web Map
 Link and a preview URL, and nothing else.
 
+## Ce este / Что это / What this is
+
+**RO.** Atlase tematice. 8 straturi publicate de geodata.gov.md doar prin WMS.
+Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.
+Secțiunile de mai jos — interogări, schemă, note — sunt în engleză.
+
+**RU.** Тематические атласы. 8 слоёв, публикуемых geodata.gov.md только через
+WMS. Приведены ссылки на службы, но данные не зеркалируются. Разделы ниже —
+запросы, схема, примечания — на английском языке.
+
+**EN.** Thematic atlases. 8 layers published by geodata.gov.md over WMS only.
+WFS is disabled for this workspace. The layers are listed here with links to
+the live service so the catalog reflects what the portal actually holds, but
+no data is mirrored and no asset in this collection is downloadable. The
+sections below — queries, schema, notes — are in English.
+
 ## Why there is no data
 
 WFS is disabled for the `atlase` workspace. These are thematic atlas layers, including seismic zoning, pedological regions, and civil air routes.

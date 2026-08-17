@@ -205,6 +205,16 @@ def write_collection(report: dict) -> None:
         }
 
     columns = sorted({c for g in report.values() for c in g["columns"]})
+    description_en = (
+        f"The 2017 national topographic base map, {total:,} features merged from {layers} "
+        "WFS layers that the source publishes separately by feature class. Those layers share "
+        "one schema and differ only in what they contain, so they are carried here as a single "
+        "collection with a `layer_name` column rather than as "
+        f"{layers} near-identical collections. Filter on `layer_name` for a feature class, or "
+        "on `source_layer` for the exact WFS layer a row came from. Three assets, one per "
+        "geometry type. Coordinates are kept in the source system, MOLDREF99 / Moldova TM "
+        "(EPSG:4026)."
+    ).replace(",", " ", 1)
     doc = {
         "type": "Collection",
         "stac_version": "1.1.0",
@@ -214,16 +224,12 @@ def write_collection(report: dict) -> None:
         "title:ro": "Harta de bază 2017",
         "title:ru": "Базовая карта 2017",
         "title:en": "Base map 2017",
-        "description": (
-            f"The 2017 national topographic base map, {total:,} features merged from {layers} "
-            "WFS layers that the source publishes separately by feature class. Those layers share "
-            "one schema and differ only in what they contain, so they are carried here as a single "
-            "collection with a `layer_name` column rather than as "
-            f"{layers} near-identical collections. Filter on `layer_name` for a feature class, or "
-            "on `source_layer` for the exact WFS layer a row came from. Three assets, one per "
-            "geometry type. Coordinates are kept in the source system, MOLDREF99 / Moldova TM "
-            "(EPSG:4026)."
-        ).replace(",", " ", 1),
+        # English is the canonical language here, because the `maps` workspace
+        # publishes English titles. It still needs its own `description:en`:
+        # a reader asking for one language by tag should not have to know which
+        # language the canonical field happens to be in.
+        "description": description_en,
+        "description:en": description_en,
         "description:ro": (
             f"Harta topografică națională de bază 2017, {total:,} entități unite din {layers} "
             "straturi WFS publicate separat pe clase de obiecte. Filtrați pe `layer_name` pentru o "

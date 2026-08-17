@@ -1,8 +1,23 @@
-# Caroiaj geografic la scara 1:10 000, GK63, VISHAGI
-
-Caroiaj geografic la scara 1:10 000, GK63, VISHAGI. Conține 1 393 poligoane extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Caroiaj geografic la scara 1:10 000, GK63, VISHAGI / Географическая сетка 1:10 000, Гаусса-Крюгера 1963, VISHAGI / Geographic grid 1:10 000, Gauss-Krüger 1963, VISHAGI
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Caroiaj geografic la scara 1:10 000, GK63, VISHAGI. Conține 1 393
+poligoane extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md
+prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul
+sursă MOLDREF99 / Moldova TM (EPSG:4026).
+
+**RU.** Географическая сетка 1:10 000, Гаусса-Крюгера 1963, VISHAGI. Содержит
+1 393 полигонов, извлечённых из рабочего пространства `caroiaj` сервера
+geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной
+системе MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Geographic grid 1:10 000, Gauss-Krüger 1963, VISHAGI. Holds 1 393
+polygons extracted from the `caroiaj` workspace of geodata.gov.md over WFS
+2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 /
+Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

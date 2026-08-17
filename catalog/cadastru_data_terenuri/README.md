@@ -1,8 +1,23 @@
-# Cadastru Data Terenuri
-
-Cadastru Data Terenuri
+# Terenuri (parcele cadastrale) / Земельные участки (кадастровые парцеллы) / Land parcels (cadastral parcels)
 
 ![features](https://img.shields.io/badge/features-blue) ![adrese](https://img.shields.io/badge/adrese-blue) ![delimitarea2003](https://img.shields.io/badge/delimitarea2003-blue) ![hcsectoarerm](https://img.shields.io/badge/hcsectoarerm-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Terenuri (parcele cadastrale). Conține 5 206 686 poligoane extrase din
+spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0
+la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99
+/ Moldova TM (EPSG:4026).
+
+**RU.** Земельные участки (кадастровые парцеллы). Содержит 5 206 686
+полигонов, извлечённых из рабочего пространства `cadastru_data` сервера
+geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной
+системе MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Land parcels (cadastral parcels). Holds 5 206 686 polygons extracted
+from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on
+2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM
+(EPSG:4026).
 
 ## Spatial Coverage
 

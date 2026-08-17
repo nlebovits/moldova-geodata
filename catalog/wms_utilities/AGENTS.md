@@ -4,6 +4,25 @@
 COG, and no downloadable asset of any kind. 1 items each carry a Web Map
 Link and a preview URL, and nothing else.
 
+## Ce este / Что это / What this is
+
+**RO.** Rețele edilitare disponibile doar prin WMS. 1 straturi publicate de
+geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar
+datele nu sunt oglindite. Secțiunile de mai jos — interogări, schemă, note —
+sunt în engleză.
+
+**RU.** Инженерные сети, доступные только через WMS. 1 слоёв, публикуемых
+geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не
+зеркалируются. Разделы ниже — запросы, схема, примечания — на английском
+языке.
+
+**EN.** Utility layers available over WMS only. 1 layers published by
+geodata.gov.md over WMS only. This layer is not offered over WFS even though
+the workspace has WFS enabled. The layers are listed here with links to the
+live service so the catalog reflects what the portal actually holds, but no
+data is mirrored and no asset in this collection is downloadable. The sections
+below — queries, schema, notes — are in English.
+
 ## Why there is no data
 
 This layer is not offered over WFS even though the `utilities` workspace has WFS enabled and its other layers are mirrored here.

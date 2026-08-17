@@ -1,8 +1,23 @@
-# UAT-1 (oraşele, comune şi sate)
-
-UAT-1 (oraşele, comune şi sate). Conține 895 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# UAT-1 (oraşele, comune şi sate) / АТЕ-1 (города, коммуны и сёла) / ATU-1 (towns, communes and villages)
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** UAT-1 (oraşele, comune şi sate). Conține 895 poligoane extrase din
+spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0
+la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99
+/ Moldova TM (EPSG:4026).
+
+**RU.** АТЕ-1 (города, коммуны и сёла). Содержит 895 полигонов, извлечённых из
+рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0
+от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**EN.** ATU-1 (towns, communes and villages). Holds 895 polygons extracted
+from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on
+2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM
+(EPSG:4026).
 
 ## Spatial Coverage
 

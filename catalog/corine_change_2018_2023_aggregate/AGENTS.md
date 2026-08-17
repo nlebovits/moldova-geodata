@@ -3,6 +3,31 @@
 Generated from this collection's own data. Every number below was measured at
 generation time and every query was executed before it shipped.
 
+## Ce este / Что это / What this is
+
+**RO.** Schimbarea acoperirii terenurilor 2018-2023. Conține 1 308 poligoane
+extrase din spațiul de lucru `corine` al serverului geodata.gov.md prin WFS
+2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă
+MOLDREF99 / Moldova TM (EPSG:4026). Fiind proiectate în metri, `ST_Area`
+întoarce metri pătrați, iar un predicat spațial scris pentru un dreptunghi
+WGS84 nu va găsi nimic și nu va semnala nicio eroare. Secțiunile de mai jos —
+interogări, schemă, note — sunt în engleză.
+
+**RU.** Изменение земельного покрова 2018-2023. Содержит 1 308 полигонов,
+извлечённых из рабочего пространства `corine` сервера geodata.gov.md через WFS
+2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 /
+Moldova TM (EPSG:4026). Поскольку координаты проекционные и заданы в метрах,
+`ST_Area` возвращает квадратные метры, а пространственный предикат, записанный
+для прямоугольника в WGS84, не найдёт ничего и не выдаст ошибки. Разделы ниже
+— запросы, схема, примечания — на английском языке.
+
+**EN.** Land Cover Change 2018-2023. Holds 1 308 polygons extracted from the
+`corine` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates
+are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026). Being
+projected in metres, `ST_Area` returns square metres, and a spatial predicate
+written against a WGS84 envelope will match nothing without raising an error.
+The sections below — queries, schema, notes — are in English.
+
 ## Overview
 
 `1,308` features extracted from `corine:change_2018_2023_aggregate` on the geodata.gov.md GeoServer over

@@ -1,27 +1,24 @@
 # Harta de bază 2017 / Базовая карта 2017 / Base map 2017
 
-Moldova's 2017 national topographic base map: **12,127,863 features**, merged
-from 88 layers the source publishes separately.
-
 ## Ce este aici / Что здесь / What is here
 
-**RO.** Harta topografică națională de bază din 2017, extrasă din spațiul de
-lucru `maps` al serverului geodata.gov.md. Sursa publică 88 de straturi
-separate, câte unul pentru fiecare clasă de obiecte, care au aceeași schemă și
-diferă doar prin conținut. Aici sunt un singur set de date, filtrabil după
-coloana `layer_name`. Coordonatele sunt păstrate în MOLDREF99 / Moldova TM
-(EPSG:4026).
-
-**RU.** Национальная топографическая базовая карта 2017 года, извлечённая из
-рабочего пространства `maps` сервера geodata.gov.md. Источник публикует 88
-отдельных слоёв по классам объектов с одинаковой схемой; здесь это один набор
-данных с фильтрацией по колонке `layer_name`. Координаты сохранены в
+**RO.** Harta topografică națională de bază 2017, 12,127,863 entități unite
+din 87 straturi WFS publicate separat pe clase de obiecte. Filtrați pe
+`layer_name` pentru o clasă de obiecte. Coordonatele sunt păstrate în
 MOLDREF99 / Moldova TM (EPSG:4026).
 
-**EN.** The 2017 national topographic base map, extracted from the `maps`
-workspace of geodata.gov.md. The source publishes 88 separate layers by feature
-class, sharing one schema and differing only in content. Here they are a single
-dataset you filter on `layer_name`. Coordinates are kept in MOLDREF99 /
+**RU.** Национальная топографическая базовая карта 2017 года, 12,127,863
+объектов, объединённых из 87 слоёв WFS, публикуемых по классам объектов.
+Фильтруйте по `layer_name`. Координаты сохранены в MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**EN.** The 2017 national topographic base map 12,127,863 features merged from
+87 WFS layers that the source publishes separately by feature class. Those
+layers share one schema and differ only in what they contain, so they are
+carried here as a single collection with a `layer_name` column rather than as
+87 near-identical collections. Filter on `layer_name` for a feature class, or
+on `source_layer` for the exact WFS layer a row came from. Three assets, one
+per geometry type. Coordinates are kept in the source system, MOLDREF99 /
 Moldova TM (EPSG:4026).
 
 ## Assets

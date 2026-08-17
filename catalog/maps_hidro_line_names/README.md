@@ -1,8 +1,22 @@
-# Map 1:50 000: Hydrography names
-
-Map 1:50 000: Hydrography names. Holds 631 lines extracted from the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
+# Harta 1:50 000: Denumiri hidrografice / Карта 1:50 000: Названия гидрографических объектов / Map 1:50 000: Hydrography names
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Harta 1:50 000: Denumiri hidrografice. Conține 631 linii extrase din
+spațiul de lucru `maps` al serverului geodata.gov.md prin WFS 2.0.0 la data de
+2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova
+TM (EPSG:4026).
+
+**RU.** Карта 1:50 000: Названия гидрографических объектов. Содержит 631
+линий, извлечённых из рабочего пространства `maps` сервера geodata.gov.md
+через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Map 1:50 000: Hydrography names. Holds 631 lines extracted from the
+`maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates
+are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

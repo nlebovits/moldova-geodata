@@ -1,21 +1,20 @@
-# Topographic maps and raster layers
-
-**This collection holds no downloadable data.** 26 layers are listed here
-with links to the live service that publishes them.
-
-These layers are published as rasters or as layer groups rather than as feature types, so WFS does not serve them even though the workspace has WFS enabled. They include the scanned topographic map series from 1:2 000 to 1:50 000.
+# Hărți topografice și straturi rasterizate / Топографические карты и растровые слои / Topographic maps and raster layers
 
 ## Ce este aici / Что здесь / What is here
 
-**RO.** Hărți topografice și straturi rasterizate. 26 straturi publicate de geodata.gov.md doar
-prin WMS. Colecția conține legături către serviciul activ, nu date descărcabile.
+**RO.** Hărți topografice și straturi rasterizate. 26 straturi publicate de
+geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar
+datele nu sunt oglindite.
 
-**RU.** Топографические карты и растровые слои. 26 слоёв, публикуемых geodata.gov.md только
-через WMS. Коллекция содержит ссылки на действующую службу, а не загружаемые
-данные.
+**RU.** Топографические карты и растровые слои. 26 слоёв, публикуемых
+geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не
+зеркалируются.
 
-**EN.** Topographic maps and raster layers. 26 layers published by geodata.gov.md over WMS
-only. This collection carries links to the live service rather than data.
+**EN.** Topographic maps and raster layers. 26 layers published by
+geodata.gov.md over WMS only. These layers are published as rasters or layer
+groups and are not offered over WFS. The layers are listed here with links to
+the live service so the catalog reflects what the portal actually holds, but
+no data is mirrored and no asset in this collection is downloadable.
 
 ## Getting the imagery anyway
 

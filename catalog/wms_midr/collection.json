@@ -12,6 +12,7 @@
   "title:ru": "Планирование водоснабжения и канализации (MIDR)",
   "title:en": "Water supply and sanitation planning (MIDR)",
   "description": "Water supply and sanitation planning (MIDR). 43 layers published by geodata.gov.md over WMS only. WFS is disabled for this workspace, so these vector layers cannot be downloaded. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
+  "description:en": "Water supply and sanitation planning (MIDR). 43 layers published by geodata.gov.md over WMS only. WFS is disabled for this workspace, so these vector layers cannot be downloaded. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
   "description:ro": "Planificarea alimentării cu apă și a canalizării (MIDR). 43 straturi publicate de geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.",
   "description:ru": "Планирование водоснабжения и канализации (MIDR). 43 слоёв, публикуемых geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не зеркалируются.",
   "license": "CC-BY-4.0",
@@ -354,7 +355,9 @@
       "title": "WMS rendering of midr:Subbazine hidrografice",
       "roles": [
         "thumbnail"
-      ]
+      ],
+      "file:size": 61699,
+      "file:checksum": "12209494bbf283530263f607d8a6693ce3778b612393af5fb684546f240ffc852f82"
     }
   }
 }

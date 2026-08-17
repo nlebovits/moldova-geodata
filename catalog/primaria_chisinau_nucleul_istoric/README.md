@@ -1,8 +1,23 @@
-# Nucleul Istoric mun. Chisinau
-
-Nucleul Istoric mun. Chisinau. Conține 1 poligoane extrase din spațiul de lucru `primaria_chisinau` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Nucleul Istoric mun. Chisinau / Исторический центр мун. Кишинёв / Historic core, Chișinău municipality
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Nucleul Istoric mun. Chisinau. Conține 1 poligoane extrase din spațiul
+de lucru `primaria_chisinau` al serverului geodata.gov.md prin WFS 2.0.0 la
+data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**RU.** Исторический центр мун. Кишинёв. Содержит 1 полигонов, извлечённых из
+рабочего пространства `primaria_chisinau` сервера geodata.gov.md через WFS
+2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**EN.** Historic core, Chișinău municipality. Holds 1 polygons extracted from
+the `primaria_chisinau` workspace of geodata.gov.md over WFS 2.0.0 on
+2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM
+(EPSG:4026).
 
 ## Spatial Coverage
 

@@ -256,6 +256,10 @@ def main() -> int:
             "catalog reflects what the portal actually holds, but no data is mirrored and no "
             "asset in this collection is downloadable."
         )
+        description_en = (
+            f"{text['en']}. {len(layers)} layers published by geodata.gov.md over WMS "
+            f"only. {note}"
+        )
         collection = {
             "type": "Collection",
             "stac_version": "1.1.0",
@@ -265,10 +269,12 @@ def main() -> int:
             "title:ro": text["ro"],
             "title:ru": text["ru"],
             "title:en": text["en"],
-            "description": (
-                f"{text['en']}. {len(layers)} layers published by geodata.gov.md over WMS "
-                f"only. {note}"
-            ),
+            # English is canonical for these reference collections, since the
+            # WMS capabilities document titles them in English. It still needs
+            # its own `description:en`: a reader asking for one language by tag
+            # should not have to know which language the canonical field is in.
+            "description": description_en,
+            "description:en": description_en,
             "description:ro": (
                 f"{text['ro']}. {len(layers)} straturi publicate de geodata.gov.md doar prin "
                 "WMS. Serviciile sunt indicate prin legături, dar datele nu sunt oglindite."

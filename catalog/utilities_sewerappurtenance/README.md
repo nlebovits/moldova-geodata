@@ -1,8 +1,21 @@
-# SewerAppurtenance
-
-Accesoriu de canalizare. Conține 49 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Accesoriu de canalizare / Арматура канализации / Sewer appurtenance
 
 ![features](https://img.shields.io/badge/features-blue) ![SewerAppurtenance](https://img.shields.io/badge/SewerAppurtenance-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Accesoriu de canalizare. Conține 49 puncte extrase din spațiul de
+lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de
+2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova
+TM (EPSG:4026).
+
+**RU.** Арматура канализации. Содержит 49 точек, извлечённых из рабочего
+пространства `utilities` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16.
+Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Sewer appurtenance. Holds 49 points extracted from the `utilities`
+workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept
+in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

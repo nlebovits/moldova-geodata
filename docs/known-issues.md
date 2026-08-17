@@ -34,6 +34,24 @@ A single `GetCapabilities` response is therefore a sample, not an inventory.
 `docs/layer-union.json` holds the union of repeated polls, with the layers that
 proved intermittent marked.
 
+### WMS returns a blank image instead of an error
+
+`GetMap` answers about half of all requests with a uniformly transparent PNG,
+under HTTP 200, with no ServiceException and nothing else to distinguish it
+from a correct response. Asking six times for the same orthophoto tile —
+identical URL, identical bbox, seconds apart — returned 10,625 blank bytes
+three times and 475,466 bytes of imagery three times.
+
+A blank result is therefore not evidence that a layer is empty. It is evidence
+of nothing at all, and only repetition separates an empty layer from a busy
+server. `tools/translate_wms_items.py` retries until it gets pixels, and 136 of
+the 147 item thumbnails came back on some attempt.
+
+This is the third silent failure mode on this server, alongside deep WFS
+offsets that time out rather than refuse and pages that cap below the requested
+count. Nothing here fails loudly. Check what you received; the status code will
+not tell you.
+
 ### One layer returns HTTP 500
 
 `maps:archeological_sites` fails with `WFS request failed with HTTP 500`. The

@@ -1,8 +1,22 @@
-# Caroiaj Caroiaj Mr99 Retea 500 Lch
-
-Caroiaj MOLDREF99, rețea 500 m. Conține 13 012 poligoane extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Caroiaj MOLDREF99, rețea 500 m / Координатная сетка MOLDREF99, шаг 500 м / Grid MOLDREF99, 500 m spacing
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Caroiaj MOLDREF99, rețea 500 m. Conține 13 012 poligoane extrase din
+spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS 2.0.0 la data
+de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**RU.** Координатная сетка MOLDREF99, шаг 500 м. Содержит 13 012 полигонов,
+извлечённых из рабочего пространства `caroiaj` сервера geodata.gov.md через
+WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**EN.** Grid MOLDREF99, 500 m spacing. Holds 13 012 polygons extracted from
+the `caroiaj` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

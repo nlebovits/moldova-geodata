@@ -3,6 +3,31 @@
 Generated from this collection's own data. Every number below was measured at
 generation time and every query was executed before it shipped.
 
+## Ce este / Что это / What this is
+
+**RO.** Strazi (segmentele strazilor). Conține 35 104 linii extrase din
+spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0
+la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99
+/ Moldova TM (EPSG:4026). Fiind proiectate în metri, `ST_Area` întoarce metri
+pătrați, iar un predicat spațial scris pentru un dreptunghi WGS84 nu va găsi
+nimic și nu va semnala nicio eroare. Secțiunile de mai jos — interogări,
+schemă, note — sunt în engleză.
+
+**RU.** Улицы (сегменты улиц). Содержит 35 104 линий, извлечённых из рабочего
+пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от
+2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
+(EPSG:4026). Поскольку координаты проекционные и заданы в метрах, `ST_Area`
+возвращает квадратные метры, а пространственный предикат, записанный для
+прямоугольника в WGS84, не найдёт ничего и не выдаст ошибки. Разделы ниже —
+запросы, схема, примечания — на английском языке.
+
+**EN.** Streets (street segments). Holds 35 104 lines extracted from the
+`cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
+Being projected in metres, `ST_Area` returns square metres, and a spatial
+predicate written against a WGS84 envelope will match nothing without raising
+an error. The sections below — queries, schema, notes — are in English.
+
 ## Overview
 
 `35,104` features extracted from `cadastru_data:Strazi_RM` on the geodata.gov.md GeoServer over

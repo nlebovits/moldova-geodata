@@ -1,21 +1,19 @@
-# National orthophotos
-
-**This collection holds no downloadable data.** 53 layers are listed here
-with links to the live service that publishes them.
-
-WCS is disabled across this server, so the imagery cannot be retrieved at source resolution by any means. These are the national orthophoto series: 2007 at 20 cm, 2011 for Chișinău, 2016 nationally, 2020 for the centre, and 2021 for the south.
+# Ortofotoplanuri naționale / Национальные ортофотопланы / National orthophotos
 
 ## Ce este aici / Что здесь / What is here
 
-**RO.** Ortofotoplanuri naționale. 53 straturi publicate de geodata.gov.md doar
-prin WMS. Colecția conține legături către serviciul activ, nu date descărcabile.
+**RO.** Ortofotoplanuri naționale. 53 straturi publicate de geodata.gov.md
+doar prin WMS. Serviciile sunt indicate prin legături, dar datele nu sunt
+oglindite.
 
-**RU.** Национальные ортофотопланы. 53 слоёв, публикуемых geodata.gov.md только
-через WMS. Коллекция содержит ссылки на действующую службу, а не загружаемые
-данные.
+**RU.** Национальные ортофотопланы. 53 слоёв, публикуемых geodata.gov.md
+только через WMS. Приведены ссылки на службы, но данные не зеркалируются.
 
 **EN.** National orthophotos. 53 layers published by geodata.gov.md over WMS
-only. This collection carries links to the live service rather than data.
+only. WCS is disabled server-wide, so the imagery cannot be retrieved at
+source resolution. The layers are listed here with links to the live service
+so the catalog reflects what the portal actually holds, but no data is
+mirrored and no asset in this collection is downloadable.
 
 ## Getting the imagery anyway
 

@@ -1,8 +1,21 @@
-# Water Manhole
-
-Cămin de apă. Conține 6 849 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Cămin de apă / Водопроводный колодец / Water Manhole
 
 ![features](https://img.shields.io/badge/features-blue) ![WaterManhole](https://img.shields.io/badge/WaterManhole-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Cămin de apă. Conține 6 849 puncte extrase din spațiul de lucru
+`utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16.
+Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**RU.** Водопроводный колодец. Содержит 6 849 точек, извлечённых из рабочего
+пространства `utilities` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16.
+Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).
+
+**EN.** Water Manhole. Holds 6 849 points extracted from the `utilities`
+workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept
+in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

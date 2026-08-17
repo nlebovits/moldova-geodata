@@ -9,6 +9,36 @@ and differ only in what they contain. That is how GeoServer publishes a CAD
 drawing, not how the data is modelled. Here it is one collection you filter,
 which is the question a reader actually asks.
 
+## Ce este / Что это / What this is
+
+**RO.** Harta topografică națională de bază 2017, 12,127,863 entități unite
+din 87 straturi WFS publicate separat pe clase de obiecte. Filtrați pe
+`layer_name` pentru o clasă de obiecte. Coordonatele sunt păstrate în
+MOLDREF99 / Moldova TM (EPSG:4026). Fiind proiectate în metri, `ST_Area`
+întoarce metri pătrați, iar un predicat spațial scris pentru un dreptunghi
+WGS84 nu va găsi nimic și nu va semnala nicio eroare. Secțiunile de mai jos —
+interogări, schemă, note — sunt în engleză.
+
+**RU.** Национальная топографическая базовая карта 2017 года, 12,127,863
+объектов, объединённых из 87 слоёв WFS, публикуемых по классам объектов.
+Фильтруйте по `layer_name`. Координаты сохранены в MOLDREF99 / Moldova TM
+(EPSG:4026). Поскольку координаты проекционные и заданы в метрах, `ST_Area`
+возвращает квадратные метры, а пространственный предикат, записанный для
+прямоугольника в WGS84, не найдёт ничего и не выдаст ошибки. Разделы ниже —
+запросы, схема, примечания — на английском языке.
+
+**EN.** The 2017 national topographic base map 12,127,863 features merged from
+87 WFS layers that the source publishes separately by feature class. Those
+layers share one schema and differ only in what they contain, so they are
+carried here as a single collection with a `layer_name` column rather than as
+87 near-identical collections. Filter on `layer_name` for a feature class, or
+on `source_layer` for the exact WFS layer a row came from. Three assets, one
+per geometry type. Coordinates are kept in the source system, MOLDREF99 /
+Moldova TM (EPSG:4026). Being projected in metres, `ST_Area` returns square
+metres, and a spatial predicate written against a WGS84 envelope will match
+nothing without raising an error. The sections below — queries, schema, notes
+— are in English.
+
 ## Overview
 
 Extracted from the `maps` workspace over WFS 2.0.0 on 2026-08-16. Coordinates

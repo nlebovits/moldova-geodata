@@ -1,8 +1,22 @@
-# Land Cover Change 2018-2023
-
-Schimbarea acoperirii terenurilor 2018-2023. Conține 1 308 poligoane extrase din spațiul de lucru `corine` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Schimbarea acoperirii terenurilor 2018-2023 / Изменение земельного покрова 2018-2023 / Land Cover Change 2018-2023
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Schimbarea acoperirii terenurilor 2018-2023. Conține 1 308 poligoane
+extrase din spațiul de lucru `corine` al serverului geodata.gov.md prin WFS
+2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**RU.** Изменение земельного покрова 2018-2023. Содержит 1 308 полигонов,
+извлечённых из рабочего пространства `corine` сервера geodata.gov.md через WFS
+2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**EN.** Land Cover Change 2018-2023. Holds 1 308 polygons extracted from the
+`corine` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates
+are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

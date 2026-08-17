@@ -1,21 +1,17 @@
-# Geographic names
-
-**This collection holds no downloadable data.** 2 layers are listed here
-with links to the live service that publishes them.
-
-WFS is disabled for the `rdgeografic` workspace, which holds geographic names.
+# Denumiri geografice / Географические названия / Geographic names
 
 ## Ce este aici / Что здесь / What is here
 
-**RO.** Denumiri geografice. 2 straturi publicate de geodata.gov.md doar
-prin WMS. Colecția conține legături către serviciul activ, nu date descărcabile.
+**RO.** Denumiri geografice. 2 straturi publicate de geodata.gov.md doar prin
+WMS. Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.
 
 **RU.** Географические названия. 2 слоёв, публикуемых geodata.gov.md только
-через WMS. Коллекция содержит ссылки на действующую службу, а не загружаемые
-данные.
+через WMS. Приведены ссылки на службы, но данные не зеркалируются.
 
-**EN.** Geographic names. 2 layers published by geodata.gov.md over WMS
-only. This collection carries links to the live service rather than data.
+**EN.** Geographic names. 2 layers published by geodata.gov.md over WMS only.
+WFS is disabled for this workspace. The layers are listed here with links to
+the live service so the catalog reflects what the portal actually holds, but
+no data is mirrored and no asset in this collection is downloadable.
 
 ## Getting the imagery anyway
 

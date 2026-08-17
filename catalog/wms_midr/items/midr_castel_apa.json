@@ -2,7 +2,8 @@
   "type": "Feature",
   "stac_version": "1.1.0",
   "stac_extensions": [
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
   ],
   "id": "midr_castel_apa",
   "collection": "wms_midr",
@@ -40,11 +41,33 @@
     48.450089768886144
   ],
   "properties": {
-    "title": "castel_apa",
-    "description": "castel_apa",
+    "title": "Castel de apă",
+    "description": "Castel de apă. Strat publicat de geodata.gov.md doar prin WMS. Nu există date descărcabile: se pot obține numai imagini randate prin GetMap.",
     "datetime": null,
     "start_datetime": "2007-01-01T00:00:00Z",
-    "end_datetime": "2026-08-16T00:00:00Z"
+    "end_datetime": "2026-08-16T00:00:00Z",
+    "title:ro": "Castel de apă",
+    "description:ro": "Castel de apă. Strat publicat de geodata.gov.md doar prin WMS. Nu există date descărcabile: se pot obține numai imagini randate prin GetMap.",
+    "title:ru": "Водонапорная башня",
+    "description:ru": "Водонапорная башня. Слой, публикуемый geodata.gov.md только через WMS. Загружаемых данных нет: доступны только изображения, отрисованные через GetMap.",
+    "title:en": "Water tower",
+    "description:en": "Water tower. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
+    "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "languages": [
+      {
+        "code": "ro",
+        "name": "Română"
+      },
+      {
+        "code": "ru",
+        "name": "Русский"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "wms:source_title": "castel_apa"
   },
   "links": [
     {
@@ -81,6 +104,16 @@
       "roles": [
         "overview"
       ]
+    },
+    "thumbnail": {
+      "href": "./midr_castel_apa.thumb.png",
+      "type": "image/png",
+      "title": "Thumbnail for Castel de apă",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 26805,
+      "file:checksum": "122060c567677b8e7cab6713cd07c1211de5b650f53f139f2701338a84fc024d9ba3"
     }
   }
 }

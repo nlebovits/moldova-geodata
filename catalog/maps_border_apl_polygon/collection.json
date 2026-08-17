@@ -132,8 +132,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 13951,
-      "file:checksum": "12203d24f3ebe7b567980f3b75462af530212de7e787b3177fd2007ccced370e7d11"
+      "file:size": 83755,
+      "file:checksum": "1220ff71328da95fcc966f25aba5e884cbcf58896a2e86d4bc92b502a8e54cb310c1"
     },
     "styles/default": {
       "href": "./styles/default.json",

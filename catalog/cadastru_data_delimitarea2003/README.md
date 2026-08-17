@@ -1,8 +1,22 @@
-# Delimitarea (anul 2003)
-
-Delimitarea (anul 2003). Conține 62 665 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Delimitarea (anul 2003) / Разграничение (2003 год) / Delimitation (2003)
 
 ![features](https://img.shields.io/badge/features-blue) ![delimitarea2003](https://img.shields.io/badge/delimitarea2003-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Delimitarea (anul 2003). Conține 62 665 poligoane extrase din spațiul
+de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data
+de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**RU.** Разграничение (2003 год). Содержит 62 665 полигонов, извлечённых из
+рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0
+от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**EN.** Delimitation (2003). Holds 62 665 polygons extracted from the
+`cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

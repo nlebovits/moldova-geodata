@@ -1,8 +1,22 @@
-# Map 1:50 000: Building (point)
-
-Map 1:50 000: Building (point). Holds 86 453 points extracted from the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
+# Harta 1:50 000: Clădire (punct) / Карта 1:50 000: Здание (точка) / Map 1:50 000: Building (point)
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Harta 1:50 000: Clădire (punct). Conține 86 453 puncte extrase din
+spațiul de lucru `maps` al serverului geodata.gov.md prin WFS 2.0.0 la data de
+2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova
+TM (EPSG:4026).
+
+**RU.** Карта 1:50 000: Здание (точка). Содержит 86 453 точек, извлечённых из
+рабочего пространства `maps` сервера geodata.gov.md через WFS 2.0.0 от
+2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**EN.** Map 1:50 000: Building (point). Holds 86 453 points extracted from the
+`maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates
+are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

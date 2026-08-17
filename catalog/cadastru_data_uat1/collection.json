@@ -170,8 +170,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 17744,
-      "file:checksum": "122097e09395a658f7e05c4985d13e90697d28e4bee076e76bf75d6a27839a789986"
+      "file:size": 112536,
+      "file:checksum": "12206dd7893811834edf88262cdbee842a8f69366813bddaa563bdd3e43a2d9cd078"
     },
     "styles/default": {
       "href": "./styles/default.json",

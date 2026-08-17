@@ -104,7 +104,7 @@
       "rel": "child",
       "href": "./cadastru_data_terenuri/collection.json",
       "type": "application/json",
-      "title": "Cadastru Data Terenuri"
+      "title": "Terenuri (parcele cadastrale)"
     },
     {
       "rel": "child",

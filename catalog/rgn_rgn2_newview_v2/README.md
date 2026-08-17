@@ -1,8 +1,22 @@
-# Puncte ale retelei geodezice nationale de ordinul 2
-
-Puncte ale retelei geodezice nationale de ordinul 2. Conține 394 puncte extrase din spațiul de lucru `rgn` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Puncte ale retelei geodezice nationale de ordinul 2 / Пункты национальной геодезической сети 2 класса / National geodetic network points, order 2
 
 ![features](https://img.shields.io/badge/features-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Puncte ale retelei geodezice nationale de ordinul 2. Conține 394
+puncte extrase din spațiul de lucru `rgn` al serverului geodata.gov.md prin
+WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă
+MOLDREF99 / Moldova TM (EPSG:4026).
+
+**RU.** Пункты национальной геодезической сети 2 класса. Содержит 394 точек,
+извлечённых из рабочего пространства `rgn` сервера geodata.gov.md через WFS
+2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 /
+Moldova TM (EPSG:4026).
+
+**EN.** National geodetic network points, order 2. Holds 394 points extracted
+from the `rgn` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

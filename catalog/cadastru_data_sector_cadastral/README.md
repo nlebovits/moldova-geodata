@@ -1,8 +1,22 @@
-# Sectoare cadastrale
-
-Sectoare cadastrale. Conține 21 374 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).
+# Sectoare cadastrale / Кадастровые кварталы / Cadastral sectors
 
 ![features](https://img.shields.io/badge/features-blue) ![hcsectoarerm](https://img.shields.io/badge/hcsectoarerm-blue)
+
+## Ce este aici / Что здесь / What is here
+
+**RO.** Sectoare cadastrale. Conține 21 374 poligoane extrase din spațiul de
+lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de
+2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova
+TM (EPSG:4026).
+
+**RU.** Кадастровые кварталы. Содержит 21 374 полигонов, извлечённых из
+рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0
+от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
+(EPSG:4026).
+
+**EN.** Cadastral sectors. Holds 21 374 polygons extracted from the
+`cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
+Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Spatial Coverage
 

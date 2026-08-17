@@ -16,10 +16,13 @@
         "fill-color": [
           "match",
           [
-            "get",
-            "specia"
+            "to-string",
+            [
+              "get",
+              "specia"
+            ]
           ],
-          0,
+          "0",
           "#c92b42",
           "ALT",
           "#b0d236",

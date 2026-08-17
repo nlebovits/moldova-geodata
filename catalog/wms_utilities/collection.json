@@ -12,6 +12,7 @@
   "title:ru": "Инженерные сети, доступные только через WMS",
   "title:en": "Utility layers available over WMS only",
   "description": "Utility layers available over WMS only. 1 layers published by geodata.gov.md over WMS only. This layer is not offered over WFS even though the workspace has WFS enabled. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
+  "description:en": "Utility layers available over WMS only. 1 layers published by geodata.gov.md over WMS only. This layer is not offered over WFS even though the workspace has WFS enabled. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
   "description:ro": "Rețele edilitare disponibile doar prin WMS. 1 straturi publicate de geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.",
   "description:ru": "Инженерные сети, доступные только через WMS. 1 слоёв, публикуемых geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не зеркалируются.",
   "license": "CC-BY-4.0",
@@ -102,7 +103,9 @@
       "title": "WMS rendering of utilities:apeduct_canalizare",
       "roles": [
         "thumbnail"
-      ]
+      ],
+      "file:size": 18303,
+      "file:checksum": "1220832334975bc61bf0ada39e6b9296d6a14008829ad028638c8b1830f46f91743f"
     }
   }
 }

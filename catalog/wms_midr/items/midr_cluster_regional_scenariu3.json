@@ -2,7 +2,8 @@
   "type": "Feature",
   "stac_version": "1.1.0",
   "stac_extensions": [
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
   ],
   "id": "midr_cluster_regional_scenariu3",
   "collection": "wms_midr",
@@ -40,11 +41,33 @@
     48.506014864233656
   ],
   "properties": {
-    "title": "cluster_regional_scenariu3",
-    "description": "cluster_regional_scenariu3",
+    "title": "Cluster regional (scenariul 3)",
+    "description": "Cluster regional (scenariul 3). Strat publicat de geodata.gov.md doar prin WMS. Nu există date descărcabile: se pot obține numai imagini randate prin GetMap.",
     "datetime": null,
     "start_datetime": "2007-01-01T00:00:00Z",
-    "end_datetime": "2026-08-16T00:00:00Z"
+    "end_datetime": "2026-08-16T00:00:00Z",
+    "title:ro": "Cluster regional (scenariul 3)",
+    "description:ro": "Cluster regional (scenariul 3). Strat publicat de geodata.gov.md doar prin WMS. Nu există date descărcabile: se pot obține numai imagini randate prin GetMap.",
+    "title:ru": "Региональный кластер (сценарий 3)",
+    "description:ru": "Региональный кластер (сценарий 3). Слой, публикуемый geodata.gov.md только через WMS. Загружаемых данных нет: доступны только изображения, отрисованные через GetMap.",
+    "title:en": "Regional cluster (scenario 3)",
+    "description:en": "Regional cluster (scenario 3). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
+    "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "languages": [
+      {
+        "code": "ro",
+        "name": "Română"
+      },
+      {
+        "code": "ru",
+        "name": "Русский"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "wms:source_title": "cluster_regional_scenariu3"
   },
   "links": [
     {
@@ -81,6 +104,16 @@
       "roles": [
         "overview"
       ]
+    },
+    "thumbnail": {
+      "href": "./midr_cluster_regional_scenariu3.thumb.png",
+      "type": "image/png",
+      "title": "Thumbnail for Cluster regional (scenariul 3)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 47045,
+      "file:checksum": "1220503918935a0d5461a42f99786499cdf710b3ea0f28bb65ec64d69c9afd1fa9ea"
     }
   }
 }

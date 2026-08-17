@@ -2,7 +2,8 @@
   "type": "Feature",
   "stac_version": "1.1.0",
   "stac_extensions": [
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
   ],
   "id": "atlase_izolinii_zone_seismice",
   "collection": "wms_atlase",
@@ -40,11 +41,33 @@
     48.275375144886524
   ],
   "properties": {
-    "title": "Izoliniil seismicitate",
-    "description": "Izoliniil seismicitate",
+    "title": "Izolinii de seismicitate",
+    "description": "Izolinii de seismicitate. Strat publicat de geodata.gov.md doar prin WMS. Nu există date descărcabile: se pot obține numai imagini randate prin GetMap.",
     "datetime": null,
     "start_datetime": "2007-01-01T00:00:00Z",
-    "end_datetime": "2026-08-16T00:00:00Z"
+    "end_datetime": "2026-08-16T00:00:00Z",
+    "title:ro": "Izolinii de seismicitate",
+    "description:ro": "Izolinii de seismicitate. Strat publicat de geodata.gov.md doar prin WMS. Nu există date descărcabile: se pot obține numai imagini randate prin GetMap.",
+    "title:ru": "Изолинии сейсмичности",
+    "description:ru": "Изолинии сейсмичности. Слой, публикуемый geodata.gov.md только через WMS. Загружаемых данных нет: доступны только изображения, отрисованные через GetMap.",
+    "title:en": "Seismicity isolines",
+    "description:en": "Seismicity isolines. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
+    "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "languages": [
+      {
+        "code": "ro",
+        "name": "Română"
+      },
+      {
+        "code": "ru",
+        "name": "Русский"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "wms:source_title": "Izoliniil seismicitate"
   },
   "links": [
     {
@@ -81,6 +104,16 @@
       "roles": [
         "overview"
       ]
+    },
+    "thumbnail": {
+      "href": "./atlase_izolinii_zone_seismice.thumb.png",
+      "type": "image/png",
+      "title": "Thumbnail for Izolinii de seismicitate",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 5397,
+      "file:checksum": "122078dc5fb408e7990472eec12d6419d3f5538e042892de61bf32134439d8adc8b5"
     }
   }
 }

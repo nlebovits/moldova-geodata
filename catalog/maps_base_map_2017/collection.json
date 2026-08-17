@@ -14,6 +14,7 @@
   "title:ru": "Базовая карта 2017",
   "title:en": "Base map 2017",
   "description": "The 2017 national topographic base map  12,127,863 features merged from 87 WFS layers that the source publishes separately by feature class. Those layers share one schema and differ only in what they contain, so they are carried here as a single collection with a `layer_name` column rather than as 87 near-identical collections. Filter on `layer_name` for a feature class, or on `source_layer` for the exact WFS layer a row came from. Three assets, one per geometry type. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "description:en": "The 2017 national topographic base map  12,127,863 features merged from 87 WFS layers that the source publishes separately by feature class. Those layers share one schema and differ only in what they contain, so they are carried here as a single collection with a `layer_name` column rather than as 87 near-identical collections. Filter on `layer_name` for a feature class, or on `source_layer` for the exact WFS layer a row came from. Three assets, one per geometry type. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
   "description:ro": "Harta topografică națională de bază 2017, 12,127,863 entități unite din 87 straturi WFS publicate separat pe clase de obiecte. Filtrați pe `layer_name` pentru o clasă de obiecte. Coordonatele sunt păstrate în MOLDREF99 / Moldova TM (EPSG:4026).",
   "description:ru": "Национальная топографическая базовая карта 2017 года, 12,127,863 объектов, объединённых из 87 слоёв WFS, публикуемых по классам объектов. Фильтруйте по `layer_name`. Координаты сохранены в MOLDREF99 / Moldova TM (EPSG:4026).",
   "languages": [
@@ -215,7 +216,7 @@
         "thumbnail"
       ],
       "file:size": 417331,
-      "file:checksum": "1220625becc7ae020e2f8be54f4d70ea694202bc6744bf1519b8d254cbb385e4534e"
+      "file:checksum": "12200552d628899928d0c7dbf610a1bcbb06f9ef77c171f1d66daeb4fb5ab0720bb5"
     }
   }
 }

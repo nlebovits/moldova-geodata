@@ -13,8 +13,9 @@
       "source": "data",
       "source-layer": "maps_road_polygon",
       "paint": {
-        "fill-color": "#ffffff",
-        "fill-opacity": 1.0
+        "fill-color": "#888888",
+        "fill-opacity": 0.85,
+        "fill-outline-color": "#5f5f5f"
       }
     }
   ]
