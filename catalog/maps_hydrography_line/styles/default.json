@@ -23,8 +23,6 @@
           "#00aff2",
           3003,
           "#00aff2",
-          3005,
-          "#00aff2",
           3006,
           "#00aff2",
           3008,
@@ -69,8 +67,6 @@
           0.25,
           3003,
           0.5,
-          3005,
-          0.5,
           3006,
           2.4,
           3008,
@@ -107,6 +103,60 @@
         ],
         "line-opacity": 1.0
       }
+    },
+    {
+      "id": "legend-categorical-line",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_hydrography_line",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          3005,
+          "#00aff2",
+          3003,
+          "#00aff2",
+          3006,
+          "#00aff2",
+          3008,
+          "#b1e1fb",
+          3009,
+          "#00aeef",
+          3010,
+          "#00aeef",
+          3017,
+          "#00aff2",
+          3018,
+          "#00aff2",
+          3019,
+          "#00aff2",
+          3020,
+          "#00aff2",
+          3024,
+          "#1f63b0",
+          3025,
+          "#00aeef",
+          3026,
+          "#00aeef",
+          3027,
+          "#00aff2",
+          3028,
+          "#954a35",
+          3029,
+          "#954a35",
+          3031,
+          "#888888",
+          3033,
+          "#888888",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
     }
   ]
 }

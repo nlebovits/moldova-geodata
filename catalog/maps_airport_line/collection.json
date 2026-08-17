@@ -26,13 +26,22 @@
       "href": "https://geodata.gov.md/geoserver/maps/wfs?service=WFS&request=GetFeature&typename=maps%3Aairport_line",
       "type": "text/html",
       "title": "Source WFS layer: maps:airport_line"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./maps_airport_line.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "maps_airport_line"
+      ]
     }
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
-    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "geoparquet:geometry_type": "LineString",
   "geoparquet:feature_count": 24,
@@ -93,7 +102,7 @@
       "roles": [
         "style"
       ],
-      "file:size": 864
+      "file:size": 1174
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -103,6 +112,24 @@
         "legend"
       ],
       "file:size": 854
+    },
+    "maps_airport_line-tiles": {
+      "href": "./maps_airport_line.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "maps_airport_line (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 4689
+    },
+    "maps_airport_line-tiles-thumbnail": {
+      "href": "./maps_airport_line.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "maps_airport_line (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 4829
     }
   },
   "portolan:styles": [

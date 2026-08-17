@@ -67,6 +67,12 @@ def sources(parts: Path, group: str) -> list[Path]:
     for path in sorted(parts.rglob("*.parquet")):
         if f"lm17_{group}_" not in path.parent.name:
             continue
+        # Dropped as derivable: roof_outline is the boundary of roof_area,
+        # measured at a length-to-perimeter ratio of 1.000. See
+        # docs/layer-inventory.json.
+        if "roof_outline" in path.parent.name:
+            print(f"  skipping {path.parent.name}: derivable from roof_area")
+            continue
         connection = duckdb.connect()
         try:
             columns = [
@@ -94,20 +100,33 @@ def merge_group(group: str, files: list[Path], out: Path) -> dict:
     connection = duckdb.connect()
     connection.execute("INSTALL spatial; LOAD spatial;")
     globs = ", ".join(f"'{p}'" for p in files)
+    # `filename` is requested only to derive source_layer, and must not reach
+    # the output: it holds an absolute path per row, which added roughly 650
+    # bytes to every one of six million rows and inflated the line asset from
+    # about 1 GB to 3.9 GB.
+    probe = connection.execute(
+        f"SELECT * FROM read_parquet([{globs}], union_by_name = true, "
+        "filename = true) LIMIT 0"
+    )
+    keep = [d[0] for d in probe.description if d[0] != "filename"]
+    select = ", ".join(f'"{c}"' for c in keep)
     connection.execute(
         f"""
         COPY (
-            SELECT *, regexp_extract(filename, 'maps_lm17_[a-z0-9_]+', 0) AS source_layer
+            SELECT {select},
+                   regexp_extract(filename, 'maps_lm17_[a-z0-9_]+', 0) AS source_layer
             FROM read_parquet([{globs}], union_by_name = true, filename = true)
         ) TO '{out}' (FORMAT PARQUET, COMPRESSION ZSTD);
         """
     )
     rows = connection.execute(f"SELECT count(*) FROM read_parquet('{out}')").fetchone()[0]
+    # Read the schema off an empty result rather than DESCRIBE, whose output
+    # column names differ between DuckDB versions.
     columns = [
-        r[0]
-        for r in connection.execute(
-            f"SELECT name FROM (DESCRIBE SELECT * FROM read_parquet('{out}'))"
-        ).fetchall()
+        d[0]
+        for d in connection.execute(
+            "SELECT * FROM read_parquet(?) LIMIT 0", [str(out)]
+        ).description
     ]
     connection.close()
     return {"rows": rows, "columns": columns, "files": len(files)}

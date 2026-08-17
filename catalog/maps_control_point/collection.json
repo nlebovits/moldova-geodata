@@ -26,13 +26,22 @@
       "href": "https://geodata.gov.md/geoserver/maps/wfs?service=WFS&request=GetFeature&typename=maps%3Acontrol_point",
       "type": "text/html",
       "title": "Source WFS layer: maps:control_point"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./maps_control_point.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "maps_control_point"
+      ]
     }
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
-    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "geoparquet:geometry_type": "Point",
   "geoparquet:feature_count": 723,
@@ -105,7 +114,7 @@
       "roles": [
         "style"
       ],
-      "file:size": 1508
+      "file:size": 2142
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -115,6 +124,24 @@
         "legend"
       ],
       "file:size": 2344
+    },
+    "maps_control_point-tiles": {
+      "href": "./maps_control_point.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "maps_control_point (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 18703
+    },
+    "maps_control_point-tiles-thumbnail": {
+      "href": "./maps_control_point.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "maps_control_point (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 9886
     }
   },
   "portolan:styles": [

@@ -81,6 +81,18 @@
       "href": "./items/utilities_apeduct_canalizare.json",
       "type": "application/geo+json",
       "title": "utilities:apeduct_canalizare"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "assets": {

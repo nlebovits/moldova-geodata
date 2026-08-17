@@ -1,27 +1,117 @@
-# AGENTS.md — Risk All Rivers Wd Rp0100
+# AGENTS.md — Inundații cu probabilitatea de 1%
 
-Guidance for AI agents and LLMs working with this collection. This file supplements the README with practical, agent-oriented notes. Replace the prompts below with real content; delete anything that does not apply.
+Modelled flood extent for a 1% annual exceedance probability — the hundred-year
+flood — across **19 river systems**, covering 2,443.5 km².
 
 ## Overview
 
-<!-- What this collection contains and when to use it. -->
+Extracted from `risk:All_rivers_wd_RP0100` over WFS 2.0.0 on 2026-08-16,
+matching the server's own count.
+
+Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**: projected, metric,
+unreprojected. `ST_Area` returns square metres directly.
+
+**These are modelled surfaces, not observations.** They come from flood
+modelling under the Apele Moldovei programme. The source publishes no model
+version, no input data, no date of production, and no accuracy statement, so
+this catalog can tell you what the polygons say and nothing about how far to
+trust them. Treat them as indicative rather than regulatory.
 
 ## Accessing the data
 
-<!-- Working code to load the data (e.g. DuckDB SQL, Python). -->
+```sql
+INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
+
+SELECT river, ST_Area(geometry) / 1e6 AS km2
+FROM read_parquet(
+  'https://data.source.coop/nlebovits/moldova-geodata/'
+  || 'risk_all_rivers_wd_rp0100/risk_all_rivers_wd_rp0100.parquet')
+ORDER BY km2 DESC;
+```
 
 ## Schema & field notes
 
-<!-- Field names, types, meanings, and any coded or sentinel values. -->
+| Column | Type | Notes |
+|---|---|---|
+| `objectid` | BIGINT | Unique across all 19 rows |
+| `river` | VARCHAR | River system name, one polygon each: Prut, Larga, Tigheci, Calmatui, Lapusna, Lea_Balea and 13 more |
+| `shape_length` | DOUBLE | Perimeter as stored by the source. Agrees with `ST_Perimeter` |
+| `shape_area` | DOUBLE | Area as stored by the source. Agrees with `ST_Area`, and unlike the cadastre's `aria`, this one is a number |
+| `geometry` | GEOMETRY(EPSG:4026) | One multipolygon per river system |
+| `bbox` | STRUCT | Bounding box for spatial pruning |
+
+Note `Lea_Balea`, which carries an underscore where the other names do not.
+That is the source's spelling and is preserved.
 
 ## Data quality & usage notes
 
-<!-- Privacy suppressions, known quirks, CRS/units, and other caveats. -->
+- **Nineteen rows, one per river system.** Each polygon is the whole modelled
+  extent for that system, so a query about a place needs a spatial predicate
+  rather than a name.
+- The three return periods are separate collections rather than one collection
+  with a period column. Comparing them means reading all three.
+- No model provenance is published. See the catalog's known-issues page.
 
 ## Example queries
 
-<!-- Practical, working analysis examples. -->
+Flood extent by river:
+
+```sql
+INSTALL spatial; LOAD spatial;
+
+SELECT river, round(ST_Area(geometry) / 1e6, 1) AS km2
+FROM read_parquet('risk_all_rivers_wd_rp0100/risk_all_rivers_wd_rp0100.parquet')
+ORDER BY km2 DESC;
+```
+
+Buildings inside the 1% flood extent, which is the question this collection
+exists to answer:
+
+```sql
+INSTALL spatial; LOAD spatial;
+
+SELECT f.river, count(*) AS buildings
+FROM read_parquet('cadastru_data_cladiri/cadastru_data_cladiri.parquet') b
+JOIN read_parquet('risk_all_rivers_wd_rp0100/risk_all_rivers_wd_rp0100.parquet') f
+  ON ST_Within(ST_Centroid(b.geometry), f.geometry)
+GROUP BY f.river
+ORDER BY buildings DESC;
+```
+
+Both sides are EPSG:4026, so no transform is needed, but budget for it: the
+flood polygons are complex, and 5,000 points take about 8 seconds to test,
+which puts 1.8M buildings near an hour.
+
+Prefilter on the bounding box first. `ST_Within` against the real polygon is
+the expensive part, and the `bbox` column discards most candidates before it
+runs:
+
+```sql
+INSTALL spatial; LOAD spatial;
+
+WITH extent AS (
+  SELECT river, geometry,
+         ST_XMin(geometry) x0, ST_YMin(geometry) y0,
+         ST_XMax(geometry) x1, ST_YMax(geometry) y1
+  FROM read_parquet('risk_all_rivers_wd_rp0100/risk_all_rivers_wd_rp0100.parquet')
+)
+SELECT e.river, count(*) AS buildings
+FROM read_parquet('cadastru_data_cladiri/cadastru_data_cladiri.parquet') b
+JOIN extent e
+  ON b.bbox.xmin BETWEEN e.x0 AND e.x1
+ AND b.bbox.ymin BETWEEN e.y0 AND e.y1
+ AND ST_Within(ST_Centroid(b.geometry), e.geometry)
+GROUP BY e.river
+ORDER BY buildings DESC;
+```
 
 ## Related collections
 
-<!-- Cross-references and join keys to complementary collections. -->
+`risk_all_rivers_wd_rp0200` is the 0.5% probability extent and
+`risk_all_rivers_wd_rp1000` the 0.1%. Rarer floods cover more ground, so the
+three nest: anything inside the 1% extent is inside the other two.
+
+`risk_all_rivers_dam_breach` models dam failure rather than rainfall, and is
+not comparable to the return-period surfaces.
+
+The catalog's [AGENTS.md](../AGENTS.md) covers the rest.

@@ -26,6 +26,14 @@
       "href": "https://geodata.gov.md/geoserver/primaria_chisinau/wfs?service=WFS&request=GetFeature&typename=primaria_chisinau%3Afond_construit",
       "type": "text/html",
       "title": "Source WFS layer: primaria_chisinau:fond_construit"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./primaria_chisinau_fond_construit.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "primaria_chisinau_fond_construit"
+      ]
     }
   ],
   "stac_extensions": [
@@ -33,7 +41,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "MultiPolygon",
@@ -211,6 +220,24 @@
         "style-source"
       ],
       "file:size": 5930
+    },
+    "primaria_chisinau_fond_construit-tiles": {
+      "href": "./primaria_chisinau_fond_construit.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "primaria_chisinau_fond_construit (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 191816
+    },
+    "primaria_chisinau_fond_construit-tiles-thumbnail": {
+      "href": "./primaria_chisinau_fond_construit.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "primaria_chisinau_fond_construit (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 17121
     }
   },
   "portolan:styles": [

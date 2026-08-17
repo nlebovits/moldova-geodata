@@ -393,6 +393,18 @@
       "href": "./items/orthophoto_plaiul_fagului.json",
       "type": "application/geo+json",
       "title": "rezervatia Plaiul fagului (fragment)"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "assets": {

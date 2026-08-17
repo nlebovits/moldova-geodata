@@ -1,0 +1,22 @@
+{
+  "version": 8,
+  "name": "Cladiri",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cadastru_data_cladiri",
+      "paint": {
+        "fill-color": "#095753",
+        "fill-opacity": 0.4,
+        "fill-outline-color": "#095753"
+      }
+    }
+  ]
+}

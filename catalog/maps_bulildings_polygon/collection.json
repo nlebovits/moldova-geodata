@@ -26,13 +26,22 @@
       "href": "https://geodata.gov.md/geoserver/maps/wfs?service=WFS&request=GetFeature&typename=maps%3ABulildings_polygon",
       "type": "text/html",
       "title": "Source WFS layer: maps:Bulildings_polygon"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./maps_bulildings_polygon.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "maps_bulildings_polygon"
+      ]
     }
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
-    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "geoparquet:geometry_type": "Polygon",
   "geoparquet:feature_count": 38975,
@@ -107,6 +116,24 @@
         "legend"
       ],
       "file:size": 14485
+    },
+    "maps_bulildings_polygon-tiles": {
+      "href": "./maps_bulildings_polygon.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "maps_bulildings_polygon (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 3699258
+    },
+    "maps_bulildings_polygon-tiles-thumbnail": {
+      "href": "./maps_bulildings_polygon.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "maps_bulildings_polygon (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 13014
     }
   },
   "portolan:styles": [

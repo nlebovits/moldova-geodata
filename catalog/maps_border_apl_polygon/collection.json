@@ -26,13 +26,22 @@
       "href": "https://geodata.gov.md/geoserver/maps/wfs?service=WFS&request=GetFeature&typename=maps%3ABorder_APL_polygon",
       "type": "text/html",
       "title": "Source WFS layer: maps:Border_APL_polygon"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./maps_border_apl_polygon.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "maps_border_apl_polygon"
+      ]
     }
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "geoparquet:geometry_type": "MultiPolygon",
   "geoparquet:feature_count": 35,
@@ -98,11 +107,39 @@
         "legend"
       ],
       "file:size": 132
+    },
+    "maps_border_apl_polygon-tiles": {
+      "href": "./maps_border_apl_polygon.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "maps_border_apl_polygon (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 175941
+    },
+    "maps_border_apl_polygon-tiles-thumbnail": {
+      "href": "./maps_border_apl_polygon.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "maps_border_apl_polygon (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 13951
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default",
+      "roles": [
+        "style"
+      ],
+      "file:size": 450
     }
   },
   "portolan:legends": [
     "legends/source"
   ],
+  "updated": "2026-08-16T00:00:00Z",
   "title:ro": "Harta 1:50 000: Limite administrative (poligon)",
   "description:ro": "Harta 1:50 000: Limite administrative (poligon). Conține 35 poligoane extrase din spațiul de lucru `maps` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
   "title:ru": "Карта 1:50 000: Административные границы (полигон)",
@@ -123,7 +160,9 @@
       "name": "English"
     }
   ],
-  "updated": "2026-08-16T00:00:00Z",
+  "portolan:styles": [
+    "styles/default"
+  ],
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

@@ -67,7 +67,10 @@ MULTIHASH_SHA256_PREFIX = "1220"
 # Staging directories that hold work in progress rather than finished
 # collections. `maps_parts` is the per-layer scratch the base map merges from,
 # and `cadastru_big` is where a large layer lands before being moved across.
-NOT_A_WORKSPACE = {"maps_parts", "cadastru_big", "maps_merged"}
+# Scratch that holds work in progress rather than finished collections.
+# maps_merged is deliberately NOT here: it holds the merged base map, which is
+# a finished collection and must promote like any other.
+NOT_A_WORKSPACE = {"maps_parts", "cadastru_big", "tiles", "by_raion", "parcels_tiles"}
 
 
 def _excluded(path: Path) -> bool:

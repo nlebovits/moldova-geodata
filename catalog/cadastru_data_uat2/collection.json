@@ -8,12 +8,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "Cadastru Data Uat2"
-    },
-    {
-      "rel": "parent",
-      "href": "../catalog.json",
-      "type": "application/json"
+      "title": "Cadastru Data"
     },
     {
       "rel": "agents",
@@ -26,6 +21,12 @@
       "href": "https://geodata.gov.md/geoserver/cadastru_data/wfs?service=WFS&request=GetFeature&typename=cadastru_data%3AUAT2",
       "type": "text/html",
       "title": "Source WFS layer: cadastru_data:UAT2"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Cadastru Data"
     }
   ],
   "stac_extensions": [
@@ -64,6 +65,30 @@
   ],
   "portolan:total_size_bytes": 516059,
   "portolan:asset_count": 1,
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "UAT-2 (raioane si municipii)",
+  "description:ro": "UAT-2 (raioane si municipii). Conține 35 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "АТЕ-2 (районы и муниципии)",
+  "description:ru": "АТЕ-2 (районы и муниципии). Содержит 35 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "ATU-2 (raions and municipalities)",
+  "description:en": "ATU-2 (raions and municipalities). Holds 35 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
   "title": "UAT-2 (raioane si municipii)",
   "extent": {
     "spatial": {
@@ -106,30 +131,6 @@
       "file:size": 407
     }
   },
-  "portolan:legends": [
-    "legends/source"
-  ],
-  "title:ro": "UAT-2 (raioane si municipii)",
-  "description:ro": "UAT-2 (raioane si municipii). Conține 35 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:ru": "АТЕ-2 (районы и муниципии)",
-  "description:ru": "АТЕ-2 (районы и муниципии). Содержит 35 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:en": "ATU-2 (raions and municipalities)",
-  "description:en": "ATU-2 (raions and municipalities). Holds 35 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
-  "languages": [
-    {
-      "code": "ro",
-      "name": "Română"
-    },
-    {
-      "code": "ru",
-      "name": "Русский"
-    },
-    {
-      "code": "en",
-      "name": "English"
-    }
-  ],
-  "updated": "2026-08-16T00:00:00Z",
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

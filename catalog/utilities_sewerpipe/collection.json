@@ -27,6 +27,14 @@
       "href": "https://geodata.gov.md/geoserver/utilities/wfs?service=WFS&request=GetFeature&typename=utilities%3ASewerPipe",
       "type": "text/html",
       "title": "Source WFS layer: utilities:SewerPipe"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./utilities_sewerpipe.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "utilities_sewerpipe"
+      ]
     }
   ],
   "stac_extensions": [
@@ -34,7 +42,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "Point",
@@ -146,6 +155,24 @@
         "legend"
       ],
       "file:size": 361
+    },
+    "utilities_sewerpipe-tiles": {
+      "href": "./utilities_sewerpipe.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "utilities_sewerpipe (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 367329
+    },
+    "utilities_sewerpipe-tiles-thumbnail": {
+      "href": "./utilities_sewerpipe.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "utilities_sewerpipe (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 12927
     }
   },
   "portolan:styles": [

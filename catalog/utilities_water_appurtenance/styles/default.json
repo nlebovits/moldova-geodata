@@ -34,6 +34,34 @@
         "circle-radius": 25.0,
         "circle-opacity": 1.0
       }
+    },
+    {
+      "id": "legend-categorical-circle",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "utilities_water_appurtenance",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "appurtenanceType"
+          ],
+          "pumpStation",
+          "#e818de",
+          "storageBasin",
+          "#6aed70",
+          "treatmentPlant",
+          "#e79f41",
+          "fountain",
+          "#e79f41",
+          "well",
+          "#e79f41",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
     }
   ]
 }

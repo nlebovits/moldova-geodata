@@ -26,13 +26,22 @@
       "href": "https://geodata.gov.md/geoserver/maps/wfs?service=WFS&request=GetFeature&typename=maps%3AHydrography_point",
       "type": "text/html",
       "title": "Source WFS layer: maps:Hydrography_point"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./maps_hydrography_point.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "maps_hydrography_point"
+      ]
     }
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
-    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "geoparquet:geometry_type": "Point",
   "geoparquet:feature_count": 5761,
@@ -97,7 +106,7 @@
       "roles": [
         "style"
       ],
-      "file:size": 811
+      "file:size": 1301
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -107,6 +116,24 @@
         "legend"
       ],
       "file:size": 976
+    },
+    "maps_hydrography_point-tiles": {
+      "href": "./maps_hydrography_point.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "maps_hydrography_point (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 40992
+    },
+    "maps_hydrography_point-tiles-thumbnail": {
+      "href": "./maps_hydrography_point.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "maps_hydrography_point (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 8763
     }
   },
   "portolan:styles": [

@@ -87,6 +87,18 @@
       "href": "./items/rdgeografic_named_place_labels_mview.json",
       "type": "application/geo+json",
       "title": "named_place_labels_mview"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "assets": {

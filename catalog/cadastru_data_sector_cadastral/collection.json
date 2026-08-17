@@ -17,16 +17,16 @@
       "title": "Agent/LLM usage guide"
     },
     {
-      "rel": "parent",
-      "href": "../catalog.json",
-      "type": "application/json",
-      "title": "Cadastru Data"
-    },
-    {
       "rel": "via",
       "href": "https://geodata.gov.md/geoserver/cadastru_data/wfs?service=WFS&request=GetFeature&typename=cadastru_data%3Asector_cadastral",
       "type": "text/html",
       "title": "Source WFS layer: cadastru_data:sector_cadastral"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Cadastru Data"
     }
   ],
   "stac_extensions": [
@@ -101,6 +101,33 @@
   ],
   "portolan:total_size_bytes": 10236688,
   "portolan:asset_count": 1,
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "Sectoare cadastrale",
+  "description:ro": "Sectoare cadastrale. Conține 21 374 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Кадастровые кварталы",
+  "description:ru": "Кадастровые кварталы. Содержит 21 374 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Cadastral sectors",
+  "description:en": "Cadastral sectors. Holds 21 374 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
   "title": "Sectoare cadastrale",
   "extent": {
     "spatial": {
@@ -152,33 +179,6 @@
       "file:size": 247
     }
   },
-  "portolan:styles": [
-    "styles/default"
-  ],
-  "portolan:legends": [
-    "legends/source"
-  ],
-  "title:ro": "Sectoare cadastrale",
-  "description:ro": "Sectoare cadastrale. Conține 21 374 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:ru": "Кадастровые кварталы",
-  "description:ru": "Кадастровые кварталы. Содержит 21 374 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:en": "Cadastral sectors",
-  "description:en": "Cadastral sectors. Holds 21 374 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
-  "languages": [
-    {
-      "code": "ro",
-      "name": "Română"
-    },
-    {
-      "code": "ru",
-      "name": "Русский"
-    },
-    {
-      "code": "en",
-      "name": "English"
-    }
-  ],
-  "updated": "2026-08-16T00:00:00Z",
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

@@ -17,16 +17,16 @@
       "title": "Agent/LLM usage guide"
     },
     {
-      "rel": "parent",
-      "href": "../catalog.json",
-      "type": "application/json",
-      "title": "Cadastru Data"
-    },
-    {
       "rel": "via",
       "href": "https://geodata.gov.md/geoserver/cadastru_data/wfs?service=WFS&request=GetFeature&typename=cadastru_data%3AUAT1_intravelan",
       "type": "text/html",
       "title": "Source WFS layer: cadastru_data:UAT1_intravelan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Cadastru Data"
     }
   ],
   "stac_extensions": [
@@ -65,6 +65,33 @@
   ],
   "portolan:total_size_bytes": 3492589,
   "portolan:asset_count": 1,
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "UAT-1 (intravelanul localitatii)",
+  "description:ro": "UAT-1 (intravelanul localitatii). Conține 1 468 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "АТЕ-1 (границы населённого пункта)",
+  "description:ru": "АТЕ-1 (границы населённого пункта). Содержит 1 468 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "ATU-1 (locality built-up area)",
+  "description:en": "ATU-1 (locality built-up area). Holds 1 468 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
   "title": "UAT-1 (intravelanul localitatii)",
   "extent": {
     "spatial": {
@@ -116,33 +143,6 @@
       "file:size": 243
     }
   },
-  "portolan:styles": [
-    "styles/default"
-  ],
-  "portolan:legends": [
-    "legends/source"
-  ],
-  "title:ro": "UAT-1 (intravelanul localitatii)",
-  "description:ro": "UAT-1 (intravelanul localitatii). Conține 1 468 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:ru": "АТЕ-1 (границы населённого пункта)",
-  "description:ru": "АТЕ-1 (границы населённого пункта). Содержит 1 468 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:en": "ATU-1 (locality built-up area)",
-  "description:en": "ATU-1 (locality built-up area). Holds 1 468 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
-  "languages": [
-    {
-      "code": "ro",
-      "name": "Română"
-    },
-    {
-      "code": "ru",
-      "name": "Русский"
-    },
-    {
-      "code": "en",
-      "name": "English"
-    }
-  ],
-  "updated": "2026-08-16T00:00:00Z",
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

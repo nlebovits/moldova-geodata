@@ -87,6 +87,18 @@
       "href": "./items/risk_risk_total_mr99.json",
       "type": "application/geo+json",
       "title": "Riscuri de inundatie"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "assets": {

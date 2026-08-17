@@ -27,6 +27,14 @@
       "href": "https://geodata.gov.md/geoserver/primaria_chisinau/wfs?service=WFS&request=GetFeature&typename=primaria_chisinau%3Anucleul_istoric",
       "type": "text/html",
       "title": "Source WFS layer: primaria_chisinau:nucleul_istoric"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./primaria_chisinau_nucleul_istoric.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "primaria_chisinau_nucleul_istoric"
+      ]
     }
   ],
   "stac_extensions": [
@@ -34,7 +42,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "MultiPolygon",
@@ -124,6 +133,24 @@
         "style-source"
       ],
       "file:size": 1461
+    },
+    "primaria_chisinau_nucleul_istoric-tiles": {
+      "href": "./primaria_chisinau_nucleul_istoric.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "primaria_chisinau_nucleul_istoric (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 9305
+    },
+    "primaria_chisinau_nucleul_istoric-tiles-thumbnail": {
+      "href": "./primaria_chisinau_nucleul_istoric.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "primaria_chisinau_nucleul_istoric (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 14866
     }
   },
   "portolan:styles": [

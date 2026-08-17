@@ -26,13 +26,22 @@
       "href": "https://geodata.gov.md/geoserver/maps/wfs?service=WFS&request=GetFeature&typename=maps%3Ahidro_line_names",
       "type": "text/html",
       "title": "Source WFS layer: maps:hidro_line_names"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./maps_hidro_line_names.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "maps_hidro_line_names"
+      ]
     }
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
-    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "geoparquet:geometry_type": "LineString",
   "geoparquet:feature_count": 631,
@@ -94,6 +103,33 @@
         "legend"
       ],
       "file:size": 81
+    },
+    "maps_hidro_line_names-tiles": {
+      "href": "./maps_hidro_line_names.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "maps_hidro_line_names (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 114442
+    },
+    "maps_hidro_line_names-tiles-thumbnail": {
+      "href": "./maps_hidro_line_names.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "maps_hidro_line_names (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 16340
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default",
+      "roles": [
+        "style"
+      ],
+      "file:size": 428
     }
   },
   "portolan:legends": [
@@ -119,6 +155,9 @@
       "code": "en",
       "name": "English"
     }
+  ],
+  "portolan:styles": [
+    "styles/default"
   ],
   "providers": [
     {

@@ -79,6 +79,38 @@
       "paint": {
         "text-color": "#000000"
       }
+    },
+    {
+      "id": "legend-categorical-circle",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_control_point",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          2101,
+          "#888888",
+          2102,
+          "#888888",
+          2103,
+          "#888888",
+          2106,
+          "#888888",
+          2107,
+          "#888888",
+          2108,
+          "#888888",
+          2109,
+          "#888888",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
     }
   ]
 }

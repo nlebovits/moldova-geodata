@@ -1,0 +1,23 @@
+{
+  "version": 8,
+  "name": "Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "../maps_hidro_line_names.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "maps_hidro_line_names-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "maps_hidro_line_names",
+      "paint": {
+        "line-color": "#3388ff",
+        "line-width": 2,
+        "line-opacity": 0.8
+      }
+    }
+  ]
+}

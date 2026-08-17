@@ -147,6 +147,18 @@
       "href": "./items/dtm_plaiulfagului_dtm.json",
       "type": "application/geo+json",
       "title": "DTM rez. Plaiul Fagului"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "assets": {

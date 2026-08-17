@@ -47,6 +47,32 @@
         ],
         "line-opacity": 1.0
       }
+    },
+    {
+      "id": "legend-categorical-line",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_landuse_line",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          4001,
+          "#888888",
+          4014,
+          "#888888",
+          4026,
+          "#888888",
+          4027,
+          "#888888",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
     }
   ]
 }

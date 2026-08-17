@@ -71,6 +71,44 @@
         ],
         "line-opacity": 1.0
       }
+    },
+    {
+      "id": "legend-categorical-line",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_construction_line",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          6005,
+          "#9d5100",
+          6102,
+          "#888888",
+          6104,
+          "#888888",
+          6108,
+          "#00ADEF",
+          6109,
+          "#00ADEF",
+          6110,
+          "#888888",
+          6111,
+          "#888888",
+          6112,
+          "#888888",
+          6113,
+          "#888888",
+          6114,
+          "#888888",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
     }
   ]
 }

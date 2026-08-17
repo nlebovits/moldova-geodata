@@ -27,6 +27,14 @@
       "href": "https://geodata.gov.md/geoserver/corine/wfs?service=WFS&request=GetFeature&typename=corine%3Aclc_2023_aggregate",
       "type": "text/html",
       "title": "Source WFS layer: corine:clc_2023_aggregate"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./corine_clc_2023_aggregate.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "corine_clc_2023_aggregate"
+      ]
     }
   ],
   "stac_extensions": [
@@ -34,7 +42,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "Polygon",
@@ -112,7 +121,7 @@
       "roles": [
         "style"
       ],
-      "file:size": 3700
+      "file:size": 1289
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -122,6 +131,24 @@
         "legend"
       ],
       "file:size": 10520
+    },
+    "corine_clc_2023_aggregate-tiles": {
+      "href": "./corine_clc_2023_aggregate.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "corine_clc_2023_aggregate (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 5573951
+    },
+    "corine_clc_2023_aggregate-tiles-thumbnail": {
+      "href": "./corine_clc_2023_aggregate.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "corine_clc_2023_aggregate (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 20996
     }
   },
   "portolan:styles": [

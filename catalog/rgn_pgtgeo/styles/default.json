@@ -73,6 +73,34 @@
         "text-halo-color": "#FFFFFF",
         "text-halo-width": 1.0
       }
+    },
+    {
+      "id": "legend-categorical-circle",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "rgn_pgtgeo",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "codclasne99"
+          ],
+          50,
+          "#ffffff",
+          51,
+          "#ffffff",
+          52,
+          "#ffffff",
+          53,
+          "#ffffff",
+          54,
+          "#ffffff",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
     }
   ]
 }

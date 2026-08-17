@@ -27,6 +27,14 @@
       "href": "https://geodata.gov.md/geoserver/moldsilva/wfs?service=WFS&request=GetFeature&typename=moldsilva%3AHotarul+Fondului+Silvic+de+Stat_corectat",
       "type": "text/html",
       "title": "Source WFS layer: moldsilva:Hotarul Fondului Silvic de Stat_corectat"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./moldsilva_hotarul_fondului_silvic_de_stat_corectat.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "moldsilva_hotarul_fondului_silvic_de_stat_corectat"
+      ]
     }
   ],
   "stac_extensions": [
@@ -34,7 +42,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "MultiPolygon",
@@ -122,6 +131,24 @@
         "legend"
       ],
       "file:size": 109
+    },
+    "moldsilva_hotarul_fondului_silvic_de_stat_corectat-tiles": {
+      "href": "./moldsilva_hotarul_fondului_silvic_de_stat_corectat.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "moldsilva_hotarul_fondului_silvic_de_stat_corectat (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1760995
+    },
+    "moldsilva_hotarul_fondului_silvic_de_stat_corectat-tiles-thumbnail": {
+      "href": "./moldsilva_hotarul_fondului_silvic_de_stat_corectat.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "moldsilva_hotarul_fondului_silvic_de_stat_corectat (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 14126
     }
   },
   "portolan:styles": [

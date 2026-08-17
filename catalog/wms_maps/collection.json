@@ -231,6 +231,18 @@
       "href": "./items/maps_moldova_400_000_2025_v3.7_300dpi_rgb.json",
       "type": "application/geo+json",
       "title": "Moldova_400 000_2025_v3.7_300dpi_RGB"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "assets": {

@@ -72,6 +72,18 @@
     },
     {
       "rel": "child",
+      "href": "./cadastru_data_adresa_point/collection.json",
+      "type": "application/json",
+      "title": "Adrese (punct de referinta)"
+    },
+    {
+      "rel": "child",
+      "href": "./cadastru_data_cladiri/collection.json",
+      "type": "application/json",
+      "title": "Cladiri (constructii)"
+    },
+    {
+      "rel": "child",
       "href": "./cadastru_data_delimitarea2003/collection.json",
       "type": "application/json",
       "title": "Delimitarea (anul 2003)"
@@ -87,6 +99,12 @@
       "href": "./cadastru_data_strazi_rm/collection.json",
       "type": "application/json",
       "title": "Strazi (segmentele strazilor)"
+    },
+    {
+      "rel": "child",
+      "href": "./cadastru_data_terenuri/collection.json",
+      "type": "application/json",
+      "title": "Cadastru Data Terenuri"
     },
     {
       "rel": "child",
@@ -213,6 +231,12 @@
       "href": "./maps_airport_point/collection.json",
       "type": "application/json",
       "title": "Map 1:50 000: Airport (point)"
+    },
+    {
+      "rel": "child",
+      "href": "./maps_base_map_2017/collection.json",
+      "type": "application/json",
+      "title": "Base map 2017"
     },
     {
       "rel": "child",

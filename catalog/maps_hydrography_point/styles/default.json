@@ -43,6 +43,30 @@
         ],
         "circle-opacity": 1.0
       }
+    },
+    {
+      "id": "legend-categorical-circle",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_hydrography_point",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          3034,
+          "#00aeef",
+          3035,
+          "#888888",
+          3036,
+          "#ffffff",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
     }
   ]
 }

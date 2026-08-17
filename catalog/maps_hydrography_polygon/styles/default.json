@@ -1,0 +1,23 @@
+{
+  "version": 8,
+  "name": "Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "../maps_hydrography_polygon.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "maps_hydrography_polygon-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_hydrography_polygon",
+      "paint": {
+        "fill-color": "#3388ff",
+        "fill-opacity": 0.6,
+        "fill-outline-color": "#2266cc"
+      }
+    }
+  ]
+}

@@ -26,13 +26,22 @@
       "href": "https://geodata.gov.md/geoserver/maps/wfs?service=WFS&request=GetFeature&typename=maps%3AHydrography_polygon",
       "type": "text/html",
       "title": "Source WFS layer: maps:Hydrography_polygon"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./maps_hydrography_polygon.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "maps_hydrography_polygon"
+      ]
     }
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
-    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "geoparquet:geometry_type": "Polygon",
   "geoparquet:feature_count": 6585,
@@ -102,6 +111,33 @@
         "legend"
       ],
       "file:size": 109
+    },
+    "maps_hydrography_polygon-tiles": {
+      "href": "./maps_hydrography_polygon.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "maps_hydrography_polygon (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1094531
+    },
+    "maps_hydrography_polygon-tiles-thumbnail": {
+      "href": "./maps_hydrography_polygon.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "maps_hydrography_polygon (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 6557
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default",
+      "roles": [
+        "style"
+      ],
+      "file:size": 453
     }
   },
   "portolan:legends": [
@@ -127,6 +163,9 @@
       "code": "en",
       "name": "English"
     }
+  ],
+  "portolan:styles": [
+    "styles/default"
   ],
   "providers": [
     {

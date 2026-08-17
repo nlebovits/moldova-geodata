@@ -333,6 +333,18 @@
       "href": "./items/midr_sursa_irigare.json",
       "type": "application/geo+json",
       "title": "sursa_irigare"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "assets": {

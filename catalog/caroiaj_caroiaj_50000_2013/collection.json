@@ -26,6 +26,14 @@
       "href": "https://geodata.gov.md/geoserver/caroiaj/wfs?service=WFS&request=GetFeature&typename=caroiaj%3Acaroiaj_50000_2013",
       "type": "text/html",
       "title": "Source WFS layer: caroiaj:caroiaj_50000_2013"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./caroiaj_caroiaj_50000_2013.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "caroiaj_caroiaj_50000_2013"
+      ]
     }
   ],
   "stac_extensions": [
@@ -33,7 +41,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "MultiPolygon",
@@ -121,6 +130,24 @@
         "legend"
       ],
       "file:size": 141
+    },
+    "caroiaj_caroiaj_50000_2013-tiles": {
+      "href": "./caroiaj_caroiaj_50000_2013.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "caroiaj_caroiaj_50000_2013 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 8798
+    },
+    "caroiaj_caroiaj_50000_2013-tiles-thumbnail": {
+      "href": "./caroiaj_caroiaj_50000_2013.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "caroiaj_caroiaj_50000_2013 (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 12444
     }
   },
   "portolan:styles": [

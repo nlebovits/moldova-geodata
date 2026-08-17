@@ -1,27 +1,137 @@
-# AGENTS.md — Maps Construction Point
+# AGENTS.md — Map 1:50 000: Construction (point)
 
-Guidance for AI agents and LLMs working with this collection. This file supplements the README with practical, agent-oriented notes. Replace the prompts below with real content; delete anything that does not apply.
+Generated from this collection's own data. Every number below was measured at
+generation time and every query was executed before it shipped.
 
 ## Overview
 
-<!-- What this collection contains and when to use it. -->
+`18,056` features extracted from `maps:construction_point` on the geodata.gov.md GeoServer over
+WFS 2.0.0 on 2026-08-16, and verified against the server's own feature count.
+
+Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**: projected, in metres, and
+the source's own system. They are not reprojected. `ST_Area` returns square metres
+directly, and a spatial predicate written against a WGS84 envelope will match
+nothing without raising an error.
 
 ## Accessing the data
 
-<!-- Working code to load the data (e.g. DuckDB SQL, Python). -->
+```sql
+INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
+
+SELECT *
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/maps_construction_point/maps_construction_point.parquet')
+LIMIT 10;
+```
 
 ## Schema & field notes
 
-<!-- Field names, types, meanings, and any coded or sentinel values. -->
+| Column | Type | Notes |
+|---|---|---|
+| `layer_code` | BIGINT | 24 distinct values. **The source publishes no code list**, so the meaning is unknown |
+| `remarks` | VARCHAR | A single value throughout: `None` |
+| `angle` | DOUBLE | 13,040 distinct values |
+| `geometry` | GEOMETRY('OGC:CRS84') | EPSG:4026, projected, metres |
+| `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
+
+### Measured distributions
+
+`layer_code`, 24 distinct values, most common first:
+
+| Value | Rows |
+|---|---|
+| `6010` | 4,611 |
+| `6103` | 3,351 |
+| `6107` | 3,311 |
+| `6008` | 1,616 |
+| `6019` | 1,535 |
+| `6009` | 1,363 |
+| `6014` | 793 |
+| `6001` | 428 |
 
 ## Data quality & usage notes
 
-<!-- Privacy suppressions, known quirks, CRS/units, and other caveats. -->
+- Feature count matches the server's `resultType=hits` exactly, so nothing was
+  lost to a capped WFS response.
+- `remarks` carry one value throughout, so they cannot discriminate.
+- `layer_code` carry codes the source never defines. They are preserved verbatim
+  rather than decoded, because a guessed code list is worse than none.
+- The upstream server answers from several backends that disagree about which
+  layers exist. See the catalog's known-issues page.
 
 ## Example queries
 
-<!-- Practical, working analysis examples. -->
+Row count:
+
+```sql
+SELECT count(*) FROM read_parquet('maps_construction_point/maps_construction_point.parquet');
+```
+
+Distribution of `layer_code`:
+
+```sql
+SELECT "layer_code", count(*) AS n
+FROM read_parquet('maps_construction_point/maps_construction_point.parquet')
+GROUP BY 1 ORDER BY n DESC;
+```
+
+Rows carrying geometry. Some layers hold null geometries, so filter before a
+spatial predicate:
+
+```sql
+INSTALL spatial; LOAD spatial;
+
+SELECT count(*)
+FROM read_parquet('maps_construction_point/maps_construction_point.parquet')
+WHERE geometry IS NOT NULL;
+```
+
+## Use the bbox column
+
+This file is Hilbert-ordered and carries a `bbox` struct with GeoParquet 1.1
+covering metadata. That combination makes row groups spatially coherent, so a
+bounding-box predicate lets the reader skip most of the file unread.
+
+DuckDB does not apply it for you. Writing it yourself is worth 3-7x on a spatial
+query, measured on this catalog:
+
+```sql
+INSTALL spatial; LOAD spatial;
+
+-- bbox first, then the exact test on what survives
+SELECT count(*)
+FROM read_parquet('maps_construction_point/maps_construction_point.parquet')
+WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
+  AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
+  AND ST_Within(geometry, ST_MakeEnvelope(200000, 180000, 210000, 190000));
+```
+
+Coordinates are metres, so those bounds are a 10 km box.
 
 ## Related collections
 
-<!-- Cross-references and join keys to complementary collections. -->
+`cadastru_data_uat2` holds the 35 second-level administrative units and is the join
+target for anything aggregated by raion or municipality. Both sides are EPSG:4026,
+so a spatial join needs no transform. Prefilter on each raion's bounds so the
+expensive predicate runs on a fraction of the rows:
+
+```sql
+INSTALL spatial; LOAD spatial;
+
+WITH units AS (
+  SELECT name, geometry,
+         ST_XMin(geometry) x0, ST_YMin(geometry) y0,
+         ST_XMax(geometry) x1, ST_YMax(geometry) y1
+  FROM read_parquet('cadastru_data_uat2/cadastru_data_uat2.parquet')
+)
+SELECT u.name, count(*) AS n
+FROM read_parquet('maps_construction_point/maps_construction_point.parquet') x
+JOIN units u
+  ON x.bbox.xmin BETWEEN u.x0 AND u.x1
+ AND x.bbox.ymin BETWEEN u.y0 AND u.y1
+ AND ST_Within(ST_Centroid(x.geometry), u.geometry)
+GROUP BY u.name
+ORDER BY n DESC;
+```
+
+The catalog's own [AGENTS.md](../AGENTS.md) covers the join keys and the quirks
+that apply across every collection here.

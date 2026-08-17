@@ -27,6 +27,14 @@
       "href": "https://geodata.gov.md/geoserver/utilities/wfs?service=WFS&request=GetFeature&typename=utilities%3AWater+Appurtenance",
       "type": "text/html",
       "title": "Source WFS layer: utilities:Water Appurtenance"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./utilities_water_appurtenance.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "utilities_water_appurtenance"
+      ]
     }
   ],
   "stac_extensions": [
@@ -34,7 +42,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "Point",
@@ -96,7 +105,7 @@
       "roles": [
         "style"
       ],
-      "file:size": 740
+      "file:size": 1355
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -106,6 +115,24 @@
         "legend"
       ],
       "file:size": 1268
+    },
+    "utilities_water_appurtenance-tiles": {
+      "href": "./utilities_water_appurtenance.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "utilities_water_appurtenance (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 7956
+    },
+    "utilities_water_appurtenance-tiles-thumbnail": {
+      "href": "./utilities_water_appurtenance.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "utilities_water_appurtenance (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 8457
     }
   },
   "portolan:styles": [

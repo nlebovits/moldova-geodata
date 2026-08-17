@@ -123,6 +123,18 @@
       "href": "./items/atlase_zone.json",
       "type": "application/geo+json",
       "title": "Zone seismice R. Moldova"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "assets": {

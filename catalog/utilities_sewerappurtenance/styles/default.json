@@ -32,6 +32,32 @@
         "circle-radius": 25.0,
         "circle-opacity": 1.0
       }
+    },
+    {
+      "id": "legend-categorical-circle",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "utilities_sewerappurtenance",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "appurtenanceType"
+          ],
+          "catchBasin",
+          "#3bcc64",
+          "cleanOut",
+          "#9814d5",
+          "dischargeStructure",
+          "#5da4e6",
+          "pump",
+          "#dd142c",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
     }
   ]
 }

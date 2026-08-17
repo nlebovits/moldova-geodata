@@ -26,6 +26,14 @@
       "href": "https://geodata.gov.md/geoserver/utilities/wfs?service=WFS&request=GetFeature&typename=utilities%3AWaterPipe",
       "type": "text/html",
       "title": "Source WFS layer: utilities:WaterPipe"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./utilities_waterpipe.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "utilities_waterpipe"
+      ]
     }
   ],
   "stac_extensions": [
@@ -33,7 +41,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "Point",
@@ -141,6 +150,24 @@
         "legend"
       ],
       "file:size": 273
+    },
+    "utilities_waterpipe-tiles": {
+      "href": "./utilities_waterpipe.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "utilities_waterpipe (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 594292
+    },
+    "utilities_waterpipe-tiles-thumbnail": {
+      "href": "./utilities_waterpipe.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "utilities_waterpipe (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 12977
     }
   },
   "portolan:styles": [

@@ -87,6 +87,52 @@
         ],
         "circle-opacity": 1.0
       }
+    },
+    {
+      "id": "legend-categorical-circle",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_landuse_point",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          4008,
+          "#888888",
+          4009,
+          "#888888",
+          4011,
+          "#888888",
+          4016,
+          "#888888",
+          4020,
+          "#888888",
+          4021,
+          "#888888",
+          4022,
+          "#888888",
+          4023,
+          "#888888",
+          4024,
+          "#888888",
+          4025,
+          "#ffffff",
+          4101,
+          "#888888",
+          4202,
+          "#888888",
+          4203,
+          "#888888",
+          4204,
+          "#888888",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
     }
   ]
 }

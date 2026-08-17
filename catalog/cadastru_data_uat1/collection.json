@@ -17,16 +17,24 @@
       "title": "Agent/LLM usage guide"
     },
     {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/cadastru_data/wfs?service=WFS&request=GetFeature&typename=cadastru_data%3AUAT1",
+      "type": "text/html",
+      "title": "Source WFS layer: cadastru_data:UAT1"
+    },
+    {
       "rel": "parent",
       "href": "../catalog.json",
       "type": "application/json",
       "title": "Cadastru Data"
     },
     {
-      "rel": "via",
-      "href": "https://geodata.gov.md/geoserver/cadastru_data/wfs?service=WFS&request=GetFeature&typename=cadastru_data%3AUAT1",
-      "type": "text/html",
-      "title": "Source WFS layer: cadastru_data:UAT1"
+      "rel": "pmtiles",
+      "href": "./cadastru_data_uat1.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "cadastru_data_uat1"
+      ]
     }
   ],
   "stac_extensions": [
@@ -34,7 +42,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "MultiPolygon",
@@ -69,6 +78,30 @@
   ],
   "portolan:total_size_bytes": 1673060,
   "portolan:asset_count": 1,
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "UAT-1 (oraşele, comune şi sate)",
+  "description:ro": "UAT-1 (oraşele, comune şi sate). Conține 895 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "АТЕ-1 (города, коммуны и сёла)",
+  "description:ru": "АТЕ-1 (города, коммуны и сёла). Содержит 895 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "ATU-1 (towns, communes and villages)",
+  "description:en": "ATU-1 (towns, communes and villages). Holds 895 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
   "title": "UAT-1 (oraşele, comune şi sate)",
   "extent": {
     "spatial": {
@@ -109,32 +142,38 @@
         "legend"
       ],
       "file:size": 405
+    },
+    "cadastru_data_uat1-tiles": {
+      "href": "./cadastru_data_uat1.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "cadastru_data_uat1 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1000575
+    },
+    "cadastru_data_uat1-tiles-thumbnail": {
+      "href": "./cadastru_data_uat1.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "cadastru_data_uat1 (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 17744
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default",
+      "roles": [
+        "style"
+      ],
+      "file:size": 435
     }
   },
-  "portolan:legends": [
-    "legends/source"
+  "portolan:styles": [
+    "styles/default"
   ],
-  "title:ro": "UAT-1 (oraşele, comune şi sate)",
-  "description:ro": "UAT-1 (oraşele, comune şi sate). Conține 895 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:ru": "АТЕ-1 (города, коммуны и сёла)",
-  "description:ru": "АТЕ-1 (города, коммуны и сёла). Содержит 895 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:en": "ATU-1 (towns, communes and villages)",
-  "description:en": "ATU-1 (towns, communes and villages). Holds 895 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
-  "languages": [
-    {
-      "code": "ro",
-      "name": "Română"
-    },
-    {
-      "code": "ru",
-      "name": "Русский"
-    },
-    {
-      "code": "en",
-      "name": "English"
-    }
-  ],
-  "updated": "2026-08-16T00:00:00Z",
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

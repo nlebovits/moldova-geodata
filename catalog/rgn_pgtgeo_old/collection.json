@@ -26,6 +26,14 @@
       "href": "https://geodata.gov.md/geoserver/rgn/wfs?service=WFS&request=GetFeature&typename=rgn%3Apgtgeo-old",
       "type": "text/html",
       "title": "Source WFS layer: rgn:pgtgeo-old"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgn_pgtgeo_old.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "rgn_pgtgeo_old"
+      ]
     }
   ],
   "stac_extensions": [
@@ -33,7 +41,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "MultiPoint",
@@ -203,7 +212,7 @@
       "roles": [
         "style"
       ],
-      "file:size": 1411
+      "file:size": 1957
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -213,6 +222,24 @@
         "legend"
       ],
       "file:size": 2119
+    },
+    "rgn_pgtgeo_old-tiles": {
+      "href": "./rgn_pgtgeo_old.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "rgn_pgtgeo_old (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 11451170
+    },
+    "rgn_pgtgeo_old-tiles-thumbnail": {
+      "href": "./rgn_pgtgeo_old.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "rgn_pgtgeo_old (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 8202
     }
   },
   "portolan:styles": [
