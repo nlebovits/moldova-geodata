@@ -16,16 +16,22 @@
       "type": "application/json"
     },
     {
-      "rel": "agents",
-      "href": "./AGENTS.md",
-      "type": "text/markdown",
-      "title": "Agent/LLM usage guide"
-    },
-    {
       "rel": "via",
       "href": "https://geodata.gov.md/geoserver/cadastru_data/wfs?service=WFS&request=GetFeature&typename=cadastru_data%3Acladiri",
       "type": "text/html",
       "title": "Source WFS layer: cadastru_data:cladiri"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "stac_extensions": [

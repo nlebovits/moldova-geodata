@@ -102,6 +102,70 @@ def normalize_assets(doc: dict, src: Path) -> None:
                 asset["file:size"] = candidate.stat().st_size
 
 
+PORTOLAN_SCHEMA = "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+SYNCED_AT = "2026-08-16T00:00:00Z"
+
+# Collection id prefix to the workspace it came from, for rebuilding a via link.
+WORKSPACES = (
+    "cadastru_data", "maps", "corine", "moldsilva", "risk", "rgn",
+    "utilities", "caroiaj", "primaria_chisinau",
+)
+
+
+def ensure_provenance(doc: dict, collection_id: str) -> None:
+    """Guarantee the three things a mirror must state about itself.
+
+    Some collection.json files are regenerated during the build and come back
+    without the Portolan schema URI, the sync timestamp, or the `via` link to
+    the source. cadastru_data_terenuri lost all three that way. They are
+    restored here rather than in the tool that happened to drop them, because
+    promotion is the one step every collection passes through.
+    """
+    extensions = doc.setdefault("stac_extensions", [])
+    if PORTOLAN_SCHEMA not in extensions:
+        extensions.insert(0, PORTOLAN_SCHEMA)
+
+    doc.setdefault("updated", SYNCED_AT)
+
+    if not any(link.get("rel") == "via" for link in doc.get("links", [])):
+        workspace = next(
+            (w for w in WORKSPACES if collection_id.startswith(w + "_")), None
+        )
+        doc.setdefault("links", []).append(
+            {
+                "rel": "via",
+                "href": (
+                    f"https://geodata.gov.md/geoserver/{workspace}/wfs"
+                    if workspace
+                    else "https://geodata.gov.md/"
+                ),
+                "type": "text/html",
+                "title": "geodata.gov.md — geoportalul național (AGCC / Î.S. INGEOCAD)",
+            }
+        )
+
+
+def link_docs(doc: dict, directory: Path) -> None:
+    """Point the collection at its own README and agent guide.
+
+    `portolan readme` writes the file but does not link it, and rashid requires
+    the link rather than the file's presence: a README nothing references is a
+    README no client will find.
+    """
+    links = [l for l in doc.get("links", []) if l.get("rel") not in {"describedby", "agents"}]
+    if (directory / "README.md").exists():
+        links.append({
+            "rel": "describedby", "href": "./README.md",
+            "type": "text/markdown", "title": "Collection README",
+        })
+    if (directory / "AGENTS.md").exists():
+        links.append({
+            "rel": "agents", "href": "./AGENTS.md",
+            "type": "text/markdown", "title": "Collection agent guide",
+        })
+    doc["links"] = links
+
+
 def promote_collection(src: Path, dst: Path, dry_run: bool) -> None:
     """Copy one collection's metadata, dropping data files and push state."""
     if dry_run:
@@ -132,6 +196,8 @@ def promote_collection(src: Path, dst: Path, dry_run: bool) -> None:
     doc["providers"] = PROVIDERS
     doc["license"] = LICENSE
     normalize_assets(doc, src)
+    link_docs(doc, dst)
+    ensure_provenance(doc, dst.name)
     (dst / "collection.json").write_text(
         json.dumps(doc, indent=2, ensure_ascii=False) + "\n"
     )

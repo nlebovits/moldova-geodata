@@ -16,12 +16,6 @@
       "type": "application/json"
     },
     {
-      "rel": "agents",
-      "href": "./AGENTS.md",
-      "type": "text/markdown",
-      "title": "Agent/LLM usage guide"
-    },
-    {
       "rel": "via",
       "href": "https://geodata.gov.md/geoserver/moldsilva/wfs?service=WFS&request=GetFeature&typename=moldsilva%3Aspecii_de+_baza2025",
       "type": "text/html",
@@ -34,6 +28,18 @@
       "pmtiles:layers": [
         "moldsilva_specii_de_baza2025"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "stac_extensions": [

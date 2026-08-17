@@ -16,12 +16,6 @@
       "type": "application/json"
     },
     {
-      "rel": "agents",
-      "href": "./AGENTS.md",
-      "type": "text/markdown",
-      "title": "Agent/LLM usage guide"
-    },
-    {
       "rel": "via",
       "href": "https://geodata.gov.md/geoserver/utilities/wfs?service=WFS&request=GetFeature&typename=utilities%3AWaterPipe",
       "type": "text/html",
@@ -34,6 +28,18 @@
       "pmtiles:layers": [
         "utilities_waterpipe"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "stac_extensions": [

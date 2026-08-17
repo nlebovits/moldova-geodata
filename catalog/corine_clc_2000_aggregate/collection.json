@@ -16,12 +16,6 @@
       "type": "application/json"
     },
     {
-      "rel": "agents",
-      "href": "./AGENTS.md",
-      "type": "text/markdown",
-      "title": "Agent/LLM usage guide"
-    },
-    {
       "rel": "via",
       "href": "https://geodata.gov.md/geoserver/corine/wfs?service=WFS&request=GetFeature&typename=corine%3Aclc_2000_aggregate",
       "type": "text/html",
@@ -34,6 +28,18 @@
       "pmtiles:layers": [
         "corine_clc_2000_aggregate"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "stac_extensions": [

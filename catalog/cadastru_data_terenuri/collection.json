@@ -16,13 +16,26 @@
       "type": "application/json"
     },
     {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
       "rel": "agents",
       "href": "./AGENTS.md",
       "type": "text/markdown",
-      "title": "Agent/LLM usage guide"
+      "title": "Collection agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/cadastru_data/wfs",
+      "type": "text/html",
+      "title": "geodata.gov.md — geoportalul național (AGCC / Î.S. INGEOCAD)"
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json"
@@ -126,5 +139,6 @@
       ],
       "url": "https://source.coop/nlebovits/moldova-geodata"
     }
-  ]
+  ],
+  "updated": "2026-08-16T00:00:00Z"
 }
