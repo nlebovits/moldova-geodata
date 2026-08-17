@@ -53,6 +53,10 @@
     "title:en": "Air routes of the Republic of Moldova",
     "description:en": "Air routes of the Republic of Moldova. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 15668,
-      "file:checksum": "1220038e1116c7caad5fac4c3caee91e862a068f6834c049c23f85cd3b007b12d452"
+      "file:size": 22228,
+      "file:checksum": "12201915173f72658cfe129f11468de2fd2b01e21f953c2a7b0a41d2ff89c391c594"
     }
   }
 }

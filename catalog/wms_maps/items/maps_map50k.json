@@ -53,6 +53,10 @@
     "title:en": "Map of Moldova 1:50 000 (2013, vector)",
     "description:en": "Map of Moldova 1:50 000 (2013, vector). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 207288,
-      "file:checksum": "122014f23aa7d74f93e04166ec70d8f6ff851af2d04cb6523ee7238ed89b71859a06"
+      "file:size": 223563,
+      "file:checksum": "1220f4b754d9fbd3be6b9fbb69287a6ff3193f3dfe6df06428e5a32e9b7a989e0c5a"
     }
   }
 }

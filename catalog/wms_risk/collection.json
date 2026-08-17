@@ -11,10 +11,10 @@
   "title:ro": "Straturi de risc disponibile doar prin WMS",
   "title:ru": "Слои риска, доступные только через WMS",
   "title:en": "Risk layers available over WMS only",
-  "description": "Risk layers available over WMS only. 2 layers published by geodata.gov.md over WMS only. These layers are not offered over WFS even though the workspace has WFS enabled. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
-  "description:en": "Risk layers available over WMS only. 2 layers published by geodata.gov.md over WMS only. These layers are not offered over WFS even though the workspace has WFS enabled. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
-  "description:ro": "Straturi de risc disponibile doar prin WMS. 2 straturi publicate de geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.",
-  "description:ru": "Слои риска, доступные только через WMS. 2 слоёв, публикуемых geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не зеркалируются.",
+  "description": "Risk layers available over WMS only. 2 layers are published by geodata.gov.md through WMS only. The collection links to the live services; it contains no mirrored data.",
+  "description:en": "Risk layers available over WMS only. 2 layers are published by geodata.gov.md through WMS only. The collection links to the live services; it contains no mirrored data.",
+  "description:ro": "Straturi de risc disponibile doar prin WMS. 2 straturi publicate de geodata.gov.md doar prin WMS. Colecția conține legături către serviciile active, nu date oglindite.",
+  "description:ru": "Слои риска, доступные только через WMS. 2 слоёв опубликованы geodata.gov.md только через WMS. Коллекция содержит ссылки на действующие службы, а не зеркальные данные.",
   "license": "CC-BY-4.0",
   "updated": "2026-08-16T00:00:00Z",
   "extent": {
@@ -113,5 +113,9 @@
       "file:size": 40229,
       "file:checksum": "1220c00cfd35d98d7a4e22425af5fcc80e33c2992803ebfa711d3b8752b3b8b4f21f"
     }
+  },
+  "language": {
+    "code": "en",
+    "name": "English"
   }
 }

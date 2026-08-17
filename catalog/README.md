@@ -1,128 +1,74 @@
 # Date geospațiale naționale ale Republicii Moldova
 
-A curated, cloud-native selection from Moldova's national geoportal,
-[geodata.gov.md](https://geodata.gov.md), published as GeoParquet and PMTiles.
+**RO.** Catalog cloud-native cu date selectate din geoportalul național
+[geodata.gov.md](https://geodata.gov.md). Româna este limba de referință.
+Textele în rusă și engleză sunt traduceri. Catalogul nu este o publicație
+oficială a AGCC.
 
-Metadata is in Romanian, Russian, and English. Romanian is authoritative.
+**RU.** Облачный каталог избранных данных национального геопортала
+[geodata.gov.md](https://geodata.gov.md). Румынский текст является основным;
+русский и английский тексты — переводы. Каталог не является официальной
+публикацией AGCC.
 
-**This is not an official publication of AGCC.** See
-[Licensing](#license) before you rely on the terms.
+**EN.** A cloud-native catalog of selected data from Moldova’s national
+geoportal, [geodata.gov.md](https://geodata.gov.md). Romanian is authoritative;
+Russian and English are translations. This is not an official AGCC publication.
 
----
+## Conținut / Содержание / Contents
 
-## Ce conține / Что содержит / What is here
+The catalog provides downloadable vector data as GeoParquet and PMTiles. It
+covers cadastral parcels, buildings, addresses, administrative units, the 2017
+base map, CORINE land cover, forestry, flood models, utilities, grids, and the
+national geodetic network.
 
-**RO.** Straturi vectoriale extrase din geoportalul național prin WFS 2.0.0:
-parcele cadastrale, clădiri, adrese, unități administrativ-teritoriale, harta
-topografică de bază 2017, acoperirea terenurilor CORINE pentru 2000, 2018 și
-2023, fondul silvic de stat, modelele de inundații, rețelele de apă și
-canalizare și rețeaua geodezică națională. Datele păstrează sistemul de
-coordonate sursă, MOLDREF99 / Moldova TM (EPSG:4026).
+This is a curated catalog, not a complete copy of the portal. Large renderer
+label layers and superseded linework are excluded. The reasons and measured
+counts are recorded in [known issues](https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md).
 
-**RU.** Векторные слои, извлечённые из национального геопортала через WFS
-2.0.0: кадастровые участки, здания, адреса, административно-территориальные
-единицы, топографическая базовая карта 2017 года, земельный покров CORINE за
-2000, 2018 и 2023 годы, государственный лесной фонд, модели затопления, сети
-водоснабжения и канализации, национальная геодезическая сеть. Данные сохранены
-в исходной системе координат MOLDREF99 / Moldova TM (EPSG:4026).
-
-**EN.** Vector layers extracted from the national geoportal over WFS 2.0.0:
-cadastral parcels, buildings, addresses, administrative units, the 2017
-topographic base map, CORINE land cover for 2000, 2018, and 2023, the state
-forest fund, flood models, water and sewer networks, and the national geodetic
-network. Data keeps the source coordinate system, MOLDREF99 / Moldova TM
-(EPSG:4026).
-
-## A curated selection, not a mirror
-
-The portal publishes more than this catalog carries, and the difference is
-deliberate.
-
-Two large groups are left out. The contour label layers hold 12.4 million
-points whose columns are a position, a rotation angle, a font size, and an
-elevation written as text. They instruct a renderer rather than describe the
-ground, and the elevation they carry is already in the contour lines and the
-terrain model. The 2011 linemap is the earlier edition of survey work the 2017
-base map supersedes.
-
-The 2017 base map arrives as one collection rather than ninety. The source
-publishes it split by feature class, so that veranda, chimney edge, brick wall,
-and roof outline are each their own layer, sharing one schema and differing
-only in what they contain. Here they are a single collection with a
-`layer_name` column.
-
-Every layer the portal publishes is listed in
-[`docs/layer-inventory.json`](https://github.com/nlebovits/moldova-geodata/blob/main/docs/layer-inventory.json)
-with its status and the reason.
-
-## What cannot be mirrored
-
-The eight `wms_*` collections list 147 layers that the portal serves only as
-images. WFS is switched off for the `midr`, `atlase`, and `rdgeografic`
-workspaces, and WCS is switched off across the server, so the national
-orthophotos, the terrain model, and 43 layers of water and sanitation planning
-can be viewed and not retrieved.
-
-Those collections carry links to the live service and thumbnails rendered from
-it. They hold no downloadable data.
+Collections named `wms_*` contain links to live WMS layers, not downloadable
+data. WFS or WCS access is unavailable for those layers.
 
 ## Coordinate system
 
-Everything is in **MOLDREF99 / Moldova TM (EPSG:4026)**: projected, metric, and
-the source's own. It is not reprojected, because a consumer who needs native
-coordinates cannot recover them from a reprojected file.
+GeoParquet files preserve MOLDREF99 / Moldova TM (EPSG:4026), a projected CRS
+measured in metres. PMTiles use Web Mercator because web tiles require it.
 
-Coordinates are metres. `ST_Area` returns square metres directly. A spatial
-predicate against a WGS84 envelope will silently match nothing unless you
-transform first. The PMTiles are Web Mercator, because tiles must be.
+Do not apply WGS84 coordinates directly to EPSG:4026 geometries. Transform the
+query geometry or transform the data explicitly.
 
 ## Access
 
-```sql
-INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
+DuckDB can read the published GeoParquet files directly:
 
--- Buildings per raion, both sides in the native CRS
-SELECT u.name, count(*) AS buildings
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+
+SELECT *
 FROM read_parquet(
   'https://data.source.coop/nlebovits/moldova-geodata/'
-  || 'cadastru_data_cladiri/cadastru_data_cladiri.parquet') b
-JOIN read_parquet(
-  'https://data.source.coop/nlebovits/moldova-geodata/'
-  || 'cadastru_data_uat2/cadastru_data_uat2.parquet') u
-  ON ST_Within(ST_Centroid(b.geometry), u.geometry)
-GROUP BY u.name
-ORDER BY buildings DESC;
+  || 'cadastru_data_uat2/cadastru_data_uat2.parquet'
+)
+LIMIT 10;
 ```
 
-[AGENTS.md](AGENTS.md) has the join keys, the quirks that produce silently
-wrong answers, and more worked queries.
+Large files include a `bbox` column and GeoParquet covering metadata. Add a
+`bbox` predicate before an exact spatial predicate so DuckDB can skip unrelated
+row groups. Collection agent guides contain examples based on measured schemas.
 
 ## License
 
-Published under **CC-BY-4.0**, attributed to the Agenția Geodezie, Cartografie
-și Cadastru (AGCC), with Î.S. INGEOCAD as technical operator.
+The catalog uses CC-BY-4.0 with attribution to the Agenția Geodezie, Cartografie
+și Cadastru (AGCC) and technical operator Î.S. INGEOCAD.
 
-The source service declares `Fees: NONE` and `AccessConstraints: NONE` and
-publishes no license text anywhere: not on the portal, not in its metadata, not
-in its catalog records. **CC-BY-4.0 is this catalog's assertion, not AGCC's.**
-Written confirmation has been requested, and the license here will be corrected
-if AGCC states different terms.
-
-The INDS logo identifies the national spatial data infrastructure the source
-portal belongs to. It does not indicate that AGCC endorses this catalog.
+The source publishes no license text. It reports `Fees: NONE` and
+`AccessConstraints: NONE`. CC-BY-4.0 is the mirror’s assertion and has not been
+confirmed by AGCC. WMS-only collections link to material served directly by
+AGCC; the mirror claims no ownership of that material.
 
 ## Provenance and corrections
 
-Extracted 2026-08-16 from workspace-scoped WFS 2.0.0 endpoints. Every published
-layer was checked against the server's own feature count.
-
-Read
-[known-issues.md](https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md)
-before trusting any number here. It records what the source gets wrong,
-including that the server answers from several backends that disagree with each
-other about which layers exist.
-
-Metadata lives at
+Metadata and build tools are maintained at
 [github.com/nlebovits/moldova-geodata](https://github.com/nlebovits/moldova-geodata).
-Corrections are welcome as pull requests, including to the Romanian, Russian,
-and English term table.
+Source wording and measured data take precedence over translations. Corrections
+to Romanian, Russian, or English terminology are welcome as pull requests.

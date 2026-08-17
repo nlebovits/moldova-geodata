@@ -53,6 +53,10 @@
     "title:en": "Wastewater pumping stations",
     "description:en": "Wastewater pumping stations. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 6789,
-      "file:checksum": "1220e2d06821306ee02bd858c82f47fccb72020f3b30a96b07743d169c1fa60ee0b6"
+      "file:size": 11701,
+      "file:checksum": "12200e6fbbbe826f5196c6520d050b114a9ee81243a7c4dfa64d5af543df9b6e40eb"
     }
   }
 }

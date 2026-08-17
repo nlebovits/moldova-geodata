@@ -2,7 +2,7 @@
 
 ![features](https://img.shields.io/badge/features-blue)
 
-## Ce este aici / Что здесь / What is here
+## Despre date / О данных / About the data
 
 **RO.** Harta 1:50 000: Hidrografie (linie). Conține 18 461 linii extrase din
 spațiul de lucru `maps` al serverului geodata.gov.md prin WFS 2.0.0 la data de
@@ -67,7 +67,7 @@ print(gdf.head())
 
 ## Processing Notes
 
-Extracted from the workspace-scoped WFS 2.0.0 endpoint for `maps:Hydrography_line` on 2026-08-16. The global WFS endpoint at /geoserver/ows reports "Service WFS is disabled"; only workspace-scoped endpoints respond. Coordinates are kept in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), and reprojected to Web Mercator only in the PMTiles. The service declares Fees: NONE and AccessConstraints: NONE and publishes no license text, so CC-BY-4.0 is asserted by this mirror rather than by AGCC. Romanian is authoritative: the Russian and English strings are translations by the catalog maintainer, built from the term table in docs/terms.json.
+Extracted from the workspace-scoped WFS 2.0.0 endpoint for `maps:Hydrography_line` on 2026-08-16. The global WFS endpoint at `/geoserver/ows` is disabled. Use the workspace-specific endpoint. GeoParquet keeps MOLDREF99 / Moldova TM (EPSG:4026). PMTiles use Web Mercator. The service declares `Fees: NONE` and `AccessConstraints: NONE` but publishes no license text. CC-BY-4.0 is the mirror’s assertion, not AGCC’s. Romanian is authoritative. Russian and English are translations based on `docs/terms.json`.
 
 ## Attribution
 
@@ -83,7 +83,7 @@ Nissim Lebovits <nlebovits@pm.me>
 
 ## Known Issues
 
-The geodata.gov.md GeoServer answers from several backends whose configurations disagree, so a single GetCapabilities request is a sample rather than an inventory. The layer list published here is the union of repeated polls; see docs/layer-union.json. The service publishes no code lists for its coded columns, so any column whose values are codes is carried through undecoded rather than guessed at. WFS is disabled for the midr, atlase, and rdgeografic workspaces and WCS is disabled server-wide, so those layers are linked as live services rather than mirrored.
+The GeoServer backends return inconsistent metadata. One `GetCapabilities` response is not a complete inventory. The catalog uses the union of repeated polls; see `docs/layer-union.json`. The service publishes no code lists. Coded values are preserved without interpretation. WFS is disabled for `midr`, `atlase`, and `rdgeografic`; WCS is disabled server-wide. These layers are linked as live services and are not mirrored.
 
 ---
 

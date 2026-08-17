@@ -53,6 +53,10 @@
     "title:en": "Pedological regionalisation",
     "description:en": "Pedological regionalisation. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 45276,
-      "file:checksum": "12209133c16591893b7f12cb18bbf50bb92fd8e27ded84032ad05166830b84306282"
+      "file:size": 56071,
+      "file:checksum": "1220d48fd134c7c81dcf6ec09f5dd6ac22645c154329df82302389d7c4206e0f9e4e"
     }
   }
 }

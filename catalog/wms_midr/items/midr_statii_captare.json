@@ -53,6 +53,10 @@
     "title:en": "Water intake stations",
     "description:en": "Water intake stations. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 23678,
-      "file:checksum": "1220d417a38ed422a86f897a67036e368c6be7daa552117b4fa53fd8035c7a5782f8"
+      "file:size": 32192,
+      "file:checksum": "12209ad965592143473f3d2ac64fe79ee250b3fd41d67051071106ea1256e5b1f028"
     }
   }
 }

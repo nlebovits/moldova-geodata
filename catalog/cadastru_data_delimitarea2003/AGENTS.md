@@ -1,32 +1,20 @@
 # AGENTS.md — Delimitarea (anul 2003)
 
-Generated from this collection's own data. Every number below was measured at
-generation time and every query was executed before it shipped.
-
-## Ce este / Что это / What this is
+## Despre date / О данных / About the data
 
 **RO.** Delimitarea (anul 2003). Conține 62 665 poligoane extrase din spațiul
 de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data
 de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 /
-Moldova TM (EPSG:4026). Fiind proiectate în metri, `ST_Area` întoarce metri
-pătrați, iar un predicat spațial scris pentru un dreptunghi WGS84 nu va găsi
-nimic și nu va semnala nicio eroare. Secțiunile de mai jos — interogări,
-schemă, note — sunt în engleză.
+Moldova TM (EPSG:4026).
 
 **RU.** Разграничение (2003 год). Содержит 62 665 полигонов, извлечённых из
 рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0
 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
-(EPSG:4026). Поскольку координаты проекционные и заданы в метрах, `ST_Area`
-возвращает квадратные метры, а пространственный предикат, записанный для
-прямоугольника в WGS84, не найдёт ничего и не выдаст ошибки. Разделы ниже —
-запросы, схема, примечания — на английском языке.
+(EPSG:4026).
 
 **EN.** Delimitation (2003). Holds 62 665 polygons extracted from the
 `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
 Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
-Being projected in metres, `ST_Area` returns square metres, and a spatial
-predicate written against a WGS84 envelope will match nothing without raising
-an error. The sections below — queries, schema, notes — are in English.
 
 ## Overview
 
@@ -38,7 +26,7 @@ the source's own system. They are not reprojected. `ST_Area` returns square metr
 directly, and a spatial predicate written against a WGS84 envelope will match
 nothing without raising an error.
 
-## Accessing the data
+## Access
 
 ```sql
 INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
@@ -48,7 +36,7 @@ FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru_d
 LIMIT 10;
 ```
 
-## Schema & field notes
+## Schema
 
 | Column | Type | Notes |
 |---|---|---|
@@ -86,14 +74,14 @@ LIMIT 10;
 | `2` | 45,456 |
 | `1` | 17,209 |
 
-## Data quality & usage notes
+## Data quality
 
 - Feature count matches the server's `resultType=hits` exactly, so nothing was
   lost to a capped WFS response.
 - `codcadastr` are empty in every row. The source publishes the columns and no
-  values, so treat them as absent rather than as unknown.
+  values, so treat them as absent.
 - `type_style` carry codes the source never defines. They are preserved verbatim
-  rather than decoded, because a guessed code list is worse than none.
+  without interpretation.
 - The upstream server answers from several backends that disagree about which
   layers exist. See the catalog's known-issues page.
 
@@ -124,7 +112,7 @@ FROM read_parquet('cadastru_data_delimitarea2003/cadastru_data_delimitarea2003.p
 WHERE geometry IS NOT NULL;
 ```
 
-## Use the bbox column
+## Spatial filtering
 
 This file is Hilbert-ordered and carries a `bbox` struct with GeoParquet 1.1
 covering metadata. That combination makes row groups spatially coherent, so a

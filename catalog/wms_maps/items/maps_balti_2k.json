@@ -53,6 +53,10 @@
     "title:en": "Bălți, topographic plan at 1:2 000",
     "description:en": "Bălți, topographic plan at 1:2 000. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 3472,
-      "file:checksum": "12206c4702968ad0931d16fa56da5fd47ad13790d2348dd51dc2ea56924d0ffb3b8b"
+      "file:size": 34774,
+      "file:checksum": "1220e43ebaaa81b849f327dd0d2037ac1814d68be5b40405ad56172b83b7dfe16b1f"
     }
   }
 }

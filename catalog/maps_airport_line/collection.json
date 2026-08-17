@@ -155,6 +155,10 @@
   "description:ru": "Карта 1:50 000: Аэропорт (линия). Содержит 24 линий, извлечённых из рабочего пространства `maps` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
   "title:en": "Map 1:50 000: Airport (line)",
   "description:en": "Map 1:50 000: Airport (line). Holds 24 lines extracted from the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "en",
+    "name": "English"
+  },
   "languages": [
     {
       "code": "ro",

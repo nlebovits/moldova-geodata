@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Cahul, 2007, 20 cm",
     "description:en": "Orthoimagery Cahul, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5677,
-      "file:checksum": "1220305af472291d90ba2e3af853a537209716a4d593e367462de8ec3a2216c88ff2"
+      "file:size": 344214,
+      "file:checksum": "12204fa82c827a86917ba124e9a785652ece0a33ac84e5c64cc818ef989347cd8634"
     }
   }
 }

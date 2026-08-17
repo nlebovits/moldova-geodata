@@ -1,24 +1,15 @@
 # AGENTS.md — Thematic atlases
 
-**Do not write a query against this collection.** It contains no Parquet, no
-COG, and no downloadable asset of any kind. 8 items each carry a Web Map
-Link and a preview URL, and nothing else.
-
-## Ce este / Что это / What this is
+## Despre date / О данных / About the data
 
 **RO.** Atlase tematice. 8 straturi publicate de geodata.gov.md doar prin WMS.
-Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.
-Secțiunile de mai jos — interogări, schemă, note — sunt în engleză.
+Colecția conține legături către serviciile active, nu date oglindite.
 
-**RU.** Тематические атласы. 8 слоёв, публикуемых geodata.gov.md только через
-WMS. Приведены ссылки на службы, но данные не зеркалируются. Разделы ниже —
-запросы, схема, примечания — на английском языке.
+**RU.** Тематические атласы. 8 слоёв опубликованы geodata.gov.md только через
+WMS. Коллекция содержит ссылки на действующие службы, а не зеркальные данные.
 
-**EN.** Thematic atlases. 8 layers published by geodata.gov.md over WMS only.
-WFS is disabled for this workspace. The layers are listed here with links to
-the live service so the catalog reflects what the portal actually holds, but
-no data is mirrored and no asset in this collection is downloadable. The
-sections below — queries, schema, notes — are in English.
+**EN.** Thematic atlases. 8 layers are published by geodata.gov.md through WMS
+only. The collection links to the live services; it contains no mirrored data.
 
 ## Why there is no data
 
@@ -65,5 +56,5 @@ for its URN-form CRS.
 ## Related collections
 
 The data collections in this catalog are all EPSG:4026 GeoParquet with real
-assets. If you want data rather than pictures, use those. The catalog's
+assets. Use those collections when downloadable data is required. The catalog's
 [AGENTS.md](../AGENTS.md) lists them.

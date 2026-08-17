@@ -53,6 +53,10 @@
     "title:en": "2003, orthophoto, Ialoveni and Anenii Noi",
     "description:en": "2003, orthophoto, Ialoveni and Anenii Noi. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 6565,
-      "file:checksum": "1220eee2b945152890c3416ab541850a7e4101f18c3385055844e932a2378f391e19"
+      "file:size": 312787,
+      "file:checksum": "122096f3a183968d1bd584c6cf93d1cce3d076fb0695367399fbefef318cd9c9c0ab"
     }
   }
 }

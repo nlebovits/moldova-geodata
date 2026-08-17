@@ -53,6 +53,10 @@
     "title:en": "DTM 2021, South",
     "description:en": "DTM 2021, South. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 23427,
-      "file:checksum": "1220ccbb34c8bdec203b9e70641a4fa58954fbe5da324291e922bf2d15fa9f3dca6d"
+      "file:size": 110326,
+      "file:checksum": "12203bd240c42beccfc5a8be37b9173eed1b836ec42c8f76cab484a4fe6b3e85f236"
     }
   }
 }

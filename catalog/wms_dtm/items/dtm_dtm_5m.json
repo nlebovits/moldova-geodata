@@ -53,6 +53,10 @@
     "title:en": "DTM Moldova 2007 (5 m)",
     "description:en": "DTM Moldova 2007 (5 m). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 72032,
-      "file:checksum": "1220649b51e9a621a5b1c341067103a2d9cd49224e1180fd9f7e160735a1bde26533"
+      "file:size": 79411,
+      "file:checksum": "1220a8659d33165b180b0c2c5b1d4a84c759263df29bf88b0cfc7ddb3ce2e0a16187"
     }
   }
 }

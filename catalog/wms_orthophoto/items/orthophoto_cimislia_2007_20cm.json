@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Cimișlia, 2007, 20 cm",
     "description:en": "Orthoimagery Cimișlia, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5651,
-      "file:checksum": "12209df1f006d0aa2bf0adab45b684530c820fbd5ca5381313dde7f5a33b7e048ba7"
+      "file:size": 425318,
+      "file:checksum": "1220e26eb299dd28074189c9ba918acf216218146b9bb43abe31407f7a491eb894e1"
     }
   }
 }

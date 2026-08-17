@@ -146,8 +146,8 @@
     "documentation": {
       "href": "./README.md",
       "type": "text/markdown",
-      "file:size": 2565,
-      "file:checksum": "1220d3ea7d5bdde1ccb5a87f8052cd397751e0365b3f236b4e3326c7f79af818529f",
+      "file:size": 2564,
+      "file:checksum": "1220f3cc852ccea80c0615cc3eadafa100514d4cf640ad3a823c4bfca3c09565607c",
       "roles": [
         "documentation"
       ]
@@ -190,6 +190,10 @@
   "description:ru": "Земельные участки (кадастровые парцеллы). Содержит 5 206 686 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
   "title:en": "Land parcels (cadastral parcels)",
   "description:en": "Land parcels (cadastral parcels). Holds 5 206 686 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
   "languages": [
     {
       "code": "ro",

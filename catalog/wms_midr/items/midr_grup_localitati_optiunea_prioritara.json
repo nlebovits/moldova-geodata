@@ -53,6 +53,10 @@
     "title:en": "Settlement group (priority option)",
     "description:en": "Settlement group (priority option). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 97844,
-      "file:checksum": "1220731061f2d7c3d79104e09ae93ce58f40af254be1bdcef1c0ac4e81e7c096e584"
+      "file:size": 107253,
+      "file:checksum": "122042823c3250fdfd722793b23f023615dfecb52e7ea229029a7d354fecfc930c47"
     }
   }
 }

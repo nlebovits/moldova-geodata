@@ -53,6 +53,10 @@
     "title:en": "Pumping stations PS2, group (scenario 1)",
     "description:en": "Pumping stations PS2, group (scenario 1). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 22108,
-      "file:checksum": "12208770c5d18d0658d0f30b4f9793559cc45e0e6f62092a73f00f361759e9f3bbd3"
+      "file:size": 29706,
+      "file:checksum": "1220ede02796bb8d880718a9a68fc0c701ac676db23a1b0cc2ec44ba688372a73323"
     }
   }
 }

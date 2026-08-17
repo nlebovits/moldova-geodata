@@ -53,6 +53,10 @@
     "title:en": "Treatment-plant group to outfall pipelines (scenario 1)",
     "description:en": "Treatment-plant group to outfall pipelines (scenario 1). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 47116,
-      "file:checksum": "12200f1622b5da23d4bb6974e6e82ce64acb91d9ef3bc919af389d70cf3ea8ff4413"
+      "file:size": 57679,
+      "file:checksum": "12202535a4bdd7555137d3a975ce1b342e704ee3e85c0a6a066c246ace438dd4b52c"
     }
   }
 }

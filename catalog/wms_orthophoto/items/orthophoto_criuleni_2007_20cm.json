@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Criuleni, 2007, 20 cm",
     "description:en": "Orthoimagery Criuleni, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5807,
-      "file:checksum": "12207f72ae8dc1271d7773178a3b6d6c2961aef365b824b1bea5bac5f076bd28c870"
+      "file:size": 228851,
+      "file:checksum": "12200562f50ff1f5ea825f5950753fdc8ecba5efcce4ae5292babd35210086958ade"
     }
   }
 }

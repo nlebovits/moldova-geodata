@@ -209,6 +209,10 @@
   "description:ru": "Пункты национальной геодезической сети 0 класса. Содержит 5 точек, извлечённых из рабочего пространства `rgn` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
   "title:en": "National geodetic network points, order 0",
   "description:en": "National geodetic network points, order 0. Holds 5 points extracted from the `rgn` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
   "languages": [
     {
       "code": "ro",

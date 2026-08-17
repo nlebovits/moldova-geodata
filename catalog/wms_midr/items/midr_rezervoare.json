@@ -53,6 +53,10 @@
     "title:en": "Reservoirs",
     "description:en": "Reservoirs. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 40103,
-      "file:checksum": "1220b00870f399e3ad8d6f2fd4ee3549a3703db4a30d2ec785405adf24a7654eb05d"
+      "file:size": 48977,
+      "file:checksum": "122053a59f3e4293c70d7ba709b2ed85c788af4b024a444d9607279f6eb3f6639acf"
     }
   }
 }

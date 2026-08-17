@@ -1,40 +1,27 @@
 # AGENTS.md — Adrese (punct de referinta)
 
-Moldova's address points: **855,851 features**, verified against the server's
-own count. This is the collection to reach for when geocoding, because
-`gfullname` carries a complete hierarchical address rather than a code.
-
-## Ce este / Что это / What this is
+## Despre date / О данных / About the data
 
 **RO.** Adrese (punct de referinta). Conține 855 851 puncte extrase din
 spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0
 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99
-/ Moldova TM (EPSG:4026). Fiind proiectate în metri, `ST_Area` întoarce metri
-pătrați, iar un predicat spațial scris pentru un dreptunghi WGS84 nu va găsi
-nimic și nu va semnala nicio eroare. Secțiunile de mai jos — interogări,
-schemă, note — sunt în engleză.
+/ Moldova TM (EPSG:4026).
 
 **RU.** Адреса (опорная точка). Содержит 855 851 точек, извлечённых из
 рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0
 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
-(EPSG:4026). Поскольку координаты проекционные и заданы в метрах, `ST_Area`
-возвращает квадратные метры, а пространственный предикат, записанный для
-прямоугольника в WGS84, не найдёт ничего и не выдаст ошибки. Разделы ниже —
-запросы, схема, примечания — на английском языке.
+(EPSG:4026).
 
 **EN.** Addresses (reference point). Holds 855 851 points extracted from the
 `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16.
 Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
-Being projected in metres, `ST_Area` returns square metres, and a spatial
-predicate written against a WGS84 envelope will match nothing without raising
-an error. The sections below — queries, schema, notes — are in English.
 
 ## Overview
 
 Extracted from `cadastru_data:adresa_point` over WFS 2.0.0 on 2026-08-16.
 Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**, projected and metric.
 
-## Accessing the data
+## Access
 
 ```sql
 INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
@@ -46,7 +33,7 @@ FROM read_parquet(
 LIMIT 10;
 ```
 
-## Schema & field notes
+## Schema
 
 | Column | Type | Notes |
 |---|---|---|
@@ -70,7 +57,7 @@ municipality, `sat.` for village, `or.` for town, `str.` for street. The
 source does not publish this as a schema — it is a pattern observed across the
 data, so parse defensively and expect exceptions.
 
-## Data quality & usage notes
+## Data quality
 
 - **There is no separate street or locality column.** Splitting `gfullname` is
   the only way to get its parts, and it is a text convention rather than a

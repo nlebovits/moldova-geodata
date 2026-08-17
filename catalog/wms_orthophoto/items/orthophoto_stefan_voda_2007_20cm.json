@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Ștefan Vodă, 2007, 20 cm",
     "description:en": "Orthoimagery Ștefan Vodă, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5492,
-      "file:checksum": "1220e92c6d53ed9b9cbe1e1ac0f4a0c36a668d78d5f124350b7ca82d63330f173099"
+      "file:size": 298979,
+      "file:checksum": "12202ff656240e4cb2bfa1f0bfa1dd52005b9a910c559094027f2ddcceab46dccc5a"
     }
   }
 }

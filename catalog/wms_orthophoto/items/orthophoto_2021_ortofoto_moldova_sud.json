@@ -53,6 +53,10 @@
     "title:en": "2021, orthophoto of Moldova, south",
     "description:en": "2021, orthophoto of Moldova, south. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 92957,
-      "file:checksum": "1220ffec33e820f22cd085f2a5a779dc31f438c059ed4d240abe9d3a7d3f0cc80d3d"
+      "file:size": 472253,
+      "file:checksum": "12207202f5353a4f6e982684ed5f4feb7bc9b89ef2ab6c846817b0dff18ca4ea311a"
     }
   }
 }

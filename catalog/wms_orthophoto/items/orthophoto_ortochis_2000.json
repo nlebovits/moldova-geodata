@@ -53,6 +53,10 @@
     "title:en": "2000, orthophoto, Chișinău city",
     "description:en": "2000, orthophoto, Chișinău city. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 3262,
-      "file:checksum": "12201e599f3cc0b06c851d69c22d87bc6da1d0daf63d668a15b29f032975d1c57362"
+      "file:size": 312791,
+      "file:checksum": "12203170459cde75a66d8c0f50c22b4e28d736d3aecb75d90a8d72a908c88698c755"
     }
   }
 }

@@ -14,6 +14,10 @@
   "description:ro": "Oglindă cloud-native a geoportalului național geodata.gov.md, operat de Î.S. INGEOCAD pentru Agenția Geodezie, Cartografie și Cadastru (AGCC). Conține straturi vectoriale extrase prin WFS: parcele cadastrale, clădiri, adrese, harta de bază 2017, acoperirea terenurilor CORINE, fondul silvic de stat, modelele de inundații și rețeaua geodezică. Datele sunt publicate în GeoParquet și PMTiles, în sistemul de coordonate sursă MOLDREF99 / Moldova TM (EPSG:4026). Nu este un produs oficial al AGCC.",
   "description:ru": "Облачное зеркало национального геопортала geodata.gov.md, который эксплуатирует Î.S. INGEOCAD для Агентства геодезии, картографии и кадастра (AGCC). Содержит векторные слои, извлечённые через WFS: кадастровые участки, здания, адреса, базовую карту 2017 года, земельный покров CORINE, государственный лесной фонд, модели наводнений и геодезическую сеть. Данные публикуются в форматах GeoParquet и PMTiles в исходной системе координат MOLDREF99 / Moldova TM (EPSG:4026). Не является официальным продуктом AGCC.",
   "description:en": "A cloud-native mirror of the Moldovan national geoportal geodata.gov.md, run by Î.S. INGEOCAD for the Agency for Geodesy, Cartography and Cadastre (AGCC). It holds vector layers extracted over WFS: cadastral parcels, buildings, addresses, the 2017 base map, CORINE land cover, the state forest fund, flood models, and the geodetic network. Data is published as GeoParquet and PMTiles in the source coordinate system, MOLDREF99 / Moldova TM (EPSG:4026). This is not an official AGCC product.",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
   "languages": [
     {
       "code": "ro",

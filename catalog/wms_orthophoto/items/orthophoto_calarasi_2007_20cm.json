@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Călărași, 2007, 20 cm",
     "description:en": "Orthoimagery Călărași, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5490,
-      "file:checksum": "12201f260bdcb72607a6d12bcf92710ee0884ddb31b9964e1061422efed649bb1c8c"
+      "file:size": 511257,
+      "file:checksum": "12201d6c91e6cf78990c3afbe130c58402513d4792c0851c2fc051a57fa5d50a1b39"
     }
   }
 }

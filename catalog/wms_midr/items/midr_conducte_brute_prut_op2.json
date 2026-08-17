@@ -53,6 +53,10 @@
     "title:en": "Raw water pipelines, Prut (option 2)",
     "description:en": "Raw water pipelines, Prut (option 2). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 31128,
-      "file:checksum": "1220ce082b3d96fc10afe020e1ea28af0899f35a10f518ec028a643ea6a8c435d2f6"
+      "file:size": 40353,
+      "file:checksum": "122024162dda00f7ca65a51228c3d8f9f7757a23634dc5f203ac60d8bc3b63711954"
     }
   }
 }

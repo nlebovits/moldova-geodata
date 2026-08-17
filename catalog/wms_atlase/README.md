@@ -1,17 +1,15 @@
 # Atlase tematice / Тематические атласы / Thematic atlases
 
-## Ce este aici / Что здесь / What is here
+## Despre date / О данных / About the data
 
 **RO.** Atlase tematice. 8 straturi publicate de geodata.gov.md doar prin WMS.
-Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.
+Colecția conține legături către serviciile active, nu date oglindite.
 
-**RU.** Тематические атласы. 8 слоёв, публикуемых geodata.gov.md только через
-WMS. Приведены ссылки на службы, но данные не зеркалируются.
+**RU.** Тематические атласы. 8 слоёв опубликованы geodata.gov.md только через
+WMS. Коллекция содержит ссылки на действующие службы, а не зеркальные данные.
 
-**EN.** Thematic atlases. 8 layers published by geodata.gov.md over WMS only.
-WFS is disabled for this workspace. The layers are listed here with links to
-the live service so the catalog reflects what the portal actually holds, but
-no data is mirrored and no asset in this collection is downloadable.
+**EN.** Thematic atlases. 8 layers are published by geodata.gov.md through WMS
+only. The collection links to the live services; it contains no mirrored data.
 
 ## Getting the imagery anyway
 
@@ -35,9 +33,8 @@ for the material behind these layers.
 
 ## Why it is listed at all
 
-Omitting these layers would misrepresent what the portal holds. Listing them as
-mirrored would be worse. Recording them as visible-but-unavailable is the only
-honest option, and it tells a reader where to look next.
+These entries show that the layers exist while making their access limits
+explicit. Use the linked WMS service for rendered images.
 
 See
 [known-issues.md](https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md)

@@ -1,32 +1,19 @@
 # AGENTS.md — Water Manhole
 
-Generated from this collection's own data. Every number below was measured at
-generation time and every query was executed before it shipped.
-
-## Ce este / Что это / What this is
+## Despre date / О данных / About the data
 
 **RO.** Cămin de apă. Conține 6 849 puncte extrase din spațiul de lucru
 `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16.
 Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM
-(EPSG:4026). Fiind proiectate în metri, `ST_Area` întoarce metri pătrați, iar
-un predicat spațial scris pentru un dreptunghi WGS84 nu va găsi nimic și nu va
-semnala nicio eroare. Secțiunile de mai jos — interogări, schemă, note — sunt
-în engleză.
+(EPSG:4026).
 
 **RU.** Водопроводный колодец. Содержит 6 849 точек, извлечённых из рабочего
 пространства `utilities` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16.
 Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).
-Поскольку координаты проекционные и заданы в метрах, `ST_Area` возвращает
-квадратные метры, а пространственный предикат, записанный для прямоугольника в
-WGS84, не найдёт ничего и не выдаст ошибки. Разделы ниже — запросы, схема,
-примечания — на английском языке.
 
 **EN.** Water Manhole. Holds 6 849 points extracted from the `utilities`
 workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept
-in the source system, MOLDREF99 / Moldova TM (EPSG:4026). Being projected in
-metres, `ST_Area` returns square metres, and a spatial predicate written
-against a WGS84 envelope will match nothing without raising an error. The
-sections below — queries, schema, notes — are in English.
+in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Overview
 
@@ -38,7 +25,7 @@ the source's own system. They are not reprojected. `ST_Area` returns square metr
 directly, and a spatial predicate written against a WGS84 envelope will match
 nothing without raising an error.
 
-## Accessing the data
+## Access
 
 ```sql
 INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
@@ -48,7 +35,7 @@ FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/utilities_
 LIMIT 10;
 ```
 
-## Schema & field notes
+## Schema
 
 | Column | Type | Notes |
 |---|---|---|
@@ -74,12 +61,12 @@ LIMIT 10;
 | `manhole` | 5,025 |
 | `handhole` | 1,824 |
 
-## Data quality & usage notes
+## Data quality
 
 - Feature count matches the server's `resultType=hits` exactly, so nothing was
   lost to a capped WFS response.
 - `manholeCoverLength`, `manholeCoverWidth`, `manholeShaftAccessType`, `manholeShaftHeight`, `manholeShaftLength`, `manholeShaftWidth` are empty in every row. The source publishes the columns and no
-  values, so treat them as absent rather than as unknown.
+  values, so treat them as absent.
 - `manholeCoverOpeningType`, `manholeCoverShapeType`, `manholeShaftMaterialType` carry one value throughout, so they cannot discriminate.
 - The upstream server answers from several backends that disagree about which
   layers exist. See the catalog's known-issues page.
@@ -111,7 +98,7 @@ FROM read_parquet('utilities_watermanhole/utilities_watermanhole.parquet')
 WHERE geometry IS NOT NULL;
 ```
 
-## Use the bbox column
+## Spatial filtering
 
 This file is Hilbert-ordered and carries a `bbox` struct with GeoParquet 1.1
 covering metadata. That combination makes row groups spatially coherent, so a

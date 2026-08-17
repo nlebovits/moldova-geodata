@@ -93,6 +93,10 @@
   "description:ru": "Здания (сооружения). Содержит 1 838 203 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
   "title:en": "Buildings (structures)",
   "description:en": "Buildings (structures). Holds 1 838 203 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
   "languages": [
     {
       "code": "ro",
@@ -173,8 +177,8 @@
     "documentation": {
       "href": "./README.md",
       "type": "text/markdown",
-      "file:size": 3685,
-      "file:checksum": "12202a2f359045eb410f7491eee1fd89e46738b2bacc9be52eba7aa62ae931b7162b",
+      "file:size": 3408,
+      "file:checksum": "12202f92aecdbed699018ea22b6a787268b3c321c5c8789e10d28afdc6b59cf774f0",
       "roles": [
         "documentation"
       ]

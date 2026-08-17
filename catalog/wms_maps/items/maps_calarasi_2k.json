@@ -53,6 +53,10 @@
     "title:en": "Călărași, topographic plan at 1:2 000",
     "description:en": "Călărași, topographic plan at 1:2 000. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",

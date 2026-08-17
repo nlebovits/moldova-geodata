@@ -1,32 +1,20 @@
 # AGENTS.md — Inundații cu probabilitatea de 1%
 
-Modelled flood extent for a 1% annual exceedance probability — the hundred-year
-flood — across **19 river systems**, covering 2,443.5 km².
-
-## Ce este / Что это / What this is
+## Despre date / О данных / About the data
 
 **RO.** Inundații cu probabilitatea de 1%. Conține 19 poligoane extrase din
 spațiul de lucru `risk` al serverului geodata.gov.md prin WFS 2.0.0 la data de
 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova
-TM (EPSG:4026). Fiind proiectate în metri, `ST_Area` întoarce metri pătrați,
-iar un predicat spațial scris pentru un dreptunghi WGS84 nu va găsi nimic și
-nu va semnala nicio eroare. Secțiunile de mai jos — interogări, schemă, note —
-sunt în engleză.
+TM (EPSG:4026).
 
 **RU.** Затопление с вероятностью 1%. Содержит 19 полигонов, извлечённых из
 рабочего пространства `risk` сервера geodata.gov.md через WFS 2.0.0 от
 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
-(EPSG:4026). Поскольку координаты проекционные и заданы в метрах, `ST_Area`
-возвращает квадратные метры, а пространственный предикат, записанный для
-прямоугольника в WGS84, не найдёт ничего и не выдаст ошибки. Разделы ниже —
-запросы, схема, примечания — на английском языке.
+(EPSG:4026).
 
 **EN.** Flooding, 1% annual probability. Holds 19 polygons extracted from the
 `risk` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates
-are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026). Being
-projected in metres, `ST_Area` returns square metres, and a spatial predicate
-written against a WGS84 envelope will match nothing without raising an error.
-The sections below — queries, schema, notes — are in English.
+are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Overview
 
@@ -42,7 +30,7 @@ version, no input data, no date of production, and no accuracy statement, so
 this catalog can tell you what the polygons say and nothing about how far to
 trust them. Treat them as indicative rather than regulatory.
 
-## Accessing the data
+## Access
 
 ```sql
 INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
@@ -54,7 +42,7 @@ FROM read_parquet(
 ORDER BY km2 DESC;
 ```
 
-## Schema & field notes
+## Schema
 
 | Column | Type | Notes |
 |---|---|---|
@@ -68,7 +56,7 @@ ORDER BY km2 DESC;
 Note `Lea_Balea`, which carries an underscore where the other names do not.
 That is the source's spelling and is preserved.
 
-## Data quality & usage notes
+## Data quality
 
 - **Nineteen rows, one per river system.** Each polygon is the whole modelled
   extent for that system, so a query about a place needs a spatial predicate

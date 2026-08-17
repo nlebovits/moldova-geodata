@@ -53,6 +53,10 @@
     "title:en": "Cahul, topographic plan at 1:2 000",
     "description:en": "Cahul, topographic plan at 1:2 000. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 524,
-      "file:checksum": "1220fd96c10fc25526dfede81a6c499ca4520f4ef03cbfb845cbd6d2a93162df800a"
+      "file:size": 21900,
+      "file:checksum": "1220928a54a9d206aace44574c806ea9f75c74be5ad0f23c0df8860975310c426f3c"
     }
   }
 }

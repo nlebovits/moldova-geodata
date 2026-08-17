@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Fălești, 2007, 20 cm",
     "description:en": "Orthoimagery Fălești, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5933,
-      "file:checksum": "12206b248c88b38e7d006b87810584ba0b39c180a7ff99ad6a0c30377e9840a3714c"
+      "file:size": 260347,
+      "file:checksum": "1220dc88edb0d960e9775d5217b54e0da8ffcd92a194e0bc020948593c3cfe287908"
     }
   }
 }

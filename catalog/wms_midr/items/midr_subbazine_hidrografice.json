@@ -53,6 +53,10 @@
     "title:en": "Hydrographic sub-basins",
     "description:en": "Hydrographic sub-basins. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 61699,
-      "file:checksum": "12209494bbf283530263f607d8a6693ce3778b612393af5fb684546f240ffc852f82"
+      "file:size": 66511,
+      "file:checksum": "12206a96425a0299c57daf928c342f0877d1c5ef7e835d0e5829dd0d79f17c505fda"
     }
   }
 }

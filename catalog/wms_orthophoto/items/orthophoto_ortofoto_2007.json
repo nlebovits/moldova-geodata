@@ -53,6 +53,10 @@
     "title:en": "2007, orthophoto of the Republic of Moldova",
     "description:en": "2007, orthophoto of the Republic of Moldova. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 348716,
-      "file:checksum": "12204fdb401b9c636503b8b85e953aec54889e3c05d68609b30461313d28cd2b4007"
+      "file:size": 375163,
+      "file:checksum": "12205cb0a0940d816bbe431cfb769aff127bc4a17b661ea42fab8c9dcdfa1da2be8c"
     }
   }
 }

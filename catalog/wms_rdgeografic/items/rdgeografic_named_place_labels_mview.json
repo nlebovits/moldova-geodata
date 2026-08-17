@@ -53,6 +53,10 @@
     "title:en": "Named place labels (materialised view)",
     "description:en": "Named place labels (materialised view). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 24104,
-      "file:checksum": "1220d6902ad885a730a3a94cf10f013cb2cf25e477aa291939c99bfba324ae1617a4"
+      "file:size": 198777,
+      "file:checksum": "1220fe4adfc30f44c6847784341340c3df572e89d160a9948431246b800c7cf03c53"
     }
   }
 }

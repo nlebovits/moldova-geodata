@@ -53,6 +53,10 @@
     "title:en": "Settlement group (scenario 1)",
     "description:en": "Settlement group (scenario 1). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 87089,
-      "file:checksum": "12209bb174a7f01e22b88b971eaa8d33afa1cfdadf1a88452e2352d8ba104eac144b"
+      "file:size": 98902,
+      "file:checksum": "12206518d37ff1a2f95401ff0453dea35a046d443bf2d7aea08f2e45f5207e867276"
     }
   }
 }

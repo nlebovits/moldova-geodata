@@ -11,10 +11,10 @@
   "title:ro": "Model digital al terenului și umbriri",
   "title:ru": "Цифровая модель рельефа и отмывка",
   "title:en": "Digital terrain model and hillshades",
-  "description": "Digital terrain model and hillshades. 12 layers published by geodata.gov.md over WMS only. WCS is disabled server-wide, so the elevation rasters cannot be retrieved. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
-  "description:en": "Digital terrain model and hillshades. 12 layers published by geodata.gov.md over WMS only. WCS is disabled server-wide, so the elevation rasters cannot be retrieved. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
-  "description:ro": "Model digital al terenului și umbriri. 12 straturi publicate de geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.",
-  "description:ru": "Цифровая модель рельефа и отмывка. 12 слоёв, публикуемых geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не зеркалируются.",
+  "description": "Digital terrain model and hillshades. 12 layers are published by geodata.gov.md through WMS only. The collection links to the live services; it contains no mirrored data.",
+  "description:en": "Digital terrain model and hillshades. 12 layers are published by geodata.gov.md through WMS only. The collection links to the live services; it contains no mirrored data.",
+  "description:ro": "Model digital al terenului și umbriri. 12 straturi publicate de geodata.gov.md doar prin WMS. Colecția conține legături către serviciile active, nu date oglindite.",
+  "description:ru": "Цифровая модель рельефа и отмывка. 12 слоёв опубликованы geodata.gov.md только через WMS. Коллекция содержит ссылки на действующие службы, а не зеркальные данные.",
   "license": "CC-BY-4.0",
   "updated": "2026-08-16T00:00:00Z",
   "extent": {
@@ -173,5 +173,9 @@
       "file:size": 50368,
       "file:checksum": "12202c5146ebce715b3cec3ae2d73674395fd4efc642c394c74c68512d9e32a6c4ff"
     }
+  },
+  "language": {
+    "code": "en",
+    "name": "English"
   }
 }

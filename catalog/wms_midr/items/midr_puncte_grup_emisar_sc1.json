@@ -53,6 +53,10 @@
     "title:en": "Outfall group points (scenario 1)",
     "description:en": "Outfall group points (scenario 1). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 96092,
-      "file:checksum": "122098a10a0f02b70d9d6e67d377ab7e2e9bec76e3cd26297aeeb8d2b043b723a40b"
+      "file:size": 110577,
+      "file:checksum": "12204938b86d6375101ee844a75115f055bb7f972dc92b9427d6347d758ccbb9c750"
     }
   }
 }

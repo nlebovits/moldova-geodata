@@ -153,10 +153,14 @@
   ],
   "title:ro": "Caroiaj geografic la scara 1:5 000, GK42",
   "description:ro": "Caroiaj geografic la scara 1:5 000, GK42. Conține 139 poligoane extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:ru": "Географическая сетка 1:5 000, Гаусса-Крюгера 1942",
-  "description:ru": "Географическая сетка 1:5 000, Гаусса-Крюгера 1942. Содержит 139 полигонов, извлечённых из рабочего пространства `caroiaj` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:en": "Geographic grid 1:5 000, Gauss-Krüger 1942",
-  "description:en": "Geographic grid 1:5 000, Gauss-Krüger 1942. Holds 139 polygons extracted from the `caroiaj` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Географическая сетка 1:5 000, Гаусса-Крюгера GK42",
+  "description:ru": "Географическая сетка 1:5 000, Гаусса-Крюгера GK42. Содержит 139 полигонов, извлечённых из рабочего пространства `caroiaj` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Geographic grid 1:5 000, Gauss–Krüger GK42",
+  "description:en": "Geographic grid 1:5 000, Gauss–Krüger GK42. Holds 139 polygons extracted from the `caroiaj` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
   "languages": [
     {
       "code": "ro",

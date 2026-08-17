@@ -197,6 +197,10 @@
   "description:ru": "Координатная сетка MOLDREF99, шаг 500 м. Содержит 13 012 полигонов, извлечённых из рабочего пространства `caroiaj` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
   "title:en": "Grid MOLDREF99, 500 m spacing",
   "description:en": "Grid MOLDREF99, 500 m spacing. Holds 13 012 polygons extracted from the `caroiaj` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
   "languages": [
     {
       "code": "ro",

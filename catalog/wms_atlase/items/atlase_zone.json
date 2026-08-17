@@ -53,6 +53,10 @@
     "title:en": "Seismic zones of the Republic of Moldova",
     "description:en": "Seismic zones of the Republic of Moldova. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 20386,
-      "file:checksum": "1220660857be967611eaa2af0eb28ecd530800ca4b849d9d4f14dd4d777dfbb42767"
+      "file:size": 27921,
+      "file:checksum": "1220147a21ba5600af2cf20b48d533a184bd283792a41dbb3745f36967e2ea70ce3a"
     }
   }
 }

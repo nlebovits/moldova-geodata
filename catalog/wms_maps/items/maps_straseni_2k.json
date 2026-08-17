@@ -53,6 +53,10 @@
     "title:en": "Strășeni, topographic plan at 1:2 000",
     "description:en": "Strășeni, topographic plan at 1:2 000. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 528,
-      "file:checksum": "12209b65bf29dc5fc257828d889ac3d09ceac0b2f74ff33e42aa88b68f92599ec79b"
+      "file:size": 29962,
+      "file:checksum": "1220f487b70c319b363b77e84b7d5ff4830bb086dbdf71a0d444af4aabaf52a1c297"
     }
   }
 }

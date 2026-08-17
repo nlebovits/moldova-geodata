@@ -53,6 +53,10 @@
     "title:en": "Water treatment plant",
     "description:en": "Water treatment plant. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5522,
-      "file:checksum": "122092ba32413922947f203fa9055f60b0be69ea1f4dc870ea406b156b3fecbd9a92"
+      "file:size": 10175,
+      "file:checksum": "12208b433c083e1781469cedcac19ada9fde669892edaba8a165d9bb079bde3c424f"
     }
   }
 }

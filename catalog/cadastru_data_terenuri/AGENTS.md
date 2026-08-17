@@ -1,36 +1,21 @@
 # AGENTS.md — Terenuri (parcele cadastrale)
 
-Moldova's cadastral parcels: **5,206,686 polygons**, the whole national parcel
-fabric. This is the largest and most consequential collection in the catalog.
-
-Every figure here was measured against this file, and every query was run
-before it was written.
-
-## Ce este / Что это / What this is
+## Despre date / О данных / About the data
 
 **RO.** Terenuri (parcele cadastrale). Conține 5 206 686 poligoane extrase din
 spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0
 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99
-/ Moldova TM (EPSG:4026). Fiind proiectate în metri, `ST_Area` întoarce metri
-pătrați, iar un predicat spațial scris pentru un dreptunghi WGS84 nu va găsi
-nimic și nu va semnala nicio eroare. Secțiunile de mai jos — interogări,
-schemă, note — sunt în engleză.
+/ Moldova TM (EPSG:4026).
 
 **RU.** Земельные участки (кадастровые парцеллы). Содержит 5 206 686
 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера
 geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной
-системе MOLDREF99 / Moldova TM (EPSG:4026). Поскольку координаты проекционные
-и заданы в метрах, `ST_Area` возвращает квадратные метры, а пространственный
-предикат, записанный для прямоугольника в WGS84, не найдёт ничего и не выдаст
-ошибки. Разделы ниже — запросы, схема, примечания — на английском языке.
+системе MOLDREF99 / Moldova TM (EPSG:4026).
 
 **EN.** Land parcels (cadastral parcels). Holds 5 206 686 polygons extracted
 from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on
 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM
-(EPSG:4026). Being projected in metres, `ST_Area` returns square metres, and a
-spatial predicate written against a WGS84 envelope will match nothing without
-raising an error. The sections below — queries, schema, notes — are in
-English.
+(EPSG:4026).
 
 ## Overview
 
@@ -48,9 +33,9 @@ every raion extent. The tiles overlap, so 11,036,391 raw rows deduplicate on
 
 Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**: projected, metric,
 unreprojected. `ST_Area` returns square metres with no conversion. A predicate
-written against a WGS84 envelope matches nothing and raises nothing.
+written against a WGS84 envelope returns no matches without an error.
 
-## Accessing the data
+## Access
 
 ```sql
 INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
@@ -64,7 +49,7 @@ LIMIT 10;
 
 547 MB. Filter or project columns before pulling it whole.
 
-## Schema & field notes
+## Schema
 
 | Column | Type | Notes |
 |---|---|---|
@@ -95,7 +80,7 @@ cover 1,080,574 parcels. Roughly one parcel in five has no usable land-use
 classification. The source does not explain the difference and neither does
 this catalog.
 
-## Data quality & usage notes
+## Data quality
 
 - **`aria` is text, not a number.** `0.14 ha` will not compare or sum. Use
   `ST_Area(geometry)` for metres, which agrees with `aria` on inspection:

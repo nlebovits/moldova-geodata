@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Dondușeni, 2007, 20 cm",
     "description:en": "Orthoimagery Dondușeni, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5836,
-      "file:checksum": "1220fe8c5c8f16157d39ffa7cc7baf75881fc5acc1fa5b33e1f1c928443ef315c95e"
+      "file:size": 322592,
+      "file:checksum": "122019bcfea101de12e9dfd6c7264693fc02b9fd572a8833e92b4ef0815e622424a2"
     }
   }
 }

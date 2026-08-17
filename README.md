@@ -1,70 +1,61 @@
 # moldova-geodata
 
-Metadata for a cloud-native mirror of Moldova's national geoportal,
-[geodata.gov.md](https://geodata.gov.md). The catalog publishes to
-[source.coop/nlebovits/moldova-geodata](https://source.coop/nlebovits/moldova-geodata).
+Metadata for a cloud-native copy of Moldova’s national geoportal,
+[geodata.gov.md](https://geodata.gov.md). Published data is available from
+[Source Cooperative](https://source.coop/nlebovits/moldova-geodata).
 
-This repository holds the STAC metadata and the tools that publish it. The data
-lives in object storage and never enters git.
+**RO.** Româna este limba principală a catalogului. Textele în rusă și engleză
+sunt traduceri. Acesta este un proiect independent, nu o publicație oficială a
+Agenției Geodezie, Cartografie și Cadastru (AGCC).
 
-## What is mirrored
+**RU.** Румынский язык является основным языком каталога. Русский и английский
+тексты — переводы. Это независимый проект, а не официальная публикация
+Агентства геодезии, картографии и кадастра (AGCC).
 
-The geoportal is run by Î.S. INGEOCAD for the Agenția Geodezie, Cartografie și
-Cadastru (AGCC), under Law 254/2016 on the national spatial data infrastructure
-and HG 212/2022.
+**EN.** Romanian is the catalog’s primary language. Russian and English are
+translations. This is an independent project, not an official AGCC publication.
 
-Its GeoServer answers WFS 2.0.0 on a per-workspace basis, covering 181 vector
-layers: cadastral parcels, buildings, addresses, the 2017 base map, CORINE land
-cover for 2000, 2018, and 2023, the state forest fund, flood and dam-break
-models, water and sewer networks, the geodetic network, map grids, and
-Chișinău's historic core.
+The repository contains STAC metadata and publishing tools. Data files are
+stored outside git.
 
-Coordinates are kept in the source system, MOLDREF99 / Moldova TM
-(EPSG:4026), which is projected and metric. Reprojection to Web Mercator
-happens only in the PMTiles, which need it to render.
+## Catalog contents
 
-## What is not mirrored
+The catalog contains 75 collections. Downloadable vector data comes from
+workspace-specific WFS 2.0.0 endpoints. It includes cadastral data, the 2017
+base map, CORINE land cover, forestry data, flood models, utility networks,
+map grids, and the national geodetic network.
 
-Roughly 144 layers cannot be downloaded from the public endpoints, and appear
-in the catalog as links to the live WMS rather than as data:
+Source coordinates are preserved as MOLDREF99 / Moldova TM (EPSG:4026).
+PMTiles are reprojected to Web Mercator for display.
 
-- `midr` — about 50 vector layers on national water and sanitation planning.
-  WFS is disabled for the workspace.
-- `atlase` and `rdgeografic` — thematic atlas layers and geographic names.
-  WFS is disabled.
-- `orthophoto` and `DTM` — 53 orthophoto layers from 2007 through 2021, and 22
-  terrain and hillshade layers. WCS is disabled server-wide, so no raster can
-  be retrieved at source resolution.
+Some portal layers cannot be downloaded. WFS is disabled for several
+workspaces, and WCS is disabled across the server. These layers are represented
+by `wms_*` collections that link to the live WMS service. They contain no
+mirrored data.
 
-The global WFS endpoint at `/geoserver/ows` reports `Service WFS is disabled`.
-Only workspace-scoped endpoints respond.
+## License and attribution
 
-## Licensing
+The catalog uses CC-BY-4.0 and attributes AGCC as the data owner and Î.S.
+INGEOCAD as the technical operator.
 
-The catalog is published under CC-BY-4.0, attributed to AGCC and Î.S.
-INGEOCAD.
+The source service declares `Fees: NONE` and `AccessConstraints: NONE`, but it
+does not publish license text. CC-BY-4.0 is therefore the mirror’s assertion,
+not a license statement from AGCC. See [known issues](docs/known-issues.md).
 
-The source declares `Fees: NONE` and `AccessConstraints: NONE` in its
-GetCapabilities response and publishes no license text anywhere. CC-BY-4.0 is
-therefore this mirror's assertion, not AGCC's. Each collection records that gap
-in its `processing_notes`. Confirmation has been requested from AGCC, and the
-license will be corrected if they state different terms.
+The INDS logo identifies the national spatial data infrastructure. It does not
+indicate endorsement of this mirror.
 
-The INDS logo identifies the national spatial data infrastructure the source
-portal belongs to. It does not indicate that AGCC endorses this mirror.
-
-## Working on this repository
+## Development
 
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install 'rashid==0.1.6' stac-check
 python3 tests/run_all.py
-python3 tools/publish.py             # dry run, uploads nothing
-python3 tools/publish.py --confirm   # needs AWS credentials
+python3 tools/publish.py             # dry run
+python3 tools/publish.py --confirm   # requires AWS credentials
 ```
 
-Pin the same `rashid` version CI uses. Version 0.1.4 lacks four rules that
-0.1.6 enforces, so an older validator will pass a catalog that CI rejects.
+Use the same `rashid` version as CI. Do not use `portolan push`; this catalog is
+published by `tools/publish.py`.
 
-Corrections are welcome as pull requests, including to metadata you believe is
-wrong about the source data.
+Corrections are welcome as pull requests.

@@ -44,8 +44,15 @@ three times and 475,466 bytes of imagery three times.
 
 A blank result is therefore not evidence that a layer is empty. It is evidence
 of nothing at all, and only repetition separates an empty layer from a busy
-server. `tools/translate_wms_items.py` retries until it gets pixels, and 136 of
+server. `tools/translate_wms_items.py` retries until it gets pixels, and 133 of
 the 147 item thumbnails came back on some attempt.
+
+The remaining 14 have no thumbnail, and the reasons are known rather than
+assumed. Ten are empty at the source: probing `harta_topografica_5k_sc1942` at
+nine positions across its own declared extent, at a scale inside its declared
+limit, returned content at none of them. Four declare a bounding box in the
+wrong place, which the next section covers. Retrying these further only costs
+requests: they are listed here instead.
 
 This is the third silent failure mode on this server, alongside deep WFS
 offsets that time out rather than refuse and pages that cap below the requested

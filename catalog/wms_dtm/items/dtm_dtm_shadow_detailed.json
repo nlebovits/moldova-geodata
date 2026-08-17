@@ -53,6 +53,10 @@
     "title:en": "DTM hillshade (detailed)",
     "description:en": "DTM hillshade (detailed). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 77315,
-      "file:checksum": "1220aa2d408ebd889127446ef6dffdd1ed17c811c5384e6cbaee12bf0b580412315a"
+      "file:size": 83123,
+      "file:checksum": "12201754818747d2d777703319d396e1bc7b12d27212e632951d7470960d5a52873c"
     }
   }
 }

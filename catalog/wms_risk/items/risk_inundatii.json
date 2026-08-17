@@ -53,6 +53,10 @@
     "title:en": "Flood probability",
     "description:en": "Flood probability. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 40229,
-      "file:checksum": "1220c00cfd35d98d7a4e22425af5fcc80e33c2992803ebfa711d3b8752b3b8b4f21f"
+      "file:size": 50476,
+      "file:checksum": "122054a0e8188196cb1bcf59ee6462d62e09ea12db1bb4c2bfeca372b6125fd9e2e3"
     }
   }
 }

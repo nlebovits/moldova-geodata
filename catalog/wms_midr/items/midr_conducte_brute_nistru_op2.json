@@ -53,6 +53,10 @@
     "title:en": "Raw water pipelines, Dniester (option 2)",
     "description:en": "Raw water pipelines, Dniester (option 2). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 40551,
-      "file:checksum": "12201dfa33e4fe07635c74d58515e2e96b111001f44d6fcb5d60458d8d71b6f7eb20"
+      "file:size": 68400,
+      "file:checksum": "1220095b3f770e96a1f9625864446b9d3247e6ee605449bceeaac65eb5e12a3f07ef"
     }
   }
 }

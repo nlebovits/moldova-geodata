@@ -53,6 +53,10 @@
     "title:en": "Reservoirs, Prut (option 2)",
     "description:en": "Reservoirs, Prut (option 2). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 25757,
-      "file:checksum": "1220d55b4a140aa92412ad67df00be619382d06a5f4ec55e608e605307fe0d980a00"
+      "file:size": 33039,
+      "file:checksum": "1220ccf72ed92cfe354a445a8ebe8dd5e70ad32a56b55320815ff0255ed55fbc6889"
     }
   }
 }

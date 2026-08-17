@@ -169,6 +169,10 @@
   "description:ru": "Основные породы (лесной фонд). Содержит 82 664 полигонов, извлечённых из рабочего пространства `moldsilva` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
   "title:en": "Principal tree species (forest fund)",
   "description:en": "Principal tree species (forest fund). Holds 82 664 polygons extracted from the `moldsilva` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
   "languages": [
     {
       "code": "ro",

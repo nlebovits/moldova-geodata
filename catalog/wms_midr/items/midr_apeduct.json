@@ -53,6 +53,10 @@
     "title:en": "Aqueduct",
     "description:en": "Aqueduct. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 16991,
-      "file:checksum": "1220e130616faf0968b6c5f4cc2463b78eebc69a9430e1b819691f34c337a182e994"
+      "file:size": 30009,
+      "file:checksum": "122032dcb5426c09e3d2ed1ec70716006fb06684a131e61b59098d3f9bc6325914b6"
     }
   }
 }

@@ -1,39 +1,20 @@
 # AGENTS.md — Corine Land Cover 2018
 
-Moldova's CORINE land cover for 2018: **15,962 polygons** classified to the
-standard three-level CLC nomenclature.
-
-This is the most immediately usable collection in the catalog, for one reason
-worth stating up front: **its codes are decoded.** Almost everywhere else on
-this server a coded column arrives with no code list, and the catalog carries
-the codes undescribed rather than guessing. Here the source ships `level_1`,
-`level_2`, and `level_3` as English text beside the numeric `code`, so the
-data explains itself.
-
-## Ce este / Что это / What this is
+## Despre date / О данных / About the data
 
 **RO.** Corine Land Cover 2018. Conține 15 962 poligoane extrase din spațiul
 de lucru `corine` al serverului geodata.gov.md prin WFS 2.0.0 la data de
 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova
-TM (EPSG:4026). Fiind proiectate în metri, `ST_Area` întoarce metri pătrați,
-iar un predicat spațial scris pentru un dreptunghi WGS84 nu va găsi nimic și
-nu va semnala nicio eroare. Secțiunile de mai jos — interogări, schemă, note —
-sunt în engleză.
+TM (EPSG:4026).
 
 **RU.** Corine Land Cover 2018. Содержит 15 962 полигонов, извлечённых из
 рабочего пространства `corine` сервера geodata.gov.md через WFS 2.0.0 от
 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM
-(EPSG:4026). Поскольку координаты проекционные и заданы в метрах, `ST_Area`
-возвращает квадратные метры, а пространственный предикат, записанный для
-прямоугольника в WGS84, не найдёт ничего и не выдаст ошибки. Разделы ниже —
-запросы, схема, примечания — на английском языке.
+(EPSG:4026).
 
 **EN.** Corine Land Cover 2018. Holds 15 962 polygons extracted from the
 `corine` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates
-are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026). Being
-projected in metres, `ST_Area` returns square metres, and a spatial predicate
-written against a WGS84 envelope will match nothing without raising an error.
-The sections below — queries, schema, notes — are in English.
+are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Overview
 
@@ -43,7 +24,7 @@ matching the server's own count.
 Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**: projected, metric,
 unreprojected. `ST_Area` returns square metres directly.
 
-## Accessing the data
+## Access
 
 ```sql
 INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
@@ -55,7 +36,7 @@ FROM read_parquet(
 LIMIT 10;
 ```
 
-## Schema & field notes
+## Schema
 
 | Column | Type | Notes |
 |---|---|---|
@@ -81,7 +62,7 @@ The most common level 3 classes are transitional woodland-scrub (2,854),
 pastures (2,704), fruit trees and berry plantations (1,890), non-irrigated
 arable land (1,836), and complex cultivation patterns (1,623).
 
-## Data quality & usage notes
+## Data quality
 
 - **Only 23 of the CLC nomenclature's 44 classes occur in Moldova.** The
   catalog's default style was trimmed to match: it shipped with 45 legend

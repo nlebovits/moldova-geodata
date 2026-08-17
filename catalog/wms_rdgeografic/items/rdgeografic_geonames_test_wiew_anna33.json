@@ -53,6 +53,10 @@
     "title:en": "Geographic names (test view)",
     "description:en": "Geographic names (test view). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 8393,
-      "file:checksum": "1220c439efb0250b37b404d01416754fd814e73e33c518a50832205d467551b954e3"
+      "file:size": 20217,
+      "file:checksum": "12200bc9d55c330b596a39d15a021ad76536a5f0d9e85321ddebb28606af59c155de"
     }
   }
 }

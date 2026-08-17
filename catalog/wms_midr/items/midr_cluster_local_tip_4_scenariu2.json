@@ -53,6 +53,10 @@
     "title:en": "Local cluster type 4 (scenario 2)",
     "description:en": "Local cluster type 4 (scenario 2). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 65748,
-      "file:checksum": "1220503e891f35195cd8823e36b21d2f4f8b5584de77812c789e0a0477f8c899e5f2"
+      "file:size": 77693,
+      "file:checksum": "12202442ca5a1fd1a13dff0c59bf54bba2d2fa1bc37a65e44344d93920570cbb8904"
     }
   }
 }

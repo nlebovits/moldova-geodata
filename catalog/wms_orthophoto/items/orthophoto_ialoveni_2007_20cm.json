@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Ialoveni, 2007, 20 cm",
     "description:en": "Orthoimagery Ialoveni, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5856,
-      "file:checksum": "122098543a53b39766b4bfa07f6e5b53ad9116ff81b4d5f89e7a0a8aa97587fd3a0f"
+      "file:size": 327421,
+      "file:checksum": "1220aa719e2850b74e72a0ba4d8820a7324542fe44e12676ed070eae89f06a31f8c8"
     }
   }
 }

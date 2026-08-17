@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Comrat, 2007, 20 cm",
     "description:en": "Orthoimagery Comrat, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5571,
-      "file:checksum": "122086afdf31fdea54635b49d81f9f5dbdabe9cfed4791e2bac75d3d33d5244afb48"
+      "file:size": 400104,
+      "file:checksum": "12208656e8996a25ec045efdec16564c93a28cc7ee61e0b1cabbcb2fdc8f596cf76b"
     }
   }
 }

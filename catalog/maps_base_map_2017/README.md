@@ -1,25 +1,18 @@
 # Harta de bază 2017 / Базовая карта 2017 / Base map 2017
 
-## Ce este aici / Что здесь / What is here
+## Despre date / О данных / About the data
 
-**RO.** Harta topografică națională de bază 2017, 12,127,863 entități unite
-din 87 straturi WFS publicate separat pe clase de obiecte. Filtrați pe
-`layer_name` pentru o clasă de obiecte. Coordonatele sunt păstrate în
+**RO.** Harta topografică națională de bază 2017 conține 12,127,863 entități
+reunite din 87 straturi WFS. Filtrați după `layer_name`. Coordonatele rămân în
 MOLDREF99 / Moldova TM (EPSG:4026).
 
-**RU.** Национальная топографическая базовая карта 2017 года, 12,127,863
-объектов, объединённых из 87 слоёв WFS, публикуемых по классам объектов.
-Фильтруйте по `layer_name`. Координаты сохранены в MOLDREF99 / Moldova TM
-(EPSG:4026).
+**RU.** Национальная топографическая базовая карта 2017 года содержит
+12,127,863 объектов, объединённых из 87 слоёв WFS. Фильтруйте по `layer_name`.
+Координаты сохранены в MOLDREF99 / Moldova TM (EPSG:4026).
 
-**EN.** The 2017 national topographic base map 12,127,863 features merged from
-87 WFS layers that the source publishes separately by feature class. Those
-layers share one schema and differ only in what they contain, so they are
-carried here as a single collection with a `layer_name` column rather than as
-87 near-identical collections. Filter on `layer_name` for a feature class, or
-on `source_layer` for the exact WFS layer a row came from. Three assets, one
-per geometry type. Coordinates are kept in the source system, MOLDREF99 /
-Moldova TM (EPSG:4026).
+**EN.** The 2017 national topographic base map contains 12,127,863 features
+merged from 87 WFS layers. Filter by `layer_name`. Coordinates remain in
+MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Assets
 

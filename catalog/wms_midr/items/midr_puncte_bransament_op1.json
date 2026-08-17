@@ -53,6 +53,10 @@
     "title:en": "Connection points (option 1)",
     "description:en": "Connection points (option 1). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 43475,
-      "file:checksum": "12203e6ff56cfe8f0a5c618218c326f73393b4d5ce1dfe6b413df953c5c29c5f1faf"
+      "file:size": 55322,
+      "file:checksum": "1220c7ebc55ac3f855d04ee532290780fb3936242e83713eed59a5f4ffd09c6a6025"
     }
   }
 }

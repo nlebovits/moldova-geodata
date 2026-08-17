@@ -53,6 +53,10 @@
     "title:en": "Collector points, pumping-station group (scenario 1)",
     "description:en": "Collector points, pumping-station group (scenario 1). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 116865,
-      "file:checksum": "12200af65b8079b75cac7b3f2b51733f8fcc7d4cbc1e17893fca5194a124a56f9595"
+      "file:size": 131127,
+      "file:checksum": "1220c6afb2f284645ef8c249d77c0c3c4e88e8f81ed0e611789765409ed8d1613de0"
     }
   }
 }

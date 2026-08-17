@@ -53,6 +53,10 @@
     "title:en": "Trunk water mains (option 2)",
     "description:en": "Trunk water mains (option 2). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 37739,
-      "file:checksum": "12200553c83889ea44b0d46a25c0f88a50403f695dfd44c6fc0f28416b9df23d8837"
+      "file:size": 46149,
+      "file:checksum": "1220317ca66658ba721a2280bff34228d17c692a230381ca85de583c9cf55893f3f5"
     }
   }
 }

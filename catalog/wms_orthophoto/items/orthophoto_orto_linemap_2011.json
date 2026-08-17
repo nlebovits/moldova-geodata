@@ -53,6 +53,10 @@
     "title:en": "2011, orthophoto LineMap",
     "description:en": "2011, orthophoto LineMap. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 66666,
-      "file:checksum": "122050daf36f624a28f166ef741a3b1bf015bd6b664ce487c3c4dd69d78d956bd3a3"
+      "file:size": 453090,
+      "file:checksum": "122017aaf90b6375d337f64e2b53f3e6b9c233c30a42c95576de96d364fdaeb4a2cf"
     }
   }
 }

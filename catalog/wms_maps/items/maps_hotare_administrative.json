@@ -53,6 +53,10 @@
     "title:en": "Administrative boundaries and names",
     "description:en": "Administrative boundaries and names. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 80413,
-      "file:checksum": "1220ddd9107c40413a343c54ef903ca6b4043c3063fc7a9cc382e44274e99f5491df"
+      "file:size": 95057,
+      "file:checksum": "12205666b5fb9b71bf8fa59ec9e248506b9fc09afa9981a2f8ed88079da53bc4bccd"
     }
   }
 }

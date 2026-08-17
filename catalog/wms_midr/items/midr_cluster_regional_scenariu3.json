@@ -53,6 +53,10 @@
     "title:en": "Regional cluster (scenario 3)",
     "description:en": "Regional cluster (scenario 3). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 47045,
-      "file:checksum": "1220503918935a0d5461a42f99786499cdf710b3ea0f28bb65ec64d69c9afd1fa9ea"
+      "file:size": 62416,
+      "file:checksum": "12207fdc1385945db8365a63c51b16bce72b24b96b8063a03899ec2544d2e560b812"
     }
   }
 }

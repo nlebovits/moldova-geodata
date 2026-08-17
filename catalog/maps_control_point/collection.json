@@ -167,6 +167,10 @@
   "description:ru": "Карта 1:50 000: Контрольный пункт (точка). Содержит 723 точек, извлечённых из рабочего пространства `maps` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
   "title:en": "Map 1:50 000: Control (point)",
   "description:en": "Map 1:50 000: Control (point). Holds 723 points extracted from the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "en",
+    "name": "English"
+  },
   "languages": [
     {
       "code": "ro",

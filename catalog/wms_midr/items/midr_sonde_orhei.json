@@ -53,6 +53,10 @@
     "title:en": "Boreholes, Orhei",
     "description:en": "Boreholes, Orhei. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 13209,
-      "file:checksum": "1220cabb580803ef7b58aae585a826be424c9f68b4fceffafcc4f790ae09f5e132ee"
+      "file:size": 51056,
+      "file:checksum": "1220923c3af7c614fa826d5d174086e715506f00fd7c3d7585586f8fde0f82c76276"
     }
   }
 }

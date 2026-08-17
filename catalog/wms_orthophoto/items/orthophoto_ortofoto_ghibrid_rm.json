@@ -53,6 +53,10 @@
     "title:en": "Orthophoto, central and southern Moldova",
     "description:en": "Orthophoto, central and southern Moldova. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 131337,
-      "file:checksum": "12207b3864e211fb490b3dcfd391e2861fb7795061d4d3a9709416226a7b93c406bf"
+      "file:size": 142482,
+      "file:checksum": "1220c456ddc743aa00d2ef276c96dcdf537f5b055042983fd757db57e2c1ceba1acd"
     }
   }
 }

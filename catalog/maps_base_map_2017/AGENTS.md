@@ -1,43 +1,18 @@
 # AGENTS.md — Base map 2017
 
-Moldova's 2017 national topographic base map: **12,127,863 features** merged
-from 88 WFS layers into one collection.
+## Despre date / О данных / About the data
 
-The source publishes this as 88 separate layers, one per feature class —
-`fence`, `veranda`, `chimney_edge`, `roof_area` — which share a single schema
-and differ only in what they contain. That is how GeoServer publishes a CAD
-drawing, not how the data is modelled. Here it is one collection you filter,
-which is the question a reader actually asks.
+**RO.** Harta topografică națională de bază 2017 conține 12,127,863 entități
+reunite din 87 straturi WFS. Filtrați după `layer_name`. Coordonatele rămân în
+MOLDREF99 / Moldova TM (EPSG:4026).
 
-## Ce este / Что это / What this is
+**RU.** Национальная топографическая базовая карта 2017 года содержит
+12,127,863 объектов, объединённых из 87 слоёв WFS. Фильтруйте по `layer_name`.
+Координаты сохранены в MOLDREF99 / Moldova TM (EPSG:4026).
 
-**RO.** Harta topografică națională de bază 2017, 12,127,863 entități unite
-din 87 straturi WFS publicate separat pe clase de obiecte. Filtrați pe
-`layer_name` pentru o clasă de obiecte. Coordonatele sunt păstrate în
-MOLDREF99 / Moldova TM (EPSG:4026). Fiind proiectate în metri, `ST_Area`
-întoarce metri pătrați, iar un predicat spațial scris pentru un dreptunghi
-WGS84 nu va găsi nimic și nu va semnala nicio eroare. Secțiunile de mai jos —
-interogări, schemă, note — sunt în engleză.
-
-**RU.** Национальная топографическая базовая карта 2017 года, 12,127,863
-объектов, объединённых из 87 слоёв WFS, публикуемых по классам объектов.
-Фильтруйте по `layer_name`. Координаты сохранены в MOLDREF99 / Moldova TM
-(EPSG:4026). Поскольку координаты проекционные и заданы в метрах, `ST_Area`
-возвращает квадратные метры, а пространственный предикат, записанный для
-прямоугольника в WGS84, не найдёт ничего и не выдаст ошибки. Разделы ниже —
-запросы, схема, примечания — на английском языке.
-
-**EN.** The 2017 national topographic base map 12,127,863 features merged from
-87 WFS layers that the source publishes separately by feature class. Those
-layers share one schema and differ only in what they contain, so they are
-carried here as a single collection with a `layer_name` column rather than as
-87 near-identical collections. Filter on `layer_name` for a feature class, or
-on `source_layer` for the exact WFS layer a row came from. Three assets, one
-per geometry type. Coordinates are kept in the source system, MOLDREF99 /
-Moldova TM (EPSG:4026). Being projected in metres, `ST_Area` returns square
-metres, and a spatial predicate written against a WGS84 envelope will match
-nothing without raising an error. The sections below — queries, schema, notes
-— are in English.
+**EN.** The 2017 national topographic base map contains 12,127,863 features
+merged from 87 WFS layers. Filter by `layer_name`. Coordinates remain in
+MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Overview
 
@@ -49,13 +24,13 @@ geometry cleanly:
 
 | Asset | Features | Feature classes |
 |---|---|---|
-| `base_map_2017_line.parquet` | 5,954,984 | 69 |
+| `line/` (8 partition files) | 5,954,984 | 69 |
 | `base_map_2017_area.parquet` | 3,327,484 | 7 |
 | `base_map_2017_point.parquet` | 2,845,395 | 19 real, plus noise (see below) |
 
 The line asset is partitioned; the others are single files.
 
-## Accessing the data
+## Access
 
 ```sql
 INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
@@ -64,12 +39,12 @@ INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
 SELECT layer_name, count(*) AS n
 FROM read_parquet(
   'https://data.source.coop/nlebovits/moldova-geodata/'
-  || 'maps_base_map_2017/base_map_2017_line.parquet')
+  || 'maps_base_map_2017/line/*/*.parquet')
 GROUP BY layer_name
 ORDER BY n DESC;
 ```
 
-## Schema & field notes
+## Schema
 
 | Column | Type | Notes |
 |---|---|---|
@@ -109,7 +84,7 @@ FROM read_parquet('maps_base_map_2017/base_map_2017_point.parquet')
 WHERE layer_name = 'spot_height_peak';
 ```
 
-## Data quality & usage notes
+## Data quality
 
 - **Some `z` values are impossible.** Spot heights run from -2 m to 9,610 m,
   and Moldova's highest point is 430 m. The roof polygons, by contrast, top out
@@ -129,7 +104,7 @@ WHERE layer_name = 'spot_height_peak';
 - `layer` and `medium` are codes the source never defines. They are carried
   verbatim.
 
-## Use the bbox column
+## Spatial filtering
 
 Every asset here is Hilbert-ordered with GeoParquet 1.1 covering metadata, and
 DuckDB will not use it unless you write the predicate. On this catalog that is
@@ -139,7 +114,7 @@ worth between 3x and 15x:
 INSTALL spatial; LOAD spatial;
 
 SELECT layer_name, count(*)
-FROM read_parquet('maps_base_map_2017/base_map_2017_line.parquet')
+FROM read_parquet('maps_base_map_2017/line/*/*.parquet')
 WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
   AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
 GROUP BY layer_name
@@ -165,7 +140,7 @@ Contours for a window, prefiltered:
 
 ```sql
 SELECT z, ST_Length(geometry) AS length_m
-FROM read_parquet('maps_base_map_2017/base_map_2017_line.parquet')
+FROM read_parquet('maps_base_map_2017/line/*/*.parquet')
 WHERE layer_name = 'contour_line'
   AND bbox.xmin >= 200000 AND bbox.xmax <= 210000
   AND bbox.ymin >= 180000 AND bbox.ymax <= 190000;

@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Taraclia, 2007, 20 cm",
     "description:en": "Orthoimagery Taraclia, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5756,
-      "file:checksum": "1220cfb0563a1a76fc1ab45587fb05b011c210d5ff53a28320e7a9a8ae591b1c6ca3"
+      "file:size": 402309,
+      "file:checksum": "1220c1672ffdfd2098bfb81c12f6814c5b397d1d7724707ba54c1ffab57f4ba30af2"
     }
   }
 }

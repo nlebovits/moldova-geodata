@@ -1,20 +1,20 @@
-# Caroiaj geografic la scara 1:10 000, GK63 / Географическая сетка 1:10 000, Гаусса-Крюгера 1963 / Geographic grid 1:10 000, Gauss-Krüger 1963
+# Caroiaj geografic la scara 1:10 000, GK63 / Географическая сетка 1:10 000, Гаусса-Крюгера GK63 / Geographic grid 1:10 000, Gauss–Krüger GK63
 
 ![features](https://img.shields.io/badge/features-blue)
 
-## Ce este aici / Что здесь / What is here
+## Despre date / О данных / About the data
 
 **RO.** Caroiaj geografic la scara 1:10 000, GK63. Conține 1 324 poligoane
 extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS
 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă
 MOLDREF99 / Moldova TM (EPSG:4026).
 
-**RU.** Географическая сетка 1:10 000, Гаусса-Крюгера 1963. Содержит 1 324
+**RU.** Географическая сетка 1:10 000, Гаусса-Крюгера GK63. Содержит 1 324
 полигонов, извлечённых из рабочего пространства `caroiaj` сервера
 geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной
 системе MOLDREF99 / Moldova TM (EPSG:4026).
 
-**EN.** Geographic grid 1:10 000, Gauss-Krüger 1963. Holds 1 324 polygons
+**EN.** Geographic grid 1:10 000, Gauss–Krüger GK63. Holds 1 324 polygons
 extracted from the `caroiaj` workspace of geodata.gov.md over WFS 2.0.0 on
 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM
 (EPSG:4026).
@@ -66,7 +66,7 @@ print(gdf.head())
 
 ## Processing Notes
 
-Extracted from the workspace-scoped WFS 2.0.0 endpoint for `caroiaj:Caroiaj_10K_GK63` on 2026-08-16. The global WFS endpoint at /geoserver/ows reports "Service WFS is disabled"; only workspace-scoped endpoints respond. Coordinates are kept in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), and reprojected to Web Mercator only in the PMTiles. The service declares Fees: NONE and AccessConstraints: NONE and publishes no license text, so CC-BY-4.0 is asserted by this mirror rather than by AGCC. Romanian is authoritative: the Russian and English strings are translations by the catalog maintainer, built from the term table in docs/terms.json.
+Extracted from the workspace-scoped WFS 2.0.0 endpoint for `caroiaj:Caroiaj_10K_GK63` on 2026-08-16. The global WFS endpoint at `/geoserver/ows` is disabled. Use the workspace-specific endpoint. GeoParquet keeps MOLDREF99 / Moldova TM (EPSG:4026). PMTiles use Web Mercator. The service declares `Fees: NONE` and `AccessConstraints: NONE` but publishes no license text. CC-BY-4.0 is the mirror’s assertion, not AGCC’s. Romanian is authoritative. Russian and English are translations based on `docs/terms.json`.
 
 ## Attribution
 
@@ -82,7 +82,7 @@ Nissim Lebovits <nlebovits@pm.me>
 
 ## Known Issues
 
-The geodata.gov.md GeoServer answers from several backends whose configurations disagree, so a single GetCapabilities request is a sample rather than an inventory. The layer list published here is the union of repeated polls; see docs/layer-union.json. The service publishes no code lists for its coded columns, so any column whose values are codes is carried through undecoded rather than guessed at. WFS is disabled for the midr, atlase, and rdgeografic workspaces and WCS is disabled server-wide, so those layers are linked as live services rather than mirrored.
+The GeoServer backends return inconsistent metadata. One `GetCapabilities` response is not a complete inventory. The catalog uses the union of repeated polls; see `docs/layer-union.json`. The service publishes no code lists. Coded values are preserved without interpretation. WFS is disabled for `midr`, `atlase`, and `rdgeografic`; WCS is disabled server-wide. These layers are linked as live services and are not mirrored.
 
 ---
 

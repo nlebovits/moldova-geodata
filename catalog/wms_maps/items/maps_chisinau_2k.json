@@ -67,7 +67,11 @@
         "name": "English"
       }
     ],
-    "wms:source_title": "Chișinău, plan topografic la scara 1:2 000"
+    "wms:source_title": "Chișinău, plan topografic la scara 1:2 000",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    }
   },
   "links": [
     {
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 3793,
-      "file:checksum": "12201967eb190e4f3b5a4ef70d7d5d6279b7333b75e79867ea74301c67a01bb8bb20"
+      "file:size": 30953,
+      "file:checksum": "12200678e2abcad2e0c6190eddcefdc3ea4eecbdfd3467cd42ae62d9b0d2917e5c2f"
     }
   }
 }

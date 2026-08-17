@@ -157,6 +157,10 @@
   "description:ru": "Координатная сетка MOLDREF99-GRS80, 2500 м. Содержит 25 600 полигонов, извлечённых из рабочего пространства `caroiaj` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
   "title:en": "Grid MOLDREF99-GRS80, 2500 m",
   "description:en": "Grid MOLDREF99-GRS80, 2500 m. Holds 25 600 polygons extracted from the `caroiaj` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
   "languages": [
     {
       "code": "ro",

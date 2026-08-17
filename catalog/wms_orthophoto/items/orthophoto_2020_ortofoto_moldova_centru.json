@@ -53,6 +53,10 @@
     "title:en": "2020, orthophoto of Moldova, centre",
     "description:en": "2020, orthophoto of Moldova, centre. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 89469,
-      "file:checksum": "12200af409d9cb5616983d635e9d7c4f85fcc9d7b1eda67c105b6cd923e6248e9019"
+      "file:size": 784909,
+      "file:checksum": "122058f288612d02180660b0b9b721bc4989258d93c515a5753a02de2596a0b4b195"
     }
   }
 }

@@ -53,6 +53,10 @@
     "title:en": "Boreholes, Moldova",
     "description:en": "Boreholes, Moldova. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 48081,
-      "file:checksum": "122074745b2d2ea3110c99ca223129ea37ed766139ea050fc8d8b980e3f0b1ce9516"
+      "file:size": 87014,
+      "file:checksum": "12204d52d53a845a53654fa29eebbefe0e1bf6bb0e0096dee4d4a5dfc5cc8c072363"
     }
   }
 }

@@ -53,6 +53,10 @@
     "title:en": "Settlements (water section, final)",
     "description:en": "Settlements (water section, final). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 63112,
-      "file:checksum": "1220873ba92d105a1ba505de6d86851b7440eff704c65d319ced4b8cd5f86f94656a"
+      "file:size": 73315,
+      "file:checksum": "1220953b68a136e7c158942ebba644426e866be35763fcbbbf1d9072a850eb63f2ff"
     }
   }
 }

@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Orhei, 2007, 20 cm",
     "description:en": "Orthoimagery Orhei, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 6204,
-      "file:checksum": "122039ceac462c6eeb72fe5329f9fef6315eda4acade52eb1d3c3de1a7c4390d3078"
+      "file:size": 348583,
+      "file:checksum": "122044e7fa91f2279b753e455bd778dc544b8b765bf9bf85973d18cd99452ac5ca68"
     }
   }
 }

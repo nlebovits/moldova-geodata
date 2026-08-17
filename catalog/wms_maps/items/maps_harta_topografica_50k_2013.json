@@ -53,6 +53,10 @@
     "title:en": "Topographic map at 1:50 000, 2013",
     "description:en": "Topographic map at 1:50 000, 2013. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 363934,
-      "file:checksum": "122012a539b9ca064a5b05dd318e4a031f74c0df18d16b9ec840f1fb8624ee083eef"
+      "file:size": 389219,
+      "file:checksum": "1220bc7e69588188a42fe0359e4de37bbe1afbfa7150b9ba26ba63c1df5ac4073be2"
     }
   }
 }

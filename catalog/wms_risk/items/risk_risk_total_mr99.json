@@ -53,6 +53,10 @@
     "title:en": "Flood risks",
     "description:en": "Flood risks. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 7180,
-      "file:checksum": "122008e59044c9c5b3628a1e0a0a4f03875a472cbb12f82b70b08abcc5ec755d56bc"
+      "file:size": 9883,
+      "file:checksum": "1220807c584ac7809d8c3191f0192be9ca46c10dcb948162a92156ef4f41afac3dc8"
     }
   }
 }

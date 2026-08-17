@@ -53,6 +53,10 @@
     "title:en": "Seismicity isolines",
     "description:en": "Seismicity isolines. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5397,
-      "file:checksum": "122078dc5fb408e7990472eec12d6419d3f5538e042892de61bf32134439d8adc8b5"
+      "file:size": 9406,
+      "file:checksum": "122069e31326f8e240c7ff8fe907ff76ea2f2a5d1888970a4146a6ced83d8db8d4f3"
     }
   }
 }

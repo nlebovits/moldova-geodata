@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Sîngerei, 2007, 20 cm",
     "description:en": "Orthoimagery Sîngerei, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5824,
-      "file:checksum": "1220fcbba03ac65a950e7df39a73dc6244e7381e4f578ea3f94f2934129fb1e26d10"
+      "file:size": 545856,
+      "file:checksum": "122027d7e74c44c253495ac11f3c970625af316c776975dcf85ee99e1cb474b571ac"
     }
   }
 }

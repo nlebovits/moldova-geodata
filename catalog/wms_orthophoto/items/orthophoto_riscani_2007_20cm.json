@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Rîșcani, 2007, 20 cm",
     "description:en": "Orthoimagery Rîșcani, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -104,16 +108,6 @@
       "roles": [
         "overview"
       ]
-    },
-    "thumbnail": {
-      "href": "./orthophoto_riscani_2007_20cm.thumb.png",
-      "type": "image/png",
-      "title": "Thumbnail for Ortoimagini Rîșcani, 2007, 20 cm",
-      "roles": [
-        "thumbnail"
-      ],
-      "file:size": 6140,
-      "file:checksum": "1220e8c89db08e7b5b1b46c94f769c39768dd2c3e8d1e3d77cf4e915b4baca0e5a52"
     }
   }
 }

@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Chișinău, 2007, 20 cm",
     "description:en": "Orthoimagery Chișinău, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 11718,
-      "file:checksum": "12208c5f3e5dfd636a738df215f512bbb0f0bee4bfc54fd607a7433de408729fff96"
+      "file:size": 558773,
+      "file:checksum": "1220cc6e3296d45f709381e97e446567d028dbfed75120eab37f9fc3656d58dbc363"
     }
   }
 }

@@ -53,6 +53,10 @@
     "title:en": "Wastewater treatment plants",
     "description:en": "Wastewater treatment plants. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 9331,
-      "file:checksum": "12204d98de799eabdb826bd7ca1fe65968d29cddc4e5c231f3b32de3d9fb67fd9cb8"
+      "file:size": 14058,
+      "file:checksum": "12207cb4f10b70eb3c4c1ece526b085de4c3eeebbdb938d1b1d151d7a1225fec7dd6"
     }
   }
 }

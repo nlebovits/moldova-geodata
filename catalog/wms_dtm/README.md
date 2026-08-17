@@ -1,20 +1,18 @@
 # Model digital al terenului și umbriri / Цифровая модель рельефа и отмывка / Digital terrain model and hillshades
 
-## Ce este aici / Что здесь / What is here
+## Despre date / О данных / About the data
 
 **RO.** Model digital al terenului și umbriri. 12 straturi publicate de
-geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar
-datele nu sunt oglindite.
+geodata.gov.md doar prin WMS. Colecția conține legături către serviciile
+active, nu date oglindite.
 
-**RU.** Цифровая модель рельефа и отмывка. 12 слоёв, публикуемых
-geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не
-зеркалируются.
+**RU.** Цифровая модель рельефа и отмывка. 12 слоёв опубликованы
+geodata.gov.md только через WMS. Коллекция содержит ссылки на действующие
+службы, а не зеркальные данные.
 
-**EN.** Digital terrain model and hillshades. 12 layers published by
-geodata.gov.md over WMS only. WCS is disabled server-wide, so the elevation
-rasters cannot be retrieved. The layers are listed here with links to the live
-service so the catalog reflects what the portal actually holds, but no data is
-mirrored and no asset in this collection is downloadable.
+**EN.** Digital terrain model and hillshades. 12 layers are published by
+geodata.gov.md through WMS only. The collection links to the live services; it
+contains no mirrored data.
 
 ## Getting the imagery anyway
 
@@ -38,9 +36,8 @@ for the material behind these layers.
 
 ## Why it is listed at all
 
-Omitting these layers would misrepresent what the portal holds. Listing them as
-mirrored would be worse. Recording them as visible-but-unavailable is the only
-honest option, and it tells a reader where to look next.
+These entries show that the layers exist while making their access limits
+explicit. Use the linked WMS service for rendered images.
 
 See
 [known-issues.md](https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md)

@@ -2,7 +2,7 @@
 
 ![features](https://img.shields.io/badge/features-blue) ![adrese](https://img.shields.io/badge/adrese-blue) ![delimitarea2003](https://img.shields.io/badge/delimitarea2003-blue) ![hcsectoarerm](https://img.shields.io/badge/hcsectoarerm-blue)
 
-## Ce este aici / Что здесь / What is here
+## Despre date / О данных / About the data
 
 **RO.** Terenuri (parcele cadastrale). Conține 5 206 686 poligoane extrase din
 spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0

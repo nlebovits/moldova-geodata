@@ -53,6 +53,10 @@
     "title:en": "Treatment-plant group points (scenario 1)",
     "description:en": "Treatment-plant group points (scenario 1). A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 55391,
-      "file:checksum": "122059f3bb485cf12d41298fbcf99521750568623720f0dfaf3ad9856dcaee736ca6"
+      "file:size": 64502,
+      "file:checksum": "12200024d1c22d102c7d340ababe798f6fdd8bc48808650d0001e7d5181f1f22e03c"
     }
   }
 }

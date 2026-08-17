@@ -53,6 +53,10 @@
     "title:en": "Orthoimagery Leova, 2007, 20 cm",
     "description:en": "Orthoimagery Leova, 2007, 20 cm. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5594,
-      "file:checksum": "1220d2bc70a2725c1f453aed49f051a42470fa369d1a1b77d2bfdcc3394d04e98ece"
+      "file:size": 285938,
+      "file:checksum": "12208540a84993dddd828031edb02b0df75918505cc134b7b9e1a2e9cf33dea4111b"
     }
   }
 }

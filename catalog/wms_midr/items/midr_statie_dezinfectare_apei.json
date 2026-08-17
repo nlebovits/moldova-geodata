@@ -53,6 +53,10 @@
     "title:en": "Water disinfection plant",
     "description:en": "Water disinfection plant. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 4794,
-      "file:checksum": "122060908ba64159df39182ca0531d6a6aec57ce9bed4b04155188694ba7497d5298"
+      "file:size": 9854,
+      "file:checksum": "1220367301cba63d8c48ab13bd673dc019c364bfc0e3172ef0426232495e88e01975"
     }
   }
 }

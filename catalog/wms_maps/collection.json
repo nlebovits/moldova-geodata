@@ -11,10 +11,10 @@
   "title:ro": "Hărți topografice și straturi rasterizate",
   "title:ru": "Топографические карты и растровые слои",
   "title:en": "Topographic maps and raster layers",
-  "description": "Topographic maps and raster layers. 26 layers published by geodata.gov.md over WMS only. These layers are published as rasters or layer groups and are not offered over WFS. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
-  "description:en": "Topographic maps and raster layers. 26 layers published by geodata.gov.md over WMS only. These layers are published as rasters or layer groups and are not offered over WFS. The layers are listed here with links to the live service so the catalog reflects what the portal actually holds, but no data is mirrored and no asset in this collection is downloadable.",
-  "description:ro": "Hărți topografice și straturi rasterizate. 26 straturi publicate de geodata.gov.md doar prin WMS. Serviciile sunt indicate prin legături, dar datele nu sunt oglindite.",
-  "description:ru": "Топографические карты и растровые слои. 26 слоёв, публикуемых geodata.gov.md только через WMS. Приведены ссылки на службы, но данные не зеркалируются.",
+  "description": "Topographic maps and raster layers. 26 layers are published by geodata.gov.md through WMS only. The collection links to the live services; it contains no mirrored data.",
+  "description:en": "Topographic maps and raster layers. 26 layers are published by geodata.gov.md through WMS only. The collection links to the live services; it contains no mirrored data.",
+  "description:ro": "Hărți topografice și straturi rasterizate. 26 straturi publicate de geodata.gov.md doar prin WMS. Colecția conține legături către serviciile active, nu date oglindite.",
+  "description:ru": "Топографические карты и растровые слои. 26 слоёв опубликованы geodata.gov.md только через WMS. Коллекция содержит ссылки на действующие службы, а не зеркальные данные.",
   "license": "CC-BY-4.0",
   "updated": "2026-08-16T00:00:00Z",
   "extent": {
@@ -250,12 +250,17 @@
     "thumbnail": {
       "href": "./thumbnail.png",
       "type": "image/png",
-      "title": "WMS rendering of maps:Curbe_Linemap_2011",
+      "title": "Thumbnail for Topographic maps and raster layers",
       "roles": [
         "thumbnail"
       ],
-      "file:size": 3906,
-      "file:checksum": "12208c506378e3b3421bb345a8b00fa7dd3b5ba6991c63ca96f3ce7f1baeb47bb128"
+      "file:size": 29962,
+      "file:checksum": "1220f487b70c319b363b77e84b7d5ff4830bb086dbdf71a0d444af4aabaf52a1c297",
+      "description": "Rendered from the layer 'Strășeni, plan topografic la scara 1:2 000', one of this collection's items."
     }
+  },
+  "language": {
+    "code": "en",
+    "name": "English"
   }
 }

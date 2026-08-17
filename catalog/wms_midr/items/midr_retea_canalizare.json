@@ -53,6 +53,10 @@
     "title:en": "Sewerage network",
     "description:en": "Sewerage network. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 4920,
-      "file:checksum": "1220794eeba362f7b323b8e2f0ab6acf90d803cc50e12d026705b4a7980db3622563"
+      "file:size": 15800,
+      "file:checksum": "12201e563fac2b3dd1740c67f669cd0dc9c2dcbd984ecb833b62e41e93fefe4b1381"
     }
   }
 }

@@ -53,6 +53,10 @@
     "title:en": "Orhei, topographic plan at 1:2 000",
     "description:en": "Orhei, topographic plan at 1:2 000. A layer published by geodata.gov.md over WMS only. There is no downloadable data: only images rendered through GetMap.",
     "processing_notes": "Romanian is authoritative and is the title the source publishes. Russian and English are derived translations, recorded in docs/terms.json and correctable by pull request.",
+    "language": {
+      "code": "ro",
+      "name": "Română"
+    },
     "languages": [
       {
         "code": "ro",
@@ -112,8 +116,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 515,
-      "file:checksum": "1220c4a0cfac7a165363c819798ef6410ac30045376191a8f3b651e14d4ef15b83be"
+      "file:size": 11543,
+      "file:checksum": "1220fc955261c620f33d8c9bda36bcd728fb728effaad6fbd8e19a8ea90a0dd06921"
     }
   }
 }
