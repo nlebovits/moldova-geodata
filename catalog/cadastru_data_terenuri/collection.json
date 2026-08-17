@@ -8,12 +8,13 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "Cadastru Data Terenuri"
+      "title": "Cadastru Data"
     },
     {
       "rel": "parent",
       "href": "../catalog.json",
-      "type": "application/json"
+      "type": "application/json",
+      "title": "Cadastru Data"
     },
     {
       "rel": "describedby",
@@ -87,16 +88,27 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "portolan:total_size_bytes": 432481838,
-  "portolan:asset_count": 1,
+  "portolan:total_size_bytes": 955148884,
+  "portolan:asset_count": 2,
+  "pmtiles:min_zoom": 0,
+  "pmtiles:max_zoom": 12,
+  "pmtiles:tile_type": "mvt",
+  "pmtiles:center": [
+    47.2412109,
+    28.4976537,
+    12
+  ],
+  "pmtiles:layers": [
+    "cadastru_data_terenuri"
+  ],
   "title": "Cadastru Data Terenuri",
   "extent": {
     "spatial": {
       "bbox": [
         [
           25.69787692246166,
-          45.111414789974546,
-          30.747680213368625,
+          25.860425,
+          48.4784299,
           48.4947225361917
         ]
       ]
@@ -113,12 +125,21 @@
   "license": "CC-BY-4.0",
   "assets": {
     "cadastru_data_terenuri": {
-      "href": "./cadastru_data_terenuri.parquet",
-      "type": "application/vnd.apache.parquet",
-      "file:size": 432481838,
-      "file:checksum": "1220d0f1375f2fdb265a3605d5856831d1cd6619125172049d3f3964bc12316642d2",
+      "href": "./cadastru_data_terenuri.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "file:size": 955147371,
+      "file:checksum": "122043d2288d9362621e9399ac87bedf4b48a60827ac60b67a4e9f821b257e047449",
       "roles": [
         "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "file:size": 1513,
+      "file:checksum": "1220aa84aaa00130dae42d2cf05ab1d93e8e7ff2c1a6963c123a5ee5837d46854d72",
+      "roles": [
+        "documentation"
       ]
     }
   },

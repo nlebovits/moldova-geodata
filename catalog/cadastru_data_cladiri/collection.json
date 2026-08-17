@@ -8,12 +8,13 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "Cadastru Data Cladiri"
+      "title": "Cadastru Data"
     },
     {
       "rel": "parent",
       "href": "../catalog.json",
-      "type": "application/json"
+      "type": "application/json",
+      "title": "Cadastru Data"
     },
     {
       "rel": "via",
@@ -68,16 +69,54 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "portolan:total_size_bytes": 150954998,
-  "portolan:asset_count": 1,
+  "portolan:total_size_bytes": 150957976,
+  "portolan:asset_count": 2,
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "updated": "2026-08-16T00:00:00Z",
+  "title:ro": "Cladiri (constructii)",
+  "description:ro": "Cladiri (constructii). Conține 1 838 203 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Здания (сооружения)",
+  "description:ru": "Здания (сооружения). Содержит 1 838 203 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Buildings (structures)",
+  "description:en": "Buildings (structures). Holds 1 838 203 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "pmtiles:min_zoom": 0,
+  "pmtiles:max_zoom": 14,
+  "pmtiles:tile_type": "mvt",
+  "pmtiles:center": [
+    47.2302246,
+    28.5073151,
+    14
+  ],
+  "pmtiles:layers": [
+    "cadastru_data_cladiri"
+  ],
   "title": "Cladiri (constructii)",
   "extent": {
     "spatial": {
       "bbox": [
         [
           25.870449551530925,
-          45.17856836196383,
-          30.202458687890186,
+          25.941248,
+          48.1338569,
           48.48530140174209
         ]
       ]
@@ -119,35 +158,17 @@
         "legend"
       ],
       "file:size": 147
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "file:size": 2978,
+      "file:checksum": "122052c36112091dd7e6ece88184c8433818ac8ed1922528f2d7794a0f1e2c0762cf",
+      "roles": [
+        "documentation"
+      ]
     }
   },
-  "portolan:styles": [
-    "styles/default"
-  ],
-  "portolan:legends": [
-    "legends/source"
-  ],
-  "updated": "2026-08-16T00:00:00Z",
-  "title:ro": "Cladiri (constructii)",
-  "description:ro": "Cladiri (constructii). Conține 1 838 203 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:ru": "Здания (сооружения)",
-  "description:ru": "Здания (сооружения). Содержит 1 838 203 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
-  "title:en": "Buildings (structures)",
-  "description:en": "Buildings (structures). Holds 1 838 203 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
-  "languages": [
-    {
-      "code": "ro",
-      "name": "Română"
-    },
-    {
-      "code": "ru",
-      "name": "Русский"
-    },
-    {
-      "code": "en",
-      "name": "English"
-    }
-  ],
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

@@ -133,6 +133,12 @@
       "href": "https://geodata.gov.md/",
       "type": "text/html",
       "title": "geodata.gov.md — geoportalul național (AGCC / Î.S. INGEOCAD)"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
     }
   ],
   "assets": {

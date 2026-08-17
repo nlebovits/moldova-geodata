@@ -17,6 +17,14 @@
       "title": "Source WFS layer: cadastru_data:UAT2"
     },
     {
+      "rel": "pmtiles",
+      "href": "./cadastru_data_uat2.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "cadastru_data_uat2"
+      ]
+    },
+    {
       "rel": "parent",
       "href": "../catalog.json",
       "type": "application/json",
@@ -40,7 +48,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "Polygon",
@@ -95,6 +104,9 @@
     }
   ],
   "updated": "2026-08-16T00:00:00Z",
+  "portolan:styles": [
+    "styles/default"
+  ],
   "title": "UAT-2 (raioane si municipii)",
   "extent": {
     "spatial": {
@@ -135,6 +147,33 @@
         "legend"
       ],
       "file:size": 407
+    },
+    "cadastru_data_uat2-tiles": {
+      "href": "./cadastru_data_uat2.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "cadastru_data_uat2 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 187994
+    },
+    "cadastru_data_uat2-tiles-thumbnail": {
+      "href": "./cadastru_data_uat2.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "cadastru_data_uat2 (vector tiles) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 13922
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default",
+      "roles": [
+        "style"
+      ],
+      "file:size": 435
     }
   },
   "providers": [

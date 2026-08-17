@@ -68,9 +68,16 @@ SELECT gid, ST_Area(geometry) AS area_m2
 FROM read_parquet('cadastru_data_terenuri/*.parquet')
 LIMIT 5;
 
--- To WGS84, when joining against lat/lon data
-SELECT ST_Transform(geometry, 'EPSG:4026', 'EPSG:4326') AS geom_wgs84
-FROM read_parquet('cadastru_data_uat2/*.parquet');
+-- To WGS84, when joining against lat/lon data.
+-- Name OGC:CRS84, not EPSG:4326. They are the same datum with different
+-- declared axis orders, and DuckDB honours the authority order: a transform
+-- naming EPSG:4326 returns (latitude, longitude) with no warning. GeoParquet
+-- defaults to CRS84 precisely to avoid this.
+SELECT ST_Transform(geometry, 'EPSG:4026', 'OGC:CRS84') AS geom_wgs84
+FROM read_parquet('cadastru_data_uat2/cadastru_data_uat2.parquet');
+
+-- Or set it once per connection, which is what geoparquet-io does:
+-- SET geometry_always_xy = true;
 ```
 
 The PMTiles are Web Mercator, because tiles have to be. That reprojection is in

@@ -15,20 +15,20 @@ Adrese (punct de referinta). Conține 855 851 puncte extrase din spațiul de l
 
 ## Schema
 
-| Column       | Type                                                           | Description |
-| ------------ | -------------------------------------------------------------- | ----------- |
-| gfullname    | string                                                         |             |
-| gfullname_up | string                                                         |             |
-| nrcasa       | string                                                         |             |
-| geometry     | binary                                                         |             |
-| bbox         | struct<xmin: double, ymin: double, xmax: double, ymax: double> |             |
+| Column | Type | Description |
+|--------|------|-------------|
+| gfullname | string |  |
+| gfullname_up | string |  |
+| nrcasa | string |  |
+| geometry | binary |  |
+| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> |  |
 
 ## Files
 
-| File                                 | Size    | Checksum        |
-| ------------------------------------ | ------- | --------------- |
+| File | Size | Checksum |
+|------|------|----------|
 | ./cadastru_data_adresa_point.parquet | 39.3 MB | eb461b3dd2dd... |
-| ./legends/source.png                 | -       | -               |
+| ./legends/source.png | - | - |
 
 ## Quick Start
 

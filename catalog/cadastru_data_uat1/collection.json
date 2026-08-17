@@ -17,18 +17,18 @@
       "title": "Source WFS layer: cadastru_data:UAT1"
     },
     {
-      "rel": "parent",
-      "href": "../catalog.json",
-      "type": "application/json",
-      "title": "Cadastru Data"
-    },
-    {
       "rel": "pmtiles",
       "href": "./cadastru_data_uat1.pmtiles",
       "type": "application/vnd.pmtiles",
       "pmtiles:layers": [
         "cadastru_data_uat1"
       ]
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Cadastru Data"
     },
     {
       "rel": "describedby",
@@ -108,6 +108,9 @@
     }
   ],
   "updated": "2026-08-16T00:00:00Z",
+  "portolan:styles": [
+    "styles/default"
+  ],
   "title": "UAT-1 (oraşele, comune şi sate)",
   "extent": {
     "spatial": {
@@ -177,9 +180,6 @@
       "file:size": 435
     }
   },
-  "portolan:styles": [
-    "styles/default"
-  ],
   "providers": [
     {
       "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",

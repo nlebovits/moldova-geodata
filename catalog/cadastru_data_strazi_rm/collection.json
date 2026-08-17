@@ -17,18 +17,18 @@
       "title": "Source WFS layer: cadastru_data:Strazi_RM"
     },
     {
-      "rel": "parent",
-      "href": "../catalog.json",
-      "type": "application/json",
-      "title": "Cadastru Data"
-    },
-    {
       "rel": "pmtiles",
       "href": "./cadastru_data_strazi_rm.pmtiles",
       "type": "application/vnd.pmtiles",
       "pmtiles:layers": [
         "cadastru_data_strazi_rm"
       ]
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Cadastru Data"
     },
     {
       "rel": "describedby",

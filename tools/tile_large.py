@@ -47,16 +47,27 @@ def main() -> int:
     source = source[0]
     target = args.collection / f"{args.collection.name}.pmtiles"
 
+    # OGC:CRS84, never EPSG:4326. DuckDB honours the authority axis order, so
+    # ST_Transform to EPSG:4326 returns (latitude, longitude): a Chisinau point
+    # comes back as POINT (47.23 28.51). Tiles, GeoJSON, and every web map want
+    # longitude first, and the swap is silent — it produced PMTiles that placed
+    # Moldova off the coast of Kuwait. OGC:CRS84 is the same datum in the order
+    # everything downstream expects.
     with tempfile.TemporaryDirectory() as work:
         repaired = Path(work) / "wgs84_valid.parquet"
 
         connection = duckdb.connect()
         connection.execute("INSTALL spatial; LOAD spatial;")
+        # What geoparquet-io sets on every connection it opens. DuckDB 1.5
+        # honours authority axis order, so without this a transform naming
+        # EPSG:4326 returns (latitude, longitude). Belt and braces: the target
+        # below is OGC:CRS84 as well.
+        connection.execute("SET geometry_always_xy = true;")
         try:
             broken = connection.execute(
                 f"""
                 SELECT count(*) FROM (
-                  SELECT ST_Transform(geometry, 'EPSG:4026', 'EPSG:4326') AS g
+                  SELECT ST_Transform(geometry, 'EPSG:4026', 'OGC:CRS84') AS g
                   FROM read_parquet('{source}')
                 ) WHERE NOT ST_IsValid(g)
                 """
@@ -69,9 +80,9 @@ def main() -> int:
                 f"""
                 COPY (
                   SELECT * REPLACE (
-                    CASE WHEN ST_IsValid(ST_Transform(geometry, 'EPSG:4026', 'EPSG:4326'))
-                         THEN ST_Transform(geometry, 'EPSG:4026', 'EPSG:4326')
-                         ELSE ST_MakeValid(ST_Transform(geometry, 'EPSG:4026', 'EPSG:4326'))
+                    CASE WHEN ST_IsValid(ST_Transform(geometry, 'EPSG:4026', 'OGC:CRS84'))
+                         THEN ST_Transform(geometry, 'EPSG:4026', 'OGC:CRS84')
+                         ELSE ST_MakeValid(ST_Transform(geometry, 'EPSG:4026', 'OGC:CRS84'))
                     END AS geometry
                   )
                   FROM read_parquet('{source}')
