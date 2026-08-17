@@ -29,7 +29,7 @@ neither.
 
 ## Waiver: stac-check fails on the Portolan schema itself
 
-**Status:** open upstream, [portolan-spec#161](https://github.com/portolan-sdi/portolan-spec/issues/161)
+**Status:** open upstream, [portolan-spec#157](https://github.com/portolan-sdi/portolan-spec/issues/157)
 
 `tests/test_stac_valid.py` reports this on every collection:
 
@@ -39,9 +39,13 @@ neither.
 Error in Extensions.
 ```
 
-It is not a defect in this catalog. A minimal collection carrying no extension
-except the Portolan schema reproduces it, and bisecting the extension list on a
-real collection shows projection, table, file, language, and web-map-links all
+It is not a defect in this catalog. #157 reports that stac-check delegates to
+stac-validator, which raises while walking the profile schema, and that the
+reference catalog in portolan-spec fails identically.
+
+Confirmed here as well: a minimal collection carrying no extension except the
+Portolan schema reproduces it, and bisecting the extension list on a real
+collection shows projection, table, file, language, and web-map-links all
 validate cleanly on their own and together. Only the Portolan URI triggers it.
 
 The bind is that `rashid` **requires** that URI under PTL-CNF-001, so a
@@ -52,7 +56,7 @@ resolved.
 gate; stac-check is advisory. `tests/test_conformance.py`, which runs rashid,
 is unmodified and its `ACCEPTED` set is still empty.
 
-Revisit when portolan-spec#161 closes. Nothing in this repository works around
+Revisit when portolan-spec#157 closes. Nothing in this repository works around
 the problem: no schema URI is dropped, and no finding is added to any
 allow-list.
 
