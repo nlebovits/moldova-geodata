@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:localitati_compartiment_sanitatie"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

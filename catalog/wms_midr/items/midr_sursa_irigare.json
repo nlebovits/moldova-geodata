@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:sursa_irigare"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

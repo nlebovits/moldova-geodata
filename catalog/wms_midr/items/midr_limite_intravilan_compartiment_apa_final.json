@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:limite_intravilan_compartiment_apa_final"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

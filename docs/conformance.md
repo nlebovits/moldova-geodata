@@ -26,3 +26,34 @@ When you accept one, add a row and a section explaining it, like this:
 Then add the rule id to ACCEPTED in tests/test_conformance.py. Both, or
 neither.
 -->
+
+## Waiver: stac-check fails on the Portolan schema itself
+
+**Status:** open upstream, [portolan-spec#161](https://github.com/portolan-sdi/portolan-spec/issues/161)
+
+`tests/test_stac_valid.py` reports this on every collection:
+
+```
+'list' object has no attribute 'get'
+[Schema: https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json].
+Error in Extensions.
+```
+
+It is not a defect in this catalog. A minimal collection carrying no extension
+except the Portolan schema reproduces it, and bisecting the extension list on a
+real collection shows projection, table, file, language, and web-map-links all
+validate cleanly on their own and together. Only the Portolan URI triggers it.
+
+The bind is that `rashid` **requires** that URI under PTL-CNF-001, so a
+conforming catalog cannot satisfy both validators until the upstream issue is
+resolved.
+
+`rashid check catalog/` passes with zero errors, and rashid is the Portolan
+gate; stac-check is advisory. `tests/test_conformance.py`, which runs rashid,
+is unmodified and its `ACCEPTED` set is still empty.
+
+Revisit when portolan-spec#161 closes. Nothing in this repository works around
+the problem: no schema URI is dropped, and no finding is added to any
+allow-list.
+
+Versions at time of writing: rashid 0.1.6, stac-check 1.14.0, stac-valid 4.2.2.

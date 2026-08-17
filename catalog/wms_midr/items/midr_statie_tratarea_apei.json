@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:statie_tratarea_apei"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

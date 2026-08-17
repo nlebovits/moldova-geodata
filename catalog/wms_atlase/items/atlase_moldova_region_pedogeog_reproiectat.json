@@ -70,9 +70,6 @@
       "wms:layers": [
         "atlase:Moldova_Region_Pedogeog_reproiectat"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:rezervoare"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

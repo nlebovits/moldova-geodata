@@ -5,7 +5,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "id": "maps_base_map_2017",
   "title": "Base map 2017",
@@ -83,10 +84,10 @@
     "spatial": {
       "bbox": [
         [
-          26.6,
-          45.4,
-          30.2,
-          48.5
+          26.62508,
+          45.465308,
+          30.16607,
+          48.492806
         ]
       ]
     },
@@ -135,6 +136,20 @@
       "title": "geodata.gov.md — geoportalul național (AGCC / Î.S. INGEOCAD)"
     },
     {
+      "rel": "pmtiles",
+      "href": "./maps_base_map_2017.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "maps_base_map_2017"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
       "rel": "agents",
       "href": "./AGENTS.md",
       "type": "text/markdown",
@@ -149,7 +164,8 @@
       "roles": [
         "data"
       ],
-      "file:size": 592969801
+      "file:size": 592969801,
+      "file:checksum": "1220f125a7f6c4cceaa377e0950f896522a41a00c9d3424269d98bcde18e3aac019e"
     },
     "data-line": {
       "href": "./base_map_2017_line.parquet",
@@ -158,7 +174,8 @@
       "roles": [
         "data"
       ],
-      "file:size": 3896193901
+      "file:size": 3896193901,
+      "file:checksum": "1220617b466a1f9be6eebe1fff67011149a16655b01afcc5ffe6a1e29c045ec27760"
     },
     "data-point": {
       "href": "./base_map_2017_point.parquet",
@@ -167,7 +184,38 @@
       "roles": [
         "data"
       ],
-      "file:size": 134500487
+      "file:size": 134500487,
+      "file:checksum": "1220320d27b767047266d1a28685ffb95119e1f590acd89a087242f801ee79304983"
+    },
+    "maps_base_map_2017-tiles": {
+      "href": "./maps_base_map_2017.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "PMTiles for maps_base_map_2017",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 439734729,
+      "file:checksum": "1220ead5d3f01ece9ce06f22f26766a52497f229750cf2074e623650f39946020684"
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default style",
+      "roles": [
+        "style"
+      ],
+      "file:size": 376,
+      "file:checksum": "1220f021703f86d32e6867dba9f5f1d49bd08dd5e674a4f668fefc9cbe4674ad0abe"
+    },
+    "maps_base_map_2017-tiles-thumbnail": {
+      "href": "./maps_base_map_2017.thumb.png",
+      "type": "image/png",
+      "title": "Thumbnail for maps_base_map_2017",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 417331,
+      "file:checksum": "1220625becc7ae020e2f8be54f4d70ea694202bc6744bf1519b8d254cbb385e4534e"
     }
   }
 }

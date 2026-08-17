@@ -89,10 +89,10 @@
     "spatial": {
       "bbox": [
         [
-          27.01750062028026,
-          45.72152607487992,
-          29.777588751348247,
-          48.460035170704444
+          27.022935,
+          45.728928,
+          29.730295,
+          48.458175
         ]
       ]
     },
@@ -123,7 +123,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 347
+      "file:size": 347,
+      "file:checksum": "1220764cdc64f46f47ef07305a9ee177485a17d94de5ad135f394b57b1e5211a567b"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -132,7 +133,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 89
+      "file:size": 89,
+      "file:checksum": "1220cf5031f46215fdc9a63cf0625ad03a30c2aa1fe865980b6db4b33c91b44a0f9f"
     },
     "risk_all_rivers_dam_breach-tiles": {
       "href": "./risk_all_rivers_dam_breach.pmtiles",
@@ -141,7 +143,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1374943
+      "file:size": 1374943,
+      "file:checksum": "12204989cfbfa0ca8f2b347c430aba467b4f4adccf2f5e8ad3add32e6aeafe05b4f4"
     },
     "risk_all_rivers_dam_breach-tiles-thumbnail": {
       "href": "./risk_all_rivers_dam_breach.thumb.jpg",
@@ -150,7 +153,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 5151
+      "file:size": 5151,
+      "file:checksum": "1220c2b6d33483bb379e0b1af4c795ec251286010fd52300a1d8a5a6d35bf952f864"
     }
   },
   "portolan:styles": [

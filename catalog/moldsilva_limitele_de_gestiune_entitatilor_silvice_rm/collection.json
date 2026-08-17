@@ -89,10 +89,10 @@
     "spatial": {
       "bbox": [
         [
-          26.609192735684786,
-          45.4529941325008,
-          30.23408189621182,
-          48.494894942109255
+          26.616425,
+          45.465997,
+          30.16359,
+          48.492029
         ]
       ]
     },
@@ -123,7 +123,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 407
+      "file:size": 407,
+      "file:checksum": "122027076011c38a36a3094864a94d6ac4945700bab23c46c4b5163fa181e65b47bd"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -132,7 +133,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 132
+      "file:size": 132,
+      "file:checksum": "122011a6d58bc078ea7d276d821f5ec4584b13118b1e122b507712f9a260a3687a90"
     },
     "moldsilva_limitele_de_gestiune_entitatilor_silvice_rm-tiles": {
       "href": "./moldsilva_limitele_de_gestiune_entitatilor_silvice_rm.pmtiles",
@@ -141,7 +143,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 161113
+      "file:size": 161113,
+      "file:checksum": "1220c7b7ef2a5caa41a642c76857a6cedfe24d3c8b0b6e69e9a9a6a16a0e00a34bc6"
     },
     "moldsilva_limitele_de_gestiune_entitatilor_silvice_rm-tiles-thumbnail": {
       "href": "./moldsilva_limitele_de_gestiune_entitatilor_silvice_rm.thumb.jpg",
@@ -150,7 +153,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 12963
+      "file:size": 12963,
+      "file:checksum": "12209f1307cbb20f88ff093d2f164d5f9c071381e51551c8c96fc82ac2290311b290"
     }
   },
   "portolan:styles": [

@@ -8,6 +8,7 @@ milliseconds on a clean checkout.
 Run: python3 tests/test_links.py
 """
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -47,7 +48,21 @@ def stac_documents() -> list[Path]:
 
 
 documents = stac_documents()
+# Data files live in staging/ and are uploaded separately, so they are absent
+# from a fresh clone by design: .gitignore keeps GeoParquet, PMTiles, and
+# thumbnails out of git. With CI_LIGHT=1 those suffixes are exempted and
+# nothing else is; every structural link is still checked in both modes, and
+# the number skipped is printed so the exemption stays visible.
+CI_LIGHT = os.environ.get("CI_LIGHT") == "1"
+DATA_SUFFIXES = (".parquet", ".pmtiles", ".thumb.jpg", ".thumb.png", ".tif", ".copc.laz")
+
+
+def is_data_asset(href: str) -> bool:
+    return href.endswith(DATA_SUFFIXES)
+
+
 checked = 0
+skipped = 0
 
 for path in documents:
     doc = json.loads(path.read_text())
@@ -56,6 +71,9 @@ for path in documents:
     for link in doc.get("links", []):
         href = link.get("href", "")
         if not href or is_remote(href):
+            continue
+        if CI_LIGHT and is_data_asset(href):
+            skipped += 1
             continue
         checked += 1
         if not (path.parent / href).resolve().exists():
@@ -67,6 +85,9 @@ for path in documents:
         href = asset.get("href", "")
         if not href or is_remote(href):
             continue
+        if CI_LIGHT and is_data_asset(href):
+            skipped += 1
+            continue
         checked += 1
         if not (path.parent / href).resolve().exists():
             errors.append(f"{rel_path}: asset {key} -> {href} does not exist")
@@ -76,3 +97,6 @@ if errors:
     raise SystemExit(1)
 
 print(f"OK: {checked} relative href(s) across {len(documents)} object(s)")
+if skipped:
+    print(f"note: {skipped} data href(s) skipped under CI_LIGHT=1.")
+    print("      Run without CI_LIGHT locally to check them against the files.")

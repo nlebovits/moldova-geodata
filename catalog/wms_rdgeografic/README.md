@@ -46,3 +46,13 @@ honest option, and it tells a reader where to look next.
 See
 [known-issues.md](https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md)
 for the full account of what this catalog could not retrieve.
+
+## License
+
+Published under **CC-BY-4.0**, attributed to the Agenția Geodezie, Cartografie
+și Cadastru (AGCC), with Î.S. INGEOCAD as technical operator. The source
+service declares `Fees: NONE` and `AccessConstraints: NONE` and publishes no
+license text, so CC-BY-4.0 is this catalog's assertion rather than AGCC's.
+
+That applies to the metadata in this collection. The layers it points at are
+served by AGCC directly and this catalog makes no claim over them.

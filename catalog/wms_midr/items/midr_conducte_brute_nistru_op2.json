@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:conducte_brute_nistru_op2"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

@@ -70,9 +70,6 @@
       "wms:layers": [
         "maps:Map50k"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

@@ -70,9 +70,6 @@
       "wms:layers": [
         "DTM:plaiulfagului_dtm"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

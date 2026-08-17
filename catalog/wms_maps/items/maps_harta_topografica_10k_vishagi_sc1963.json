@@ -70,9 +70,6 @@
       "wms:layers": [
         "maps:harta_topografica_10k_vishagi_sc1963"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

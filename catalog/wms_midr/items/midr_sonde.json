@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:sonde"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

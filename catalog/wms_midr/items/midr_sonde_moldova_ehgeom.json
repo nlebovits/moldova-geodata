@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:sonde_moldova_ehgeom"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

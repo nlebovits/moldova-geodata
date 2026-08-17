@@ -89,10 +89,10 @@
     "spatial": {
       "bbox": [
         [
-          28.00784802126745,
-          46.70945495659929,
-          29.184992085125458,
-          47.30989770646371
+          28.008049,
+          46.712087,
+          29.178223,
+          47.309471
         ]
       ]
     },
@@ -123,7 +123,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 1305
+      "file:size": 1305,
+      "file:checksum": "1220cecbef02702333de0171ab57fbdf6205f904d23817d376e41983246c68e920c0"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -132,7 +133,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 1199
+      "file:size": 1199,
+      "file:checksum": "1220bb8fdf78b1f7250e893f83ae1168f6381c5678744b29510c8bb9053c9bc0e7c0"
     },
     "moldsilva_combaterea_daunatori_2020-tiles": {
       "href": "./moldsilva_combaterea_daunatori_2020.pmtiles",
@@ -141,7 +143,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 25154
+      "file:size": 25154,
+      "file:checksum": "12205ff7a78443970a5518bae56451c90be52490def4e12e549d8fc7f2cb820617a3"
     },
     "moldsilva_combaterea_daunatori_2020-tiles-thumbnail": {
       "href": "./moldsilva_combaterea_daunatori_2020.thumb.jpg",
@@ -150,7 +153,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 6499
+      "file:size": 6499,
+      "file:checksum": "1220d96ed4bf3a3d7dcce0c1fe15e856ebcfae61c00bab5925e24538f007b6275bef"
     }
   },
   "portolan:styles": [

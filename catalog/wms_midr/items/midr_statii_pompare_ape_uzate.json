@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:statii_pompare_ape_uzate"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

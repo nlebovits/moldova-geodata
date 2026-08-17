@@ -70,9 +70,6 @@
       "wms:layers": [
         "DTM:DTM_2021_Sud"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

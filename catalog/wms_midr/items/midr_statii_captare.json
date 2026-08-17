@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:statii_captare"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

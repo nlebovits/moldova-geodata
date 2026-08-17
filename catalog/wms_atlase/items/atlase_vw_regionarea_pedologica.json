@@ -70,9 +70,6 @@
       "wms:layers": [
         "atlase:vw_regionarea_pedologica"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:districte_hidrografice"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

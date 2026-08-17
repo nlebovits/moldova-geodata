@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:Subbazine hidrografice"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

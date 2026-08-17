@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:Ortochis_2006"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

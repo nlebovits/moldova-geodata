@@ -112,10 +112,10 @@
     "spatial": {
       "bbox": [
         [
-          27.118185649527618,
-          45.86762769199732,
-          28.931887139634398,
-          48.18986174509684
+          27.122206,
+          45.874007,
+          28.923556,
+          48.184585
         ]
       ]
     },
@@ -146,7 +146,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 361
+      "file:size": 361,
+      "file:checksum": "12208dbf49a74245db55f4181f716ce61aa65743a270d7a978e3625b4ac33b82e544"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -155,7 +156,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 273
+      "file:size": 273,
+      "file:checksum": "1220e05f34cae008db83f69cdd461708744ad301b899e0ea0008ba43093677c85937"
     },
     "utilities_waterpipe-tiles": {
       "href": "./utilities_waterpipe.pmtiles",
@@ -164,7 +166,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 594292
+      "file:size": 594292,
+      "file:checksum": "1220ba28c46f23b454c4dd36a9fde0fd494130f555a06a10b92e7da6bc01ebbab4a2"
     },
     "utilities_waterpipe-tiles-thumbnail": {
       "href": "./utilities_waterpipe.thumb.jpg",
@@ -173,7 +176,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 12977
+      "file:size": 12977,
+      "file:checksum": "12202a3bdabb6fbe8059356362c01f6d2517cfacdac7ba362436d7c6f3726eabc7aa"
     }
   },
   "portolan:styles": [

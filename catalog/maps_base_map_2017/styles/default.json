@@ -1,0 +1,22 @@
+{
+  "version": 8,
+  "name": "Harta de bază 2017",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "basemap-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "maps_base_map_2017",
+      "paint": {
+        "line-color": "#5a6b7a",
+        "line-width": 0.5,
+        "line-opacity": 0.8
+      }
+    }
+  ]
+}

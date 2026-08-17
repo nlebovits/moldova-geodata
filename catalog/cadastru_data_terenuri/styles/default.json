@@ -1,0 +1,39 @@
+{
+  "version": 8,
+  "name": "Terenuri după folosință",
+  "sources": {
+    "data": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "landuse-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cadastru_data_terenuri",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "landuse"
+          ],
+          "Teren pentru obținerea producției agricole",
+          "#c7e9a0",
+          "Pentru construcţii",
+          "#d94f4f",
+          "Teren pentru grădini",
+          "#8fbf6a",
+          "Nu este indicat",
+          "#cccccc",
+          "NEDETERMINAT",
+          "#aaaaaa",
+          "#e8e2d5"
+        ],
+        "fill-opacity": 0.85,
+        "fill-outline-color": "#7a7a6a"
+      }
+    }
+  ]
+}

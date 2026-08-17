@@ -70,9 +70,6 @@
       "wms:layers": [
         "atlase:izolinii_zone_seismice"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

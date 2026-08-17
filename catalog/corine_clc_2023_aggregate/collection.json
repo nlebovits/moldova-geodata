@@ -93,10 +93,10 @@
     "spatial": {
       "bbox": [
         [
-          26.607686701878123,
-          45.452148982861644,
-          30.234000982043995,
-          48.49569769304106
+          26.61496,
+          45.465158,
+          30.163501,
+          48.492841
         ]
       ]
     },
@@ -127,7 +127,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 1289
+      "file:size": 1289,
+      "file:checksum": "1220923b105d55199f7d7e679b823bcc6cc5e6b4e5a40ae39e1f6875ebb75b87b826"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -136,7 +137,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 10520
+      "file:size": 10520,
+      "file:checksum": "122098597ca357d81a03ed0e44b5c3efa10f02447531a96d6ac6540093e2f7302ae2"
     },
     "corine_clc_2023_aggregate-tiles": {
       "href": "./corine_clc_2023_aggregate.pmtiles",
@@ -145,7 +147,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 5573951
+      "file:size": 5573951,
+      "file:checksum": "12208141784e20c2a5764a54480dc82bbdcf14526a277cf9c08f0a50a7f056103111"
     },
     "corine_clc_2023_aggregate-tiles-thumbnail": {
       "href": "./corine_clc_2023_aggregate.thumb.jpg",
@@ -154,7 +157,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 20996
+      "file:size": 20996,
+      "file:checksum": "12207dce6b6bd6a63aaf092e692c6d5ae6f7c812c3f1641a41b8f285e52603e9629a"
     }
   },
   "portolan:styles": [

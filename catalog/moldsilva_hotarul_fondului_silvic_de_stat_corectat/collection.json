@@ -93,10 +93,10 @@
     "spatial": {
       "bbox": [
         [
-          26.632729174559756,
-          45.459242504477714,
-          30.204237321445873,
-          48.48728049786866
+          26.640066,
+          45.471798,
+          30.135229,
+          48.484277
         ]
       ]
     },
@@ -127,7 +127,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 412
+      "file:size": 412,
+      "file:checksum": "122062d1e111d8b49e11ff290b74631fae8016ce8b3a5f89da22da87aa948861c79b"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -136,7 +137,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 109
+      "file:size": 109,
+      "file:checksum": "12203b285525050e40120699009ef31d6dafbb0175dbc5467e60d0b4aa23a41f962b"
     },
     "moldsilva_hotarul_fondului_silvic_de_stat_corectat-tiles": {
       "href": "./moldsilva_hotarul_fondului_silvic_de_stat_corectat.pmtiles",
@@ -145,7 +147,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1760995
+      "file:size": 1760995,
+      "file:checksum": "12207698c2fddb586d016a955300769fb793af85a22499dc4c22d07678b7a154f8e7"
     },
     "moldsilva_hotarul_fondului_silvic_de_stat_corectat-tiles-thumbnail": {
       "href": "./moldsilva_hotarul_fondului_silvic_de_stat_corectat.thumb.jpg",
@@ -154,7 +157,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 14126
+      "file:size": 14126,
+      "file:checksum": "122003130c1eec964d648cd92e69c4bdb6d284f81680841c1fa31927ee5a409008b7"
     }
   },
   "portolan:styles": [

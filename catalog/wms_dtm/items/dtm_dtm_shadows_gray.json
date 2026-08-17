@@ -70,9 +70,6 @@
       "wms:layers": [
         "DTM:DTM_shadows_gray"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

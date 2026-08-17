@@ -70,9 +70,6 @@
       "wms:layers": [
         "maps:Linemap_2017"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

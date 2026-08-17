@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:2021_ortofoto_moldova_sud"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

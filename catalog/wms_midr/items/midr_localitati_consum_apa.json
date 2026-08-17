@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:localitati_consum_apa"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

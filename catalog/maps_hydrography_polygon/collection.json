@@ -116,7 +116,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 109
+      "file:size": 109,
+      "file:checksum": "12207865ab2d6a71dd8dfc74d948ec55a7546cbd403d3fdd8a22e64b2171f06a0a1d"
     },
     "maps_hydrography_polygon-tiles": {
       "href": "./maps_hydrography_polygon.pmtiles",
@@ -125,7 +126,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1094531
+      "file:size": 1094531,
+      "file:checksum": "12208c7e23bca56a13b00c44b1cb1ecff3bfb53d4cf41f4e71dbdc272a58c7c3e0be"
     },
     "maps_hydrography_polygon-tiles-thumbnail": {
       "href": "./maps_hydrography_polygon.thumb.jpg",
@@ -134,7 +136,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 6557
+      "file:size": 6557,
+      "file:checksum": "122087b81bbe907f09aaca2587a58599758f9a49dd849dfe143753a6e696d65f7340"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -143,7 +146,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 453
+      "file:size": 453,
+      "file:checksum": "122006d1475145c9708b52a64053476cf608ae13003ce18131ac3e9e7fc9fbfc415c"
     }
   },
   "portolan:legends": [

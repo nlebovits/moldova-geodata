@@ -70,9 +70,6 @@
       "wms:layers": [
         "rdgeografic:named_place_labels_mview"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

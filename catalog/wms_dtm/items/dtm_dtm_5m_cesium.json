@@ -70,9 +70,6 @@
       "wms:layers": [
         "DTM:DTM_5m_Cesium"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

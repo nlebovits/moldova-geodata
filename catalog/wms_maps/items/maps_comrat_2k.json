@@ -70,9 +70,6 @@
       "wms:layers": [
         "maps:Comrat_2k"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

@@ -184,10 +184,10 @@
     "spatial": {
       "bbox": [
         [
-          26.567012162198324,
-          45.411243782983725,
-          30.258433088923738,
-          48.52302569795719
+          26.576138,
+          45.424655,
+          30.186701,
+          48.520631
         ]
       ]
     },
@@ -218,7 +218,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 1957
+      "file:size": 1957,
+      "file:checksum": "1220b2e289a2a860c702e81ec2ffea49a0841eceea51e5d3bc7493c9cf6ecd73be58"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -227,7 +228,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 2119
+      "file:size": 2119,
+      "file:checksum": "122003294db799d9703a292513ab3eba828c771fa7c087f46acfde23bdebb8e259c0"
     },
     "rgn_pgtgeo_old-tiles": {
       "href": "./rgn_pgtgeo_old.pmtiles",
@@ -236,7 +238,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 11451170
+      "file:size": 11451170,
+      "file:checksum": "1220e55ab0ad0b3e8ebc623ae667a30d488979286bd56349454c2e302ba169e21bb0"
     },
     "rgn_pgtgeo_old-tiles-thumbnail": {
       "href": "./rgn_pgtgeo_old.thumb.jpg",
@@ -245,7 +248,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 8202
+      "file:size": 8202,
+      "file:checksum": "122055e996e8fa067b87d24b082fbbda77fed65bc0eb684cb6b5ba4e9a5fade9fdf2"
     }
   },
   "portolan:styles": [

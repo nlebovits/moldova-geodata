@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:Ortofoto_2016_RM"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

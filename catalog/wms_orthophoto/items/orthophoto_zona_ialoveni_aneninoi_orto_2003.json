@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:Zona_Ialoveni_AneniNoi_orto_2003"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

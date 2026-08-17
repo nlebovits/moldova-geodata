@@ -70,9 +70,6 @@
       "wms:layers": [
         "atlase:RuteAerieneSegmente"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

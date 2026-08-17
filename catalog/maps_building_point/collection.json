@@ -120,7 +120,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 6652
+      "file:size": 6652,
+      "file:checksum": "12207ac07e29493bbb7e69fe0dde3ca6eb00e49e908de56883ed7c3473e8044ffd3a"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -129,7 +130,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 12737
+      "file:size": 12737,
+      "file:checksum": "1220b4c51beed86a571c1fe0447cddb0d8f22556deb217b5af85d22c7b47439af0d2"
     },
     "maps_building_point-tiles": {
       "href": "./maps_building_point.pmtiles",
@@ -138,7 +140,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1919595
+      "file:size": 1919595,
+      "file:checksum": "12204d44b55caa124acd0b0ec612efc361505d51d381dd6ed12ea4108714e8d38f6a"
     },
     "maps_building_point-tiles-thumbnail": {
       "href": "./maps_building_point.thumb.jpg",
@@ -147,7 +150,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 9592
+      "file:size": 9592,
+      "file:checksum": "1220d161d3327e597b385931c9aafc03e176ee55ddeb9d7681189a1fa4758377de2a"
     }
   },
   "portolan:styles": [

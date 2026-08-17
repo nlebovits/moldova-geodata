@@ -108,7 +108,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 1378
+      "file:size": 1378,
+      "file:checksum": "1220ef26b95d397cf293a6894a3ceb6a59ee2268c41bb1983ff691670dce574acc61"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -117,7 +118,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 562
+      "file:size": 562,
+      "file:checksum": "1220a57656ba1324debc26e574ee2ef567176e3177c71a6bcf1f9bfb11786b45720e"
     },
     "maps_landuse_line-tiles": {
       "href": "./maps_landuse_line.pmtiles",
@@ -126,7 +128,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 6904236
+      "file:size": 6904236,
+      "file:checksum": "1220c875aa17dda84e9e8ba976c01d1849fe1d356df40b510a5a3fc7ebc612008db4"
     },
     "maps_landuse_line-tiles-thumbnail": {
       "href": "./maps_landuse_line.thumb.jpg",
@@ -135,7 +138,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 18681
+      "file:size": 18681,
+      "file:checksum": "12206b6cfb62e4a39af28ce6c88ab6c74c459522d6fe686396e35b116935665f96a3"
     }
   },
   "portolan:styles": [

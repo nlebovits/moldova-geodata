@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:puncte_colectoare_grup_sp_sc1"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

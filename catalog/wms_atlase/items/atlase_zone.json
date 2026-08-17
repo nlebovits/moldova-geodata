@@ -70,9 +70,6 @@
       "wms:layers": [
         "atlase:zone"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

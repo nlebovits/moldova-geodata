@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:cluster_regional_scenariu3"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

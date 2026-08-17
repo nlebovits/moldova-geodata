@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:Cimislia_2007_20cm"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:cluster_local_tip_4_scenariu2"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

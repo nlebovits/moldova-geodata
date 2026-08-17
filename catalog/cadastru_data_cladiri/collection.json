@@ -23,6 +23,14 @@
       "title": "Source WFS layer: cadastru_data:cladiri"
     },
     {
+      "rel": "pmtiles",
+      "href": "./cadastru_data_cladiri.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "cadastru_data_cladiri"
+      ]
+    },
+    {
       "rel": "describedby",
       "href": "./README.md",
       "type": "text/markdown",
@@ -40,7 +48,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
-    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "Polygon",
@@ -114,10 +123,10 @@
     "spatial": {
       "bbox": [
         [
-          25.870449551530925,
-          25.941248,
-          48.1338569,
-          48.48530140174209
+          26.014785,
+          45.181233,
+          30.133607,
+          48.482521
         ]
       ]
     },
@@ -148,7 +157,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 375
+      "file:size": 375,
+      "file:checksum": "1220d13153846080b00de6376e13af8dda493791966549db9affa9113f93a1fbd836"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -157,7 +167,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 147
+      "file:size": 147,
+      "file:checksum": "12201d2f660a31c52141650f7aa28053880498018d60f31e503637487b0ef51d1dd9"
     },
     "documentation": {
       "href": "./README.md",
@@ -167,6 +178,26 @@
       "roles": [
         "documentation"
       ]
+    },
+    "cadastru_data_cladiri-tiles": {
+      "href": "./cadastru_data_cladiri.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "PMTiles for cadastru_data_cladiri",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 114891612,
+      "file:checksum": "12203f2ee3d0bb40c141b9f1c09081ea97ede95e4f059644cd3fd1b05763f5ed8717"
+    },
+    "cadastru_data_cladiri-tiles-thumbnail": {
+      "href": "./cadastru_data_cladiri.thumb.png",
+      "type": "image/png",
+      "title": "Thumbnail for cadastru_data_cladiri",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 406480,
+      "file:checksum": "1220d7e9587351416f5a16379f61cc4b3201e52b4cbc770dcf036939b6a55664f964"
     }
   },
   "providers": [

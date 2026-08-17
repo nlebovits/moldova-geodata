@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:apeducte_magistrale_op1"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

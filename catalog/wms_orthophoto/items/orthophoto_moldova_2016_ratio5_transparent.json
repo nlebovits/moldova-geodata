@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:Moldova_2016_ratio5_transparent"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

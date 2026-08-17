@@ -70,9 +70,6 @@
       "wms:layers": [
         "maps:hotare_administrative"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

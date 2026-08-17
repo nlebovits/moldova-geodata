@@ -70,9 +70,6 @@
       "wms:layers": [
         "rdgeografic:geonames_test_wiew_Anna33"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

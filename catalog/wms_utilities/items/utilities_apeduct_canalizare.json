@@ -70,9 +70,6 @@
       "wms:layers": [
         "utilities:apeduct_canalizare"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

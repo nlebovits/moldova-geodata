@@ -70,9 +70,6 @@
       "wms:layers": [
         "maps:Moldova_400 000_2025_v3.7_300dpi_RGB"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

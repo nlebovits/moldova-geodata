@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:sp_se_grup_sc1"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

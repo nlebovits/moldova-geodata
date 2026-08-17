@@ -77,10 +77,10 @@
     "spatial": {
       "bbox": [
         [
-          26.93008740126271,
-          45.53293528246466,
-          28.751281702845205,
-          48.41999519517791
+          26.935891,
+          45.541425,
+          28.748423,
+          48.416468
         ]
       ]
     },
@@ -111,7 +111,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 367
+      "file:size": 367,
+      "file:checksum": "1220d6ee4eea13b60d941386191b3f57b7d09df6b6df803b200df4ded55b7d89126e"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -120,7 +121,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 300
+      "file:size": 300,
+      "file:checksum": "12206d87c53d237b7430aa591120cac540ecb59f5596aa88cb763123a5fb0832583c"
     },
     "caroiaj_caroiaj_10k_gk42-tiles": {
       "href": "./caroiaj_caroiaj_10k_gk42.pmtiles",
@@ -129,7 +131,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 10881
+      "file:size": 10881,
+      "file:checksum": "12201f87a4a523ef83e016370b5098d942fea89b241150616b88002927647904ba73"
     },
     "caroiaj_caroiaj_10k_gk42-tiles-thumbnail": {
       "href": "./caroiaj_caroiaj_10k_gk42.thumb.jpg",
@@ -138,7 +141,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 16710
+      "file:size": 16710,
+      "file:checksum": "12200a3f80f7745f00a7e859292361e5538db7bd40707aec3e56a5d8602476d77403"
     }
   },
   "portolan:styles": [

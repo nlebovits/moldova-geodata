@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:conducte_grup_se_emisar_sc1"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

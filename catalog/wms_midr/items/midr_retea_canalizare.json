@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:retea_canalizare"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

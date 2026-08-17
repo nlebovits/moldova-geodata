@@ -108,7 +108,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 81
+      "file:size": 81,
+      "file:checksum": "12200fc5d1f01fe6f07538409c266ad1f8534c070b65923f9a88a151611065c9d877"
     },
     "maps_hidro_line_names-tiles": {
       "href": "./maps_hidro_line_names.pmtiles",
@@ -117,7 +118,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 114442
+      "file:size": 114442,
+      "file:checksum": "1220c2edf5d6706a1c8e6962b253f6761f483bea0a447e83c33423a9f47820d05d51"
     },
     "maps_hidro_line_names-tiles-thumbnail": {
       "href": "./maps_hidro_line_names.thumb.jpg",
@@ -126,7 +128,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 16340
+      "file:size": 16340,
+      "file:checksum": "12208efbf06f12148f12568cb3278e15d248430b1bc6b573e9e169672485017dedde"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -135,7 +138,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 428
+      "file:size": 428,
+      "file:checksum": "1220ff1b9c553a3688bb66dd47fae816b11bb3584c211872baff2a1f6aebe980c3d4"
     }
   },
   "portolan:legends": [

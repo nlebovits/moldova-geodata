@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:plaiul_fagului"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

@@ -70,9 +70,6 @@
       "wms:layers": [
         "maps:Curbe_Linemap_2011"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

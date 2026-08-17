@@ -89,10 +89,10 @@
     "spatial": {
       "bbox": [
         [
-          26.632729174559756,
-          45.4592514245557,
-          30.203605510082014,
-          48.48728054823956
+          26.640066,
+          45.471798,
+          30.134616,
+          48.484277
         ]
       ]
     },
@@ -123,7 +123,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 2066
+      "file:size": 2066,
+      "file:checksum": "122006e5fc448432ca2dcb712f0bacd0e85b40368541715ffd22b70ff59a6125d1c0"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -132,7 +133,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 109
+      "file:size": 109,
+      "file:checksum": "12203b285525050e40120699009ef31d6dafbb0175dbc5467e60d0b4aa23a41f962b"
     },
     "moldsilva_fondul_silvic-tiles": {
       "href": "./moldsilva_fondul_silvic.pmtiles",
@@ -141,7 +143,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1602359
+      "file:size": 1602359,
+      "file:checksum": "1220876c6b01c2c968525f0e275d6f07e6128f1f0ef2f9a882374c92b6f221aba6e5"
     },
     "moldsilva_fondul_silvic-tiles-thumbnail": {
       "href": "./moldsilva_fondul_silvic.thumb.jpg",
@@ -150,7 +153,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 13017
+      "file:size": 13017,
+      "file:checksum": "12204ed40ebb69425af510c95b7b4c78ebd5dc548d5011c2c2b41a5daab7ac60e45d"
     }
   },
   "portolan:styles": [

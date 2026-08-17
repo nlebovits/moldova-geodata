@@ -70,9 +70,6 @@
       "wms:layers": [
         "DTM:DTM_shadow_approximated"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

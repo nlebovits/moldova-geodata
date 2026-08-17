@@ -112,10 +112,10 @@
     "spatial": {
       "bbox": [
         [
-          26.67818219253607,
-          45.46070063199508,
-          30.18946358854501,
-          48.485750628668995
+          26.685023,
+          45.47306,
+          30.120956,
+          48.482956
         ]
       ]
     },
@@ -146,7 +146,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 1097
+      "file:size": 1097,
+      "file:checksum": "12204a7364658181efb9ab79f5060f17fceac8d6fbdc5bdaf0bed58d7e1e859f4154"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -155,7 +156,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 325
+      "file:size": 325,
+      "file:checksum": "12206dfa80876ca9b2093822b4fde3a255e306464ae4e15888d8223b6ae7981b576f"
     },
     "cadastru_data_strazi_rm-tiles": {
       "href": "./cadastru_data_strazi_rm.pmtiles",
@@ -164,7 +166,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 13827720
+      "file:size": 13827720,
+      "file:checksum": "12202d76919aede26b3d22500200eb04a96f52c123690be8a3ad0a8e1fc9037a9840"
     },
     "cadastru_data_strazi_rm-tiles-thumbnail": {
       "href": "./cadastru_data_strazi_rm.thumb.jpg",
@@ -173,7 +176,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 17524
+      "file:size": 17524,
+      "file:checksum": "122020c28626724f235924bc02c08f656fb7dd1451e29d62990ee4c0675aebdcac43"
     }
   },
   "providers": [

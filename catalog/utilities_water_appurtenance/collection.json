@@ -77,10 +77,10 @@
     "spatial": {
       "bbox": [
         [
-          27.118268102772873,
-          45.86762769199732,
-          28.93185291631974,
-          48.18655401070854
+          27.122206,
+          45.874007,
+          28.923556,
+          48.181305
         ]
       ]
     },
@@ -111,7 +111,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 1355
+      "file:size": 1355,
+      "file:checksum": "1220f7e4086bd496379bb181429526ec8e9de91125cd6932fa43051e926936119be4"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -120,7 +121,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 1268
+      "file:size": 1268,
+      "file:checksum": "1220fd215f95145e7859db2106eae2696bad6db941353ce2053f361e415900b5f474"
     },
     "utilities_water_appurtenance-tiles": {
       "href": "./utilities_water_appurtenance.pmtiles",
@@ -129,7 +131,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 7956
+      "file:size": 7956,
+      "file:checksum": "12204d3b0f4c475b7d444f63b8047c7d47685e206f3128d2a50a3ddc09f85f58081f"
     },
     "utilities_water_appurtenance-tiles-thumbnail": {
       "href": "./utilities_water_appurtenance.thumb.jpg",
@@ -138,7 +141,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 8457
+      "file:size": 8457,
+      "file:checksum": "1220a306edd58dfbf2f10c322b34952e67855c8e80d27f4574e82a76ce8bbbd01a69"
     }
   },
   "portolan:styles": [

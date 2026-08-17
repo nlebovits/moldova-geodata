@@ -70,9 +70,6 @@
       "wms:layers": [
         "maps:harta_topografica_50k_2013"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

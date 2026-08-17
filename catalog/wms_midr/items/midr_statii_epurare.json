@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:statii_epurare"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

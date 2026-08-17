@@ -70,9 +70,6 @@
       "wms:layers": [
         "risk:Risk_total_mr99"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

@@ -70,9 +70,6 @@
       "wms:layers": [
         "atlase:RuteAerieneSegmente2025"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

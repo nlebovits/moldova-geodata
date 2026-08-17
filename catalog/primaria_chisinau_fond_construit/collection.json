@@ -172,10 +172,10 @@
     "spatial": {
       "bbox": [
         [
-          28.822265555267222,
-          47.010136342365776,
-          28.842535284754774,
-          47.030768957623
+          28.822338,
+          47.010156,
+          28.84238,
+          47.030751
         ]
       ]
     },
@@ -206,7 +206,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 669
+      "file:size": 669,
+      "file:checksum": "12207dfb03f81ce1b7c6e201be0eb7c822ccca4d09928a945c54405f6dc9a22322e2"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -215,7 +216,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 132
+      "file:size": 132,
+      "file:checksum": "122011a6d58bc078ea7d276d821f5ec4584b13118b1e122b507712f9a260a3687a90"
     },
     "sources/fond_construit.sld": {
       "href": "./sources/fond_construit.sld",
@@ -225,7 +227,8 @@
         "metadata",
         "style-source"
       ],
-      "file:size": 5930
+      "file:size": 5930,
+      "file:checksum": "1220eb90a23028398754976cec51410e74012732977c8885d53cc2c8a3bb2e18817c"
     },
     "primaria_chisinau_fond_construit-tiles": {
       "href": "./primaria_chisinau_fond_construit.pmtiles",
@@ -234,7 +237,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 191816
+      "file:size": 191816,
+      "file:checksum": "12208fc780268dde3259fea1cea0673b7ce67d1f5f4c75112972770601b949862662"
     },
     "primaria_chisinau_fond_construit-tiles-thumbnail": {
       "href": "./primaria_chisinau_fond_construit.thumb.jpg",
@@ -243,7 +247,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 17121
+      "file:size": 17121,
+      "file:checksum": "12204a94f22d846475d52ad27be337527cdc0ca555c7ccf2eca994924388ca99532f"
     }
   },
   "portolan:styles": [

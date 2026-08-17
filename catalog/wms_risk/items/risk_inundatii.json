@@ -70,9 +70,6 @@
       "wms:layers": [
         "risk:inundatii"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

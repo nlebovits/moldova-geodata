@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:puncte_grup_se_sc1"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

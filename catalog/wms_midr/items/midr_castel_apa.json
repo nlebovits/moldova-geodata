@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:castel_apa"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

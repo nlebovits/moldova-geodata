@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:rezervoare_prut_op1"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

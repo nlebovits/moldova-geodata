@@ -70,9 +70,6 @@
       "wms:layers": [
         "DTM:DTM_2007_ShadedRelief"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

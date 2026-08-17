@@ -85,10 +85,10 @@
     "spatial": {
       "bbox": [
         [
-          28.815267088449474,
-          47.007910128829465,
-          28.856431574224104,
-          47.040837398055714
+          28.815399,
+          47.008013,
+          28.856272,
+          47.040758
         ]
       ]
     },
@@ -119,7 +119,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 381
+      "file:size": 381,
+      "file:checksum": "12206279f0248ea08cd3f1cdaa42d41027c6a2c721bb26d677e3d4d26e99a33ecaa7"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -128,7 +129,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 218
+      "file:size": 218,
+      "file:checksum": "122018e21922ee3143d5c7f0c010998cb6230c203a1decd9eeb01540ec6ecfb55fdb"
     },
     "sources/nucleul_istoric.sld": {
       "href": "./sources/nucleul_istoric.sld",
@@ -138,7 +140,8 @@
         "metadata",
         "style-source"
       ],
-      "file:size": 1461
+      "file:size": 1461,
+      "file:checksum": "1220764a5e57ada1e00158e0ac6cf73e609e1a2cff9ea00bc13f35ffc6b0b35d0a71"
     },
     "primaria_chisinau_nucleul_istoric-tiles": {
       "href": "./primaria_chisinau_nucleul_istoric.pmtiles",
@@ -147,7 +150,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 9305
+      "file:size": 9305,
+      "file:checksum": "1220c8f08bfa0a78ecaba122dd92229566c8ddf920072c01556080f11aab3de92b11"
     },
     "primaria_chisinau_nucleul_istoric-tiles-thumbnail": {
       "href": "./primaria_chisinau_nucleul_istoric.thumb.jpg",
@@ -156,7 +160,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 14866
+      "file:size": 14866,
+      "file:checksum": "122051984dc4e97d25a703c080394dd946fcdc7f355c39979f7a27f62d0a70f252f4"
     }
   },
   "portolan:styles": [

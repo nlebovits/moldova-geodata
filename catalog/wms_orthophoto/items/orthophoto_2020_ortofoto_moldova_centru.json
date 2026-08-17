@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:2020_ortofoto_moldova_centru"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

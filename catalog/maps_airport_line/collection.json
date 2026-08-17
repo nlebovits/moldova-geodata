@@ -108,7 +108,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 1174
+      "file:size": 1174,
+      "file:checksum": "122033239c58afe358d7a547fc78b0e35b01b6e0d037446a4eb35adaf664b7610f0b"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -117,7 +118,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 854
+      "file:size": 854,
+      "file:checksum": "12207e9e7ac968b2bfbcf1905339e6fc48dfe3169fc036508ff3556293fd803e2ba8"
     },
     "maps_airport_line-tiles": {
       "href": "./maps_airport_line.pmtiles",
@@ -126,7 +128,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 4689
+      "file:size": 4689,
+      "file:checksum": "1220b553ac3bc6ea11489784e6435d9e2410bc21f5d8a485c26fee841f208533c7c6"
     },
     "maps_airport_line-tiles-thumbnail": {
       "href": "./maps_airport_line.thumb.jpg",
@@ -135,7 +138,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 4829
+      "file:size": 4829,
+      "file:checksum": "1220cb0bff4e5f7bbdbe1aa4237fe5b0ee314183372a463e73a4d0118b5a6aaa34e9"
     }
   },
   "portolan:styles": [

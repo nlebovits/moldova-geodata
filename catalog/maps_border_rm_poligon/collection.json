@@ -108,7 +108,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 130
+      "file:size": 130,
+      "file:checksum": "1220222d5347df3b9e131a89ad50011ecbf4f1ebc25a4ed83fb6e9c270e6983515e5"
     },
     "maps_border_rm_poligon-tiles": {
       "href": "./maps_border_rm_poligon.pmtiles",
@@ -117,7 +118,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 43429
+      "file:size": 43429,
+      "file:checksum": "1220940adad5d87f0da33bb2f5d372c3e5a95569158b078abbdb504816e4b0a31c8b"
     },
     "maps_border_rm_poligon-tiles-thumbnail": {
       "href": "./maps_border_rm_poligon.thumb.jpg",
@@ -126,7 +128,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 10005
+      "file:size": 10005,
+      "file:checksum": "12200a546c5ee3b5fa2e841ad4baf0d331823b92584d150b1235b014c7c453d88ba5"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -135,7 +138,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 447
+      "file:size": 447,
+      "file:checksum": "1220e0fc935e26a03ebc347009eaf9c1c860c288af8a69e0c2182f26600cf81ef364"
     }
   },
   "portolan:legends": [

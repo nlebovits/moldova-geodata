@@ -113,10 +113,10 @@
     "spatial": {
       "bbox": [
         [
-          27.281835503766274,
-          45.869326538545565,
-          28.931302509683263,
-          48.18777734456264
+          27.282006,
+          45.874129,
+          28.922997,
+          48.18284
         ]
       ]
     },
@@ -147,7 +147,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 378
+      "file:size": 378,
+      "file:checksum": "1220231156e503651f6de2311af94b31d90b8a0a91d5b2b3e6ade517a85141320035"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -156,7 +157,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 277
+      "file:size": 277,
+      "file:checksum": "12202e8ca66b10032b70ad2051a8c0886e25137444dd04ddc13ef63472dee778af88"
     },
     "utilities_watermanhole-tiles": {
       "href": "./utilities_watermanhole.pmtiles",
@@ -165,7 +167,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 59909
+      "file:size": 59909,
+      "file:checksum": "12204ae14c100e37bd39bbc74c31a3467f2df149f8623f1d62cc311b9e7b3acb93fd"
     },
     "utilities_watermanhole-tiles-thumbnail": {
       "href": "./utilities_watermanhole.thumb.jpg",
@@ -174,7 +177,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 8547
+      "file:size": 8547,
+      "file:checksum": "1220f61e8d9b25cb9bc94f2d692bc9ae7ff5cd06de68cf2cba619921eb117ff6ca72"
     }
   },
   "portolan:styles": [

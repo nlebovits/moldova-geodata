@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:puncte_bransament_op2"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

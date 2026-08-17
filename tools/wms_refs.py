@@ -191,7 +191,8 @@ def build_item(layer: dict, workspace: str) -> dict:
                 "type": "image/png",
                 "title": f"WMS service for {name}",
                 "wms:layers": [name],
-                "wms:styles": [""],
+                # No wms:styles: an empty string is not a valid style name, and
+                # the server's default style is expressed by omitting it.
                 "wms:transparent": True,
             },
         ],

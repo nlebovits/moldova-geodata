@@ -77,10 +77,10 @@
     "spatial": {
       "bbox": [
         [
-          27.281919980771818,
-          45.85939162512032,
-          28.86114664861725,
-          48.186460837839974
+          27.282053,
+          45.864204,
+          28.854076,
+          48.181097
         ]
       ]
     },
@@ -111,7 +111,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 1265
+      "file:size": 1265,
+      "file:checksum": "122011794d43f66a05b482cf0a07e097de4cb98f5c70133b3cc3bedbca8d423c76af"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -120,7 +121,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 1094
+      "file:size": 1094,
+      "file:checksum": "1220f3e6f8968e650fefc52160d56cecd705823af54d83f12c316979bf6c6b9e9e84"
     },
     "utilities_sewerappurtenance-tiles": {
       "href": "./utilities_sewerappurtenance.pmtiles",
@@ -129,7 +131,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 6659
+      "file:size": 6659,
+      "file:checksum": "1220dca3d9b64df75ff66900c11264a20751d5541c4631474835d36313c76ec01203"
     },
     "utilities_sewerappurtenance-tiles-thumbnail": {
       "href": "./utilities_sewerappurtenance.thumb.jpg",
@@ -138,7 +141,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 8534
+      "file:size": 8534,
+      "file:checksum": "1220166ba5a02a4da524aa7776faddd48d99310e9c0c4536463ef368a7e32803f39d"
     }
   },
   "portolan:styles": [

@@ -112,10 +112,10 @@
     "spatial": {
       "bbox": [
         [
-          26.60916832386704,
-          45.45433287859166,
-          30.234080540861612,
-          48.494857341538
+          26.616408,
+          45.467337,
+          30.16359,
+          48.491999
         ]
       ]
     },
@@ -146,7 +146,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 407
+      "file:size": 407,
+      "file:checksum": "1220a9e42eb52f0f010836e8593ea70d880021370837a3a2e11d2dfdcf3f29039bd2"
     },
     "cadastru_data_uat2-tiles": {
       "href": "./cadastru_data_uat2.pmtiles",
@@ -155,7 +156,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 187994
+      "file:size": 187994,
+      "file:checksum": "12204c7e556f4209b66c7115ad3b8d84e5990d5436ec63f276573998875fda949516"
     },
     "cadastru_data_uat2-tiles-thumbnail": {
       "href": "./cadastru_data_uat2.thumb.jpg",
@@ -164,7 +166,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 13922
+      "file:size": 13922,
+      "file:checksum": "12208214c386a368db0ec36ba2d52659816f3559ab3312c248e869216a30e239e29f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -173,7 +176,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 435
+      "file:size": 435,
+      "file:checksum": "1220163962b7960255605f7851e9e5089c16b8794a7d8ec1f4033314d2617b6529e8"
     }
   },
   "providers": [

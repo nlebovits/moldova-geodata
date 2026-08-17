@@ -89,10 +89,10 @@
     "spatial": {
       "bbox": [
         [
-          26.618950634704362,
-          45.45091921699798,
-          30.353123229873233,
-          48.49564078286394
+          26.62654,
+          45.465649,
+          30.276836,
+          48.492824
         ]
       ]
     },
@@ -123,7 +123,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 344
+      "file:size": 344,
+      "file:checksum": "1220b109827c658636646d01838fbf9df66be8a14d33ef0e35f8caaa7b690d590d30"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -132,7 +133,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 88
+      "file:size": 88,
+      "file:checksum": "122048fe0b098f2150acc9660086e61f9b454e123a5de9ae5075d2b721e4b3c35b5f"
     },
     "risk_all_rivers_wd_rp1000-tiles": {
       "href": "./risk_all_rivers_wd_rp1000.pmtiles",
@@ -141,7 +143,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 2444295
+      "file:size": 2444295,
+      "file:checksum": "12208216ada9c3712b4dde2413d33bdec9e271edea2528329f789fc2f4616ab20ab5"
     },
     "risk_all_rivers_wd_rp1000-tiles-thumbnail": {
       "href": "./risk_all_rivers_wd_rp1000.thumb.jpg",
@@ -150,7 +153,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 9347
+      "file:size": 9347,
+      "file:checksum": "1220a5b125812bb603e79b88a3835ba21ae70e1bb15cb4b662897f31d02ce921ceeb"
     }
   },
   "portolan:styles": [

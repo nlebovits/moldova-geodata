@@ -25,6 +25,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import shutil
 from pathlib import Path
@@ -96,10 +97,20 @@ def normalize_assets(doc: dict, src: Path) -> None:
             asset["file:checksum"] = MULTIHASH_SHA256_PREFIX + checksum.split(":", 1)[1]
 
         href = asset.get("href", "")
-        if "file:size" not in asset and href.startswith("./"):
-            candidate = src / href[2:]
-            if candidate.is_file():
-                asset["file:size"] = candidate.stat().st_size
+        if not href.startswith("./"):
+            continue
+        candidate = src / href[2:]
+        if not candidate.is_file():
+            continue
+        if "file:size" not in asset:
+            asset["file:size"] = candidate.stat().st_size
+        # Multihash sha2-256: 0x12 code, 0x20 length, then the digest.
+        if "file:checksum" not in asset:
+            digest = hashlib.sha256()
+            with candidate.open("rb") as handle:
+                for chunk in iter(lambda: handle.read(1 << 20), b""):
+                    digest.update(chunk)
+            asset["file:checksum"] = MULTIHASH_SHA256_PREFIX + digest.hexdigest()
 
 
 PORTOLAN_SCHEMA = "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json"

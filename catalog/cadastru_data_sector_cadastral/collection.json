@@ -148,10 +148,10 @@
     "spatial": {
       "bbox": [
         [
-          26.60916832386704,
-          45.45328801159883,
-          30.234046610670077,
-          48.494857344728864
+          26.616408,
+          45.46629,
+          30.163553,
+          48.491999
         ]
       ]
     },
@@ -182,7 +182,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 891
+      "file:size": 891,
+      "file:checksum": "1220bde87d7155658360fb67ef5016df1b923d7ae9ca67c2f3e9c71888e8bb9d9a6f"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -191,7 +192,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 247
+      "file:size": 247,
+      "file:checksum": "12202df71586215bc09711b99d07c216a7f54d336171547d52fc835693ce199c6da0"
     },
     "cadastru_data_sector_cadastral-tiles": {
       "href": "./cadastru_data_sector_cadastral.pmtiles",
@@ -200,7 +202,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 8223996
+      "file:size": 8223996,
+      "file:checksum": "1220d1000e67dae0145340a3139a158ae360484c09f1f28e55d84f1282ed156a11a0"
     },
     "cadastru_data_sector_cadastral-tiles-thumbnail": {
       "href": "./cadastru_data_sector_cadastral.thumb.jpg",
@@ -209,7 +212,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 18702
+      "file:size": 18702,
+      "file:checksum": "1220120fae734b5544a37941df8643a16a99b4b4eb75f01f6e3651b2cf74d3ffc0c1"
     }
   },
   "providers": [

@@ -17,6 +17,14 @@
       "title": "Cadastru Data"
     },
     {
+      "rel": "pmtiles",
+      "href": "./cadastru_data_terenuri.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "cadastru_data_terenuri"
+      ]
+    },
+    {
       "rel": "describedby",
       "href": "./README.md",
       "type": "text/markdown",
@@ -39,7 +47,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
   "geoparquet:geometry_type": "Polygon",
@@ -106,10 +115,10 @@
     "spatial": {
       "bbox": [
         [
-          25.69787692246166,
-          25.860425,
-          48.4784299,
-          48.4947225361917
+          25.860699,
+          45.111421,
+          30.742433,
+          48.491999
         ]
       ]
     },
@@ -141,6 +150,36 @@
       "roles": [
         "documentation"
       ]
+    },
+    "cadastru_data_terenuri-tiles": {
+      "href": "./cadastru_data_terenuri.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "PMTiles for cadastru_data_terenuri",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 710433421,
+      "file:checksum": "1220fefa16f50f171f96d11274128ecd374904ca7839c4e9824a83ce27bb48320844"
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default style",
+      "roles": [
+        "style"
+      ],
+      "file:size": 795,
+      "file:checksum": "1220614b970ba9bf00338d9627873f5ec34d8d48f203bd21cd49f858c7979e8eb588"
+    },
+    "cadastru_data_terenuri-tiles-thumbnail": {
+      "href": "./cadastru_data_terenuri.thumb.png",
+      "type": "image/png",
+      "title": "Thumbnail for cadastru_data_terenuri",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 424629,
+      "file:checksum": "12205de1c3bb0f589fb18ed5ce052d8201456da38fd87c9651d4fd7a37008f07eddf"
     }
   },
   "providers": [

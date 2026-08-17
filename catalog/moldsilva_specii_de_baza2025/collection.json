@@ -148,10 +148,10 @@
     "spatial": {
       "bbox": [
         [
-          26.632729174559756,
-          45.459242504477714,
-          30.204237321445873,
-          48.48728049786866
+          26.640066,
+          45.471798,
+          30.135229,
+          48.484277
         ]
       ]
     },
@@ -182,7 +182,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 3201
+      "file:size": 3201,
+      "file:checksum": "1220cd02124b3fb5b5ce292672501ad5ae189a0bc7c0bebbe23d4d5a91e7e33612ed"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -191,7 +192,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 3503
+      "file:size": 3503,
+      "file:checksum": "12204ee38d04e2cf7a54220d4bde058fb211cfec06a77eaa5ad629027fcc922a2c47"
     },
     "moldsilva_specii_de_baza2025-tiles": {
       "href": "./moldsilva_specii_de_baza2025.pmtiles",
@@ -200,7 +202,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 25356601
+      "file:size": 25356601,
+      "file:checksum": "1220cd7cdb927d0595de45513eedb25652945d3db4f1f728b479d147260944564c7f"
     },
     "moldsilva_specii_de_baza2025-tiles-thumbnail": {
       "href": "./moldsilva_specii_de_baza2025.thumb.jpg",
@@ -209,7 +212,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 13002
+      "file:size": 13002,
+      "file:checksum": "1220270a88f88c9287a3f650a8ab2e29d2d1f40c5ad5104c4a7e05370bb535182bb1"
     }
   },
   "portolan:styles": [

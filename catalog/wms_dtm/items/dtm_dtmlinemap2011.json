@@ -70,9 +70,6 @@
       "wms:layers": [
         "DTM:DTMLineMap2011"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

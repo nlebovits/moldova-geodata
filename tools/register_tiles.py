@@ -31,6 +31,7 @@ REPO = Path(__file__).resolve().parent.parent
 STAGING = REPO / "staging"
 CLI = "/home/nissim/Documents/dev/portolan/portolan-cli"
 
+WEB_MAP_LINKS = "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
 PMTILES_TYPE = "application/vnd.pmtiles"
 STYLE_TYPE = "application/vnd.mapbox.style+json"
 
@@ -73,6 +74,13 @@ def register(collection: Path) -> bool:
         }
         changed = True
 
+    # The rel:'pmtiles' link is defined by web-map-links, so the extension has
+    # to be declared alongside it. rashid checks the pair, not the link alone.
+    extensions = doc.setdefault("stac_extensions", [])
+    if WEB_MAP_LINKS not in extensions:
+        extensions.append(WEB_MAP_LINKS)
+        changed = True
+
     links = doc.setdefault("links", [])
     if not any(link.get("rel") == "pmtiles" for link in links):
         links.append({
@@ -96,14 +104,21 @@ def register(collection: Path) -> bool:
         }
         changed = True
 
-    thumb = collection / f"{name}.thumb.jpg"
+    # Thumbnails come from two places with two extensions: portolan add writes
+    # .thumb.jpg, and the chiitiler renderer in the portolan-thumbnails skill
+    # writes .thumb.png. Either satisfies PTL-VIZ-001.
+    thumb = next(
+        (c for c in (collection / f"{name}.thumb.png", collection / f"{name}.thumb.jpg")
+         if c.exists()),
+        collection / f"{name}.thumb.png",
+    )
     thumb_key = f"{visual_key}-thumbnail"
     if not thumb.exists():
         render_thumbnail(tiles, thumb, name)
     if thumb.exists() and thumb_key not in assets:
         assets[thumb_key] = {
             "href": f"./{thumb.name}",
-            "type": "image/jpeg",
+            "type": "image/png" if thumb.suffix == ".png" else "image/jpeg",
             "title": f"Thumbnail for {name}",
             "roles": ["thumbnail"],
             "file:size": thumb.stat().st_size,

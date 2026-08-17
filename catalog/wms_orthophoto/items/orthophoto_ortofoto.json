@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:Ortofoto"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

@@ -84,10 +84,10 @@
     "spatial": {
       "bbox": [
         [
-          26.67875376284573,
-          45.460498444630694,
-          30.18948118651241,
-          48.485256978534395
+          26.685616,
+          45.472851,
+          30.120975,
+          48.482461
         ]
       ]
     },
@@ -118,7 +118,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 81
+      "file:size": 81,
+      "file:checksum": "12200fc5d1f01fe6f07538409c266ad1f8534c070b65923f9a88a151611065c9d877"
     },
     "cadastru_data_adresa_point-tiles": {
       "href": "./cadastru_data_adresa_point.pmtiles",
@@ -127,7 +128,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 31590649
+      "file:size": 31590649,
+      "file:checksum": "122069d8c9618f70ce91e57caf1fc4ae1b4fcfd4a665393cb51991078aa420980949"
     },
     "cadastru_data_adresa_point-tiles-thumbnail": {
       "href": "./cadastru_data_adresa_point.thumb.jpg",
@@ -136,7 +138,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 14203
+      "file:size": 14203,
+      "file:checksum": "12206ae502c9e396487a6d2781f30f869a27e5c5582db4a5208ef880e53a1cf8b0ca"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,7 +148,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 454
+      "file:size": 454,
+      "file:checksum": "122013eae0871887a67366392697e53c07e31412197c18a93e4cb927eee05fd36142"
     }
   },
   "portolan:legends": [

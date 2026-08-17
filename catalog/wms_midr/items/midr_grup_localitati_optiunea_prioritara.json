@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:grup_localitati_optiunea_prioritara"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

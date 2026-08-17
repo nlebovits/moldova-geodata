@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:statii_pompare"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

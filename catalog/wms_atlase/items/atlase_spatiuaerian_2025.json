@@ -70,9 +70,6 @@
       "wms:layers": [
         "atlase:SpatiuAerian_2025"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

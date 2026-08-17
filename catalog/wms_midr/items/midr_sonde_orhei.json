@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:sonde_orhei"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

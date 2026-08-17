@@ -112,10 +112,10 @@
     "spatial": {
       "bbox": [
         [
-          26.63523428675677,
-          45.460198113954874,
-          30.189021772877396,
-          48.48593739581426
+          26.642349,
+          45.472541,
+          30.120529,
+          48.483115
         ]
       ]
     },
@@ -146,7 +146,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 391
+      "file:size": 391,
+      "file:checksum": "1220810ab734f06743facd0532965573b2fbe25dcb42a9c98d46183dc2cc6ec95830"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -155,7 +156,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 243
+      "file:size": 243,
+      "file:checksum": "122070f8f53a311d9f0fd34e28b3be36a782c49066814f8e9214ea3ce57d854d2df1"
     },
     "cadastru_data_uat1_intravelan-tiles": {
       "href": "./cadastru_data_uat1_intravelan.pmtiles",
@@ -164,7 +166,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1740027
+      "file:size": 1740027,
+      "file:checksum": "1220bc1506df7bdeafaaddb8c2b4ca75b09fdc81c5d91b0dce3bc265252fb7935f28"
     },
     "cadastru_data_uat1_intravelan-tiles-thumbnail": {
       "href": "./cadastru_data_uat1_intravelan.thumb.jpg",
@@ -173,7 +176,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 14578
+      "file:size": 14578,
+      "file:checksum": "1220c344d608fb83b4c5cbc71443942a63f85798e3494e8363aae085d3f10e624d52"
     }
   },
   "providers": [

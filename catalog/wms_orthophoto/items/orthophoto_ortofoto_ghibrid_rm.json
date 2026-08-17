@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:ortofoto_ghibrid_rm"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

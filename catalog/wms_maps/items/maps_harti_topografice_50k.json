@@ -70,9 +70,6 @@
       "wms:layers": [
         "maps:Harti_topografice_50k"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

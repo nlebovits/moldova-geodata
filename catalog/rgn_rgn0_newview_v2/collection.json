@@ -129,10 +129,10 @@
     "spatial": {
       "bbox": [
         [
-          27.760519587936273,
-          45.48340190718984,
-          30.082078791297278,
-          48.40144535289713
+          27.76052,
+          45.494377,
+          30.020058,
+          48.399682
         ]
       ]
     },
@@ -163,7 +163,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 618
+      "file:size": 618,
+      "file:checksum": "12208623dbc52de02fd2ddbbddf287908a9f04848f447c62f5a67c608c101d0dda78"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -172,7 +173,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 779
+      "file:size": 779,
+      "file:checksum": "12206b8ceb0056d481b61a291116a6c734a7a77cd4546e98d1a25d8a019212c583f9"
     },
     "rgn_rgn0_newview_v2-tiles": {
       "href": "./rgn_rgn0_newview_v2.pmtiles",
@@ -181,7 +183,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 2384
+      "file:size": 2384,
+      "file:checksum": "12206198f4466289ebe5eb6a4099fd2871f65f254c75639122bc396f4bab5cf6e173"
     },
     "rgn_rgn0_newview_v2-tiles-thumbnail": {
       "href": "./rgn_rgn0_newview_v2.thumb.jpg",
@@ -190,7 +193,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 11561
+      "file:size": 11561,
+      "file:checksum": "1220d69fc58add71dfeac96f7dda2b1b271836bcafb0f5635efc869506229495e493"
     }
   },
   "portolan:styles": [

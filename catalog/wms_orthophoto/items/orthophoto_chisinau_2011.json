@@ -70,9 +70,6 @@
       "wms:layers": [
         "orthophoto:chisinau_2011"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

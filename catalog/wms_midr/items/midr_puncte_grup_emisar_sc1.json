@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:puncte_grup_emisar_sc1"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

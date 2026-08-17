@@ -112,7 +112,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 1301
+      "file:size": 1301,
+      "file:checksum": "1220185d40f9b36c5d85aacb28a2eb265cea64beefa4240a4d805ee063b0fde937ed"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -121,7 +122,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 976
+      "file:size": 976,
+      "file:checksum": "122035f53d9c72ba381e229896c35e920b99228d8557a6f52a630f078e4f133f2e20"
     },
     "maps_hydrography_point-tiles": {
       "href": "./maps_hydrography_point.pmtiles",
@@ -130,7 +132,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 40992
+      "file:size": 40992,
+      "file:checksum": "12205f8a678080f69475e248dca2e4d6af12e171de581c56a52a3bbfd5c117a12257"
     },
     "maps_hydrography_point-tiles-thumbnail": {
       "href": "./maps_hydrography_point.thumb.jpg",
@@ -139,7 +142,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 8763
+      "file:size": 8763,
+      "file:checksum": "1220c83847cd35fd29edf2bfddff4f945dafe06155b7acfefe553128c88567619305"
     }
   },
   "portolan:styles": [

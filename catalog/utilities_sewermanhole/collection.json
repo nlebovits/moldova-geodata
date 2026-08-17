@@ -113,10 +113,10 @@
     "spatial": {
       "bbox": [
         [
-          27.28182810726969,
-          45.859323198724404,
-          28.861241355227065,
-          48.192613896230995
+          27.282117,
+          45.864141,
+          28.854115,
+          48.187283
         ]
       ]
     },
@@ -147,7 +147,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 378
+      "file:size": 378,
+      "file:checksum": "12207475e5ae856e6ee29b9db84c9fd86f230a64a9e10554d4ded031c831157455f2"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -156,7 +157,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 278
+      "file:size": 278,
+      "file:checksum": "1220a31d60292ec45d1c56e95f91dba064d278a85e3449023ede140aa131bbe17ae1"
     },
     "utilities_sewermanhole-tiles": {
       "href": "./utilities_sewermanhole.pmtiles",
@@ -165,7 +167,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 69331
+      "file:size": 69331,
+      "file:checksum": "12206c2e92a1d9bd7e157b6d930dbb3999fd61c714e84e475c9026395ae1ce536d90"
     },
     "utilities_sewermanhole-tiles-thumbnail": {
       "href": "./utilities_sewermanhole.thumb.jpg",
@@ -174,7 +177,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 8547
+      "file:size": 8547,
+      "file:checksum": "1220f61e8d9b25cb9bc94f2d692bc9ae7ff5cd06de68cf2cba619921eb117ff6ca72"
     }
   },
   "portolan:styles": [

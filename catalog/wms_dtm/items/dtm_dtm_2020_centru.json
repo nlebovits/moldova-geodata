@@ -70,9 +70,6 @@
       "wms:layers": [
         "DTM:DTM_2020_centru"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

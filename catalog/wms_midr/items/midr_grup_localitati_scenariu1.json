@@ -70,9 +70,6 @@
       "wms:layers": [
         "midr:grup_localitati_scenariu1"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],

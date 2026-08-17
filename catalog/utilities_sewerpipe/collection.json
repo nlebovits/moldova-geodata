@@ -117,10 +117,10 @@
     "spatial": {
       "bbox": [
         [
-          27.281771735509267,
-          45.85932272088593,
-          28.861717112107243,
-          48.19275696556815
+          27.282053,
+          45.864141,
+          28.854664,
+          48.18743
         ]
       ]
     },
@@ -151,7 +151,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 361
+      "file:size": 361,
+      "file:checksum": "1220181cc009c53a852d33976cb0ae606b1451ebcdf6b1c9420714eb6e26a2c25e59"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -160,7 +161,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 361
+      "file:size": 361,
+      "file:checksum": "1220e0f41da552ab5f6c89e8eb5f403c4b5a0fa50e5848a4d07b3e3c9937c86d11ee"
     },
     "utilities_sewerpipe-tiles": {
       "href": "./utilities_sewerpipe.pmtiles",
@@ -169,7 +171,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 367329
+      "file:size": 367329,
+      "file:checksum": "1220dbf959e6b46553f6fa501161e19f9d87b99034f931fa1280e8cfe6fdc0751dbf"
     },
     "utilities_sewerpipe-tiles-thumbnail": {
       "href": "./utilities_sewerpipe.thumb.jpg",
@@ -178,7 +181,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 12927
+      "file:size": 12927,
+      "file:checksum": "1220aef23767eec2ca72d3e6798eeb5c965e90ad0892c7f47728b8667c978c54b9c3"
     }
   },
   "portolan:styles": [

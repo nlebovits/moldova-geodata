@@ -132,10 +132,10 @@
     "spatial": {
       "bbox": [
         [
-          26.611774086486832,
-          45.455377757428266,
-          30.234640987654217,
-          48.4947849924368
+          26.619021,
+          45.468389,
+          30.164131,
+          48.49191
         ]
       ]
     },
@@ -166,7 +166,8 @@
       "roles": [
         "style"
       ],
-      "file:size": 756
+      "file:size": 756,
+      "file:checksum": "1220a93e05fb63b8db9f4afe6d88d4d7ff801756b68192ebeca0b5c8084998cc832e"
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -175,7 +176,8 @@
       "roles": [
         "legend"
       ],
-      "file:size": 730
+      "file:size": 730,
+      "file:checksum": "1220cfd37f99de6b6c62f6ca6afc742dd0232b57318e1f4c08da4e62eca3e48bd20e"
     },
     "cadastru_data_delimitarea2003-tiles": {
       "href": "./cadastru_data_delimitarea2003.pmtiles",
@@ -184,7 +186,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 21139184
+      "file:size": 21139184,
+      "file:checksum": "1220c8e5392cbb5e9f7bc815839b7222e9de6841c263925f6fbb1d75de485d9b673c"
     },
     "cadastru_data_delimitarea2003-tiles-thumbnail": {
       "href": "./cadastru_data_delimitarea2003.thumb.jpg",
@@ -193,7 +196,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 14505
+      "file:size": 14505,
+      "file:checksum": "1220c76cee47e8c10a49fb8a2077c9f2c075339eda107c40a49e4b5a1fc5c80a95d6"
     }
   },
   "providers": [

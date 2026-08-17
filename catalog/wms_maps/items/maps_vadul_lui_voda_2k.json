@@ -70,9 +70,6 @@
       "wms:layers": [
         "maps:Vadul_lui_Voda_2k"
       ],
-      "wms:styles": [
-        ""
-      ],
       "wms:transparent": true
     }
   ],
