@@ -56,6 +56,15 @@ resolved.
 gate; stac-check is advisory. `tests/test_conformance.py`, which runs rashid,
 is unmodified and its `ACCEPTED` set is still empty.
 
+It reports 294 warnings, and they are all one thing: PTL-AST-003 on the
+`preview` asset of each of the 147 WMS items, which has neither `file:size` nor
+`file:checksum`. Those assets are live `GetMap` URLs. The service renders them
+per request and returns different bytes for the same query, so any size or
+digest recorded here would be an assertion about bytes that do not persist.
+Every asset backed by a file this catalog publishes carries both fields;
+`tools/refresh_asset_digests.py` recomputes them after anything edits a
+described file.
+
 Revisit when portolan-spec#157 closes. Nothing in this repository works around
 the problem: no schema URI is dropped, and no finding is added to any
 allow-list.

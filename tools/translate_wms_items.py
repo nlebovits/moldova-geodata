@@ -187,6 +187,9 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--skip-thumbnails", action="store_true")
+    parser.add_argument("--refetch", action="store_true",
+                        help="re-fetch thumbnails that already exist. Needed "
+                             "after a change to how the request is framed")
     parser.add_argument("--attempts", type=int, default=5,
                         help="how many times to ask for a thumbnail before "
                              "accepting that the layer renders nothing")
@@ -236,11 +239,14 @@ def main() -> int:
         ]
 
         assets = doc.setdefault("assets", {})
-        if not args.skip_thumbnails and "thumbnail" not in assets:
+        if not args.skip_thumbnails and ("thumbnail" not in assets or args.refetch):
             preview = framed_getmap(doc) or assets.get("preview", {}).get("href")
             if preview:
                 out = path.parent / f"{doc['id']}.thumb.png"
-                verdict = "ok" if out.exists() else fetch_thumbnail(preview, out, args.attempts)
+                if args.refetch and out.exists():
+                    out.unlink()
+                verdict = "ok" if out.exists() else fetch_thumbnail(
+                    preview, out, args.attempts)
                 thumbs[verdict] = thumbs.get(verdict, 0) + 1
                 if verdict == "ok":
                     assets["thumbnail"] = {
