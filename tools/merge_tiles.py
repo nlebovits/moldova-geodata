@@ -116,7 +116,6 @@ def main() -> int:
                       + (f", {gap:,} with no geometry" if gap else ""))
 
         if expected and distinct != expected:
-            shortfall = expected - distinct
             # A bbox-tiled fetch cannot reach a feature with no geometry, so
             # some layers legitimately fall short of the server's unfiltered
             # count. maps:lm17_area_roof_area reports 3,293,478 rows and only
