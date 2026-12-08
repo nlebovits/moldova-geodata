@@ -46,7 +46,7 @@ REASONS = {
     "merged": (
         "Part of the 2017 base map. These 90 layers share one schema and differ "
         "only by feature class, so they are published here as a single collection "
-        f"partitioned on layer_name rather than as 90 near-identical collections."
+        "partitioned on layer_name rather than as 90 near-identical collections."
     ),
     "omitted-labels": (
         "Cartographic label placement, not data. Each row is a point carrying a "
