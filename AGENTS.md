@@ -76,8 +76,7 @@ measured from the data. Do not infer join keys, column meanings, or code lists.
 change adds a row to `docs/conformance.md` with the rule, location, reason, and
 issue tracking its removal.
 
-## Open specification question
+## The links back to this repository
 
-Do not add a repository self-link by convention. The encoding is unresolved and
-three forms are in use. See
-[portolan-spec#145](https://github.com/portolan-sdi/portolan-spec/issues/145).
+`catalog/catalog.json` has a `vcs` link and an `issues` link. Keep both
+hrefs absolute, because a relative href resolves against the public base URL.
