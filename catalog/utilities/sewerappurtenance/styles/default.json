@@ -1,0 +1,69 @@
+{
+  "version": 8,
+  "name": "SewerAppurtenance",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../utilities_sewerappurtenance.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "utilities_sewerappurtenance",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "appurtenanceType"
+          ],
+          "catchBasin",
+          "#3bcc64",
+          "cleanOut",
+          "#9814d5",
+          "dischargeStructure",
+          "#5da4e6",
+          "pump",
+          "#dd142c",
+          "#cccccc"
+        ],
+        "circle-radius": 25.0,
+        "circle-opacity": 1.0
+      }
+    },
+    {
+      "id": "legend-categorical-circle",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "utilities_sewerappurtenance",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "appurtenanceType"
+          ],
+          "catchBasin",
+          "#3bcc64",
+          "cleanOut",
+          "#9814d5",
+          "dischargeStructure",
+          "#5da4e6",
+          "pump",
+          "#dd142c",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Sewer appurtenance, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

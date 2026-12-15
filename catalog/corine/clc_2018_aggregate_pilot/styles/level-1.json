@@ -1,0 +1,91 @@
+{
+  "version": 8,
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../corine_clc_2018_aggregate_pilot.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "corine_clc_2018_aggregate_pilot",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "level_1"
+          ],
+          "AGRICULTURAL AREAS",
+          "#ffffa8",
+          "FOREST AND SEMI-NATURAL AREAS",
+          "#80ff00",
+          "ARTIFICIAL SURFACES",
+          "#e6004d",
+          "WATER BODIES",
+          "#00ccf2",
+          "WETLANDS",
+          "#a6a6ff",
+          "#b0b0b0"
+        ],
+        "fill-opacity": 0.8
+      }
+    },
+    {
+      "id": "outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "corine_clc_2018_aggregate_pilot",
+      "paint": {
+        "line-color": "#444444",
+        "line-width": 0.4,
+        "line-opacity": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          0,
+          12,
+          0.6
+        ]
+      }
+    }
+  ],
+  "name": "Corine Land Cover 2018 Pilot: CORINE level-1 class",
+  "metadata": {
+    "portolan:column": "level_1",
+    "portolan:classification": "categorical",
+    "portolan:classes": [
+      {
+        "value": "AGRICULTURAL AREAS",
+        "color": "#ffffa8"
+      },
+      {
+        "value": "FOREST AND SEMI-NATURAL AREAS",
+        "color": "#80ff00"
+      },
+      {
+        "value": "ARTIFICIAL SURFACES",
+        "color": "#e6004d"
+      },
+      {
+        "value": "WATER BODIES",
+        "color": "#00ccf2"
+      },
+      {
+        "value": "WETLANDS",
+        "color": "#a6a6ff"
+      }
+    ],
+    "description": "MapLibre style colouring Corine Land Cover 2018 Pilot by `level_1`, one colour per value. The publisher's cartography is the `default` style."
+  }
+}

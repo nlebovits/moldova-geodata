@@ -1,0 +1,214 @@
+{
+  "type": "Collection",
+  "id": "utilities/sewerappurtenance",
+  "stac_version": "1.1.0",
+  "description": "Accesoriu de canalizare. Conține 49 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Utilities"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Utilities"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/utilities/wfs?service=WFS&request=GetFeature&typename=utilities%3ASewerAppurtenance",
+      "type": "text/html",
+      "title": "Source WFS layer: utilities:SewerAppurtenance"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./utilities_sewerappurtenance.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "utilities_sewerappurtenance"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 49,
+  "table:row_count": 49,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "appurtenanceType",
+      "type": "string",
+      "description": "4 distinct values; most frequent `pump`, `catchBasin`, `cleanOut`."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
+    }
+  ],
+  "portolan:total_size_bytes": 9519,
+  "portolan:asset_count": 1,
+  "title": "SewerAppurtenance",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.282053,
+          45.864204,
+          28.854076,
+          48.181097
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "utilities_sewerappurtenance": {
+      "href": "./utilities_sewerappurtenance.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 9519,
+      "file:checksum": "1220bf52bd20fa809c03a05d3637479a5abe58308c714c4a051722ba9053befcdd4d",
+      "roles": [
+        "data"
+      ],
+      "title": "Sewer appurtenance (GeoParquet)",
+      "description": "Sewer appurtenance as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "SewerAppurtenance",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 1515,
+      "file:checksum": "1220e0ddb04b881f751e36a96262c78f5369ef85452cc2788d506a79da2e9693334c",
+      "description": "MapLibre style for Sewer appurtenance, converted from the publisher's GeoServer SLD where one exists."
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ],
+      "file:size": 1094,
+      "file:checksum": "1220f3e6f8968e650fefc52160d56cecd705823af54d83f12c316979bf6c6b9e9e84",
+      "description": "Legend for Sewer appurtenance, from the publisher's WMS GetLegendGraphic response."
+    },
+    "utilities_sewerappurtenance-tiles": {
+      "href": "./utilities_sewerappurtenance.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Sewer appurtenance (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 8764,
+      "file:checksum": "1220dc9a95b084c45302248c07c60106e3681c2a5b03a5e3ee04c3070f080e592575",
+      "description": "Sewer appurtenance as PMTiles vector tiles in Web Mercator, for map display."
+    },
+    "utilities_sewerappurtenance-tiles-thumbnail": {
+      "href": "./utilities_sewerappurtenance.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Sewer appurtenance (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 62638,
+      "file:checksum": "12205acf4018d8414acc27a02323cf700eb305e275602d3c0ab7c1675dfe9a7c01e4",
+      "description": "Preview image of Sewer appurtenance, rendered with the default style."
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "Accesoriu de canalizare",
+  "description:ro": "Accesoriu de canalizare. Conține 49 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Арматура канализации",
+  "description:ru": "Арматура канализации. Содержит 49 точек, извлечённых из рабочего пространства `utilities` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Sewer appurtenance",
+  "description:en": "Sewer appurtenance. Holds 49 points extracted from the `utilities` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "water supply",
+    "sewerage",
+    "utility networks"
+  ]
+}

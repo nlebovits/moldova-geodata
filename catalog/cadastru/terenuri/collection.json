@@ -1,0 +1,256 @@
+{
+  "type": "Collection",
+  "id": "cadastru/terenuri",
+  "stac_version": "1.1.0",
+  "description": "Terenuri (parcele cadastrale). Conține 5 206 686 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Cadastru Data"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Cadastru Data"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cadastru_data_terenuri.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "cadastru_data_terenuri"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/cadastru_data/wfs",
+      "type": "text/html",
+      "title": "geodata.gov.md — geoportalul național (AGCC / Î.S. INGEOCAD)"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Polygon",
+  "geoparquet:feature_count": 5206686,
+  "table:row_count": 5206686,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "OGC_FID",
+      "type": "int64",
+      "description": "Row number from the fetch. Carries no meaning; do not join on it."
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": "The WFS feature id. Unique across all 5,206,686 rows, and the key the tiled fetch deduplicated on."
+    },
+    {
+      "name": "landuse",
+      "type": "string",
+      "description": "Land use in Romanian prose, not a code. See the distribution below."
+    },
+    {
+      "name": "typeproperty",
+      "type": "string",
+      "description": "`NEDETERMINAT` on 4,987,330 rows and `PUBLICA` on 219,356. Undetermined on 96% of parcels, so it discriminates far less than its name suggests."
+    },
+    {
+      "name": "codcadastral",
+      "type": "string",
+      "description": "Cadastral code, e.g. `92592070093`. 5,199,027 distinct across 5,206,686 rows, so 7,659 codes repeat and this is not a primary key."
+    },
+    {
+      "name": "cod_parcel",
+      "type": "string",
+      "description": "Parcel number within its cadastral sector, e.g. `0093`, space-padded."
+    },
+    {
+      "name": "aria",
+      "type": "string",
+      "description": "Area as text with units, e.g. `0.14 ha`. Never null. Not a number."
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "description": "Populated on 5,206,531 rows."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
+    }
+  ],
+  "portolan:total_size_bytes": 432481838,
+  "portolan:asset_count": 2,
+  "pmtiles:min_zoom": 0,
+  "pmtiles:max_zoom": 12,
+  "pmtiles:tile_type": "mvt",
+  "pmtiles:center": [
+    47.2412109,
+    28.4976537,
+    12
+  ],
+  "pmtiles:layers": [
+    "cadastru_data_terenuri"
+  ],
+  "title": "Terenuri (parcele cadastrale)",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          25.860699,
+          45.111421,
+          30.742433,
+          48.491999
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "cadastru_data_terenuri": {
+      "href": "./cadastru_data_terenuri.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 432481838,
+      "file:checksum": "1220d0f1375f2fdb265a3605d5856831d1cd6619125172049d3f3964bc12316642d2",
+      "roles": [
+        "data"
+      ],
+      "title": "Land parcels (cadastral parcels) (GeoParquet)",
+      "description": "Land parcels (cadastral parcels) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "file:size": 3746,
+      "file:checksum": "12204a62f65d1c2e35175bdd73db717e435de4602e9c47aafa1bdf5093920edce6f3",
+      "roles": [
+        "documentation"
+      ],
+      "description": "Readme for Land parcels (cadastral parcels): what the data is, where it came from, and its limits.",
+      "title": "Land parcels (cadastral parcels) (README)"
+    },
+    "cadastru_data_terenuri-tiles": {
+      "href": "./cadastru_data_terenuri.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Land parcels (cadastral parcels) (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 710433421,
+      "file:checksum": "1220fefa16f50f171f96d11274128ecd374904ca7839c4e9824a83ce27bb48320844",
+      "description": "Land parcels (cadastral parcels) as PMTiles vector tiles in Web Mercator, for map display."
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default style",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 1055,
+      "file:checksum": "12208adc622ef18a4207a9f179ef77dfdf3b49ca8a665530629c489b014499e0c52a",
+      "description": "MapLibre style for Land parcels (cadastral parcels), converted from the publisher's GeoServer SLD where one exists."
+    },
+    "cadastru_data_terenuri-tiles-thumbnail": {
+      "href": "./cadastru_data_terenuri.thumb.png",
+      "type": "image/png",
+      "title": "Land parcels (cadastral parcels) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 599793,
+      "file:checksum": "1220537629737aaf8fe064bfa6ae33e4190d46ba3ff35129a2c3d89aba30fb9b3b0f",
+      "description": "Preview image of Land parcels (cadastral parcels), rendered with the default style."
+    }
+  },
+  "updated": "2026-08-16T00:00:00Z",
+  "title:ro": "Terenuri (parcele cadastrale)",
+  "description:ro": "Terenuri (parcele cadastrale). Conține 5 206 686 poligoane extrase din spațiul de lucru `cadastru_data` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Земельные участки (кадастровые парцеллы)",
+  "description:ru": "Земельные участки (кадастровые парцеллы). Содержит 5 206 686 полигонов, извлечённых из рабочего пространства `cadastru_data` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Land parcels (cadastral parcels)",
+  "description:en": "Land parcels (cadastral parcels). Holds 5 206 686 polygons extracted from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "cadastre",
+    "land parcels",
+    "buildings",
+    "addresses",
+    "administrative units"
+  ]
+}

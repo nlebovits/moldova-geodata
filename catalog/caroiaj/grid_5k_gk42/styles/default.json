@@ -1,0 +1,28 @@
+{
+  "version": 8,
+  "name": "caroiaj5k42",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../caroiaj_caroiaj_5k_gk42.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "caroiaj_caroiaj_5k_gk42",
+      "paint": {
+        "line-color": "#3579b1",
+        "line-width": 1,
+        "line-opacity": 1.0
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Geographic grid 1:5 000, Gauss–Krüger GK42, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

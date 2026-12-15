@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "id": "moldsilva/limitele_de_gestiune_entitatilor_silvice_rm",
+  "stac_version": "1.1.0",
+  "description": "Limitele de gestiune ale entităților silvice din RM. Conține 23 poligoane extrase din spațiul de lucru `moldsilva` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Moldsilva"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Moldsilva"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/moldsilva/wfs?service=WFS&request=GetFeature&typename=moldsilva%3Alimitele_de_gestiune_entitatilor_silvice_RM",
+      "type": "text/html",
+      "title": "Source WFS layer: moldsilva:limitele_de_gestiune_entitatilor_silvice_RM"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./moldsilva_limitele_de_gestiune_entitatilor_silvice_rm.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "moldsilva_limitele_de_gestiune_entitatilor_silvice_rm"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "MultiPolygon",
+  "geoparquet:feature_count": 23,
+  "table:row_count": 23,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "entitatea",
+      "type": "string",
+      "description": "23 distinct values, one per row; for example `RN Codrii`, `RN Plaiul Fagului`, `RN Prutul de Jos`."
+    },
+    {
+      "name": "adresa",
+      "type": "string",
+      "description": "23 distinct values."
+    },
+    {
+      "name": "e_mail",
+      "type": "string",
+      "description": "23 distinct values."
+    },
+    {
+      "name": "contacte",
+      "type": "string",
+      "description": "23 distinct values, one per row; for example `0 22 74 69 29`, `0 230 2 61 52`, `0 231 4 37 82`."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
+    }
+  ],
+  "portolan:total_size_bytes": 345011,
+  "portolan:asset_count": 1,
+  "title": "limitele de gestiune entitatilor silvice RM",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          26.616425,
+          45.465997,
+          30.16359,
+          48.492029
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "moldsilva_limitele_de_gestiune_entitatilor_silvice_rm": {
+      "href": "./moldsilva_limitele_de_gestiune_entitatilor_silvice_rm.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 345011,
+      "file:checksum": "12200ea45cc8bd546f5dca3780207f3ecb0b1a1d1aae62efc826812ae9274ce4a360",
+      "roles": [
+        "data"
+      ],
+      "title": "Management boundaries of Moldovan forestry entities (GeoParquet)",
+      "description": "Management boundaries of Moldovan forestry entities as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "polygon",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 717,
+      "file:checksum": "1220a08dab2a9536c7b4aa938e098d172979ed6ca649204a582e73365acc95723889",
+      "description": "MapLibre style for Management boundaries of Moldovan forestry entities, converted from the publisher's GeoServer SLD where one exists."
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ],
+      "file:size": 132,
+      "file:checksum": "122011a6d58bc078ea7d276d821f5ec4584b13118b1e122b507712f9a260a3687a90",
+      "description": "Legend for Management boundaries of Moldovan forestry entities, from the publisher's WMS GetLegendGraphic response."
+    },
+    "moldsilva_limitele_de_gestiune_entitatilor_silvice_rm-tiles": {
+      "href": "./moldsilva_limitele_de_gestiune_entitatilor_silvice_rm.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Management boundaries of Moldovan forestry entities (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1164075,
+      "file:checksum": "1220554cc2cb403e5fe78339295c3b99a5691a45bbd491e92655db472eb9fa03afb4",
+      "description": "Management boundaries of Moldovan forestry entities as PMTiles vector tiles in Web Mercator, for map display."
+    },
+    "moldsilva_limitele_de_gestiune_entitatilor_silvice_rm-tiles-thumbnail": {
+      "href": "./moldsilva_limitele_de_gestiune_entitatilor_silvice_rm.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Management boundaries of Moldovan forestry entities (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 75477,
+      "file:checksum": "1220d2771db356db5ecc312419e7f2696985a38715c2a2fee143a1d96e9f6536dcaa",
+      "description": "Preview image of Management boundaries of Moldovan forestry entities, rendered with the default style."
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "Limitele de gestiune ale entităților silvice din RM",
+  "description:ro": "Limitele de gestiune ale entităților silvice din RM. Conține 23 poligoane extrase din spațiul de lucru `moldsilva` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Границы управления лесохозяйственных единиц РМ",
+  "description:ru": "Границы управления лесохозяйственных единиц РМ. Содержит 23 полигонов, извлечённых из рабочего пространства `moldsilva` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Management boundaries of Moldovan forestry entities",
+  "description:en": "Management boundaries of Moldovan forestry entities. Holds 23 polygons extracted from the `moldsilva` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "forestry",
+    "state forest fund",
+    "forest management"
+  ]
+}

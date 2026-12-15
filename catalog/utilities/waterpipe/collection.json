@@ -1,0 +1,280 @@
+{
+  "type": "Collection",
+  "id": "utilities/waterpipe",
+  "stac_version": "1.1.0",
+  "description": "Conductă de apă. Conține 13 493 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Utilities Waterpipe"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/utilities/wfs?service=WFS&request=GetFeature&typename=utilities%3AWaterPipe",
+      "type": "text/html",
+      "title": "Source WFS layer: utilities:WaterPipe"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./utilities_waterpipe.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "utilities_waterpipe"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 13493,
+  "table:row_count": 13493,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "pipeDiameter",
+      "type": "int64",
+      "description": "49 distinct values; range 0 to 4,000."
+    },
+    {
+      "name": "pressure",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "waterType",
+      "type": "string",
+      "description": "A single value throughout: `potable`."
+    },
+    {
+      "name": "waterPipeType",
+      "type": "string",
+      "description": "2 distinct values; most frequent `LL`, `ML`."
+    },
+    {
+      "name": "averageVolume",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "maxCapacity",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "pipeCoatingType",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "pipeMaterialType",
+      "type": "string",
+      "description": "7 distinct values; most frequent `PE`, `steel`, `castIron`."
+    },
+    {
+      "name": "pipeShapeType",
+      "type": "string",
+      "description": "A single value throughout: `circle`."
+    },
+    {
+      "name": "utilityDeliveryType",
+      "type": "string",
+      "description": "2 distinct values; most frequent `distribution`, `transport`."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
+    }
+  ],
+  "portolan:total_size_bytes": 605876,
+  "portolan:asset_count": 1,
+  "title": "WaterPipe",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.122206,
+          45.874007,
+          28.923556,
+          48.184585
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "utilities_waterpipe": {
+      "href": "./utilities_waterpipe.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 605876,
+      "file:checksum": "1220ffc3df58315b7d4ac75026bb3ad4526e073cc15aae3775de5a88eecdb1096d01",
+      "roles": [
+        "data"
+      ],
+      "title": "Water pipe (GeoParquet)",
+      "description": "Water pipe as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "WaterPipe",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 596,
+      "file:checksum": "1220df6d4bd00401cb7d540c2f8251181e654b8f5926372450cdae833a6d282f206e",
+      "description": "MapLibre style for Water pipe, converted from the publisher's GeoServer SLD where one exists."
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ],
+      "file:size": 273,
+      "file:checksum": "1220e05f34cae008db83f69cdd461708744ad301b899e0ea0008ba43093677c85937",
+      "description": "Legend for Water pipe, from the publisher's WMS GetLegendGraphic response."
+    },
+    "utilities_waterpipe-tiles": {
+      "href": "./utilities_waterpipe.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Water pipe (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 736363,
+      "file:checksum": "12202bb473fa3aff69b0ea8aad68255e31966b231419837cc77ebc17ef87f7760d5f",
+      "description": "Water pipe as PMTiles vector tiles in Web Mercator, for map display."
+    },
+    "utilities_waterpipe-tiles-thumbnail": {
+      "href": "./utilities_waterpipe.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Water pipe (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 50347,
+      "file:checksum": "12203a4cabaa0e7a9acca7575bc9a67bff62feb480490e76ff2f1968ccbc6d0240e4",
+      "description": "Preview image of Water pipe, rendered with the default style."
+    },
+    "styles/material": {
+      "href": "./styles/material.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Pipe material",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring WaterPipe by `pipeMaterialType`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1833,
+      "file:checksum": "1220e63b6a2a4a2996dc97171b439dcb4a2d6d0c1b88a7734b241a78e95b2e1d275e"
+    },
+    "styles/diameter": {
+      "href": "./styles/diameter.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Pipe diameter",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring WaterPipe by `pipeDiameter`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
+      "file:size": 2238,
+      "file:checksum": "12208574d430a37deb4369a43aaa61d9c44160697eb330e23bfb10d86308363e2e70"
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "Conductă de apă",
+  "description:ro": "Conductă de apă. Conține 13 493 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Водопроводная труба",
+  "description:ru": "Водопроводная труба. Содержит 13 493 точек, извлечённых из рабочего пространства `utilities` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Water pipe",
+  "description:en": "Water pipe. Holds 13 493 points extracted from the `utilities` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "water supply",
+    "sewerage",
+    "utility networks"
+  ]
+}

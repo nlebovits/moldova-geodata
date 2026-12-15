@@ -1,0 +1,27 @@
+{
+  "version": 8,
+  "name": "Inundatii100",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../risk_all_rivers_wd_rp0100.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "risk_all_rivers_wd_rp0100",
+      "paint": {
+        "fill-color": "#0c47e7",
+        "fill-opacity": 1.0
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Flooding, 1% annual probability, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

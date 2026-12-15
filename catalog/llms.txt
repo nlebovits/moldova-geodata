@@ -29,15 +29,16 @@ catalog carries. A layer's absence here does not mean it is absent upstream.
 Every source layer and its status is recorded in
 https://github.com/nlebovits/moldova-geodata/blob/main/docs/layer-inventory.json
 
-## Collections that hold no data
+## Layers that are not here
 
-The eight `wms_*` collections list 147 layers the portal serves only as
-images, because WFS or WCS is disabled for them. Their items carry links to the
-live service and no downloadable asset. Do not write a query against them.
+The portal serves 147 more layers only as WMS images, because WFS or WCS is
+disabled for them. They hold no downloadable data and are not collections in
+this catalog. https://github.com/nlebovits/moldova-geodata/blob/main/docs/wms-only-layers.json
+names each one.
 
 ## The base map is one collection
 
-`maps_base_map_2017` merges 90 source layers that differed only by feature
+`maps/base_map_2017` merges 90 source layers that differed only by feature
 class. Filter on `layer_name` for a feature class, `source_layer` for the exact
 WFS layer a row came from. Three assets, one per geometry type.
 
@@ -53,5 +54,4 @@ https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md
 ## Optional
 
 - [known-issues.md](https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md): source faults, omissions, and upstream tool bugs
-- [layer-union.json](https://github.com/nlebovits/moldova-geodata/blob/main/docs/layer-union.json): the union of repeated capability polls, with intermittent layers marked
 - [terms.json](https://github.com/nlebovits/moldova-geodata/blob/main/docs/terms.json): the Romanian, Russian, and English term table, correctable by pull request

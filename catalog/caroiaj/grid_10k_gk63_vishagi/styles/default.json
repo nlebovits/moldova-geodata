@@ -1,0 +1,28 @@
+{
+  "version": 8,
+  "name": "caroiaj10k63vishagi",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../caroiaj_caroiaj_10k_gk63_vishagi.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "caroiaj_caroiaj_10k_gk63_vishagi",
+      "paint": {
+        "line-color": "#e426db",
+        "line-width": 1,
+        "line-opacity": 1.0
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Geographic grid 1:10 000, Gauss–Krüger GK63, VISHAGI, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

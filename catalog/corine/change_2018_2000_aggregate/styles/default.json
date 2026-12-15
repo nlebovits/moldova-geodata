@@ -1,0 +1,64 @@
+{
+  "version": 8,
+  "name": "clc_legend_test",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../corine_change_2018_2000_aggregate.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "corine_change_2018_2000_aggregate",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "code"
+          ],
+          112,
+          "#ff0000",
+          121,
+          "#cc4df2",
+          131,
+          "#a600cc",
+          211,
+          "#ffffa8",
+          221,
+          "#e68000",
+          222,
+          "#f2a64d",
+          231,
+          "#e6e64d",
+          242,
+          "#ffe64d",
+          243,
+          "#e6cc4d",
+          311,
+          "#80ff00",
+          313,
+          "#4dff00",
+          324,
+          "#a6f200",
+          411,
+          "#a6a6ff",
+          511,
+          "#00ccf2",
+          512,
+          "#80f2e6",
+          "#cccccc"
+        ],
+        "fill-opacity": 1.0
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Land cover change 2000-2018, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

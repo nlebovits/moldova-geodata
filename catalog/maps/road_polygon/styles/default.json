@@ -1,0 +1,28 @@
+{
+  "version": 8,
+  "name": "road_poly",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../maps_road_polygon.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 16
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_road_polygon",
+      "paint": {
+        "fill-color": "#888888",
+        "fill-opacity": 0.85,
+        "fill-outline-color": "#5f5f5f"
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Map 1:50 000: Road (polygon), converted from the publisher's GeoServer SLD where one exists."
+  }
+}

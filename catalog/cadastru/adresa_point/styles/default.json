@@ -1,0 +1,28 @@
+{
+  "version": 8,
+  "name": "Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cadastru_data_adresa_point.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "cadastru_data_adresa_point-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "cadastru_data_adresa_point",
+      "paint": {
+        "circle-color": "#3388ff",
+        "circle-radius": 4,
+        "circle-opacity": 0.8
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Addresses (reference point), converted from the publisher's GeoServer SLD where one exists."
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "type": "Collection",
+  "id": "utilities/sewerpipe",
+  "stac_version": "1.1.0",
+  "description": "Conductă de canalizare. Conține 10 614 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Utilities"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Utilities"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/utilities/wfs?service=WFS&request=GetFeature&typename=utilities%3ASewerPipe",
+      "type": "text/html",
+      "title": "Source WFS layer: utilities:SewerPipe"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./utilities_sewerpipe.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "utilities_sewerpipe"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 10614,
+  "table:row_count": 10614,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "utilityDeliveryType",
+      "type": "string",
+      "description": "2 distinct values; most frequent `collection`, `transport`."
+    },
+    {
+      "name": "warningType",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "pipeDiameter",
+      "type": "int64",
+      "description": "26 distinct values; range 0 to 1,200."
+    },
+    {
+      "name": "pressure",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "sewerWaterType",
+      "type": "string",
+      "description": "3 distinct values; most frequent `combined`, `sanitary`, `storm`."
+    },
+    {
+      "name": "sewerPipeType",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "averageVolume",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "maxCapacity",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "pipeCoatingType",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "pipeMaterialType",
+      "type": "string",
+      "description": "9 distinct values; most frequent `PVC`, `terracota`, `asbestos`."
+    },
+    {
+      "name": "pipeShapeType",
+      "type": "string",
+      "description": "A single value throughout: `circle`."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
+    }
+  ],
+  "portolan:total_size_bytes": 390561,
+  "portolan:asset_count": 1,
+  "title": "Sewer Pipe",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.282053,
+          45.864141,
+          28.854664,
+          48.18743
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "utilities_sewerpipe": {
+      "href": "./utilities_sewerpipe.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 390561,
+      "file:checksum": "12204357e086ec6cdb0b3c5523cf8b9d93ccd3356f40b753af3a6936413d5e06c9fa",
+      "roles": [
+        "data"
+      ],
+      "title": "Sewer Pipe (GeoParquet)",
+      "description": "Sewer Pipe as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "SewerPipe",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 596,
+      "file:checksum": "1220f10480bad8051876bf804f89daef167ac009da314d04297e795d8991fbdf7e3e",
+      "description": "MapLibre style for Sewer Pipe, converted from the publisher's GeoServer SLD where one exists."
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ],
+      "file:size": 361,
+      "file:checksum": "1220e0f41da552ab5f6c89e8eb5f403c4b5a0fa50e5848a4d07b3e3c9937c86d11ee",
+      "description": "Legend for Sewer Pipe, from the publisher's WMS GetLegendGraphic response."
+    },
+    "utilities_sewerpipe-tiles": {
+      "href": "./utilities_sewerpipe.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Sewer Pipe (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 455139,
+      "file:checksum": "12201c3d300dfd7267f049593bd9b40b647e3678714ee57d4d0bbd00af60cb987393",
+      "description": "Sewer Pipe as PMTiles vector tiles in Web Mercator, for map display."
+    },
+    "utilities_sewerpipe-tiles-thumbnail": {
+      "href": "./utilities_sewerpipe.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Sewer Pipe (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 45809,
+      "file:checksum": "122016d2e043bb4a006a9b72ff9f46b662ae5d3b5ba5d50492647fb31d4d088145ad",
+      "description": "Preview image of Sewer Pipe, rendered with the default style."
+    },
+    "styles/material": {
+      "href": "./styles/material.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Pipe material",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Sewer Pipe by `pipeMaterialType`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 2059,
+      "file:checksum": "122071db0beed7ed08ddd3ec84c81764916169ba13ae5769a828e9eff8f8bdc3beab"
+    },
+    "styles/diameter": {
+      "href": "./styles/diameter.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Pipe diameter",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Sewer Pipe by `pipeDiameter`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
+      "file:size": 2250,
+      "file:checksum": "12203243eb156cfe03f4616bff15472567d10a11a2ae3a08913f732c19ea2755f0e3"
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "Conductă de canalizare",
+  "description:ro": "Conductă de canalizare. Conține 10 614 puncte extrase din spațiul de lucru `utilities` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Канализационная труба",
+  "description:ru": "Канализационная труба. Содержит 10 614 точек, извлечённых из рабочего пространства `utilities` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Sewer Pipe",
+  "description:en": "Sewer Pipe. Holds 10 614 points extracted from the `utilities` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "water supply",
+    "sewerage",
+    "utility networks"
+  ]
+}

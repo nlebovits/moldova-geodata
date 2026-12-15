@@ -1,0 +1,73 @@
+{
+  "version": 8,
+  "name": "ICAS_daunatori",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../moldsilva_combaterea_daunatori_2020.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "moldsilva_combaterea_daunatori_2020",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "amenintare"
+          ],
+          33,
+          "#ffffb2",
+          39,
+          "#ffe687",
+          40,
+          "#fecc5c",
+          43,
+          "#fead4c",
+          53,
+          "#fd8d3c",
+          54,
+          "#f7642e",
+          87,
+          "#f03b20",
+          140,
+          "#d71d23",
+          "#cccccc"
+        ],
+        "fill-opacity": 1.0,
+        "fill-outline-color": "#232323"
+      }
+    },
+    {
+      "id": "categorical-fill-labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "moldsilva_combaterea_daunatori_2020",
+      "layout": {
+        "text-field": [
+          "get",
+          "parcela"
+        ],
+        "text-size": 13.0,
+        "text-anchor": "left",
+        "text-font": [
+          "Noto Sans Regular"
+        ]
+      },
+      "paint": {
+        "text-color": "#000000",
+        "text-halo-color": "#ffffff",
+        "text-halo-width": 2.0
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Pest control, 2020 (aerial), converted from the publisher's GeoServer SLD where one exists."
+  }
+}

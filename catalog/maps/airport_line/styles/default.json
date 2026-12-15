@@ -1,0 +1,72 @@
+{
+  "version": 8,
+  "name": "airport_line",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../maps_airport_line.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "maps_airport_line",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          7903,
+          "#888888",
+          7904,
+          "#888888",
+          "#cccccc"
+        ],
+        "line-width": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          7903,
+          5.0,
+          7904,
+          7.0,
+          1.0
+        ],
+        "line-opacity": 1.0
+      }
+    },
+    {
+      "id": "legend-categorical-line",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_airport_line",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          7903,
+          "#888888",
+          7904,
+          "#888888",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Map 1:50 000: Airport (line), converted from the publisher's GeoServer SLD where one exists."
+  }
+}

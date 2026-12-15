@@ -1,0 +1,27 @@
+{
+  "version": 8,
+  "name": "baraj_inundatie",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../risk_all_rivers_dam_breach.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "risk_all_rivers_dam_breach",
+      "paint": {
+        "fill-color": "#b92bff",
+        "fill-opacity": 1.0
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Dam-break flooding, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

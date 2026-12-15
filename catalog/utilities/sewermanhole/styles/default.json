@@ -1,0 +1,28 @@
+{
+  "version": 8,
+  "name": "SewerManhole",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../utilities_sewermanhole.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "circle-0",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "utilities_sewermanhole",
+      "paint": {
+        "circle-color": "#bf5f00",
+        "circle-radius": 5.5,
+        "circle-opacity": 1.0
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Sewer manhole, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

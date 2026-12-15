@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "id": "risk/all_rivers_dam_breach",
+  "stac_version": "1.1.0",
+  "description": "Inundatii la ruperea barajelor. Conține 17 poligoane extrase din spațiul de lucru `risk` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Risk"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Risk"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/risk/wfs?service=WFS&request=GetFeature&typename=risk%3AAll_Rivers_Dam_Breach",
+      "type": "text/html",
+      "title": "Source WFS layer: risk:All_Rivers_Dam_Breach"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./risk_all_rivers_dam_breach.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "risk_all_rivers_dam_breach"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Polygon",
+  "geoparquet:feature_count": 17,
+  "table:row_count": 17,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "objectid",
+      "type": "int64",
+      "description": "17 distinct values; range 1 to 17."
+    },
+    {
+      "name": "river",
+      "type": "string",
+      "description": "17 distinct values, one per row; for example `Bic`, `Botna`, `Calmatui`."
+    },
+    {
+      "name": "shape_length",
+      "type": "double",
+      "description": "17 distinct values; range 5,083.64 to 1.85294e+06."
+    },
+    {
+      "name": "shape_area",
+      "type": "double",
+      "description": "17 distinct values; range 269,443 to 1.22092e+08."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
+    }
+  ],
+  "portolan:total_size_bytes": 3126259,
+  "portolan:asset_count": 1,
+  "title": "Inundatii la ruperea barajelor",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.022935,
+          45.728928,
+          29.730295,
+          48.458175
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "risk_all_rivers_dam_breach": {
+      "href": "./risk_all_rivers_dam_breach.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 3126259,
+      "file:checksum": "12209ffe91af720e75598252e0df1b4b5c125dc2a662c777f754de62905c372e321b",
+      "roles": [
+        "data"
+      ],
+      "title": "Dam-break flooding (GeoParquet)",
+      "description": "Dam-break flooding as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "baraj_inundatie",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 597,
+      "file:checksum": "1220ae18e5dcdca218edf29621cde0f247d056ea1ceca7d3b4fadcd4c35cdb780cd9",
+      "description": "MapLibre style for Dam-break flooding, converted from the publisher's GeoServer SLD where one exists."
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ],
+      "file:size": 89,
+      "file:checksum": "1220cf5031f46215fdc9a63cf0625ad03a30c2aa1fe865980b6db4b33c91b44a0f9f",
+      "description": "Legend for Dam-break flooding, from the publisher's WMS GetLegendGraphic response."
+    },
+    "risk_all_rivers_dam_breach-tiles": {
+      "href": "./risk_all_rivers_dam_breach.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Dam-break flooding (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 2005153,
+      "file:checksum": "12204364e6239a6483c1da680ce4f7ab1d8a38bcb872587f2711d6313714fb70a220",
+      "description": "Dam-break flooding as PMTiles vector tiles in Web Mercator, for map display."
+    },
+    "risk_all_rivers_dam_breach-tiles-thumbnail": {
+      "href": "./risk_all_rivers_dam_breach.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Dam-break flooding (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 82786,
+      "file:checksum": "12204f81712d18427e0e05786fb29bab179c4b59a7a202afcca2bdd1ffe487909b81",
+      "description": "Preview image of Dam-break flooding, rendered with the default style."
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "Inundatii la ruperea barajelor",
+  "description:ro": "Inundatii la ruperea barajelor. Conține 17 poligoane extrase din spațiul de lucru `risk` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Затопление при прорыве плотин",
+  "description:ru": "Затопление при прорыве плотин. Содержит 17 полигонов, извлечённых из рабочего пространства `risk` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Dam-break flooding",
+  "description:en": "Dam-break flooding. Holds 17 polygons extracted from the `risk` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "flood hazard",
+    "flood depth",
+    "dam breach"
+  ]
+}

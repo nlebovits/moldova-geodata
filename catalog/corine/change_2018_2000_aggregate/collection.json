@@ -1,0 +1,245 @@
+{
+  "type": "Collection",
+  "id": "corine/change_2018_2000_aggregate",
+  "stac_version": "1.1.0",
+  "description": "Schimbarea acoperirii terenurilor 2000-2018. Conține 4 867 poligoane extrase din spațiul de lucru `corine` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Corine"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Corine"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/corine/wfs?service=WFS&request=GetFeature&typename=corine%3Achange_2018_2000_aggregate",
+      "type": "text/html",
+      "title": "Source WFS layer: corine:change_2018_2000_aggregate"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./corine_change_2018_2000_aggregate.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "corine_change_2018_2000_aggregate"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Polygon",
+  "geoparquet:feature_count": 4867,
+  "table:row_count": 4867,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "id",
+      "type": "int64",
+      "description": "4,867 distinct values; range 1 to 4,867."
+    },
+    {
+      "name": "code",
+      "type": "int64",
+      "description": "15 distinct values. The source publishes no code list, so the meaning is unknown."
+    },
+    {
+      "name": "level_1",
+      "type": "string",
+      "description": "5 distinct values; most frequent `AGRICULTURAL AREAS`, `FOREST AND SEMI-NATURAL AREAS`, `WATER BODIES`."
+    },
+    {
+      "name": "level_2",
+      "type": "string",
+      "description": "11 distinct values; most frequent `Arable land`, `Permanent crops`, `Scrub and/or herbaceous associations`."
+    },
+    {
+      "name": "level_3",
+      "type": "string",
+      "description": "15 distinct values; most frequent `Non-irrigated arable land`, `Fruit trees and berry plantations`, `Transitional woodland-scrub`."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
+    }
+  ],
+  "portolan:total_size_bytes": 1552242,
+  "portolan:asset_count": 1,
+  "title": "Corine Change 2018 2000 Aggregate",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          26.640329,
+          45.488662,
+          30.029321,
+          48.443875
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "corine_change_2018_2000_aggregate": {
+      "href": "./corine_change_2018_2000_aggregate.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 1552242,
+      "file:checksum": "122056a619f53ae3a2f806991b0c86e8831ba18cd3d21ffbd3391dad93dbfa925d68",
+      "roles": [
+        "data"
+      ],
+      "title": "Land cover change 2000-2018 (GeoParquet)",
+      "description": "Land cover change 2000-2018 as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "clc_legend_test",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 1274,
+      "file:checksum": "122018bd7a04380eba7fab4294e8dfe64471ada6235c2f95e5129bf93dbd61c60eda",
+      "description": "MapLibre style for Land cover change 2000-2018, converted from the publisher's GeoServer SLD where one exists."
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ],
+      "file:size": 10520,
+      "file:checksum": "122098597ca357d81a03ed0e44b5c3efa10f02447531a96d6ac6540093e2f7302ae2",
+      "description": "Legend for Land cover change 2000-2018, from the publisher's WMS GetLegendGraphic response."
+    },
+    "corine_change_2018_2000_aggregate-tiles": {
+      "href": "./corine_change_2018_2000_aggregate.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Land cover change 2000-2018 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 3158409,
+      "file:checksum": "12208fcdf25dc95ee69d640094a5605a5a1972cff6407612b7d071857b8d39eadd42",
+      "description": "Land cover change 2000-2018 as PMTiles vector tiles in Web Mercator, for map display."
+    },
+    "corine_change_2018_2000_aggregate-tiles-thumbnail": {
+      "href": "./corine_change_2018_2000_aggregate.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Land cover change 2000-2018 (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 106215,
+      "file:checksum": "1220d109eedf03d785bb38ffaa356903717215e963ccf3cb77142386c0822b149b68",
+      "description": "Preview image of Land cover change 2000-2018, rendered with the default style."
+    },
+    "styles/level-1": {
+      "href": "./styles/level-1.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "CORINE level-1 class",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Corine Change 2018 2000 Aggregate by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 2016,
+      "file:checksum": "122045fc0a4f3299cbf865fb2d4a56014838f1674f56e543ceb09807ee56dc192192"
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "Schimbarea acoperirii terenurilor 2000-2018",
+  "description:ro": "Schimbarea acoperirii terenurilor 2000-2018. Conține 4 867 poligoane extrase din spațiul de lucru `corine` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Изменение земельного покрова 2000-2018",
+  "description:ru": "Изменение земельного покрова 2000-2018. Содержит 4 867 полигонов, извлечённых из рабочего пространства `corine` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Land cover change 2000-2018",
+  "description:en": "Land cover change 2000-2018. Holds 4 867 polygons extracted from the `corine` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "CORINE",
+    "land cover",
+    "land cover change"
+  ]
+}

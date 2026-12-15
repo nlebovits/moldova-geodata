@@ -1,0 +1,73 @@
+{
+  "version": 8,
+  "name": "WaterAppurtenance",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../utilities_water_appurtenance.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "utilities_water_appurtenance",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "appurtenanceType"
+          ],
+          "pumpStation",
+          "#e818de",
+          "storageBasin",
+          "#6aed70",
+          "treatmentPlant",
+          "#e79f41",
+          "fountain",
+          "#e79f41",
+          "well",
+          "#e79f41",
+          "#cccccc"
+        ],
+        "circle-radius": 25.0,
+        "circle-opacity": 1.0
+      }
+    },
+    {
+      "id": "legend-categorical-circle",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "utilities_water_appurtenance",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "appurtenanceType"
+          ],
+          "pumpStation",
+          "#e818de",
+          "storageBasin",
+          "#6aed70",
+          "treatmentPlant",
+          "#e79f41",
+          "fountain",
+          "#e79f41",
+          "well",
+          "#e79f41",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Water appurtenance, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

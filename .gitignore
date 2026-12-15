@@ -18,7 +18,7 @@
 *.zip
 
 # Downloaded sources and build scratch. Re-fetchable by your own tooling.
-sources/
+/sources/
 staging/*/data/
 .cache/
 

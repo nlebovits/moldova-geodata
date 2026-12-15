@@ -1,0 +1,104 @@
+{
+  "version": 8,
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../utilities_sewerpipe.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "utilities_sewerpipe",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "pipeMaterialType"
+          ],
+          "PVC",
+          "#0072B2",
+          "terracota",
+          "#D55E00",
+          "asbestos",
+          "#009E73",
+          "castIron",
+          "#CC79A7",
+          "PE",
+          "#E69F00",
+          "steel",
+          "#56B4E9",
+          "reinforcedConcrete",
+          "#000000",
+          "PP",
+          "#F0E442",
+          "concrete",
+          "#882255",
+          "#b0b0b0"
+        ],
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          1,
+          16,
+          4
+        ]
+      }
+    }
+  ],
+  "name": "Sewer Pipe: Pipe material",
+  "metadata": {
+    "portolan:column": "pipeMaterialType",
+    "portolan:classification": "categorical",
+    "portolan:classes": [
+      {
+        "value": "PVC",
+        "color": "#0072B2"
+      },
+      {
+        "value": "terracota",
+        "color": "#D55E00"
+      },
+      {
+        "value": "asbestos",
+        "color": "#009E73"
+      },
+      {
+        "value": "castIron",
+        "color": "#CC79A7"
+      },
+      {
+        "value": "PE",
+        "color": "#E69F00"
+      },
+      {
+        "value": "steel",
+        "color": "#56B4E9"
+      },
+      {
+        "value": "reinforcedConcrete",
+        "color": "#000000"
+      },
+      {
+        "value": "PP",
+        "color": "#F0E442"
+      },
+      {
+        "value": "concrete",
+        "color": "#882255"
+      }
+    ],
+    "description": "MapLibre style colouring Sewer Pipe by `pipeMaterialType`, one colour per value. The publisher's cartography is the `default` style."
+  }
+}

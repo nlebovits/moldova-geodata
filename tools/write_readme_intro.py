@@ -106,9 +106,9 @@ def main() -> int:
     args = parser.parse_args()
 
     changed = skipped = 0
-    for path in sorted(CATALOG.glob("*/README.md")):
+    for path in sorted(CATALOG.glob("*/*/README.md")):
         doc = json.loads((path.parent / "collection.json").read_text())
-        missing = [f"description:{l}" for l in LANGS if not doc.get(f"description:{l}")]
+        missing = [f"description:{lang}" for lang in LANGS if not doc.get(f"description:{lang}")]
         if missing:
             print(f"  SKIP {path.parent.name}: missing {', '.join(missing)}")
             skipped += 1

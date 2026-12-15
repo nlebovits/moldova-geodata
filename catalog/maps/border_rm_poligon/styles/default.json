@@ -1,0 +1,28 @@
+{
+  "version": 8,
+  "name": "Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../maps_border_rm_poligon.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "maps_border_rm_poligon-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_border_rm_poligon",
+      "paint": {
+        "fill-color": "#3388ff",
+        "fill-opacity": 0.6,
+        "fill-outline-color": "#2266cc"
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Map 1:50 000: State border (polygon), converted from the publisher's GeoServer SLD where one exists."
+  }
+}

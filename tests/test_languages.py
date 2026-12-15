@@ -8,15 +8,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "catalog"
 errors: list[str] = []
-collections = sorted(CATALOG.glob("*/collection.json"))
+collections = sorted(CATALOG.glob("*/*/collection.json"))
 
 
 def compact_numbers(text: str) -> str:
     return re.sub(r"[\s,._\u202f]", "", text)
 
 
-if len(collections) != 75:
-    errors.append(f"expected 75 collections, found {len(collections)}")
+if len(collections) != 67:
+    errors.append(f"expected 67 collections, found {len(collections)}")
 
 for path in collections:
     doc = json.loads(path.read_text())
@@ -35,8 +35,6 @@ for path in collections:
         errors.append(f"{name}: translated descriptions contain different numeric facts")
 
     expected = doc.get("table:row_count")
-    if expected is None and name.startswith("wms_"):
-        expected = sum(link.get("rel") == "item" for link in doc.get("links", []))
     if expected is not None:
         for lang in ("ro", "ru", "en"):
             text = compact_numbers(doc.get(f"description:{lang}", ""))

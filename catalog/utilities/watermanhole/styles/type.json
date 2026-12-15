@@ -1,0 +1,64 @@
+{
+  "version": 8,
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../utilities_watermanhole.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "point",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "utilities_watermanhole",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "manholeType"
+          ],
+          "manhole",
+          "#0072B2",
+          "handhole",
+          "#D55E00",
+          "#b0b0b0"
+        ],
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          6,
+          2.5,
+          14,
+          6
+        ],
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.8
+      }
+    }
+  ],
+  "name": "Water Manhole: Manhole or handhole",
+  "metadata": {
+    "portolan:column": "manholeType",
+    "portolan:classification": "categorical",
+    "portolan:classes": [
+      {
+        "value": "manhole",
+        "color": "#0072B2"
+      },
+      {
+        "value": "handhole",
+        "color": "#D55E00"
+      }
+    ],
+    "description": "MapLibre style colouring Water Manhole by `manholeType`, one colour per value. The publisher's cartography is the `default` style."
+  }
+}

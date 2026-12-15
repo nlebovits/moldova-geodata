@@ -1,0 +1,279 @@
+{
+  "type": "Collection",
+  "id": "rgn/rgn0_newview_v2",
+  "stac_version": "1.1.0",
+  "description": "Puncte ale retelei geodezice nationale de ordinul 0. Conține 5 puncte extrase din spațiul de lucru `rgn` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Rgn"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Rgn"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/rgn/wfs?service=WFS&request=GetFeature&typename=rgn%3Argn0_newview_v2",
+      "type": "text/html",
+      "title": "Source WFS layer: rgn:rgn0_newview_v2"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgn_rgn0_newview_v2.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "rgn_rgn0_newview_v2"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 5,
+  "table:row_count": 5,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "id",
+      "type": "int64",
+      "description": "5 distinct values; range 1 to 5."
+    },
+    {
+      "name": "Nr. d/o",
+      "type": "int64",
+      "description": "5 distinct values; range 1 to 5."
+    },
+    {
+      "name": "Denumirea",
+      "type": "string",
+      "description": "5 distinct values, one per row; for example `Cheltuitorul Nou`, `Giurgiulesti`, `Otaci`."
+    },
+    {
+      "name": "Număr de lucru",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "Ordinului rețelei",
+      "type": "int64",
+      "description": "A single value throughout: `0`."
+    },
+    {
+      "name": "Numărul mărcii",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "Tipul centrului",
+      "type": "string",
+      "description": "A single value throughout: `Тур`."
+    },
+    {
+      "name": "Starea punctului",
+      "type": "string",
+      "description": "A single value throughout: `bună`."
+    },
+    {
+      "name": "N99",
+      "type": "double",
+      "description": "5 distinct values; range 39,600.9 to 362,746."
+    },
+    {
+      "name": "E99",
+      "type": "double",
+      "description": "5 distinct values; range 152,651 to 324,569."
+    },
+    {
+      "name": "Cota ellipsoidală",
+      "type": "double",
+      "description": "5 distinct values; range 162.117 to 302.884."
+    },
+    {
+      "name": "Cota Baltică  a.1977",
+      "type": "double",
+      "description": "5 distinct values; range 133.036 to 270.211."
+    },
+    {
+      "name": "Ordinul nivelmentului",
+      "type": "string",
+      "description": "2 distinct values; most frequent `II`, `II Baltică`."
+    },
+    {
+      "name": "descriere",
+      "type": "string",
+      "description": "5 distinct values."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
+    }
+  ],
+  "portolan:total_size_bytes": 16701,
+  "portolan:asset_count": 1,
+  "title": "Puncte ale retelei geodezice nationale de ordinul 0",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.76052,
+          45.494377,
+          30.020058,
+          48.399682
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "rgn_rgn0_newview_v2": {
+      "href": "./rgn_rgn0_newview_v2.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 16701,
+      "file:checksum": "12207f6ade4db0b4f8acc2d824eb71f760d7071215cc3702ad5d25582ab059e5f95d",
+      "roles": [
+        "data"
+      ],
+      "title": "National geodetic network points, order 0 (GeoParquet)",
+      "description": "National geodetic network points, order 0 as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "rgn0",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 962,
+      "file:checksum": "12204bb34df0a8b02238f68dd0b4046782cc8ed0f7ad51fcc916d0ee290c5bbb10b2",
+      "description": "MapLibre style for National geodetic network points, order 0, converted from the publisher's GeoServer SLD where one exists."
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ],
+      "file:size": 779,
+      "file:checksum": "12206b8ceb0056d481b61a291116a6c734a7a77cd4546e98d1a25d8a019212c583f9",
+      "description": "Legend for National geodetic network points, order 0, from the publisher's WMS GetLegendGraphic response."
+    },
+    "rgn_rgn0_newview_v2-tiles": {
+      "href": "./rgn_rgn0_newview_v2.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "National geodetic network points, order 0 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 34581,
+      "file:checksum": "12201128de3378c8b16100d1fc59d9de74153061bc8df7dfe6ed4e16bfa054254d8e",
+      "description": "National geodetic network points, order 0 as PMTiles vector tiles in Web Mercator, for map display."
+    },
+    "rgn_rgn0_newview_v2-tiles-thumbnail": {
+      "href": "./rgn_rgn0_newview_v2.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "National geodetic network points, order 0 (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 52614,
+      "file:checksum": "1220daa441c1d7268679d96bcd7b55c615306b8eb3309124a82aef946731e966cc03",
+      "description": "Preview image of National geodetic network points, order 0, rendered with the default style."
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "Puncte ale retelei geodezice nationale de ordinul 0",
+  "description:ro": "Puncte ale retelei geodezice nationale de ordinul 0. Conține 5 puncte extrase din spațiul de lucru `rgn` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Пункты национальной геодезической сети 0 класса",
+  "description:ru": "Пункты национальной геодезической сети 0 класса. Содержит 5 точек, извлечённых из рабочего пространства `rgn` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "National geodetic network points, order 0",
+  "description:en": "National geodetic network points, order 0. Holds 5 points extracted from the `rgn` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "geodetic network",
+    "control points",
+    "surveying"
+  ]
+}

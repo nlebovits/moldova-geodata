@@ -1,0 +1,28 @@
+{
+  "version": 8,
+  "name": "Nucleul istoric",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../primaria_chisinau_nucleul_istoric.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "primaria_chisinau_nucleul_istoric",
+      "paint": {
+        "line-color": "#ff6b01",
+        "line-width": 4.0,
+        "line-opacity": 1.0
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Historic core, Chișinău municipality, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

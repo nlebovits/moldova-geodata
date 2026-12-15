@@ -1,0 +1,118 @@
+{
+  "version": 8,
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../maps_control_point.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "point",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "maps_control_point",
+      "paint": {
+        "circle-color": [
+          "case",
+          [
+            "any",
+            [
+              "==",
+              [
+                "get",
+                "elevation"
+              ],
+              null
+            ],
+            [
+              "<=",
+              [
+                "to-number",
+                [
+                  "get",
+                  "elevation"
+                ]
+              ],
+              0
+            ]
+          ],
+          "#b0b0b0",
+          [
+            "step",
+            [
+              "to-number",
+              [
+                "get",
+                "elevation"
+              ]
+            ],
+            "#fde725",
+            150,
+            "#5ec962",
+            189,
+            "#21918c",
+            219,
+            "#3b528b",
+            262,
+            "#440154"
+          ]
+        ],
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          6,
+          2.5,
+          14,
+          6
+        ],
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.8
+      }
+    }
+  ],
+  "name": "Map 1:50 000: Control (point): Spot elevation",
+  "metadata": {
+    "portolan:column": "elevation",
+    "portolan:classification": "graduated",
+    "portolan:classes": [
+      {
+        "from": 9.026,
+        "to": 150,
+        "color": "#fde725"
+      },
+      {
+        "from": 150,
+        "to": 189,
+        "color": "#5ec962"
+      },
+      {
+        "from": 189,
+        "to": 219,
+        "color": "#21918c"
+      },
+      {
+        "from": 219,
+        "to": 262,
+        "color": "#3b528b"
+      },
+      {
+        "from": 262,
+        "to": 428.221,
+        "color": "#440154"
+      },
+      {
+        "value": "0 or missing",
+        "color": "#b0b0b0"
+      }
+    ],
+    "description": "MapLibre style colouring Map 1:50 000: Control (point) by `elevation`, five classes at the measured quintiles. The publisher's cartography is the `default` style."
+  }
+}

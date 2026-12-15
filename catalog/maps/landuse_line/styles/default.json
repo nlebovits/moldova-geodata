@@ -1,0 +1,84 @@
+{
+  "version": 8,
+  "name": "landuse_line",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../maps_landuse_line.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "categorical-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "maps_landuse_line",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          4001,
+          "#888888",
+          4014,
+          "#888888",
+          4026,
+          "#888888",
+          4027,
+          "#888888",
+          "#cccccc"
+        ],
+        "line-width": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          4001,
+          1,
+          4014,
+          0.2,
+          4026,
+          1,
+          4027,
+          1,
+          1.0
+        ],
+        "line-opacity": 1.0
+      }
+    },
+    {
+      "id": "legend-categorical-line",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "maps_landuse_line",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "layer_code"
+          ],
+          4001,
+          "#888888",
+          4014,
+          "#888888",
+          4026,
+          "#888888",
+          4027,
+          "#888888",
+          "#cccccc"
+        ],
+        "fill-opacity": 0
+      },
+      "portolan:legend_only": true
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Map 1:50 000: Landuse (line), converted from the publisher's GeoServer SLD where one exists."
+  }
+}

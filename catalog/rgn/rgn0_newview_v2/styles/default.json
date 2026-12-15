@@ -1,0 +1,41 @@
+{
+  "version": 8,
+  "name": "rgn0",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgn_rgn0_newview_v2.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "circle-0",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "rgn_rgn0_newview_v2",
+      "paint": {
+        "circle-color": "#ffffff",
+        "circle-radius": 12.5,
+        "circle-opacity": 1.0,
+        "circle-stroke-color": "#e31a1c",
+        "circle-stroke-width": 1.5
+      }
+    },
+    {
+      "id": "circle-1",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "rgn_rgn0_newview_v2",
+      "paint": {
+        "circle-color": "#e31a1c",
+        "circle-radius": 2.0,
+        "circle-opacity": 1.0
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for National geodetic network points, order 0, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

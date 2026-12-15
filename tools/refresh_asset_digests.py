@@ -73,8 +73,8 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
-    documents = sorted(CATALOG.glob("*/collection.json"))
-    documents += sorted(CATALOG.glob("*/items/*.json"))
+    documents = sorted(CATALOG.glob("*/*/collection.json"))
+    documents += sorted(CATALOG.glob("*/*/items/*.json"))
 
     total = files = 0
     for path in documents:

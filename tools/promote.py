@@ -163,7 +163,7 @@ def link_docs(doc: dict, directory: Path) -> None:
     the link rather than the file's presence: a README nothing references is a
     README no client will find.
     """
-    links = [l for l in doc.get("links", []) if l.get("rel") not in {"describedby", "agents"}]
+    links = [link for link in doc.get("links", []) if link.get("rel") not in {"describedby", "agents"}]
     if (directory / "README.md").exists():
         links.append({
             "rel": "describedby", "href": "./README.md",

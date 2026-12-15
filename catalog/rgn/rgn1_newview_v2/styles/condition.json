@@ -1,0 +1,64 @@
+{
+  "version": 8,
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgn_rgn1_newview_v2.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "point",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "rgn_rgn1_newview_v2",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "Starea punctului"
+          ],
+          "bună",
+          "#1a9850",
+          "distrus",
+          "#d73027",
+          "#b0b0b0"
+        ],
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          6,
+          2.5,
+          14,
+          6
+        ],
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.8
+      }
+    }
+  ],
+  "name": "Puncte ale retelei geodezice nationale de ordinul 1: Mark condition",
+  "metadata": {
+    "portolan:column": "Starea punctului",
+    "portolan:classification": "categorical",
+    "portolan:classes": [
+      {
+        "value": "bună",
+        "color": "#1a9850"
+      },
+      {
+        "value": "distrus",
+        "color": "#d73027"
+      }
+    ],
+    "description": "MapLibre style colouring Puncte ale retelei geodezice nationale de ordinul 1 by `Starea punctului`, one colour per value. The publisher's cartography is the `default` style."
+  }
+}

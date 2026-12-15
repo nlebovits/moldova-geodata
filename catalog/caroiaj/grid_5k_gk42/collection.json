@@ -1,0 +1,214 @@
+{
+  "type": "Collection",
+  "id": "caroiaj/grid_5k_gk42",
+  "stac_version": "1.1.0",
+  "description": "Caroiaj geografic la scara 1:5 000, GK42. Conține 139 poligoane extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Caroiaj"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Caroiaj"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/caroiaj/wfs?service=WFS&request=GetFeature&typename=caroiaj%3ACaroiaj_5K_GK42",
+      "type": "text/html",
+      "title": "Source WFS layer: caroiaj:Caroiaj_5K_GK42"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./caroiaj_caroiaj_5k_gk42.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "caroiaj_caroiaj_5k_gk42"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "proj:epsg": 4026,
+  "geoparquet:geometry_type": "Polygon",
+  "geoparquet:feature_count": 139,
+  "table:row_count": 139,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "nomencl",
+      "type": "string",
+      "description": "4 distinct values; most frequent `M-35-140`, `M-35-128`, `M-35-139`."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
+    }
+  ],
+  "portolan:total_size_bytes": 15499,
+  "portolan:asset_count": 1,
+  "title": "Caroiaj geografic la scara 1:5 000, GK42",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.435889,
+          48.124791,
+          27.810906,
+          48.458132
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "caroiaj_caroiaj_5k_gk42": {
+      "href": "./caroiaj_caroiaj_5k_gk42.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 15499,
+      "file:checksum": "1220a8fe2e76f50022541f28b13cf5f5d47fb38556fbe4369971033ccea339e64bfd",
+      "roles": [
+        "data"
+      ],
+      "title": "Geographic grid 1:5 000, Gauss–Krüger GK42 (GeoParquet)",
+      "description": "Geographic grid 1:5 000, Gauss–Krüger GK42 as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "caroiaj5k42",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 639,
+      "file:checksum": "122029e19daa8fef2cb610a5e5eb79e91aa27b3331967af9569545db5b8fef1fd538",
+      "description": "MapLibre style for Geographic grid 1:5 000, Gauss–Krüger GK42, converted from the publisher's GeoServer SLD where one exists."
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ],
+      "file:size": 303,
+      "file:checksum": "12204507f7903eaee6f35026bf5e40b0f002e567ad8e752342b559ade4400567ca1b",
+      "description": "Legend for Geographic grid 1:5 000, Gauss–Krüger GK42, from the publisher's WMS GetLegendGraphic response."
+    },
+    "caroiaj_caroiaj_5k_gk42-tiles": {
+      "href": "./caroiaj_caroiaj_5k_gk42.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Geographic grid 1:5 000, Gauss–Krüger GK42 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 27555,
+      "file:checksum": "122004d5c6e291f90120fd456c906ca73e9da7db740e517526b31d5dee1139b4b4aa",
+      "description": "Geographic grid 1:5 000, Gauss–Krüger GK42 as PMTiles vector tiles in Web Mercator, for map display."
+    },
+    "caroiaj_caroiaj_5k_gk42-tiles-thumbnail": {
+      "href": "./caroiaj_caroiaj_5k_gk42.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Geographic grid 1:5 000, Gauss–Krüger GK42 (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 75424,
+      "file:checksum": "1220499a6fd21a4efb228df8e5d89651d8585131f51072c28537fee611b4f54aa5c6",
+      "description": "Preview image of Geographic grid 1:5 000, Gauss–Krüger GK42, rendered with the default style."
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "title:ro": "Caroiaj geografic la scara 1:5 000, GK42",
+  "description:ro": "Caroiaj geografic la scara 1:5 000, GK42. Conține 139 poligoane extrase din spațiul de lucru `caroiaj` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Географическая сетка 1:5 000, Гаусса-Крюгера GK42",
+  "description:ru": "Географическая сетка 1:5 000, Гаусса-Крюгера GK42. Содержит 139 полигонов, извлечённых из рабочего пространства `caroiaj` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Geographic grid 1:5 000, Gauss–Krüger GK42",
+  "description:en": "Geographic grid 1:5 000, Gauss–Krüger GK42. Holds 139 polygons extracted from the `caroiaj` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "ro",
+    "name": "Română"
+  },
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "updated": "2026-08-16T00:00:00Z",
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "map grids",
+    "map sheets",
+    "index grids"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "type": "Collection",
+  "id": "maps/building_point",
+  "stac_version": "1.1.0",
+  "description": "Map 1:50 000: Building (point). Holds 86 453 points extracted from the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Maps Building Point"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.gov.md/geoserver/maps/wfs?service=WFS&request=GetFeature&typename=maps%3Abuilding_point",
+      "type": "text/html",
+      "title": "Source WFS layer: maps:building_point"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./maps_building_point.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "maps_building_point"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 86453,
+  "table:row_count": 86453,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "layer_code",
+      "type": "int64",
+      "description": "50 distinct values. The source publishes no code list, so the meaning is unknown."
+    },
+    {
+      "name": "remarks",
+      "type": "string",
+      "description": "Empty in every row. The source publishes the column and no values."
+    },
+    {
+      "name": "text",
+      "type": "string",
+      "description": "14 distinct values; most frequent `tract.`, `cresc.anim.`, `şc.`."
+    },
+    {
+      "name": "angle",
+      "type": "double",
+      "description": "55,254 distinct values; range -90 to 90."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
+    }
+  ],
+  "portolan:total_size_bytes": 4397077,
+  "portolan:asset_count": 1,
+  "title": "Map 1:50 000: Building (point)",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          26.63316541,
+          45.46933471,
+          30.09750053,
+          48.4950624
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "maps_building_point": {
+      "href": "./maps_building_point.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 4397077,
+      "file:checksum": "12206c7b9a06d96da5a2962ff84d0f6aeff79f2a35e5cb48426d4d7d93afc2c3ae19",
+      "roles": [
+        "data"
+      ],
+      "title": "Map 1:50 000: Building (point) (GeoParquet)",
+      "description": "Map 1:50 000: Building (point) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "building_point",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 6906,
+      "file:checksum": "1220032235a3cc38c7f070529e663543c9f19cb91b541c8a3d608904fb0202aaa96f",
+      "description": "MapLibre style for Map 1:50 000: Building (point), converted from the publisher's GeoServer SLD where one exists."
+    },
+    "legends/source": {
+      "href": "./legends/source.png",
+      "type": "image/png",
+      "title": "source Legend",
+      "roles": [
+        "legend"
+      ],
+      "file:size": 12737,
+      "file:checksum": "1220b4c51beed86a571c1fe0447cddb0d8f22556deb217b5af85d22c7b47439af0d2",
+      "description": "Legend for Map 1:50 000: Building (point), from the publisher's WMS GetLegendGraphic response."
+    },
+    "maps_building_point-tiles": {
+      "href": "./maps_building_point.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Map 1:50 000: Building (point) (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 6815228,
+      "file:checksum": "1220e2ce4d1adcc0a02c9986ec24206ddba37fb678c2e5a4ced77d501ecaf06f6abc",
+      "description": "Map 1:50 000: Building (point) as PMTiles vector tiles in Web Mercator, for map display."
+    },
+    "maps_building_point-tiles-thumbnail": {
+      "href": "./maps_building_point.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Map 1:50 000: Building (point) (thumbnail)",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 138528,
+      "file:checksum": "1220598e90326a467abbaf1db9112b1b4ebe667aeb518d2cd8dc2cab546546f6e590",
+      "description": "Preview image of Map 1:50 000: Building (point), rendered with the default style."
+    }
+  },
+  "portolan:styles": [
+    "styles/default"
+  ],
+  "portolan:legends": [
+    "legends/source"
+  ],
+  "updated": "2026-08-16T00:00:00Z",
+  "title:ro": "Harta 1:50 000: Clădire (punct)",
+  "description:ro": "Harta 1:50 000: Clădire (punct). Conține 86 453 puncte extrase din spațiul de lucru `maps` al serverului geodata.gov.md prin WFS 2.0.0 la data de 2026-08-16. Coordonatele sunt păstrate în sistemul sursă MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:ru": "Карта 1:50 000: Здание (точка)",
+  "description:ru": "Карта 1:50 000: Здание (точка). Содержит 86 453 точек, извлечённых из рабочего пространства `maps` сервера geodata.gov.md через WFS 2.0.0 от 2026-08-16. Координаты сохранены в исходной системе MOLDREF99 / Moldova TM (EPSG:4026).",
+  "title:en": "Map 1:50 000: Building (point)",
+  "description:en": "Map 1:50 000: Building (point). Holds 86 453 points extracted from the `maps` workspace of geodata.gov.md over WFS 2.0.0 on 2026-08-16. Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).",
+  "language": {
+    "code": "en",
+    "name": "English"
+  },
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Agenția Geodezie, Cartografie și Cadastru (AGCC)",
+      "description": "Autoritatea națională pentru geodezie, cartografie și cadastru. Operator tehnic: Î.S. INGEOCAD.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://geodata.gov.md/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/nlebovits/moldova-geodata"
+    }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "topographic map",
+    "base map",
+    "1:50 000"
+  ]
+}

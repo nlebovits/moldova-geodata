@@ -1,0 +1,28 @@
+{
+  "version": 8,
+  "name": "WaterPipe",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../utilities_waterpipe.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "utilities_waterpipe",
+      "paint": {
+        "line-color": "#3a82e0",
+        "line-width": 2.0,
+        "line-opacity": 1.0
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for Water pipe, converted from the publisher's GeoServer SLD where one exists."
+  }
+}

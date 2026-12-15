@@ -1,0 +1,28 @@
+{
+  "version": 8,
+  "name": "UAT1_intravelan",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cadastru_data_uat1_intravelan.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cadastru_data_uat1_intravelan",
+      "paint": {
+        "fill-color": "#888888",
+        "fill-opacity": 1.0,
+        "fill-outline-color": "#a44d6b"
+      }
+    }
+  ],
+  "metadata": {
+    "description": "MapLibre style for ATU-1 (locality built-up area), converted from the publisher's GeoServer SLD where one exists."
+  }
+}

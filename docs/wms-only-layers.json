@@ -1,0 +1,1665 @@
+{
+ "_about": "The 147 geodata.gov.md layers served only as WMS images. WFS is disabled for their workspaces and WCS is disabled server-wide, so they hold no downloadable data. Until 2026-12-15 they were listed as eight wms/ collections. They were removed because a Portolan collection must refer to data a client can fetch (PORTO-CORE-082).",
+ "measured": "2026-08-16, from WMS 1.3.0 GetCapabilities",
+ "service": "https://geodata.gov.md/geoserver/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+ "groups": {
+  "atlase": {
+   "title": "Thematic atlases",
+   "layers": [
+    {
+     "layer": "atlase:izolinii_zone_seismice",
+     "title": "Izolinii de seismicitate",
+     "title:en": "Seismicity isolines",
+     "declared_bbox": [
+      26.702809216589344,
+      45.967244177837244,
+      29.781431285348287,
+      48.275375144886524
+     ]
+    },
+    {
+     "layer": "atlase:Moldova_Region_Pedogeog_reproiectat",
+     "title": "Regionarea pedologică",
+     "title:en": "Pedological regionalisation",
+     "declared_bbox": [
+      26.609134363205452,
+      45.45331276008945,
+      30.23382910239848,
+      48.494014970119075
+     ]
+    },
+    {
+     "layer": "atlase:RuteAerieneSegmente",
+     "title": "Rute aeriene, segmente (test)",
+     "title:en": "Air routes, segments (test)",
+     "declared_bbox": [
+      0.6886707207645124,
+      0.6826175928199616,
+      2.8743414881285756,
+      3.31838497407321
+     ]
+    },
+    {
+     "layer": "atlase:RuteAerieneSegmente2025",
+     "title": "Rutele aeriene ale R. Moldova",
+     "title:en": "Air routes of the Republic of Moldova",
+     "declared_bbox": [
+      26.812776565551758,
+      45.82194137573242,
+      29.943889617919922,
+      48.45222473144531
+     ]
+    },
+    {
+     "layer": "atlase:SpatiuAerian",
+     "title": "Spațiu aerian (test)",
+     "title:en": "Airspace (test)",
+     "declared_bbox": [
+      0.0002391215470471,
+      0.0004084764442009,
+      0.0002707123331888,
+      0.0004355955978984
+     ]
+    },
+    {
+     "layer": "atlase:SpatiuAerian_2025",
+     "title": "Spațiul aerian al R. Moldova",
+     "title:en": "Airspace of the Republic of Moldova",
+     "declared_bbox": [
+      26.61888885498047,
+      45.47138977050781,
+      30.13555908203125,
+      48.49028015136719
+     ]
+    },
+    {
+     "layer": "atlase:vw_regionarea_pedologica",
+     "title": "Regionarea pedologică (vizualizare)",
+     "title:en": "Pedological regionalisation (view)",
+     "declared_bbox": [
+      26.609134431904536,
+      45.45331278209246,
+      30.233829092916015,
+      48.49401487392521
+     ]
+    },
+    {
+     "layer": "atlase:zone",
+     "title": "Zone seismice ale R. Moldova",
+     "title:en": "Seismic zones of the Republic of Moldova",
+     "declared_bbox": [
+      26.609192736760853,
+      45.45299418965588,
+      30.234082649786963,
+      48.494895446123444
+     ]
+    }
+   ]
+  },
+  "dtm": {
+   "title": "Digital terrain model and hillshades",
+   "layers": [
+    {
+     "layer": "DTM:DTM_2007_ShadedRelief",
+     "title": "MDT Moldova 2007 (cu umbrire)",
+     "title:en": "DTM Moldova 2007 (hillshaded)",
+     "declared_bbox": [
+      26.527191408107605,
+      45.4262925868295,
+      30.230508162878,
+      48.48360976301157
+     ]
+    },
+    {
+     "layer": "DTM:DTM_2020_centru",
+     "title": "MDT 2020, Centru",
+     "title:en": "DTM 2020, Centre",
+     "declared_bbox": [
+      27.436934035491678,
+      46.61737389367598,
+      29.529081038149165,
+      47.54477261469813
+     ]
+    },
+    {
+     "layer": "DTM:DTM_2021_Sud",
+     "title": "MDT 2021, Sud",
+     "title:en": "DTM 2021, South",
+     "declared_bbox": [
+      28.068148550074444,
+      45.445329547554564,
+      30.187571477815936,
+      46.73300659730789
+     ]
+    },
+    {
+     "layer": "DTM:DTM_5m",
+     "title": "MDT Moldova 2007 (5 m)",
+     "title:en": "DTM Moldova 2007 (5 m)",
+     "declared_bbox": [
+      26.533606822463216,
+      45.428934648867454,
+      30.28963506515766,
+      48.50674035808891
+     ]
+    },
+    {
+     "layer": "DTM:DTM_5m_Cesium",
+     "title": "Modelul digital al terenului",
+     "title:en": "Digital terrain model",
+     "declared_bbox": [
+      26.533606822463216,
+      45.428934648867454,
+      30.28963506515766,
+      48.50674035808891
+     ]
+    },
+    {
+     "layer": "DTM:DTM_LineMap2011",
+     "title": "MDT LineMap 2011",
+     "title:en": "DTM LineMap 2011",
+     "declared_bbox": [
+      28.07013874284811,
+      46.591830994180185,
+      29.503128694900575,
+      47.679361496961604
+     ]
+    },
+    {
+     "layer": "DTM:DTM_LineMap2011_shadow",
+     "title": "MDT LineMap 2011, umbrire",
+     "title:en": "DTM LineMap 2011, hillshade",
+     "declared_bbox": [
+      28.07013874284811,
+      46.591830994180185,
+      29.503128694900575,
+      47.679361496961604
+     ]
+    },
+    {
+     "layer": "DTM:DTM_shadow_approximated",
+     "title": "MDT, umbrire (aproximativă)",
+     "title:en": "DTM hillshade (approximated)",
+     "declared_bbox": [
+      26.5271914081076,
+      45.4262925868295,
+      30.230508162878,
+      48.48360976301157
+     ]
+    },
+    {
+     "layer": "DTM:DTM_shadow_detailed",
+     "title": "MDT, umbrire (detaliată)",
+     "title:en": "DTM hillshade (detailed)",
+     "declared_bbox": [
+      26.533606822463216,
+      45.428934648867454,
+      30.28963506515766,
+      48.50674035808891
+     ]
+    },
+    {
+     "layer": "DTM:DTM_shadows_gray",
+     "title": "MDT 2007, umbrire gri",
+     "title:en": "DTM 2007, grey hillshade",
+     "declared_bbox": [
+      26.527191408107605,
+      45.4262925868295,
+      30.230508162878,
+      48.48360976301157
+     ]
+    },
+    {
+     "layer": "DTM:DTMLineMap2011",
+     "title": "MDT LineMap 2011 (cu umbrire)",
+     "title:en": "DTM LineMap 2011 (hillshaded)",
+     "declared_bbox": [
+      26.527191408107605,
+      45.4262925868295,
+      30.230508162878,
+      48.48360976301157
+     ]
+    },
+    {
+     "layer": "DTM:plaiulfagului_dtm",
+     "title": "MDT, rezervația Plaiul Fagului",
+     "title:en": "DTM, Plaiul Fagului reserve",
+     "declared_bbox": [
+      28.001318312481832,
+      47.249171973446394,
+      28.040408368482694,
+      47.291653632336846
+     ]
+    }
+   ]
+  },
+  "maps": {
+   "title": "Topographic maps and raster layers",
+   "layers": [
+    {
+     "layer": "maps:Anenii_Noi_2k",
+     "title": "Anenii Noi, plan topografic la scara 1:2 000",
+     "title:en": "Anenii Noi, topographic plan at 1:2 000",
+     "declared_bbox": [
+      29.18285999336533,
+      46.85441475492775,
+      29.276285513137744,
+      46.89980333532766
+     ]
+    },
+    {
+     "layer": "maps:Balti_2k",
+     "title": "Bălți, plan topografic la scara 1:2 000",
+     "title:en": "Bălți, topographic plan at 1:2 000",
+     "declared_bbox": [
+      27.781594938036566,
+      47.699929293414556,
+      27.969320205196173,
+      47.80892061933302
+     ]
+    },
+    {
+     "layer": "maps:Cahul_2k",
+     "title": "Cahul, plan topografic la scara 1:2 000",
+     "title:en": "Cahul, topographic plan at 1:2 000",
+     "declared_bbox": [
+      28.17109466109065,
+      45.88444830388261,
+      28.222763574213115,
+      45.921016208073425
+     ]
+    },
+    {
+     "layer": "maps:Calarasi_2k",
+     "title": "Călărași, plan topografic la scara 1:2 000",
+     "title:en": "Călărași, topographic plan at 1:2 000",
+     "declared_bbox": [
+      28.282863372629766,
+      47.235217594029194,
+      28.336297581905203,
+      47.26249252159627
+     ]
+    },
+    {
+     "layer": "maps:Chisinau_2k",
+     "title": "Chișinău, plan topografic la scara 1:2 000",
+     "title:en": "Chișinău, topographic plan at 1:2 000",
+     "declared_bbox": [
+      28.65255401751301,
+      46.87437881549109,
+      29.131060241185004,
+      47.168243643332715
+     ]
+    },
+    {
+     "layer": "maps:Comrat_2k",
+     "title": "Comrat, plan topografic la scara 1:2 000",
+     "title:en": "Comrat, topographic plan at 1:2 000",
+     "declared_bbox": [
+      28.628516881629455,
+      46.275750774140384,
+      28.668417152991495,
+      46.33005479775294
+     ]
+    },
+    {
+     "layer": "maps:Curbe_Linemap_2011",
+     "title": "Harta liniară 2011 (LineMap), relief",
+     "title:en": "Line map 2011 (LineMap), relief",
+     "declared_bbox": [
+      26.527191408107605,
+      45.42629258682948,
+      30.230508162878,
+      48.48360976301157
+     ]
+    },
+    {
+     "layer": "maps:harta_topografica_10k_sc1942",
+     "title": "Harta topografică la scara 1:10 000 (SC 1942)",
+     "title:en": "Topographic map at 1:10 000 (CS 1942)",
+     "declared_bbox": [
+      26.927123297125938,
+      45.52543950350073,
+      28.755471814770388,
+      48.422836833301304
+     ]
+    },
+    {
+     "layer": "maps:harta_topografica_10k_sc1963",
+     "title": "Harta topografică la scara 1:10 000 (SC 1963)",
+     "title:en": "Topographic map at 1:10 000 (CS 1963)",
+     "declared_bbox": [
+      26.864021183549053,
+      45.44914494817558,
+      30.257805263950477,
+      48.472199538454056
+     ]
+    },
+    {
+     "layer": "maps:harta_topografica_10k_vishagi_sc1942",
+     "title": "Harta topografică la scara 1:10 000 VISHAGI (SC 1942)",
+     "title:en": "Topographic map at 1:10 000 VISHAGI (CS 1942)",
+     "declared_bbox": [
+      27.367189574513652,
+      45.74294173771125,
+      29.71371192915084,
+      48.168188825521035
+     ]
+    },
+    {
+     "layer": "maps:harta_topografica_10k_vishagi_sc1963",
+     "title": "Harta topografică la scara 1:10 000 VISHAGI (SC 1963)",
+     "title:en": "Topographic map at 1:10 000 VISHAGI (CS 1963)",
+     "declared_bbox": [
+      26.613554814352888,
+      45.452907008355936,
+      30.25905177271296,
+      48.51244082699443
+     ]
+    },
+    {
+     "layer": "maps:harta_topografica_50k_1982",
+     "title": "Harta topografică la scara 1:50 000, 1982",
+     "title:en": "Topographic map at 1:50 000, 1982",
+     "declared_bbox": [
+      26.45840038852686,
+      45.29281599245561,
+      30.339517876610476,
+      48.52835715886484
+     ]
+    },
+    {
+     "layer": "maps:harta_topografica_50k_2013",
+     "title": "Harta topografică la scara 1:50 000, 2013",
+     "title:en": "Topographic map at 1:50 000, 2013",
+     "declared_bbox": [
+      26.60732597045165,
+      45.44892053505418,
+      30.23660852041078,
+      48.50267125375822
+     ]
+    },
+    {
+     "layer": "maps:harta_topografica_5k_sc1942",
+     "title": "Harta topografică la scara 1:5 000 (SC 1942)",
+     "title:en": "Topographic map at 1:5 000 (CS 1942)",
+     "declared_bbox": [
+      27.428511312541723,
+      48.09999862141582,
+      27.838096967156524,
+      48.46240579633185
+     ]
+    },
+    {
+     "layer": "maps:harta_topografica_5k_sc1963",
+     "title": "Harta topografică la scara 1:5 000 (SC 1963)",
+     "title:en": "Topographic map at 1:5 000 (CS 1963)",
+     "declared_bbox": [
+      27.088568497933917,
+      45.43054666368864,
+      30.262540026702965,
+      48.41248847213833
+     ]
+    },
+    {
+     "layer": "maps:Harti_topografice_2k",
+     "title": "Hărți topografice la scara 1:2 000",
+     "title:en": "Topographic maps at 1:2 000",
+     "declared_bbox": [
+      27.780302275497327,
+      45.88134311650729,
+      29.29218852830559,
+      47.8105280710399
+     ]
+    },
+    {
+     "layer": "maps:Harti_topografice_50k",
+     "title": "Hărți topografice la scara 1:50 000",
+     "title:en": "Topographic maps at 1:50 000",
+     "declared_bbox": [
+      26.337932412774474,
+      45.276319517684385,
+      30.45985818632835,
+      48.54473233236949
+     ]
+    },
+    {
+     "layer": "maps:Harti_topografice_5k",
+     "title": "Hărți topografice la scara 1:5 000",
+     "title:en": "Topographic maps at 1:5 000",
+     "declared_bbox": [
+      27.421615576827616,
+      48.09726638067394,
+      27.842057482180763,
+      48.46513436942817
+     ]
+    },
+    {
+     "layer": "maps:hotare_administrative",
+     "title": "Hotare administrative și denumiri",
+     "title:en": "Administrative boundaries and names",
+     "declared_bbox": [
+      26.527191408107605,
+      45.42629258682948,
+      30.230508162878,
+      48.48360976301157
+     ]
+    },
+    {
+     "layer": "maps:Linemap_2017",
+     "title": "Harta liniară 2017 (LineMap)",
+     "title:en": "Line map 2017 (LineMap)",
+     "declared_bbox": [
+      26.527191408107605,
+      45.42629258682948,
+      30.230508162878,
+      48.48360976301157
+     ]
+    },
+    {
+     "layer": "maps:Map50k",
+     "title": "Harta Moldovei 1:50 000 (2013, vectorială)",
+     "title:en": "Map of Moldova 1:50 000 (2013, vector)",
+     "declared_bbox": [
+      26.495830972835968,
+      45.43346439723034,
+      30.354222772047777,
+      48.5171959193054
+     ]
+    },
+    {
+     "layer": "maps:Moldova_400 000_2025_cut_300dpi_RGB",
+     "title": "Moldova 1:400 000, 2025, decupată, 300 dpi RGB",
+     "title:en": "Moldova 1:400 000, 2025, cut, 300 dpi RGB",
+     "declared_bbox": [
+      26.6,
+      45.4,
+      30.2,
+      48.5
+     ]
+    },
+    {
+     "layer": "maps:Moldova_400 000_2025_v3.7_300dpi_RGB",
+     "title": "Moldova 1:400 000, 2025, versiunea 3.7, 300 dpi RGB",
+     "title:en": "Moldova 1:400 000, 2025, version 3.7, 300 dpi RGB",
+     "declared_bbox": [
+      26.6,
+      45.4,
+      30.2,
+      48.5
+     ]
+    },
+    {
+     "layer": "maps:Orhei_2k",
+     "title": "Orhei, plan topografic la scara 1:2 000",
+     "title:en": "Orhei, topographic plan at 1:2 000",
+     "declared_bbox": [
+      28.795662014203995,
+      47.33809072501911,
+      28.863193276347992,
+      47.410540535380406
+     ]
+    },
+    {
+     "layer": "maps:Straseni_2k",
+     "title": "Strășeni, plan topografic la scara 1:2 000",
+     "title:en": "Strășeni, topographic plan at 1:2 000",
+     "declared_bbox": [
+      28.575264943392387,
+      47.12071147880855,
+      28.668282533362298,
+      47.166491813115314
+     ]
+    },
+    {
+     "layer": "maps:Vadul_lui_Voda_2k",
+     "title": "Vadul lui Vodă, plan topografic la scara 1:2 000",
+     "title:en": "Vadul lui Vodă, topographic plan at 1:2 000",
+     "declared_bbox": [
+      29.049068102551963,
+      47.064702249785284,
+      29.130382860343452,
+      47.11914351564134
+     ]
+    }
+   ]
+  },
+  "midr": {
+   "title": "Water supply and sanitation planning (MIDR)",
+   "layers": [
+    {
+     "layer": "midr:apeduct",
+     "title": "Apeduct",
+     "title:en": "Aqueduct",
+     "declared_bbox": [
+      27.155669162579578,
+      46.36181548696694,
+      29.190461544653704,
+      48.2228602523239
+     ]
+    },
+    {
+     "layer": "midr:apeducte_magistrale_op1",
+     "title": "Apeducte magistrale (opțiunea 1)",
+     "title:en": "Trunk water mains (option 1)",
+     "declared_bbox": [
+      26.799303644657645,
+      45.560100113586664,
+      29.786124567707336,
+      48.485940915618166
+     ]
+    },
+    {
+     "layer": "midr:apeducte_magistrale_op2",
+     "title": "Apeducte magistrale (opțiunea 2)",
+     "title:en": "Trunk water mains (option 2)",
+     "declared_bbox": [
+      26.799303644657645,
+      45.560100113586664,
+      29.786124567707336,
+      48.48594091561818
+     ]
+    },
+    {
+     "layer": "midr:castel_apa",
+     "title": "Castel de apă",
+     "title:en": "Water tower",
+     "declared_bbox": [
+      26.708063866178215,
+      45.48810488902716,
+      30.117326437570583,
+      48.450089768886144
+     ]
+    },
+    {
+     "layer": "midr:cluster_local_tip_4_scenariu2",
+     "title": "Cluster local tip 4 (scenariul 2)",
+     "title:en": "Local cluster type 4 (scenario 2)",
+     "declared_bbox": [
+      26.609245425464753,
+      45.47932567080444,
+      30.024035451015685,
+      48.50642229699222
+     ]
+    },
+    {
+     "layer": "midr:cluster_regional_scenariu3",
+     "title": "Cluster regional (scenariul 3)",
+     "title:en": "Regional cluster (scenario 3)",
+     "declared_bbox": [
+      26.60893064503348,
+      45.47943356120475,
+      30.215272064016965,
+      48.506014864233656
+     ]
+    },
+    {
+     "layer": "midr:conducte_brute_nistru_op1",
+     "title": "Conducte de apă brută, Nistru (opțiunea 1)",
+     "title:en": "Raw water pipelines, Dniester (option 1)",
+     "declared_bbox": [
+      27.434523662115225,
+      46.373322790969254,
+      30.155315060366075,
+      48.48170821206572
+     ]
+    },
+    {
+     "layer": "midr:conducte_brute_nistru_op2",
+     "title": "Conducte de apă brută, Nistru (opțiunea 2)",
+     "title:en": "Raw water pipelines, Dniester (option 2)",
+     "declared_bbox": [
+      27.434523662115225,
+      46.373322790969254,
+      30.155315060366068,
+      48.48170821206572
+     ]
+    },
+    {
+     "layer": "midr:conducte_brute_prut_op1",
+     "title": "Conducte de apă brută, Prut (opțiunea 1)",
+     "title:en": "Raw water pipelines, Prut (option 1)",
+     "declared_bbox": [
+      26.649803934894646,
+      45.458551569801685,
+      29.175732997682065,
+      48.45524423905205
+     ]
+    },
+    {
+     "layer": "midr:conducte_brute_prut_op2",
+     "title": "Conducte de apă brută, Prut (opțiunea 2)",
+     "title:en": "Raw water pipelines, Prut (option 2)",
+     "declared_bbox": [
+      26.649803934894642,
+      45.458551569801685,
+      29.175732997682065,
+      48.45524423905205
+     ]
+    },
+    {
+     "layer": "midr:conducte_grup_se_emisar_sc1",
+     "title": "Conducte grup stații de epurare – emisar (scenariul 1)",
+     "title:en": "Treatment-plant group to outfall pipelines (scenario 1)",
+     "declared_bbox": [
+      26.697547641028702,
+      45.451437788828876,
+      30.217582948687856,
+      48.48210968505941
+     ]
+    },
+    {
+     "layer": "midr:districte_hidrografice",
+     "title": "Districte hidrografice",
+     "title:en": "River basin districts",
+     "declared_bbox": [
+      26.60919694208388,
+      45.454451554608994,
+      30.23407758779056,
+      48.494775458924366
+     ]
+    },
+    {
+     "layer": "midr:grup_localitati_optiunea_prioritara",
+     "title": "Grup de localități (opțiunea prioritară)",
+     "title:en": "Settlement group (priority option)",
+     "declared_bbox": [
+      26.61590693596974,
+      45.4441955842677,
+      30.208364634442976,
+      48.50167782427608
+     ]
+    },
+    {
+     "layer": "midr:grup_localitati_scenariu1",
+     "title": "Grup de localități (scenariul 1)",
+     "title:en": "Settlement group (scenario 1)",
+     "declared_bbox": [
+      26.61590693596974,
+      45.4441955842677,
+      30.208364634442976,
+      48.50167782427608
+     ]
+    },
+    {
+     "layer": "midr:limite_intravilan_compartiment_apa_final",
+     "title": "Limitele intravilanului (compartimentul apă, final)",
+     "title:en": "Built-up area limits (water section, final)",
+     "declared_bbox": [
+      26.616946376537292,
+      45.44488483441796,
+      30.207316229217675,
+      48.500999670703116
+     ]
+    },
+    {
+     "layer": "midr:localitati_compartiment_sanitatie",
+     "title": "Compartimentul sanitație",
+     "title:en": "Sanitation section",
+     "declared_bbox": [
+      26.616946376537292,
+      45.44488483441796,
+      30.207316229217675,
+      48.500999670703116
+     ]
+    },
+    {
+     "layer": "midr:localitati_consum_apa",
+     "title": "Localități, consum de apă",
+     "title:en": "Settlements, water consumption",
+     "declared_bbox": [
+      26.616946376537292,
+      45.44488483441796,
+      30.207316229217675,
+      48.500999670703116
+     ]
+    },
+    {
+     "layer": "midr:localitati_optiunea_prioritara",
+     "title": "Localități (opțiunea prioritară)",
+     "title:en": "Settlements (priority option)",
+     "declared_bbox": [
+      26.616946376537292,
+      45.44488483441796,
+      30.207316229217675,
+      48.500999670703116
+     ]
+    },
+    {
+     "layer": "midr:localititati_compartiment_apa_final",
+     "title": "Localități (compartimentul apă, final)",
+     "title:en": "Settlements (water section, final)",
+     "declared_bbox": [
+      26.64314567048468,
+      45.45637854616811,
+      30.179045264557477,
+      48.47943539036297
+     ]
+    },
+    {
+     "layer": "midr:puncte_bransament_op1",
+     "title": "Puncte de branșament (opțiunea 1)",
+     "title:en": "Connection points (option 1)",
+     "declared_bbox": [
+      26.801800903181004,
+      45.56016263340391,
+      29.775393527941766,
+      48.47913211027893
+     ]
+    },
+    {
+     "layer": "midr:puncte_bransament_op2",
+     "title": "Puncte de branșament (opțiunea 2)",
+     "title:en": "Connection points (option 2)",
+     "declared_bbox": [
+      26.801800903181004,
+      45.56016263340391,
+      29.775393527941763,
+      48.47913211027893
+     ]
+    },
+    {
+     "layer": "midr:puncte_colectoare_grup_sp_sc1",
+     "title": "Puncte colectoare, grup stații de pompare (scenariul 1)",
+     "title:en": "Collector points, pumping-station group (scenario 1)",
+     "declared_bbox": [
+      26.649585613794436,
+      45.45260568630147,
+      30.205392264141487,
+      48.48238274562511
+     ]
+    },
+    {
+     "layer": "midr:puncte_grup_emisar_sc1",
+     "title": "Puncte grup emisar (scenariul 1)",
+     "title:en": "Outfall group points (scenario 1)",
+     "declared_bbox": [
+      26.69754781021923,
+      45.452458267720466,
+      30.217582768070457,
+      48.482104626291225
+     ]
+    },
+    {
+     "layer": "midr:puncte_grup_se_sc1",
+     "title": "Puncte grup stații de epurare (scenariul 1)",
+     "title:en": "Treatment-plant group points (scenario 1)",
+     "declared_bbox": [
+      26.699200200949203,
+      45.45145120468543,
+      30.216692816384896,
+      48.481940305733545
+     ]
+    },
+    {
+     "layer": "midr:retea_canalizare",
+     "title": "Rețea de canalizare",
+     "title:en": "Sewerage network",
+     "declared_bbox": [
+      28.78569598111416,
+      46.62902902204787,
+      29.510928832119006,
+      47.06978525425687
+     ]
+    },
+    {
+     "layer": "midr:rezervoare",
+     "title": "Rezervoare",
+     "title:en": "Reservoirs",
+     "declared_bbox": [
+      26.771589627068806,
+      45.566804750125605,
+      29.820238129391644,
+      48.454996474535875
+     ]
+    },
+    {
+     "layer": "midr:rezervoare_nistru_op1",
+     "title": "Rezervoare, Nistru (opțiunea 1)",
+     "title:en": "Reservoirs, Dniester (option 1)",
+     "declared_bbox": [
+      27.483947223504618,
+      46.44709392160294,
+      29.74958985305699,
+      48.44544261628117
+     ]
+    },
+    {
+     "layer": "midr:rezervoare_nistru_op2",
+     "title": "Rezervoare, Nistru (opțiunea 2)",
+     "title:en": "Reservoirs, Dniester (option 2)",
+     "declared_bbox": [
+      27.434524613056034,
+      46.37332569054106,
+      30.155110606975377,
+      48.4817081777345
+     ]
+    },
+    {
+     "layer": "midr:rezervoare_prut_op1",
+     "title": "Rezervoare, Prut (opțiunea 1)",
+     "title:en": "Reservoirs, Prut (option 1)",
+     "declared_bbox": [
+      26.745715749525065,
+      45.52243125332995,
+      29.089851523685127,
+      48.40854329888362
+     ]
+    },
+    {
+     "layer": "midr:rezervoare_prut_op2",
+     "title": "Rezervoare, Prut (opțiunea 2)",
+     "title:en": "Reservoirs, Prut (option 2)",
+     "declared_bbox": [
+      26.649803934894642,
+      45.458551569801685,
+      29.175732997682065,
+      48.45524423905205
+     ]
+    },
+    {
+     "layer": "midr:sonde",
+     "title": "Sonde",
+     "title:en": "Boreholes",
+     "declared_bbox": [
+      27.44433578924919,
+      46.307194396449,
+      29.47116031739467,
+      48.033476555802146
+     ]
+    },
+    {
+     "layer": "midr:sonde_moldova_ehgeom",
+     "title": "Sonde, Moldova",
+     "title:en": "Boreholes, Moldova",
+     "declared_bbox": [
+      27.8800248465364,
+      46.097585491745754,
+      29.50750465143885,
+      48.05088394127314
+     ]
+    },
+    {
+     "layer": "midr:sonde_orhei",
+     "title": "Sonde, Orhei",
+     "title:en": "Boreholes, Orhei",
+     "declared_bbox": [
+      28.51860643008161,
+      47.19876030677292,
+      29.1094106380361,
+      47.58733368910679
+     ]
+    },
+    {
+     "layer": "midr:sp_se_grup_sc1",
+     "title": "Stații de pompare și de epurare, grup (scenariul 1)",
+     "title:en": "Pumping and treatment stations, group (scenario 1)",
+     "declared_bbox": [
+      26.699115596742068,
+      45.451393509936395,
+      30.21670881453448,
+      48.482376782543
+     ]
+    },
+    {
+     "layer": "midr:sp_sp2_grup_sc1",
+     "title": "Stații de pompare SP2, grup (scenariul 1)",
+     "title:en": "Pumping stations PS2, group (scenario 1)",
+     "declared_bbox": [
+      26.916046135864754,
+      45.49525386822461,
+      29.68223563842841,
+      48.47145025832141
+     ]
+    },
+    {
+     "layer": "midr:statie_dezinfectare_apei",
+     "title": "Stație de dezinfectare a apei",
+     "title:en": "Water disinfection plant",
+     "declared_bbox": [
+      27.145658963711686,
+      45.68107607608635,
+      28.47849031051262,
+      48.043522617633585
+     ]
+    },
+    {
+     "layer": "midr:statie_tratarea_apei",
+     "title": "Stație de tratare a apei",
+     "title:en": "Water treatment plant",
+     "declared_bbox": [
+      27.33008954931798,
+      45.87002736690097,
+      28.898666943309525,
+      48.180761788619456
+     ]
+    },
+    {
+     "layer": "midr:statii_captare",
+     "title": "Stații de captare",
+     "title:en": "Water intake stations",
+     "declared_bbox": [
+      26.892028434384535,
+      45.91425118911491,
+      29.770953520726145,
+      48.47153912160375
+     ]
+    },
+    {
+     "layer": "midr:statii_epurare",
+     "title": "Stații de epurare",
+     "title:en": "Wastewater treatment plants",
+     "declared_bbox": [
+      27.059268026769427,
+      45.6566073747905,
+      29.72304079624464,
+      48.422494735196146
+     ]
+    },
+    {
+     "layer": "midr:statii_pompare",
+     "title": "Stații de pompare",
+     "title:en": "Pumping stations",
+     "declared_bbox": [
+      27.067123217701607,
+      45.6704607140816,
+      29.480452291324525,
+      48.38941281040965
+     ]
+    },
+    {
+     "layer": "midr:statii_pompare_ape_uzate",
+     "title": "Stații de pompare a apelor uzate",
+     "title:en": "Wastewater pumping stations",
+     "declared_bbox": [
+      27.05706844681393,
+      45.65901839177616,
+      29.196594662139148,
+      48.37877599305433
+     ]
+    },
+    {
+     "layer": "midr:Subbazine hidrografice",
+     "title": "Subbazine hidrografice",
+     "title:en": "Hydrographic sub-basins",
+     "declared_bbox": [
+      26.60919694208388,
+      45.454451554608994,
+      30.23407758779057,
+      48.494775458924366
+     ]
+    },
+    {
+     "layer": "midr:sursa_irigare",
+     "title": "Sursă de irigare",
+     "title:en": "Irrigation source",
+     "declared_bbox": [
+      27.047901170000273,
+      45.50217600741217,
+      30.07441301806658,
+      48.202521503152916
+     ]
+    }
+   ]
+  },
+  "orthophoto": {
+   "title": "National orthophotos",
+   "layers": [
+    {
+     "layer": "orthophoto:2020_ortofoto_moldova_centru",
+     "title": "2020, ortofoto Moldova, centru",
+     "title:en": "2020, orthophoto of Moldova, centre",
+     "declared_bbox": [
+      27.43693403681985,
+      46.617373852915286,
+      29.529081039477223,
+      47.544772574234294
+     ]
+    },
+    {
+     "layer": "orthophoto:2021_ortofoto_moldova_sud",
+     "title": "2021, ortofoto Moldova, sud",
+     "title:en": "2021, orthophoto of Moldova, south",
+     "declared_bbox": [
+      28.07289037851812,
+      45.43959487750302,
+      30.198665237241535,
+      46.735026508657484
+     ]
+    },
+    {
+     "layer": "orthophoto:Anenii_Noi_2007_20cm",
+     "title": "Ortoimagini Anenii Noi, 2007, 20 cm",
+     "title:en": "Orthoimagery Anenii Noi, 2007, 20 cm",
+     "declared_bbox": [
+      29.173687800485485,
+      46.853283773635845,
+      29.2793171579984,
+      46.899016236537285
+     ]
+    },
+    {
+     "layer": "orthophoto:Balti_2007_20cm",
+     "title": "Ortoimagini Bălți, 2007, 20 cm",
+     "title:en": "Orthoimagery Bălți, 2007, 20 cm",
+     "declared_bbox": [
+      27.83922317379776,
+      47.71883401702175,
+      27.98680154432793,
+      47.809398215227134
+     ]
+    },
+    {
+     "layer": "orthophoto:Briceni_2007_20cm",
+     "title": "Ortoimagini Briceni, 2007, 20 cm",
+     "title:en": "Orthoimagery Briceni, 2007, 20 cm",
+     "declared_bbox": [
+      27.03625450634413,
+      48.32373227093978,
+      27.118826555599423,
+      48.38760108834774
+     ]
+    },
+    {
+     "layer": "orthophoto:Bucovat_2007_20cm",
+     "title": "Ortoimagini Bucovăț, 2007, 20 cm",
+     "title:en": "Orthoimagery Bucovăț, 2007, 20 cm",
+     "declared_bbox": [
+      28.42638253082866,
+      47.171467180275435,
+      28.492401227072197,
+      47.20748297174453
+     ]
+    },
+    {
+     "layer": "orthophoto:Cahul_2007_20cm",
+     "title": "Ortoimagini Cahul, 2007, 20 cm",
+     "title:en": "Orthoimagery Cahul, 2007, 20 cm",
+     "declared_bbox": [
+      28.167873883228868,
+      45.86678201656409,
+      28.232569535870788,
+      45.93887370947745
+     ]
+    },
+    {
+     "layer": "orthophoto:Cainari_2007_20cm",
+     "title": "Ortoimagini Căinari, 2007, 20 cm",
+     "title:en": "Orthoimagery Căinari, 2007, 20 cm",
+     "declared_bbox": [
+      29.013983483798597,
+      46.64748946400233,
+      29.119199312735493,
+      46.7020721719186
+     ]
+    },
+    {
+     "layer": "orthophoto:Calarasi_2007_20cm",
+     "title": "Ortoimagini Călărași, 2007, 20 cm",
+     "title:en": "Orthoimagery Călărași, 2007, 20 cm",
+     "declared_bbox": [
+      28.26781946180925,
+      47.22540065216842,
+      28.37359070230835,
+      47.279445524238106
+     ]
+    },
+    {
+     "layer": "orthophoto:Cantemir_2007_20cm",
+     "title": "Ortoimagini Cantemir, 2007, 20 cm",
+     "title:en": "Orthoimagery Cantemir, 2007, 20 cm",
+     "declared_bbox": [
+      28.18316618523054,
+      46.268571703837516,
+      28.2351644865785,
+      46.29564869366697
+     ]
+    },
+    {
+     "layer": "orthophoto:Causeni_2007_20cm",
+     "title": "Ortoimagini Căușeni, 2007, 20 cm",
+     "title:en": "Orthoimagery Căușeni, 2007, 20 cm",
+     "declared_bbox": [
+      29.366015830852024,
+      46.608752354457806,
+      29.472030671072897,
+      46.69063651456066
+     ]
+    },
+    {
+     "layer": "orthophoto:Chisinau_2007_20cm",
+     "title": "Ortoimagini Chișinău, 2007, 20 cm",
+     "title:en": "Orthoimagery Chișinău, 2007, 20 cm",
+     "declared_bbox": [
+      28.62308558841849,
+      46.89068297749005,
+      29.072617226249236,
+      47.16228954434735
+     ]
+    },
+    {
+     "layer": "orthophoto:chisinau_2011",
+     "title": "2011, ortofoto Chișinău",
+     "title:en": "2011, orthophoto of Chișinău",
+     "declared_bbox": [
+      28.731011945321832,
+      46.909734758330025,
+      28.98653390888182,
+      47.089594314206494
+     ]
+    },
+    {
+     "layer": "orthophoto:Cimislia_2007_20cm",
+     "title": "Ortoimagini Cimișlia, 2007, 20 cm",
+     "title:en": "Orthoimagery Cimișlia, 2007, 20 cm",
+     "declared_bbox": [
+      28.738648278655187,
+      46.48695314841206,
+      28.843430130400765,
+      46.5592795055213
+     ]
+    },
+    {
+     "layer": "orthophoto:Comrat_2007_20cm",
+     "title": "Ortoimagini Comrat, 2007, 20 cm",
+     "title:en": "Orthoimagery Comrat, 2007, 20 cm",
+     "declared_bbox": [
+      28.607546262576072,
+      46.26253701760104,
+      28.685749419862525,
+      46.33467880977517
+     ]
+    },
+    {
+     "layer": "orthophoto:Criuleni_2007_20cm",
+     "title": "Ortoimagini Criuleni, 2007, 20 cm",
+     "title:en": "Orthoimagery Criuleni, 2007, 20 cm",
+     "declared_bbox": [
+      29.11254076110857,
+      47.186850134173035,
+      29.179564950184893,
+      47.25923667227692
+     ]
+    },
+    {
+     "layer": "orthophoto:Cupcini_2007_20cm",
+     "title": "Ortoimagini Cupcini, 2007, 20 cm",
+     "title:en": "Orthoimagery Cupcini, 2007, 20 cm",
+     "declared_bbox": [
+      27.35154224948943,
+      48.08419495923671,
+      27.42010973905482,
+      48.156727782540734
+     ]
+    },
+    {
+     "layer": "orthophoto:Donduseni_2007_20cm",
+     "title": "Ortoimagini Dondușeni, 2007, 20 cm",
+     "title:en": "Orthoimagery Dondușeni, 2007, 20 cm",
+     "declared_bbox": [
+      27.564830780193894,
+      48.22084502883005,
+      27.63284929258453,
+      48.266278388702666
+     ]
+    },
+    {
+     "layer": "orthophoto:Drochia_2007_20cm",
+     "title": "Ortoimagini Drochia, 2007, 20 cm",
+     "title:en": "Orthoimagery Drochia, 2007, 20 cm",
+     "declared_bbox": [
+      27.76930363344987,
+      48.00629128353008,
+      27.863886049184146,
+      48.06972312953165
+     ]
+    },
+    {
+     "layer": "orthophoto:Edinet_2007_20cm",
+     "title": "Ortoimagini Edineț, 2007, 20 cm",
+     "title:en": "Orthoimagery Edineț, 2007, 20 cm",
+     "declared_bbox": [
+      27.68185983747428,
+      47.52007391213704,
+      27.76263035887195,
+      47.60149270292798
+     ]
+    },
+    {
+     "layer": "orthophoto:Falesti_2007_20cm",
+     "title": "Ortoimagini Fălești, 2007, 20 cm",
+     "title:en": "Orthoimagery Fălești, 2007, 20 cm",
+     "declared_bbox": [
+      27.68185983747428,
+      47.52007391213704,
+      27.76263035887195,
+      47.60149270292798
+     ]
+    },
+    {
+     "layer": "orthophoto:Floresti_2007_20cm",
+     "title": "Ortoimagini Florești, 2007, 20 cm",
+     "title:en": "Orthoimagery Florești, 2007, 20 cm",
+     "declared_bbox": [
+      28.25282128405555,
+      47.873010904419665,
+      28.333158396775442,
+      47.91805704418326
+     ]
+    },
+    {
+     "layer": "orthophoto:Glodeni_2007_20cm",
+     "title": "Ortoimagini Glodeni, 2007, 20 cm",
+     "title:en": "Orthoimagery Glodeni, 2007, 20 cm",
+     "declared_bbox": [
+      27.478762524225914,
+      47.75248790972007,
+      27.55973079401183,
+      47.80706268268933
+     ]
+    },
+    {
+     "layer": "orthophoto:Hincesti_2007_20cm",
+     "title": "Ortoimagini Hîncești, 2007, 20 cm",
+     "title:en": "Orthoimagery Hîncești, 2007, 20 cm",
+     "declared_bbox": [
+      28.544109033550146,
+      46.80243676302748,
+      28.63605032509563,
+      46.85656463221618
+     ]
+    },
+    {
+     "layer": "orthophoto:Ialoveni_2007_20cm",
+     "title": "Ortoimagini Ialoveni, 2007, 20 cm",
+     "title:en": "Orthoimagery Ialoveni, 2007, 20 cm",
+     "declared_bbox": [
+      28.741301703937733,
+      46.90986074803019,
+      28.82062510082486,
+      46.982087672179624
+     ]
+    },
+    {
+     "layer": "orthophoto:Iargara_2007_20cm",
+     "title": "Ortoimagini Iargara, 2007, 20 cm",
+     "title:en": "Orthoimagery Iargara, 2007, 20 cm",
+     "declared_bbox": [
+      28.400000000000002,
+      46.40680500221168,
+      28.491130225966806,
+      46.46082082936759
+     ]
+    },
+    {
+     "layer": "orthophoto:Leova_2007_20cm",
+     "title": "Ortoimagini Leova, 2007, 20 cm",
+     "title:en": "Orthoimagery Leova, 2007, 20 cm",
+     "declared_bbox": [
+      28.230618872851856,
+      46.44270255334262,
+      28.295885483241104,
+      46.50575593769319
+     ]
+    },
+    {
+     "layer": "orthophoto:Moldova_2016_ratio5_transparent",
+     "title": "Moldova 2016, raport 5, transparent",
+     "title:en": "Moldova 2016, ratio 5, transparent",
+     "declared_bbox": [
+      26.573196682943024,
+      45.43959491842674,
+      30.260614600835034,
+      48.51166544056746
+     ]
+    },
+    {
+     "layer": "orthophoto:Nisporeni_2007_20cm",
+     "title": "Ortoimagini Nisporeni, 2007, 20 cm",
+     "title:en": "Orthoimagery Nisporeni, 2007, 20 cm",
+     "declared_bbox": [
+      28.13648740722705,
+      47.03626894165418,
+      28.228946692684914,
+      47.10840794633074
+     ]
+    },
+    {
+     "layer": "orthophoto:Ocnita_2007_20cm",
+     "title": "Ortoimagini Ocnița, 2007, 20 cm",
+     "title:en": "Orthoimagery Ocnița, 2007, 20 cm",
+     "declared_bbox": [
+      27.44041025269147,
+      48.39075762911542,
+      27.522266251552317,
+      48.43636630393914
+     ]
+    },
+    {
+     "layer": "orthophoto:Orhei_2007_20cm",
+     "title": "Ortoimagini Orhei, 2007, 20 cm",
+     "title:en": "Orthoimagery Orhei, 2007, 20 cm",
+     "declared_bbox": [
+      28.78364490161079,
+      47.32343525490098,
+      28.877056247767733,
+      47.41373183027623
+     ]
+    },
+    {
+     "layer": "orthophoto:Orto_Linemap_2011",
+     "title": "2011, ortofoto LineMap",
+     "title:en": "2011, orthophoto LineMap",
+     "declared_bbox": [
+      28.068943102436968,
+      46.59170823279867,
+      29.504171465665614,
+      47.679405051497525
+     ]
+    },
+    {
+     "layer": "orthophoto:Ortochis_2000",
+     "title": "2000, ortofoto, or. Chișinău",
+     "title:en": "2000, orthophoto, Chișinău city",
+     "declared_bbox": [
+      28.765733761587263,
+      46.973762702145955,
+      28.86118228718439,
+      47.027125367527134
+     ]
+    },
+    {
+     "layer": "orthophoto:Ortochis_2006",
+     "title": "2006, ortofoto, or. Chișinău",
+     "title:en": "2006, orthophoto, Chișinău city",
+     "declared_bbox": [
+      28.751881471629925,
+      46.92015989907918,
+      28.97364727531124,
+      47.07202084093374
+     ]
+    },
+    {
+     "layer": "orthophoto:Ortochis_2014",
+     "title": "2014, ortofoto Chișinău",
+     "title:en": "2014, orthophoto of Chișinău",
+     "declared_bbox": [
+      1.9469512843216854,
+      1.7192766883670245,
+      2.3082078775150667,
+      2.03832308635651
+     ]
+    },
+    {
+     "layer": "orthophoto:Ortofoto",
+     "title": "Ortofoto (R. Moldova)",
+     "title:en": "Orthophoto (Republic of Moldova)",
+     "declared_bbox": [
+      26.527191408107605,
+      45.4262925868295,
+      30.230508162878,
+      48.48360976301157
+     ]
+    },
+    {
+     "layer": "orthophoto:Ortofoto_2007",
+     "title": "2007, ortofoto R. Moldova",
+     "title:en": "2007, orthophoto of the Republic of Moldova",
+     "declared_bbox": [
+      26.607008960896096,
+      45.44008202744269,
+      30.22680331705698,
+      48.51166544056746
+     ]
+    },
+    {
+     "layer": "orthophoto:Ortofoto_2007_20cm",
+     "title": "Ortofoto 2007, 20 cm, pentru 38 de localități",
+     "title:en": "Orthophoto 2007, 20 cm, for 38 settlements",
+     "declared_bbox": [
+      27.033352481541915,
+      45.85914011576574,
+      29.732338077485263,
+      48.44036602471292
+     ]
+    },
+    {
+     "layer": "orthophoto:Ortofoto_2016_RM",
+     "title": "2016, ortofoto R. Moldova",
+     "title:en": "2016, orthophoto of the Republic of Moldova",
+     "declared_bbox": [
+      26.607008960896103,
+      45.43959491842674,
+      30.260614600835034,
+      48.511661710504214
+     ]
+    },
+    {
+     "layer": "orthophoto:ortofoto_ghibrid_rm",
+     "title": "Ortofoto, zona Centru și Sud a R. Moldova",
+     "title:en": "Orthophoto, central and southern Moldova",
+     "declared_bbox": [
+      26.527191408107605,
+      45.4262925868295,
+      30.230508162878,
+      48.48360976301157
+     ]
+    },
+    {
+     "layer": "orthophoto:plaiul_fagului",
+     "title": "Rezervația Plaiul Fagului (fragment)",
+     "title:en": "Plaiul Fagului reserve (fragment)",
+     "declared_bbox": [
+      28.001305528378417,
+      47.249953597512224,
+      28.041468254596595,
+      47.29130167392174
+     ]
+    },
+    {
+     "layer": "orthophoto:Rezina_2007_20cm",
+     "title": "Ortoimagini Rezina, 2007, 20 cm",
+     "title:en": "Orthoimagery Rezina, 2007, 20 cm",
+     "declared_bbox": [
+      28.929864265358038,
+      47.720210750046256,
+      28.98388236557189,
+      47.783428232884255
+     ]
+    },
+    {
+     "layer": "orthophoto:Riscani_2007_20cm",
+     "title": "Ortoimagini Rîșcani, 2007, 20 cm",
+     "title:en": "Orthoimagery Rîșcani, 2007, 20 cm",
+     "declared_bbox": [
+      28.093800286775185,
+      47.62085026247319,
+      28.187136881284005,
+      47.65703939288019
+     ]
+    },
+    {
+     "layer": "orthophoto:Singerei_2007_20cm",
+     "title": "Ortoimagini Sîngerei, 2007, 20 cm",
+     "title:en": "Orthoimagery Sîngerei, 2007, 20 cm",
+     "declared_bbox": [
+      28.093800286775185,
+      47.62085026247319,
+      28.187136881284005,
+      47.65703939288019
+     ]
+    },
+    {
+     "layer": "orthophoto:Sociteni_2007_20cm",
+     "title": "Ortoimagini Sociteni, 2007, 20 cm",
+     "title:en": "Orthoimagery Sociteni, 2007, 20 cm",
+     "declared_bbox": [
+      28.675760246790816,
+      46.928073544677545,
+      28.754904178639713,
+      46.98226444137435
+     ]
+    },
+    {
+     "layer": "orthophoto:Soldanesti_2007_20cm",
+     "title": "Ortoimagini Șoldănești, 2007, 20 cm",
+     "title:en": "Orthoimagery Șoldănești, 2007, 20 cm",
+     "declared_bbox": [
+      28.74697317211192,
+      47.78236669959495,
+      28.827484443484785,
+      47.83660223683972
+     ]
+    },
+    {
+     "layer": "orthophoto:Soroca_2007_20cm",
+     "title": "Ortoimagini Soroca, 2007, 20 cm",
+     "title:en": "Orthoimagery Soroca, 2007, 20 cm",
+     "declared_bbox": [
+      28.25202449195698,
+      48.124845703789234,
+      28.332832305712483,
+      48.19687202130018
+     ]
+    },
+    {
+     "layer": "orthophoto:Stefan_Voda_2007_20cm",
+     "title": "Ortoimagini Ștefan Vodă, 2007, 20 cm",
+     "title:en": "Orthoimagery Ștefan Vodă, 2007, 20 cm",
+     "declared_bbox": [
+      29.64444816237182,
+      46.50011294204151,
+      29.684370295522143,
+      46.53652215450037
+     ]
+    },
+    {
+     "layer": "orthophoto:Straseni_2007_20cm",
+     "title": "Ortoimagini Strășeni, 2007, 20 cm",
+     "title:en": "Orthoimagery Strășeni, 2007, 20 cm",
+     "declared_bbox": [
+      28.571312586110846,
+      47.117228332637026,
+      28.6639130224732,
+      47.18936680649
+     ]
+    },
+    {
+     "layer": "orthophoto:Taraclia_2007_20cm",
+     "title": "Ortoimagini Taraclia, 2007, 20 cm",
+     "title:en": "Orthoimagery Taraclia, 2007, 20 cm",
+     "declared_bbox": [
+      28.6254115445282,
+      45.86633851643822,
+      28.715972729581264,
+      45.93853086626129
+     ]
+    },
+    {
+     "layer": "orthophoto:Telenesti_2007_20cm",
+     "title": "Ortoimagini Telenești, 2007, 20 cm",
+     "title:en": "Orthoimagery Telenești, 2007, 20 cm",
+     "declared_bbox": [
+      28.307015568202658,
+      47.46830837550371,
+      28.413283499085544,
+      47.54030515830673
+     ]
+    },
+    {
+     "layer": "orthophoto:Ungheni_2007_20cm",
+     "title": "Ortoimagini Ungheni, 2007, 20 cm",
+     "title:en": "Orthoimagery Ungheni, 2007, 20 cm",
+     "declared_bbox": [
+      27.752664782026148,
+      47.160686188459046,
+      27.832885561842964,
+      47.25105460584064
+     ]
+    },
+    {
+     "layer": "orthophoto:Zona_Ialoveni_AneniNoi_orto_2003",
+     "title": "2003, ortofoto, Ialoveni și Anenii Noi",
+     "title:en": "2003, orthophoto, Ialoveni and Anenii Noi",
+     "declared_bbox": [
+      28.694645766751023,
+      46.77981988149373,
+      29.240638252285674,
+      46.945333290839784
+     ]
+    }
+   ]
+  },
+  "rdgeografic": {
+   "title": "Geographic names",
+   "layers": [
+    {
+     "layer": "rdgeografic:geonames_test_wiew_Anna33",
+     "title": "Denumiri geografice (vizualizare de test)",
+     "title:en": "Geographic names (test view)",
+     "declared_bbox": [
+      28.115486311661,
+      46.63062906261641,
+      28.71128959586145,
+      47.07853764002312
+     ]
+    },
+    {
+     "layer": "rdgeografic:named_place_labels_mview",
+     "title": "Etichete ale locurilor denumite (vizualizare materializată)",
+     "title:en": "Named place labels (materialised view)",
+     "declared_bbox": [
+      28.112495073303695,
+      46.628383473660605,
+      28.71428199231454,
+      47.08077508612076
+     ]
+    }
+   ]
+  },
+  "risk": {
+   "title": "Risk layers available over WMS only",
+   "layers": [
+    {
+     "layer": "risk:inundatii",
+     "title": "Probabilitate de inundație",
+     "title:en": "Flood probability",
+     "declared_bbox": [
+      26.527191408107605,
+      45.4262925868295,
+      30.230508162878,
+      48.48360976301157
+     ]
+    },
+    {
+     "layer": "risk:Risk_total_mr99",
+     "title": "Riscuri de inundație",
+     "title:en": "Flood risks",
+     "declared_bbox": [
+      26.532513101268492,
+      45.43154621797124,
+      30.29399036986874,
+      48.506552366749894
+     ]
+    }
+   ]
+  },
+  "utilities": {
+   "title": "Utility layers available over WMS only",
+   "layers": [
+    {
+     "layer": "utilities:apeduct_canalizare",
+     "title": "Apeduct și canalizare",
+     "title:en": "Water supply and sewerage",
+     "declared_bbox": [
+      26.527191408107605,
+      45.4262925868295,
+      30.230508162878,
+      48.48360976301157
+     ]
+    }
+   ]
+  }
+ },
+ "count": 147
+}
