@@ -106,8 +106,8 @@ def main() -> None:
     root = load(root_path)
     set_schema(root)
     removed = {f"./{s}/catalog.json" for s in REMOVED_SUBCATALOGS}
-    root["links"] = [l for l in root["links"]
-                     if not (l["rel"] == "child" and l["href"] in removed)]
+    root["links"] = [link for link in root["links"]
+                     if not (link["rel"] == "child" and link["href"] in removed)]
     dump(root_path, root)
     updated = root["updated"]
 

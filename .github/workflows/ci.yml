@@ -24,8 +24,8 @@ jobs:
 
       - name: Lint the tooling
         run: |
-          python -m pip install pyflakes
-          pyflakes tools/*.py tests/*.py
+          python -m pip install 'ruff==0.14.0'
+          ruff check tools tests
 
       # Data files are not in git, so only their hrefs are exempted.
       - name: Catalog gates
