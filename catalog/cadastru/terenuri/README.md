@@ -2,6 +2,8 @@
 
 ![features](https://img.shields.io/badge/features-blue) ![adrese](https://img.shields.io/badge/adrese-blue) ![delimitarea2003](https://img.shields.io/badge/delimitarea2003-blue) ![hcsectoarerm](https://img.shields.io/badge/hcsectoarerm-blue)
 
+Ghid pentru agenți / Руководство для агентов / Agent guide: [AGENTS.md](https://data.source.coop/nlebovits/moldova-geodata/cadastru/terenuri/AGENTS.md)
+
 ## Despre date / О данных / About the data
 
 **RO.** Terenuri (parcele cadastrale). Conține 5 206 686 poligoane extrase din
@@ -25,23 +27,22 @@ from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on
 
 ## Temporal Coverage
 
-- **Start**: open
-- **End**: ongoing
+The source publishes no vintage for this layer. It was extracted on 2026-08-16.
 
 ## Schema
 
 | Column | Type | Description |
 |--------|------|-------------|
-| OGC_FID | int64 |  |
-| id | string |  |
-| landuse | string |  |
-| typeproperty | string |  |
-| codcadastral | string |  |
-| cod_parcel | string |  |
-| aria | string |  |
-| description | string |  |
-| geometry | binary |  |
-| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> |  |
+| OGC_FID | int64 | Row number from the fetch. Carries no meaning; do not join on it. |
+| id | string | The WFS feature id. Unique across all 5,206,686 rows, and the key the tiled fetch deduplicated on. |
+| landuse | string | Land use in Romanian prose, not a code. See the distribution below. |
+| typeproperty | string | `NEDETERMINAT` on 4,987,330 rows and `PUBLICA` on 219,356. Undetermined on 96% of parcels, so it discriminates far less than its name suggests. |
+| codcadastral | string | Cadastral code, e.g. `92592070093`. 5,199,027 distinct across 5,206,686 rows, so 7,659 codes repeat and this is not a primary key. |
+| cod_parcel | string | Parcel number within its cadastral sector, e.g. `0093`, space-padded. |
+| aria | string | Area as text with units, e.g. `0.14 ha`. Never null. Not a number. |
+| description | string | Populated on 5,206,531 rows. |
+| geometry | binary | Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres. |
+| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate. |
 
 ## Files
 
@@ -54,13 +55,13 @@ from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on
 ```python
 import geopandas as gpd
 
-gdf = gpd.read_parquet("./cadastru_data_terenuri.parquet")
+gdf = gpd.read_parquet("https://data.source.coop/nlebovits/moldova-geodata/cadastru/terenuri/cadastru_data_terenuri.parquet")
 print(gdf.head())
 ```
 
 ## STAC Metadata
 
-- **root**: `../catalog.json`
+- **root**: `../../catalog.json`
 - **parent**: `../catalog.json`
 
 ## Source

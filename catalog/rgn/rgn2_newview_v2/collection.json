@@ -59,67 +59,83 @@
   "table:columns": [
     {
       "name": "id",
-      "type": "int64"
+      "type": "int64",
+      "description": "394 distinct values."
     },
     {
       "name": "Nr. d/o",
-      "type": "int64"
+      "type": "int64",
+      "description": "394 distinct values."
     },
     {
       "name": "Denumirea",
-      "type": "string"
+      "type": "string",
+      "description": "386 distinct values."
     },
     {
       "name": "Număr de lucru",
-      "type": "string"
+      "type": "string",
+      "description": "394 distinct values."
     },
     {
       "name": "Ordinului rețelei",
-      "type": "int64"
+      "type": "int64",
+      "description": "A single value throughout: `2`."
     },
     {
       "name": "Numărul mărcii",
-      "type": "string"
+      "type": "string",
+      "description": "225 distinct values."
     },
     {
       "name": "Tipul centrului",
-      "type": "string"
+      "type": "string",
+      "description": "22 distinct values."
     },
     {
       "name": "Starea punctului",
-      "type": "string"
+      "type": "string",
+      "description": "3 distinct values."
     },
     {
       "name": "N99",
-      "type": "double"
+      "type": "double",
+      "description": "394 distinct values."
     },
     {
       "name": "E99",
-      "type": "double"
+      "type": "double",
+      "description": "394 distinct values."
     },
     {
       "name": "Cota ellipsoidală",
-      "type": "double"
+      "type": "double",
+      "description": "393 distinct values."
     },
     {
       "name": "Cota Baltică  a.1977",
-      "type": "double"
+      "type": "double",
+      "description": "394 distinct values."
     },
     {
       "name": "Ordinul nivelmentului",
-      "type": "string"
+      "type": "string",
+      "description": "13 distinct values."
     },
     {
       "name": "descriere",
-      "type": "string"
+      "type": "string",
+      "description": "394 distinct values."
     },
     {
       "name": "geometry",
-      "type": "binary"
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
     },
     {
       "name": "bbox",
-      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
     }
   ],
   "portolan:total_size_bytes": 69518,
@@ -163,7 +179,8 @@
       "type": "application/vnd.mapbox.style+json",
       "title": "rgn2",
       "roles": [
-        "style"
+        "style",
+        "default"
       ],
       "file:size": 617,
       "file:checksum": "1220c05bcb6c3d6d5be22096534229c1e816766d9e25c1e8b32049e680557e2ba533",
@@ -251,5 +268,12 @@
       ],
       "url": "https://source.coop/nlebovits/moldova-geodata"
     }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "geodetic network",
+    "control points",
+    "surveying"
   ]
 }

@@ -2,6 +2,8 @@
 
 ![features](https://img.shields.io/badge/features-blue) ![hcsectoarerm](https://img.shields.io/badge/hcsectoarerm-blue)
 
+Ghid pentru agenți / Руководство для агентов / Agent guide: [AGENTS.md](https://data.source.coop/nlebovits/moldova-geodata/cadastru/sector_cadastral/AGENTS.md)
+
 ## Despre date / О данных / About the data
 
 **RO.** Sectoare cadastrale. Conține 21 374 poligoane extrase din spațiul de
@@ -24,27 +26,26 @@ Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Temporal Coverage
 
-- **Start**: open
-- **End**: ongoing
+The source publishes no vintage for this layer. It was extracted on 2026-08-16.
 
 ## Schema
 
 | Column | Type | Description |
 |--------|------|-------------|
-| codcadastral | double |  |
-| codcolect | int64 |  |
-| mi_style | string |  |
-| tco | double |  |
-| registerdate | timestamp[us] |  |
-| username | string |  |
-| lastchangedate | timestamp[us] |  |
-| lastchangeuser | string |  |
-| canmodifiyuser | string |  |
-| approved_status | int64 |  |
-| approved_date | timestamp[us] |  |
-| approved_user | string |  |
-| geometry | binary |  |
-| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> |  |
+| codcadastral | double | 21,374 distinct values. |
+| codcolect | int64 | 10 distinct values. |
+| mi_style | string | A single value throughout: `None`. |
+| tco | double | 41 distinct values. |
+| registerdate | timestamp[us] | 2,418 distinct values. |
+| username | string | 13 distinct values. |
+| lastchangedate | timestamp[us] | 1,518 distinct values. |
+| lastchangeuser | string | 7 distinct values. |
+| canmodifiyuser | string | A single value throughout: `USISACL`. |
+| approved_status | int64 | 2 distinct values. |
+| approved_date | timestamp[us] | 376 distinct values. |
+| approved_user | string | 3 distinct values. |
+| geometry | binary | Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres. |
+| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate. |
 
 ## Files
 
@@ -59,13 +60,13 @@ Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 ```python
 import geopandas as gpd
 
-gdf = gpd.read_parquet("./cadastru_data_sector_cadastral.parquet")
+gdf = gpd.read_parquet("https://data.source.coop/nlebovits/moldova-geodata/cadastru/sector_cadastral/cadastru_data_sector_cadastral.parquet")
 print(gdf.head())
 ```
 
 ## STAC Metadata
 
-- **root**: `../catalog.json`
+- **root**: `../../catalog.json`
 - **parent**: `../catalog.json`
 
 ## Source
@@ -74,7 +75,7 @@ print(gdf.head())
 
 ## Processing Notes
 
-Extracted from the workspace-scoped WFS 2.0.0 endpoint for `cadastru_data:sector_cadastral` on 2026-08-16. The global WFS endpoint at `/geoserver/ows` is disabled. Use the workspace-specific endpoint. GeoParquet keeps MOLDREF99 / Moldova TM (EPSG:4026). PMTiles use Web Mercator. The service declares `Fees: NONE` and `AccessConstraints: NONE` but publishes no license text. CC-BY-4.0 is the mirror’s assertion, not AGCC’s. Romanian is authoritative. Russian and English are translations based on `docs/terms.json`.
+Extracted from the workspace-scoped WFS 2.0.0 endpoint for `cadastru_data:sector_cadastral` on 2026-08-16. The global WFS endpoint at `/geoserver/ows` is disabled. Use the workspace-specific endpoint. GeoParquet keeps MOLDREF99 / Moldova TM (EPSG:4026). PMTiles use Web Mercator. The service declares `Fees: NONE` and `AccessConstraints: NONE` but publishes no license text. CC-BY-4.0 is the mirror’s assertion, not AGCC’s. Romanian is authoritative. Russian and English are translations based on [`docs/terms.json`](https://github.com/nlebovits/moldova-geodata/blob/main/docs/terms.json).
 
 ## Attribution
 
@@ -90,7 +91,7 @@ Nissim Lebovits <nlebovits@pm.me>
 
 ## Known Issues
 
-The GeoServer backends return inconsistent metadata. One `GetCapabilities` response is not a complete inventory. The catalog uses the union of repeated polls; see `docs/layer-union.json`. The service publishes no code lists. Coded values are preserved without interpretation. WFS is disabled for `midr`, `atlase`, and `rdgeografic`; WCS is disabled server-wide. These layers are linked as live services and are not mirrored.
+The GeoServer backends return inconsistent metadata. One `GetCapabilities` response is not a complete inventory. The catalog was built from the union of repeated polls. The service publishes no code lists. Coded values are preserved without interpretation. WFS is disabled for `midr`, `atlase`, and `rdgeografic`, and WCS is disabled server-wide, so 147 layers are served only as WMS images and are not in this catalog. [`docs/wms-only-layers.json`](https://github.com/nlebovits/moldova-geodata/blob/main/docs/wms-only-layers.json) lists them.
 
 ---
 

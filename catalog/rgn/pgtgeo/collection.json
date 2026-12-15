@@ -59,123 +59,153 @@
   "table:columns": [
     {
       "name": "idpct",
-      "type": "int64"
+      "type": "int64",
+      "description": "39,008 distinct values."
     },
     {
       "name": "nrservtemp",
-      "type": "string"
+      "type": "string",
+      "description": "21,081 distinct values."
     },
     {
       "name": "denumproprom",
-      "type": "string"
+      "type": "string",
+      "description": "1,689 distinct values."
     },
     {
       "name": "nrmarc",
-      "type": "string"
+      "type": "string",
+      "description": "1,426 distinct values."
     },
     {
       "name": "tipcent",
-      "type": "string"
+      "type": "string",
+      "description": "165 distinct values."
     },
     {
       "name": "starea",
-      "type": "string"
+      "type": "string",
+      "description": "5 distinct values."
     },
     {
       "name": "clasa",
-      "type": "string"
+      "type": "string",
+      "description": "43 distinct values."
     },
     {
       "name": "locatia",
-      "type": "string"
+      "type": "string",
+      "description": "12,603 distinct values."
     },
     {
       "name": "abris",
-      "type": "string"
+      "type": "string",
+      "description": "12,817 distinct values."
     },
     {
       "name": "e",
-      "type": "double"
+      "type": "double",
+      "description": "33,097 distinct values."
     },
     {
       "name": "n",
-      "type": "double"
+      "type": "double",
+      "description": "33,727 distinct values."
     },
     {
       "name": "hn",
-      "type": "double"
+      "type": "double",
+      "description": "31,728 distinct values."
     },
     {
       "name": "codclasnivhn",
-      "type": "int64"
+      "type": "int64",
+      "description": "27 distinct values."
     },
     {
       "name": "codlucru",
-      "type": "int64"
+      "type": "int64",
+      "description": "10,301 distinct values."
     },
     {
       "name": "n99",
-      "type": "double"
+      "type": "double",
+      "description": "36,912 distinct values."
     },
     {
       "name": "e99",
-      "type": "double"
+      "type": "double",
+      "description": "36,754 distinct values."
     },
     {
       "name": "he",
-      "type": "double"
+      "type": "double",
+      "description": "23,228 distinct values."
     },
     {
       "name": "hemet",
-      "type": "int64"
+      "type": "int64",
+      "description": "4 distinct values."
     },
     {
       "name": "codclasne99",
-      "type": "int64"
+      "type": "int64",
+      "description": "34 distinct values. The source publishes no code list, so the meaning is unknown."
     },
     {
       "name": "registerdate",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "924 distinct values."
     },
     {
       "name": "username",
-      "type": "string"
+      "type": "string",
+      "description": "6 distinct values."
     },
     {
       "name": "lastchangedate",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "2,040 distinct values."
     },
     {
       "name": "lastchangeuser",
-      "type": "string"
+      "type": "string",
+      "description": "7 distinct values."
     },
     {
       "name": "name",
-      "type": "string"
+      "type": "string",
+      "description": "578 distinct values."
     },
     {
       "name": "note",
-      "type": "string"
+      "type": "string",
+      "description": "923 distinct values."
     },
     {
       "name": "nrserv_ucase",
-      "type": "string"
+      "type": "string",
+      "description": "21,000 distinct values."
     },
     {
       "name": "denumpropr_ucase",
-      "type": "string"
+      "type": "string",
+      "description": "1,688 distinct values."
     },
     {
       "name": "description",
-      "type": "string"
+      "type": "string",
+      "description": "43,879 distinct values."
     },
     {
       "name": "geometry",
-      "type": "binary"
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
     },
     {
       "name": "bbox",
-      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
     }
   ],
   "portolan:total_size_bytes": 6053355,
@@ -219,7 +249,8 @@
       "type": "application/vnd.mapbox.style+json",
       "title": "pctgeo2024",
       "roles": [
-        "style"
+        "style",
+        "default"
       ],
       "file:size": 1956,
       "file:checksum": "1220e693cea2a35e7ea3b26d15e80590453b0aaf112d98e1c327529bb892de2c0bf3",
@@ -307,5 +338,12 @@
       ],
       "url": "https://source.coop/nlebovits/moldova-geodata"
     }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "geodetic network",
+    "control points",
+    "surveying"
   ]
 }

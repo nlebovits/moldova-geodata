@@ -2,6 +2,8 @@
 
 ![features](https://img.shields.io/badge/features-blue) ![pgtgeolist](https://img.shields.io/badge/pgtgeolist-blue)
 
+Ghid pentru agenți / Руководство для агентов / Agent guide: [AGENTS.md](https://data.source.coop/nlebovits/moldova-geodata/rgn/pgtgeo/AGENTS.md)
+
 ## Despre date / О данных / About the data
 
 **RO.** pgtgeo. Conține 45 259 puncte extrase din spațiul de lucru `rgn` al
@@ -22,43 +24,42 @@ source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Temporal Coverage
 
-- **Start**: open
-- **End**: ongoing
+The source publishes no vintage for this layer. It was extracted on 2026-08-16.
 
 ## Schema
 
 | Column | Type | Description |
 |--------|------|-------------|
-| idpct | int64 |  |
-| nrservtemp | string |  |
-| denumproprom | string |  |
-| nrmarc | string |  |
-| tipcent | string |  |
-| starea | string |  |
-| clasa | string |  |
-| locatia | string |  |
-| abris | string |  |
-| e | double |  |
-| n | double |  |
-| hn | double |  |
-| codclasnivhn | int64 |  |
-| codlucru | int64 |  |
-| n99 | double |  |
-| e99 | double |  |
-| he | double |  |
-| hemet | int64 |  |
-| codclasne99 | int64 |  |
-| registerdate | timestamp[us] |  |
-| username | string |  |
-| lastchangedate | timestamp[us] |  |
-| lastchangeuser | string |  |
-| name | string |  |
-| note | string |  |
-| nrserv_ucase | string |  |
-| denumpropr_ucase | string |  |
-| description | string |  |
-| geometry | binary |  |
-| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> |  |
+| idpct | int64 | 39,008 distinct values. |
+| nrservtemp | string | 21,081 distinct values. |
+| denumproprom | string | 1,689 distinct values. |
+| nrmarc | string | 1,426 distinct values. |
+| tipcent | string | 165 distinct values. |
+| starea | string | 5 distinct values. |
+| clasa | string | 43 distinct values. |
+| locatia | string | 12,603 distinct values. |
+| abris | string | 12,817 distinct values. |
+| e | double | 33,097 distinct values. |
+| n | double | 33,727 distinct values. |
+| hn | double | 31,728 distinct values. |
+| codclasnivhn | int64 | 27 distinct values. |
+| codlucru | int64 | 10,301 distinct values. |
+| n99 | double | 36,912 distinct values. |
+| e99 | double | 36,754 distinct values. |
+| he | double | 23,228 distinct values. |
+| hemet | int64 | 4 distinct values. |
+| codclasne99 | int64 | 34 distinct values. The source publishes no code list, so the meaning is unknown. |
+| registerdate | timestamp[us] | 924 distinct values. |
+| username | string | 6 distinct values. |
+| lastchangedate | timestamp[us] | 2,040 distinct values. |
+| lastchangeuser | string | 7 distinct values. |
+| name | string | 578 distinct values. |
+| note | string | 923 distinct values. |
+| nrserv_ucase | string | 21,000 distinct values. |
+| denumpropr_ucase | string | 1,688 distinct values. |
+| description | string | 43,879 distinct values. |
+| geometry | binary | Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres. |
+| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate. |
 
 ## Files
 
@@ -75,13 +76,13 @@ source system, MOLDREF99 / Moldova TM (EPSG:4026).
 ```python
 import geopandas as gpd
 
-gdf = gpd.read_parquet("./rgn_pgtgeo.parquet")
+gdf = gpd.read_parquet("https://data.source.coop/nlebovits/moldova-geodata/rgn/pgtgeo/rgn_pgtgeo.parquet")
 print(gdf.head())
 ```
 
 ## STAC Metadata
 
-- **root**: `../catalog.json`
+- **root**: `../../catalog.json`
 - **parent**: `../catalog.json`
 
 ## Source
@@ -90,7 +91,7 @@ print(gdf.head())
 
 ## Processing Notes
 
-Extracted from the workspace-scoped WFS 2.0.0 endpoint for `rgn:pgtgeo` on 2026-08-16. The global WFS endpoint at `/geoserver/ows` is disabled. Use the workspace-specific endpoint. GeoParquet keeps MOLDREF99 / Moldova TM (EPSG:4026). PMTiles use Web Mercator. The service declares `Fees: NONE` and `AccessConstraints: NONE` but publishes no license text. CC-BY-4.0 is the mirror’s assertion, not AGCC’s. Romanian is authoritative. Russian and English are translations based on `docs/terms.json`.
+Extracted from the workspace-scoped WFS 2.0.0 endpoint for `rgn:pgtgeo` on 2026-08-16. The global WFS endpoint at `/geoserver/ows` is disabled. Use the workspace-specific endpoint. GeoParquet keeps MOLDREF99 / Moldova TM (EPSG:4026). PMTiles use Web Mercator. The service declares `Fees: NONE` and `AccessConstraints: NONE` but publishes no license text. CC-BY-4.0 is the mirror’s assertion, not AGCC’s. Romanian is authoritative. Russian and English are translations based on [`docs/terms.json`](https://github.com/nlebovits/moldova-geodata/blob/main/docs/terms.json).
 
 ## Attribution
 
@@ -106,7 +107,7 @@ Nissim Lebovits <nlebovits@pm.me>
 
 ## Known Issues
 
-The GeoServer backends return inconsistent metadata. One `GetCapabilities` response is not a complete inventory. The catalog uses the union of repeated polls; see `docs/layer-union.json`. The service publishes no code lists. Coded values are preserved without interpretation. WFS is disabled for `midr`, `atlase`, and `rdgeografic`; WCS is disabled server-wide. These layers are linked as live services and are not mirrored.
+The GeoServer backends return inconsistent metadata. One `GetCapabilities` response is not a complete inventory. The catalog was built from the union of repeated polls. The service publishes no code lists. Coded values are preserved without interpretation. WFS is disabled for `midr`, `atlase`, and `rdgeografic`, and WCS is disabled server-wide, so 147 layers are served only as WMS images and are not in this catalog. [`docs/wms-only-layers.json`](https://github.com/nlebovits/moldova-geodata/blob/main/docs/wms-only-layers.json) lists them.
 
 ---
 

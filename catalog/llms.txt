@@ -54,5 +54,4 @@ https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md
 ## Optional
 
 - [known-issues.md](https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md): source faults, omissions, and upstream tool bugs
-- [layer-union.json](https://github.com/nlebovits/moldova-geodata/blob/main/docs/layer-union.json): the union of repeated capability polls, with intermittent layers marked
 - [terms.json](https://github.com/nlebovits/moldova-geodata/blob/main/docs/terms.json): the Romanian, Russian, and English term table, correctable by pull request

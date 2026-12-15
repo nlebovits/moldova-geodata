@@ -40,8 +40,8 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `codcadastral` | VARCHAR | Cadastral code of the parcel the building sits on. **1,828,765 distinct across 1,838,203 rows** and null on 4,214, so neither unique nor complete |
-| `nr_constructiei` | VARCHAR | Building number within its parcel. 100 distinct values, null on the same 4,214 rows |
+| `codcadastral` | DOUBLE | Cadastral code of the parcel the building sits on. **1,828,765 distinct across 1,838,203 rows** and null on 4,214, so neither unique nor complete |
+| `nr_constructiei` | DOUBLE | Building number within its parcel. 100 distinct values, null on the same 4,214 rows |
 | `aria` | VARCHAR | Area as **text with units**, e.g. `19461 m2`. Not a number, and note the unit differs from the parcel layer, which uses hectares |
 | `geometry` | GEOMETRY(EPSG:4026) | Building footprint polygons in metres |
 | `bbox` | STRUCT | Bounding box written by the extractor for spatial pruning |
@@ -74,7 +74,7 @@ INSTALL spatial; LOAD spatial;
 
 SELECT round(median(ST_Area(geometry))) AS median_m2,
        count(*) AS buildings
-FROM read_parquet('cadastru/cladiri/cadastru_data_cladiri.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/cladiri/cadastru_data_cladiri.parquet')
 WHERE ST_Area(geometry) BETWEEN 1 AND 10000;
 ```
 
@@ -84,8 +84,8 @@ Buildings per raion, joined spatially in the native CRS:
 INSTALL spatial; LOAD spatial;
 
 SELECT u.name, count(*) AS buildings
-FROM read_parquet('cadastru/cladiri/cadastru_data_cladiri.parquet') b
-JOIN read_parquet('cadastru/uat2/cadastru_data_uat2.parquet') u
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/cladiri/cadastru_data_cladiri.parquet') b
+JOIN read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/uat2/cadastru_data_uat2.parquet') u
   ON ST_Within(ST_Centroid(b.geometry), u.geometry)
 GROUP BY u.name
 ORDER BY buildings DESC;
@@ -93,7 +93,7 @@ ORDER BY buildings DESC;
 
 ## Related collections
 
-`cadastru_data_terenuri` holds the 5,206,686 parcels these buildings sit on.
+`cadastru/terenuri` holds the 5,206,686 parcels these buildings sit on.
 Both carry `codcadastral`, which is tempting as a join key and is not one: it
 repeats in both collections and is null on some rows in each. Joining
 spatially and treating the result as an inference is more honest than joining
@@ -106,13 +106,13 @@ INSTALL spatial; LOAD spatial;
 SELECT b.codcadastral AS building_code,
        p.id AS parcel_id,
        p.landuse
-FROM read_parquet('cadastru/cladiri/cadastru_data_cladiri.parquet') b
-JOIN read_parquet('cadastru/terenuri/cadastru_data_terenuri.parquet') p
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/cladiri/cadastru_data_cladiri.parquet') b
+JOIN read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/terenuri/cadastru_data_terenuri.parquet') p
   ON ST_Within(ST_Centroid(b.geometry), p.geometry)
 LIMIT 100;
 ```
 
-`cadastru_data_adresa_point` holds 855,851 addresses, roughly one for every
+`cadastru/adresa_point` holds 855,851 addresses, roughly one for every
 two buildings.
 
 The catalog's [AGENTS.md](../../AGENTS.md) covers what applies everywhere here.

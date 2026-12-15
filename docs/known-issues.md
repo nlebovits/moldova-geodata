@@ -31,8 +31,8 @@ server's own `resultType=hits`. The instability is in metadata and in layer
 visibility, not in the data.
 
 A single `GetCapabilities` response is therefore a sample, not an inventory.
-`docs/layer-union.json` holds the union of repeated polls, with the layers that
-proved intermittent marked.
+The build used the union of repeated polls, but that union was never committed,
+and it cannot be rebuilt while WFS answers 403.
 
 ### WMS returns a blank image instead of an error
 

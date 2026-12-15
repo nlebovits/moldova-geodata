@@ -1,6 +1,6 @@
 # Specii de bază, 2025 / Основные породы, 2025 / Principal tree species, 2025
 
-![features](https://img.shields.io/badge/features-blue)
+Ghid pentru agenți / Руководство для агентов / Agent guide: [AGENTS.md](https://data.source.coop/nlebovits/moldova-geodata/moldsilva/specii_de_baza2025/AGENTS.md)
 
 ## Despre date / О данных / About the data
 
@@ -24,34 +24,33 @@ Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Temporal Coverage
 
-- **Start**: open
-- **End**: ongoing
+The source publishes no vintage for this layer. It was extracted on 2026-08-16.
 
 ## Schema
 
 | Column | Type | Description |
 |--------|------|-------------|
-| unitatea_a | string |  |
-| suprafata | double |  |
-| vârsta | int64 |  |
-| consistent | string |  |
-| clp | int64 |  |
-| lp | string |  |
-| specia | string |  |
-| compozitia | string |  |
-| inclinarea | int64 |  |
-| sol | int64 |  |
-| eroziunea | string |  |
-| flora | int64 |  |
-| tst | int64 |  |
-| tp | int64 |  |
-| litiera | int64 |  |
-| proprietat | string |  |
-| up | string |  |
-| data | string |  |
-| denumirea | string |  |
-| geometry | binary |  |
-| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> |  |
+| unitatea_a | string | 6,802 distinct values. |
+| suprafata | double | 89,608 distinct values. |
+| vârsta | int64 | 160 distinct values. |
+| consistent | string | 18 distinct values. |
+| clp | int64 | 6 distinct values. |
+| lp | string | 40 distinct values. |
+| specia | string | 60 distinct values. |
+| compozitia | string | 20,546 distinct values. |
+| inclinarea | int64 | 135 distinct values. |
+| sol | int64 | 62 distinct values. |
+| eroziunea | string | 9 distinct values. |
+| flora | int64 | 25 distinct values. |
+| tst | int64 | 46 distinct values. |
+| tp | int64 | 75 distinct values. |
+| litiera | int64 | 7 distinct values. |
+| proprietat | string | A single value throughout: `Moldsilva`. |
+| up | string | 83 distinct values. |
+| data | string | 11 distinct values. |
+| denumirea | string | 57 distinct values. |
+| geometry | binary | Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres. |
+| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate. |
 
 ## Files
 
@@ -68,13 +67,13 @@ Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 ```python
 import geopandas as gpd
 
-gdf = gpd.read_parquet("./moldsilva_specii_de_baza2025.parquet")
+gdf = gpd.read_parquet("https://data.source.coop/nlebovits/moldova-geodata/moldsilva/specii_de_baza2025/moldsilva_specii_de_baza2025.parquet")
 print(gdf.head())
 ```
 
 ## STAC Metadata
 
-- **root**: `../catalog.json`
+- **root**: `../../catalog.json`
 - **parent**: `../catalog.json`
 
 ## Source
@@ -83,7 +82,7 @@ print(gdf.head())
 
 ## Processing Notes
 
-Extracted from the workspace-scoped WFS 2.0.0 endpoint for `moldsilva:specii_de _baza2025` on 2026-08-16. The global WFS endpoint at `/geoserver/ows` is disabled. Use the workspace-specific endpoint. GeoParquet keeps MOLDREF99 / Moldova TM (EPSG:4026). PMTiles use Web Mercator. The service declares `Fees: NONE` and `AccessConstraints: NONE` but publishes no license text. CC-BY-4.0 is the mirror’s assertion, not AGCC’s. Romanian is authoritative. Russian and English are translations based on `docs/terms.json`.
+Extracted from the workspace-scoped WFS 2.0.0 endpoint for `moldsilva:specii_de _baza2025` on 2026-08-16. The global WFS endpoint at `/geoserver/ows` is disabled. Use the workspace-specific endpoint. GeoParquet keeps MOLDREF99 / Moldova TM (EPSG:4026). PMTiles use Web Mercator. The service declares `Fees: NONE` and `AccessConstraints: NONE` but publishes no license text. CC-BY-4.0 is the mirror’s assertion, not AGCC’s. Romanian is authoritative. Russian and English are translations based on [`docs/terms.json`](https://github.com/nlebovits/moldova-geodata/blob/main/docs/terms.json).
 
 ## Attribution
 
@@ -99,7 +98,7 @@ Nissim Lebovits <nlebovits@pm.me>
 
 ## Known Issues
 
-The GeoServer backends return inconsistent metadata. One `GetCapabilities` response is not a complete inventory. The catalog uses the union of repeated polls; see `docs/layer-union.json`. The service publishes no code lists. Coded values are preserved without interpretation. WFS is disabled for `midr`, `atlase`, and `rdgeografic`; WCS is disabled server-wide. These layers are linked as live services and are not mirrored.
+The GeoServer backends return inconsistent metadata. One `GetCapabilities` response is not a complete inventory. The catalog was built from the union of repeated polls. The service publishes no code lists. Coded values are preserved without interpretation. WFS is disabled for `midr`, `atlase`, and `rdgeografic`, and WCS is disabled server-wide, so 147 layers are served only as WMS images and are not in this catalog. [`docs/wms-only-layers.json`](https://github.com/nlebovits/moldova-geodata/blob/main/docs/wms-only-layers.json) lists them.
 
 ---
 

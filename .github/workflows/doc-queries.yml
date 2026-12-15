@@ -1,0 +1,34 @@
+name: Documented queries
+
+# Every SQL block in the published README and AGENTS.md files runs against
+# the published data. Weekly, because the data lives in object storage and
+# can change or disappear without a commit here.
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  queries:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install DuckDB
+        run: python -m pip install 'duckdb==1.5.6'
+
+      - name: Run the documented queries
+        env:
+          DOC_QUERY_JOBS: "4"
+          DOC_QUERY_TIMEOUT: "600"
+        run: python3 tests/test_doc_queries.py

@@ -1,5 +1,7 @@
 # Harta de bază 2017 / Базовая карта 2017 / Base map 2017
 
+Ghid pentru agenți / Руководство для агентов / Agent guide: [AGENTS.md](https://data.source.coop/nlebovits/moldova-geodata/maps/base_map_2017/AGENTS.md)
+
 ## Despre date / О данных / About the data
 
 **RO.** Harta topografică națională de bază 2017 conține 12,127,863 entități

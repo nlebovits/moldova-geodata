@@ -1,6 +1,6 @@
 # Harta 1:50 000: Clădiri (poligon) / Карта 1:50 000: Здания (полигон) / Map 1:50 000: Bulildings (polygon)
 
-![features](https://img.shields.io/badge/features-blue)
+Ghid pentru agenți / Руководство для агентов / Agent guide: [AGENTS.md](https://data.source.coop/nlebovits/moldova-geodata/maps/bulildings_polygon/AGENTS.md)
 
 ## Despre date / О данных / About the data
 
@@ -24,17 +24,16 @@ Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 
 ## Temporal Coverage
 
-- **Start**: open
-- **End**: ongoing
+The source publishes no vintage for this layer. It was extracted on 2026-08-16.
 
 ## Schema
 
 | Column | Type | Description |
 |--------|------|-------------|
-| layer_code | int64 |  |
-| text | string |  |
-| geometry | binary |  |
-| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> |  |
+| layer_code | int64 | 56 distinct values. The source publishes no code list, so the meaning is unknown. |
+| text | string | 9 distinct values. |
+| geometry | binary | Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres. |
+| bbox | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate. |
 
 ## Files
 
@@ -51,13 +50,13 @@ Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 ```python
 import geopandas as gpd
 
-gdf = gpd.read_parquet("./maps_bulildings_polygon.parquet")
+gdf = gpd.read_parquet("https://data.source.coop/nlebovits/moldova-geodata/maps/bulildings_polygon/maps_bulildings_polygon.parquet")
 print(gdf.head())
 ```
 
 ## STAC Metadata
 
-- **root**: `../catalog.json`
+- **root**: `../../catalog.json`
 - **parent**: `../catalog.json`
 
 ## Source
@@ -66,7 +65,7 @@ print(gdf.head())
 
 ## Processing Notes
 
-Extracted from the workspace-scoped WFS 2.0.0 endpoint for `maps:Bulildings_polygon` on 2026-08-16. The global WFS endpoint at `/geoserver/ows` is disabled. Use the workspace-specific endpoint. GeoParquet keeps MOLDREF99 / Moldova TM (EPSG:4026). PMTiles use Web Mercator. The service declares `Fees: NONE` and `AccessConstraints: NONE` but publishes no license text. CC-BY-4.0 is the mirror’s assertion, not AGCC’s. Romanian is authoritative. Russian and English are translations based on `docs/terms.json`.
+Extracted from the workspace-scoped WFS 2.0.0 endpoint for `maps:Bulildings_polygon` on 2026-08-16. The global WFS endpoint at `/geoserver/ows` is disabled. Use the workspace-specific endpoint. GeoParquet keeps MOLDREF99 / Moldova TM (EPSG:4026). PMTiles use Web Mercator. The service declares `Fees: NONE` and `AccessConstraints: NONE` but publishes no license text. CC-BY-4.0 is the mirror’s assertion, not AGCC’s. Romanian is authoritative. Russian and English are translations based on [`docs/terms.json`](https://github.com/nlebovits/moldova-geodata/blob/main/docs/terms.json).
 
 ## Attribution
 
@@ -82,7 +81,7 @@ Nissim Lebovits <nlebovits@pm.me>
 
 ## Known Issues
 
-The GeoServer backends return inconsistent metadata. One `GetCapabilities` response is not a complete inventory. The catalog uses the union of repeated polls; see `docs/layer-union.json`. The service publishes no code lists. Coded values are preserved without interpretation. WFS is disabled for `midr`, `atlase`, and `rdgeografic`; WCS is disabled server-wide. These layers are linked as live services and are not mirrored.
+The GeoServer backends return inconsistent metadata. One `GetCapabilities` response is not a complete inventory. The catalog was built from the union of repeated polls. The service publishes no code lists. Coded values are preserved without interpretation. WFS is disabled for `midr`, `atlase`, and `rdgeografic`, and WCS is disabled server-wide, so 147 layers are served only as WMS images and are not in this catalog. [`docs/wms-only-layers.json`](https://github.com/nlebovits/moldova-geodata/blob/main/docs/wms-only-layers.json) lists them.
 
 ---
 

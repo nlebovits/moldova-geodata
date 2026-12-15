@@ -73,7 +73,7 @@ Flood extent by river:
 INSTALL spatial; LOAD spatial;
 
 SELECT river, round(ST_Area(geometry) / 1e6, 1) AS km2
-FROM read_parquet('risk/all_rivers_wd_rp0100/risk_all_rivers_wd_rp0100.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/risk/all_rivers_wd_rp0100/risk_all_rivers_wd_rp0100.parquet')
 ORDER BY km2 DESC;
 ```
 
@@ -84,8 +84,8 @@ exists to answer:
 INSTALL spatial; LOAD spatial;
 
 SELECT f.river, count(*) AS buildings
-FROM read_parquet('cadastru/cladiri/cadastru_data_cladiri.parquet') b
-JOIN read_parquet('risk/all_rivers_wd_rp0100/risk_all_rivers_wd_rp0100.parquet') f
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/cladiri/cadastru_data_cladiri.parquet') b
+JOIN read_parquet('https://data.source.coop/nlebovits/moldova-geodata/risk/all_rivers_wd_rp0100/risk_all_rivers_wd_rp0100.parquet') f
   ON ST_Within(ST_Centroid(b.geometry), f.geometry)
 GROUP BY f.river
 ORDER BY buildings DESC;
@@ -106,10 +106,10 @@ WITH extent AS (
   SELECT river, geometry,
          ST_XMin(geometry) x0, ST_YMin(geometry) y0,
          ST_XMax(geometry) x1, ST_YMax(geometry) y1
-  FROM read_parquet('risk/all_rivers_wd_rp0100/risk_all_rivers_wd_rp0100.parquet')
+  FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/risk/all_rivers_wd_rp0100/risk_all_rivers_wd_rp0100.parquet')
 )
 SELECT e.river, count(*) AS buildings
-FROM read_parquet('cadastru/cladiri/cadastru_data_cladiri.parquet') b
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/cladiri/cadastru_data_cladiri.parquet') b
 JOIN extent e
   ON b.bbox.xmin BETWEEN e.x0 AND e.x1
  AND b.bbox.ymin BETWEEN e.y0 AND e.y1
@@ -120,11 +120,11 @@ ORDER BY buildings DESC;
 
 ## Related collections
 
-`risk_all_rivers_wd_rp0200` is the 0.5% probability extent and
-`risk_all_rivers_wd_rp1000` the 0.1%. Rarer floods cover more ground, so the
+`risk/all_rivers_wd_rp0200` is the 0.5% probability extent and
+`risk/all_rivers_wd_rp1000` the 0.1%. Rarer floods cover more ground, so the
 three nest: anything inside the 1% extent is inside the other two.
 
-`risk_all_rivers_dam_breach` models dam failure rather than rainfall, and is
+`risk/all_rivers_dam_breach` models dam failure rather than rainfall, and is
 not comparable to the return-period surfaces.
 
 The catalog's [AGENTS.md](../../AGENTS.md) covers the rest.

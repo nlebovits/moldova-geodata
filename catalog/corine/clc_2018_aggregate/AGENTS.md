@@ -40,7 +40,7 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `id` | VARCHAR | Unique across all 15,962 rows |
+| `id` | BIGINT | Unique across all 15,962 rows |
 | `code` | BIGINT | CLC code, 23 distinct values present. Three digits, where each digit is a level of the hierarchy |
 | `level_1` | VARCHAR | Five classes: agricultural, forest and semi-natural, artificial, water bodies, wetlands |
 | `level_2` | VARCHAR | 13 classes |
@@ -83,7 +83,7 @@ INSTALL spatial; LOAD spatial;
 SELECT level_1,
        round(sum(ST_Area(geometry)) / 1e6, 1) AS km2,
        count(*) AS polygons
-FROM read_parquet('corine/clc_2018_aggregate/corine_clc_2018_aggregate.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/corine/clc_2018_aggregate/corine_clc_2018_aggregate.parquet')
 GROUP BY level_1
 ORDER BY km2 DESC;
 ```
@@ -94,7 +94,7 @@ Detailed classes within agriculture:
 INSTALL spatial; LOAD spatial;
 
 SELECT level_3, round(sum(ST_Area(geometry)) / 1e6, 1) AS km2
-FROM read_parquet('corine/clc_2018_aggregate/corine_clc_2018_aggregate.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/corine/clc_2018_aggregate/corine_clc_2018_aggregate.parquet')
 WHERE level_1 = 'AGRICULTURAL AREAS'
 GROUP BY level_3
 ORDER BY km2 DESC;
@@ -102,12 +102,12 @@ ORDER BY km2 DESC;
 
 ## Related collections
 
-`corine_clc_2000_aggregate` and `corine_clc_2023_aggregate` carry the same
-schema for their years, and `corine_change_2018_2023_aggregate` and
-`corine_change_2018_2000_aggregate` hold the change polygons directly, which
+`corine/clc_2000_aggregate` and `corine/clc_2023_aggregate` carry the same
+schema for their years, and `corine/change_2018_2023_aggregate` and
+`corine/change_2018_2000_aggregate` hold the change polygons directly, which
 is cheaper and safer than differencing two years yourself.
 
-For land cover by raion, join to `cadastru_data_uat2`. Both are EPSG:4026, so
+For land cover by raion, join to `cadastru/uat2`. Both are EPSG:4026, so
 no transform is needed:
 
 ```sql
@@ -115,8 +115,8 @@ INSTALL spatial; LOAD spatial;
 
 SELECT u.name, c.level_1,
        round(sum(ST_Area(ST_Intersection(c.geometry, u.geometry))) / 1e6, 1) AS km2
-FROM read_parquet('corine/clc_2018_aggregate/corine_clc_2018_aggregate.parquet') c
-JOIN read_parquet('cadastru/uat2/cadastru_data_uat2.parquet') u
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/corine/clc_2018_aggregate/corine_clc_2018_aggregate.parquet') c
+JOIN read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/uat2/cadastru_data_uat2.parquet') u
   ON ST_Intersects(c.geometry, u.geometry)
 GROUP BY u.name, c.level_1
 ORDER BY u.name, km2 DESC;

@@ -43,7 +43,7 @@
   "table:columns": [
     {
       "name": "OGC_FID",
-      "description": ""
+      "description": "Source attribute `OGC_FID` from geodata.gov.md, carried through unchanged. The source publishes no definition for it."
     },
     {
       "name": "bbox",
@@ -59,7 +59,7 @@
     },
     {
       "name": "id",
-      "description": ""
+      "description": "Source attribute `id` from geodata.gov.md, carried through unchanged. The source publishes no definition for it."
     },
     {
       "name": "layer",
@@ -201,7 +201,8 @@
       "type": "application/vnd.mapbox.style+json",
       "title": "Default style",
       "roles": [
-        "style"
+        "style",
+        "default"
       ],
       "file:size": 376,
       "file:checksum": "1220f021703f86d32e6867dba9f5f1d49bd08dd5e674a4f668fefc9cbe4674ad0abe",
@@ -229,5 +230,12 @@
     }
   ],
   "partition:file_count": 8,
-  "partition:glob": "s3://us-west-2.opendata.source.coop/nlebovits/moldova-geodata/maps/base_map_2017/line/*/*.parquet"
+  "partition:glob": "s3://us-west-2.opendata.source.coop/nlebovits/moldova-geodata/maps/base_map_2017/line/*/*.parquet",
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "topographic map",
+    "base map",
+    "1:50 000"
+  ]
 }

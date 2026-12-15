@@ -105,7 +105,7 @@ INSTALL spatial; LOAD spatial;
 SELECT landuse,
        count(*) AS parcels,
        round(sum(ST_Area(geometry)) / 1e6, 1) AS km2
-FROM read_parquet('cadastru/terenuri/cadastru_data_terenuri.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/terenuri/cadastru_data_terenuri.parquet')
 GROUP BY landuse
 ORDER BY parcels DESC;
 ```
@@ -115,13 +115,13 @@ Drop the degenerate polygons before computing a distribution:
 ```sql
 SELECT round(median(ST_Area(geometry))) AS median_m2,
        count(*) AS parcels
-FROM read_parquet('cadastru/terenuri/cadastru_data_terenuri.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/terenuri/cadastru_data_terenuri.parquet')
 WHERE ST_Area(geometry) > 1;
 ```
 
 ## Related collections
 
-`cadastru_data_uat2` holds the 35 raions and municipalities. Both sides are
+`cadastru/uat2` holds the 35 raions and municipalities. Both sides are
 EPSG:4026, so a spatial join needs no transform:
 
 ```sql
@@ -130,8 +130,8 @@ INSTALL spatial; LOAD spatial;
 SELECT u.name,
        count(*) AS parcels,
        round(sum(ST_Area(p.geometry)) / 1e6, 1) AS km2
-FROM read_parquet('cadastru/terenuri/cadastru_data_terenuri.parquet') p
-JOIN read_parquet('cadastru/uat2/cadastru_data_uat2.parquet') u
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/terenuri/cadastru_data_terenuri.parquet') p
+JOIN read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/uat2/cadastru_data_uat2.parquet') u
   ON ST_Within(ST_Centroid(p.geometry), u.geometry)
 GROUP BY u.name
 ORDER BY parcels DESC;
@@ -141,7 +141,7 @@ Centroid containment rather than `ST_Intersects` assigns each parcel to exactly
 one raion, so the counts sum to the total instead of double-counting parcels on
 a boundary.
 
-`cadastru_data_cladiri` holds 1,838,203 buildings and `cadastru_data_adresa_point`
+`cadastru/cladiri` holds 1,838,203 buildings and `cadastru/adresa_point`
 855,851 addresses. Neither carries a documented foreign key to a parcel, so
 join them spatially and treat the result as an inference rather than a fact the
 source asserts.

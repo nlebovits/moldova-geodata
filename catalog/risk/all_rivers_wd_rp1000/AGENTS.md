@@ -113,14 +113,14 @@ LIMIT 10;
 Row count:
 
 ```sql
-SELECT count(*) FROM read_parquet('risk/all_rivers_wd_rp1000/risk_all_rivers_wd_rp1000.parquet');
+SELECT count(*) FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/risk/all_rivers_wd_rp1000/risk_all_rivers_wd_rp1000.parquet');
 ```
 
 Distribution of `objectid`:
 
 ```sql
 SELECT "objectid", count(*) AS n
-FROM read_parquet('risk/all_rivers_wd_rp1000/risk_all_rivers_wd_rp1000.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/risk/all_rivers_wd_rp1000/risk_all_rivers_wd_rp1000.parquet')
 GROUP BY 1 ORDER BY n DESC;
 ```
 
@@ -131,7 +131,7 @@ spatial predicate:
 INSTALL spatial; LOAD spatial;
 
 SELECT count(*)
-FROM read_parquet('risk/all_rivers_wd_rp1000/risk_all_rivers_wd_rp1000.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/risk/all_rivers_wd_rp1000/risk_all_rivers_wd_rp1000.parquet')
 WHERE geometry IS NOT NULL;
 ```
 
@@ -149,7 +149,7 @@ INSTALL spatial; LOAD spatial;
 
 -- bbox first, then the exact test on what survives
 SELECT count(*)
-FROM read_parquet('risk/all_rivers_wd_rp1000/risk_all_rivers_wd_rp1000.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/risk/all_rivers_wd_rp1000/risk_all_rivers_wd_rp1000.parquet')
 WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
   AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
   AND ST_Within(geometry, ST_MakeEnvelope(200000, 180000, 210000, 190000));
@@ -159,7 +159,7 @@ Coordinates are metres, so those bounds are a 10 km box.
 
 ## Related collections
 
-`cadastru_data_uat2` holds the 35 second-level administrative units and is the join
+`cadastru/uat2` holds the 35 second-level administrative units and is the join
 target for anything aggregated by raion or municipality. Both sides are EPSG:4026,
 so a spatial join needs no transform. Prefilter on each raion's bounds so the
 expensive predicate runs on a fraction of the rows:
@@ -171,10 +171,10 @@ WITH units AS (
   SELECT name, geometry,
          ST_XMin(geometry) x0, ST_YMin(geometry) y0,
          ST_XMax(geometry) x1, ST_YMax(geometry) y1
-  FROM read_parquet('cadastru/uat2/cadastru_data_uat2.parquet')
+  FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/uat2/cadastru_data_uat2.parquet')
 )
 SELECT u.name, count(*) AS n
-FROM read_parquet('risk/all_rivers_wd_rp1000/risk_all_rivers_wd_rp1000.parquet') x
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/risk/all_rivers_wd_rp1000/risk_all_rivers_wd_rp1000.parquet') x
 JOIN units u
   ON x.bbox.xmin BETWEEN u.x0 AND u.x1
  AND x.bbox.ymin BETWEEN u.y0 AND u.y1

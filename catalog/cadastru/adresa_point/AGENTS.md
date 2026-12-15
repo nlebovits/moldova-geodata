@@ -77,7 +77,7 @@ Addresses per raion, parsed from the address string:
 ```sql
 SELECT split_part(gfullname, ',', 1) AS raion,
        count(*) AS addresses
-FROM read_parquet('cadastru/adresa_point/cadastru_data_adresa_point.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/adresa_point/cadastru_data_adresa_point.parquet')
 GROUP BY raion
 ORDER BY addresses DESC;
 ```
@@ -86,7 +86,7 @@ Find addresses on a named street:
 
 ```sql
 SELECT gfullname
-FROM read_parquet('cadastru/adresa_point/cadastru_data_adresa_point.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/adresa_point/cadastru_data_adresa_point.parquet')
 WHERE gfullname ILIKE '%Petru Rareș%'
 LIMIT 20;
 ```
@@ -97,8 +97,8 @@ Attach each address to the building containing it:
 INSTALL spatial; LOAD spatial;
 
 SELECT a.gfullname, ST_Area(b.geometry) AS footprint_m2
-FROM read_parquet('cadastru/adresa_point/cadastru_data_adresa_point.parquet') a
-JOIN read_parquet('cadastru/cladiri/cadastru_data_cladiri.parquet') b
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/adresa_point/cadastru_data_adresa_point.parquet') a
+JOIN read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/cladiri/cadastru_data_cladiri.parquet') b
   ON ST_Within(a.geometry, b.geometry)
 LIMIT 100;
 ```
@@ -109,8 +109,8 @@ rather than as an error.
 
 ## Related collections
 
-`cadastru_data_strazi_rm` holds 35,104 street segments and
-`cadastru_data_uat1` the 895 localities, both of which the address string
+`cadastru/strazi_rm` holds 35,104 street segments and
+`cadastru/uat1` the 895 localities, both of which the address string
 names in text. Joining them to this collection means matching strings or
 geometry, since the source publishes no keys.
 

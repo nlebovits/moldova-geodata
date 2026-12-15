@@ -14,6 +14,8 @@ oficială a AGCC.
 geoportal, [geodata.gov.md](https://geodata.gov.md). Romanian is authoritative;
 Russian and English are translations. This is not an official AGCC publication.
 
+Ghid pentru agenți / Руководство для агентов / Agent guide: [AGENTS.md](https://data.source.coop/nlebovits/moldova-geodata/AGENTS.md)
+
 ## Conținut / Содержание / Contents
 
 The catalog provides downloadable vector data as GeoParquet and PMTiles. It

@@ -59,15 +59,18 @@
   "table:columns": [
     {
       "name": "nomencl",
-      "type": "string"
+      "type": "string",
+      "description": "1,324 distinct values."
     },
     {
       "name": "geometry",
-      "type": "binary"
+      "type": "binary",
+      "description": "Geometry in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), projected, in metres."
     },
     {
       "name": "bbox",
-      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
     }
   ],
   "portolan:total_size_bytes": 80898,
@@ -111,7 +114,8 @@
       "type": "application/vnd.mapbox.style+json",
       "title": "caroiaj10k63",
       "roles": [
-        "style"
+        "style",
+        "default"
       ],
       "file:size": 367,
       "file:checksum": "1220aeb6e53c850c88d5c435aaf15cbe0f6fd6a48bd74120c6dff805b5ebf32f483e",
@@ -199,5 +203,12 @@
       ],
       "url": "https://source.coop/nlebovits/moldova-geodata"
     }
+  ],
+  "keywords": [
+    "Moldova",
+    "geodata.gov.md",
+    "map grids",
+    "map sheets",
+    "index grids"
   ]
 }

@@ -32,10 +32,12 @@ DuckDB may interpret `EPSG:4326` in latitude-longitude order. Use `OGC:CRS84`
 for longitude-latitude order, or set `geometry_always_xy = true`.
 
 ```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
 SET geometry_always_xy = true;
 
 SELECT ST_Transform(geometry, 'EPSG:4026', 'OGC:CRS84')
-FROM read_parquet('cadastru/uat2/cadastru_data_uat2.parquet');
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/uat2/cadastru_data_uat2.parquet');
 ```
 
 ## Spatial filtering
@@ -46,7 +48,7 @@ Apply it before the exact spatial predicate:
 
 ```sql
 SELECT count(*)
-FROM read_parquet('cadastru/cladiri/cadastru_data_cladiri.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/cladiri/cadastru_data_cladiri.parquet')
 WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
   AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
   AND ST_Within(
@@ -74,10 +76,10 @@ WITH units AS (
   SELECT name, geometry,
          ST_XMin(geometry) AS x0, ST_YMin(geometry) AS y0,
          ST_XMax(geometry) AS x1, ST_YMax(geometry) AS y1
-  FROM read_parquet('cadastru/uat2/cadastru_data_uat2.parquet')
+  FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/uat2/cadastru_data_uat2.parquet')
 )
 SELECT u.name, count(*) AS buildings
-FROM read_parquet('cadastru/cladiri/cadastru_data_cladiri.parquet') AS b
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/cladiri/cadastru_data_cladiri.parquet') AS b
 JOIN units AS u
   ON b.bbox.xmin BETWEEN u.x0 AND u.x1
  AND b.bbox.ymin BETWEEN u.y0 AND u.y1
@@ -93,8 +95,13 @@ ORDER BY buildings DESC;
 It has separate point, line, and area assets.
 
 ```sql
+INSTALL httpfs; LOAD httpfs;
+-- A glob needs a bucket listing, which plain HTTPS cannot give. The bucket
+-- reads anonymously. Its name has dots, so use path-style addressing.
+CREATE OR REPLACE SECRET moldova (TYPE s3, KEY_ID '', SECRET '',
+  REGION 'us-west-2', URL_STYLE 'path');
 SELECT layer_name, count(*) AS features
-FROM read_parquet('maps/base_map_2017/line/*/*.parquet')
+FROM read_parquet('s3://us-west-2.opendata.source.coop/nlebovits/moldova-geodata/maps/base_map_2017/line/*/*.parquet')
 GROUP BY layer_name
 ORDER BY features DESC;
 ```

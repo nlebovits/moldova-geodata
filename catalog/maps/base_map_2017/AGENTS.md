@@ -34,12 +34,15 @@ The line asset is partitioned; the others are single files.
 
 ```sql
 INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
+-- A glob needs a bucket listing, which plain HTTPS cannot give. The bucket
+-- reads anonymously. Its name has dots, so use path-style addressing.
+CREATE OR REPLACE SECRET moldova (TYPE s3, KEY_ID '', SECRET '',
+  REGION 'us-west-2', URL_STYLE 'path');
 
 -- What feature classes exist, and how many of each
 SELECT layer_name, count(*) AS n
 FROM read_parquet(
-  'https://data.source.coop/nlebovits/moldova-geodata/'
-  || 'maps/base_map_2017/line/*/*.parquet')
+  's3://us-west-2.opendata.source.coop/nlebovits/moldova-geodata/maps/base_map_2017/line/*/*.parquet')
 GROUP BY layer_name
 ORDER BY n DESC;
 ```
@@ -75,12 +78,12 @@ Filter on `source_layer` when you need certainty:
 ```sql
 -- Correct: spot heights by their source layer
 SELECT count(*), round(min(z)), round(max(z))
-FROM read_parquet('maps/base_map_2017/base_map_2017_point.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/maps/base_map_2017/base_map_2017_point.parquet')
 WHERE source_layer = 'maps_lm17_point_spot_height_peak';
 
 -- Misleading: misses the 32,325 rows whose layer_name is a number
 SELECT count(*)
-FROM read_parquet('maps/base_map_2017/base_map_2017_point.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/maps/base_map_2017/base_map_2017_point.parquet')
 WHERE layer_name = 'spot_height_peak';
 ```
 
@@ -111,10 +114,15 @@ DuckDB will not use it unless you write the predicate. On this catalog that is
 worth between 3x and 15x:
 
 ```sql
+INSTALL httpfs; LOAD httpfs;
 INSTALL spatial; LOAD spatial;
+-- A glob needs a bucket listing, which plain HTTPS cannot give. The bucket
+-- reads anonymously. Its name has dots, so use path-style addressing.
+CREATE OR REPLACE SECRET moldova (TYPE s3, KEY_ID '', SECRET '',
+  REGION 'us-west-2', URL_STYLE 'path');
 
 SELECT layer_name, count(*)
-FROM read_parquet('maps/base_map_2017/line/*/*.parquet')
+FROM read_parquet('s3://us-west-2.opendata.source.coop/nlebovits/moldova-geodata/maps/base_map_2017/line/*/*.parquet')
 WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
   AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
 GROUP BY layer_name
@@ -132,15 +140,20 @@ SELECT count(*) AS roofs,
        round(min(z)) AS lowest_m,
        round(max(z)) AS highest_m,
        round(sum(ST_Area(geometry)) / 1e6, 1) AS km2
-FROM read_parquet('maps/base_map_2017/base_map_2017_area.parquet')
+FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/maps/base_map_2017/base_map_2017_area.parquet')
 WHERE layer_name = 'roof_area';
 ```
 
 Contours for a window, prefiltered:
 
 ```sql
+INSTALL httpfs; LOAD httpfs;
+-- A glob needs a bucket listing, which plain HTTPS cannot give. The bucket
+-- reads anonymously. Its name has dots, so use path-style addressing.
+CREATE OR REPLACE SECRET moldova (TYPE s3, KEY_ID '', SECRET '',
+  REGION 'us-west-2', URL_STYLE 'path');
 SELECT z, ST_Length(geometry) AS length_m
-FROM read_parquet('maps/base_map_2017/line/*/*.parquet')
+FROM read_parquet('s3://us-west-2.opendata.source.coop/nlebovits/moldova-geodata/maps/base_map_2017/line/*/*.parquet')
 WHERE layer_name = 'contour_line'
   AND bbox.xmin >= 200000 AND bbox.xmax <= 210000
   AND bbox.ymin >= 180000 AND bbox.ymax <= 190000;
@@ -148,9 +161,9 @@ WHERE layer_name = 'contour_line'
 
 ## Related collections
 
-`cadastru_data_cladiri` holds 1,838,203 cadastral building footprints, which
+`cadastru/cladiri` holds 1,838,203 cadastral building footprints, which
 are a different survey from these roof polygons and will not agree row for row.
 The cadastre records legal extent; the base map records what the survey saw.
 
-`cadastru_data_uat2` is the join target for raion-level aggregation. The
+`cadastru/uat2` is the join target for raion-level aggregation. The
 catalog's [AGENTS.md](../../AGENTS.md) covers the joins and the CRS.
