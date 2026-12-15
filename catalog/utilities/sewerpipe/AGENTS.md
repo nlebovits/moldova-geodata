@@ -38,16 +38,16 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `utilityDeliveryType` | VARCHAR | 2 distinct values; most frequent `collection`, `transport` |
+| `utilityDeliveryType` | VARCHAR | 2 distinct values |
 | `warningType` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `pipeDiameter` | BIGINT | 26 distinct values; range 0 to 1,200 |
 | `pressure` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
-| `sewerWaterType` | VARCHAR | 3 distinct values; most frequent `combined`, `sanitary`, `storm` |
+| `sewerWaterType` | VARCHAR | 3 distinct values |
 | `sewerPipeType` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `averageVolume` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `maxCapacity` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `pipeCoatingType` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
-| `pipeMaterialType` | VARCHAR | 9 distinct values; most frequent `PVC`, `terracota`, `asbestos` |
+| `pipeMaterialType` | VARCHAR | 9 distinct values |
 | `pipeShapeType` | VARCHAR | A single value throughout: `circle` |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |

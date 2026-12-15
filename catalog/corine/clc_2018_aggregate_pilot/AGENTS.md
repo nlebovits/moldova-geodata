@@ -41,9 +41,9 @@ LIMIT 10;
 |---|---|---|
 | `id` | BIGINT | 1,845 distinct values; range 1 to 1,845 |
 | `code` | BIGINT | 18 distinct values. **The source publishes no code list**, so the meaning is unknown |
-| `level_1` | VARCHAR | 5 distinct values; most frequent `AGRICULTURAL AREAS`, `FOREST AND SEMI-NATURAL AREAS`, `ARTIFICIAL SURFACES` |
-| `level_2` | VARCHAR | 13 distinct values; most frequent `Permanent crops`, `Heterogeneous agricultural areas`, `Scrub and/or herbaceous associations` |
-| `level_3` | VARCHAR | 18 distinct values; most frequent `Fruit trees and berry plantations`, `Non-irrigated arable land`, `Vineyards` |
+| `level_1` | VARCHAR | 5 distinct values |
+| `level_2` | VARCHAR | 13 distinct values |
+| `level_3` | VARCHAR | 18 distinct values |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 

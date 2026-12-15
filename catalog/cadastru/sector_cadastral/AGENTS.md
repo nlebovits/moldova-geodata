@@ -40,15 +40,15 @@ LIMIT 10;
 | Column | Type | Notes |
 |---|---|---|
 | `codcadastral` | DOUBLE | 21,374 distinct values; range 100,101 to 9.63632e+06 |
-| `codcolect` | BIGINT | 10 distinct values; range 0 to 808 |
+| `codcolect` | BIGINT | 10 distinct values |
 | `mi_style` | VARCHAR | A single value throughout: `None` |
 | `tco` | DOUBLE | 41 distinct values; range 100 to 9,603 |
 | `registerdate` | TIMESTAMP | 2,418 distinct values |
-| `username` | VARCHAR | 13 distinct values; most frequent `USBABALICIA`, `EFREMENCO`, `USBARACP` |
+| `username` | VARCHAR | 13 distinct values |
 | `lastchangedate` | TIMESTAMP | 1,518 distinct values |
-| `lastchangeuser` | VARCHAR | 7 distinct values; most frequent `USISACL`, `EFREMENCO`, `USBABALICIA` |
+| `lastchangeuser` | VARCHAR | 7 distinct values |
 | `canmodifiyuser` | VARCHAR | A single value throughout: `USISACL` |
-| `approved_status` | BIGINT | 2 distinct values; range 1 to 2 |
+| `approved_status` | BIGINT | 2 distinct values |
 | `approved_date` | TIMESTAMP | 376 distinct values |
 | `approved_user` | VARCHAR | 3 distinct values; most frequent `USISACL`, `EFREMENCO`, `EFREMENCON` |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |

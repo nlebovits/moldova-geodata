@@ -42,11 +42,11 @@ LIMIT 10;
 |---|---|---|
 | `fid` | BIGINT | 630 distinct values; range 70 to 17,604 |
 | `codcadastr` | VARCHAR | 309 distinct values; most frequent `01002080175.02`, `01002080175.01`, `01002080159.01` |
-| `nr_constru` | DOUBLE | 18 distinct values; range 1 to 18 |
+| `nr_constru` | DOUBLE | 18 distinct values |
 | `aria` | VARCHAR | 213 distinct values; most frequent `267 m2`, `193 m2`, `418 m2` |
-| `perioada` | VARCHAR | 4 distinct values; most frequent `post 91`, `ante 44`, `44-91` |
-| `nivele_supraterane` | BIGINT | 13 distinct values; range 0 to 24 |
-| `nivele_subterane` | BIGINT | 2 distinct values; range 0 to 1 |
+| `perioada` | VARCHAR | 4 distinct values |
+| `nivele_supraterane` | BIGINT | 13 distinct values |
+| `nivele_subterane` | BIGINT | 2 distinct values |
 | `tip_acoperis` | VARCHAR | 5 distinct values; most frequent `acoperis in pante`, `incert`, `terasat` |
 | `amplasament_parcela` | VARCHAR | 4 distinct values |
 | `functie` | VARCHAR | 12 distinct values; most frequent `incertă`, `rezidențială`, `auxiliară` |

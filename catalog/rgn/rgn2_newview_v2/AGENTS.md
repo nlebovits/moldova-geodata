@@ -45,13 +45,13 @@ LIMIT 10;
 | `Număr de lucru` | VARCHAR | 394 distinct values, one per row; for example `100`, `101`, `102` |
 | `Ordinului rețelei` | BIGINT | A single value throughout: `2` |
 | `Numărul mărcii` | VARCHAR | 225 distinct values; most frequent `10132`, `10428`, `10521` |
-| `Tipul centrului` | VARCHAR | 22 distinct values; most frequent `2оп`, `Г.р. 1`, `53оп` |
-| `Starea punctului` | VARCHAR | 3 distinct values; most frequent `bună`, `distrus`, `nedepistat` |
+| `Tipul centrului` | VARCHAR | 22 distinct values |
+| `Starea punctului` | VARCHAR | 3 distinct values |
 | `N99` | DOUBLE | 394 distinct values; range 43,729.2 to 371,278 |
 | `E99` | DOUBLE | 394 distinct values; range 69,790.9 to 320,466 |
 | `Cota ellipsoidală` | DOUBLE | 393 distinct values; range 39.936 to 422.416 |
 | `Cota Baltică  a.1977` | DOUBLE | 394 distinct values; range 8.967 to 390.013 |
-| `Ordinul nivelmentului` | VARCHAR | 13 distinct values; most frequent `IV`, `după modelul quasigeoidului`, `II` |
+| `Ordinul nivelmentului` | VARCHAR | 13 distinct values |
 | `descriere` | VARCHAR | 394 distinct values |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |

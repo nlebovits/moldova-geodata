@@ -41,9 +41,9 @@ LIMIT 10;
 |---|---|---|
 | `layer_code` | BIGINT | 14 distinct values. **The source publishes no code list**, so the meaning is unknown |
 | `remarks` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
-| `height` | BIGINT | 15 distinct values; range 2 to 22 |
-| `width` | VARCHAR | 18 distinct values; most frequent `0,2`, `0,12`, `0,15` |
-| `distance` | BIGINT | 3 distinct values; range 2 to 4 |
+| `height` | BIGINT | 15 distinct values |
+| `width` | VARCHAR | 18 distinct values |
+| `distance` | BIGINT | 3 distinct values |
 | `species` | VARCHAR | 5 distinct values; most frequent `дуб`, `дуб клен`, `акация` |
 | `species_rum` | VARCHAR | 5 distinct values; most frequent `stj.`, `stj. arţ.`, `slcm.` |
 | `geometry` | GEOMETRY('OGC:CRS84') | EPSG:4026, projected, metres |

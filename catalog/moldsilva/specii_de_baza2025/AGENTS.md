@@ -42,15 +42,15 @@ LIMIT 10;
 | `unitatea_a` | VARCHAR | 6,802 distinct values; most frequent `23A`, `24A`, `25A` |
 | `suprafata` | DOUBLE | 89,608 distinct values; range 6.76803e-05 to 100.187 |
 | `vârsta` | BIGINT | 160 distinct values; range 0 to 205 |
-| `consistent` | VARCHAR | 18 distinct values; most frequent `0.8`, `0.7`, `0` |
-| `clp` | BIGINT | 6 distinct values; range 0 to 5 |
+| `consistent` | VARCHAR | 18 distinct values |
+| `clp` | BIGINT | 6 distinct values |
 | `lp` | VARCHAR | 40 distinct values; most frequent `46`, `48`, `47` |
 | `specia` | VARCHAR | 60 distinct values; most frequent `SC`, `ST`, `GO` |
 | `compozitia` | VARCHAR | 20,546 distinct values; most frequent `0`, `SC10`, `SC9DT1` |
 | `inclinarea` | BIGINT | 135 distinct values; range 0 to 225 |
 | `sol` | BIGINT | 62 distinct values; range 0 to 9,901 |
-| `eroziunea` | VARCHAR | 9 distinct values; most frequent `S1`, `S2`, `S3` |
-| `flora` | BIGINT | 25 distinct values; range 0 to 95 |
+| `eroziunea` | VARCHAR | 9 distinct values |
+| `flora` | BIGINT | 25 distinct values |
 | `tst` | BIGINT | 46 distinct values; range 0 to 14,840 |
 | `tp` | BIGINT | 75 distinct values; range 0 to 12,426 |
 | `litiera` | BIGINT | 7 distinct values; range 0 to 6 |

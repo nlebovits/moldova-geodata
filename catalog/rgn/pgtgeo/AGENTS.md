@@ -42,7 +42,7 @@ LIMIT 10;
 | `denumproprom` | VARCHAR | 1,689 distinct values; most frequent `Bic`, `Podis Dumbrava Noua`, `Budai` |
 | `nrmarc` | VARCHAR | 1,426 distinct values; most frequent `0`, `0 `, `11640` |
 | `tipcent` | VARCHAR | 165 distinct values; most frequent `5г.р.`, `M1`, `6г.р.` |
-| `starea` | VARCHAR | 5 distinct values; most frequent `Necercetat`, `Păstrat`, `Nedepistat` |
+| `starea` | VARCHAR | 5 distinct values |
 | `clasa` | VARCHAR | 43 distinct values |
 | `locatia` | VARCHAR | 12,603 distinct values |
 | `abris` | VARCHAR | 12,817 distinct values; most frequent `11285_2679.bmp`, `11285_2681.bmp`, `11285_2682.bmp` |
@@ -54,12 +54,12 @@ LIMIT 10;
 | `n99` | DOUBLE | 36,912 distinct values; range 31,843.6 to 3.55991e+06 |
 | `e99` | DOUBLE | 36,754 distinct values; range 64,573 to 337,308 |
 | `he` | DOUBLE | 23,228 distinct values; range -0 to 1,095.5 |
-| `hemet` | BIGINT | 4 distinct values; range 1 to 4 |
+| `hemet` | BIGINT | 4 distinct values |
 | `codclasne99` | BIGINT | 34 distinct values. **The source publishes no code list**, so the meaning is unknown |
 | `registerdate` | TIMESTAMP | 924 distinct values |
-| `username` | VARCHAR | 6 distinct values; most frequent `IMONIN`, `COTOROBAI`, `CASTORNAIA` |
+| `username` | VARCHAR | 6 distinct values |
 | `lastchangedate` | TIMESTAMP | 2,040 distinct values |
-| `lastchangeuser` | VARCHAR | 7 distinct values; most frequent `GEODEZYREG`, `AVERBUHS`, `SYS` |
+| `lastchangeuser` | VARCHAR | 7 distinct values |
 | `name` | VARCHAR | 578 distinct values |
 | `note` | VARCHAR | 923 distinct values |
 | `nrserv_ucase` | VARCHAR | 21,000 distinct values; most frequent `Б/№`, `1`, `2` |

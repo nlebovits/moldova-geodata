@@ -39,10 +39,10 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `objectid` | BIGINT | 19 distinct values; range 1 to 19 |
-| `river` | VARCHAR | 19 distinct values, one per row; for example `Bic`, `Botna`, `Calmatui` |
-| `shape_length` | DOUBLE | 19 distinct values; range 89,420.8 to 3.09338e+06 |
-| `shape_area` | DOUBLE | 19 distinct values; range 5.40006e+06 to 1.04855e+09 |
+| `objectid` | BIGINT | 19 distinct values |
+| `river` | VARCHAR | 19 distinct values |
+| `shape_length` | DOUBLE | 19 distinct values |
+| `shape_area` | DOUBLE | 19 distinct values |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 

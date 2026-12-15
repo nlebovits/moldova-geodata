@@ -40,7 +40,7 @@ LIMIT 10;
 | Column | Type | Notes |
 |---|---|---|
 | `layer_code` | BIGINT | 10 distinct values. **The source publishes no code list**, so the meaning is unknown |
-| `text` | VARCHAR | 10 distinct values; most frequent `ns.`, `arg.`, `ptr.` |
+| `text` | VARCHAR | 10 distinct values |
 | `geometry` | GEOMETRY('OGC:CRS84') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 

@@ -38,7 +38,7 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `appurtenanceType` | VARCHAR | 5 distinct values; most frequent `storageBasin`, `pumpStation`, `well` |
+| `appurtenanceType` | VARCHAR | 5 distinct values |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 

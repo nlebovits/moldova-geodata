@@ -39,7 +39,7 @@ LIMIT 10;
 | Column | Type | Notes |
 |---|---|---|
 | `manholeCoverLength` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
-| `manholeType` | VARCHAR | 2 distinct values; most frequent `manhole`, `handhole` |
+| `manholeType` | VARCHAR | 2 distinct values |
 | `manholeCoverOpeningType` | VARCHAR | A single value throughout: `hooks` |
 | `manholeCoverWidth` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `manholeCoverShapeType` | VARCHAR | A single value throughout: `circle` |

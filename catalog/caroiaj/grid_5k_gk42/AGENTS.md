@@ -40,7 +40,7 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `nomencl` | VARCHAR | 4 distinct values; most frequent `M-35-140`, `M-35-128`, `M-35-139` |
+| `nomencl` | VARCHAR | 4 distinct values |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 

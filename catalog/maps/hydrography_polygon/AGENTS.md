@@ -40,8 +40,8 @@ LIMIT 10;
 | Column | Type | Notes |
 |---|---|---|
 | `layer_code` | BIGINT | 5 distinct values. **The source publishes no code list**, so the meaning is unknown |
-| `name` | VARCHAR | 8 distinct values; most frequent `Днестр`, `Прут`, `L. acml. Dubăsari` |
-| `name_rum` | VARCHAR | 9 distinct values; most frequent `Nistru`, `Prut`, `Iagorlîc` |
+| `name` | VARCHAR | 8 distinct values |
+| `name_rum` | VARCHAR | 9 distinct values |
 | `geometry` | GEOMETRY('OGC:CRS84') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 

@@ -40,7 +40,7 @@ LIMIT 10;
 | Column | Type | Notes |
 |---|---|---|
 | `layer_code` | BIGINT | 38 distinct values. **The source publishes no code list**, so the meaning is unknown |
-| `species` | VARCHAR | 2 distinct values; most frequent `тута`, `тут.` |
+| `species` | VARCHAR | 2 distinct values |
 | `geometry` | GEOMETRY('OGC:CRS84') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 

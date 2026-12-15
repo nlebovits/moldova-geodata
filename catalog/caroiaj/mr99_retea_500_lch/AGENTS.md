@@ -42,7 +42,7 @@ LIMIT 10;
 | `fid_` | BIGINT | A single value throughout: `0` |
 | `entity` | VARCHAR | A single value throughout: `LWPolyline` |
 | `layer` | VARCHAR | 7 distinct values. **The source publishes no code list**, so the meaning is unknown |
-| `color` | BIGINT | 7 distinct values; range 1 to 40 |
+| `color` | BIGINT | 7 distinct values |
 | `linetype` | VARCHAR | A single value throughout: `Continuous` |
 | `elevation` | BIGINT | A single value throughout: `0` |
 | `linewt` | BIGINT | A single value throughout: `25` |

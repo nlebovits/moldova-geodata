@@ -10,8 +10,9 @@ what the data shows, measured over every row:
   each is at most 40 characters;
 * numeric columns: the minimum and maximum.
 
-It changes both the collection's `table:columns` description and the
-matching row of the AGENTS.md schema table. A note that says anything other
+It changes the collection's `table:columns` description and the matching
+row of the AGENTS.md schema table, unless the guide already has a
+distribution table for that column. A note that says anything other
 than the bare count is left alone. Idempotent.
 
     python3 tools/column_examples.py [SRC_DIR]
@@ -91,7 +92,11 @@ def main() -> None:
             old_note = col["description"].rstrip(".")
             col["description"] = new
             row = re.compile(rf"^(\| `{re.escape(col['name'])}` \| [^|]+ \| ){re.escape(old_note)} \|$", re.M)
-            text = row.sub(lambda r: r.group(1) + new.rstrip(".") + " |", text)
+            # A guide that already tabulates this column's values keeps the bare
+            # count in its schema row, so the values are stated once there.
+            tabulated = f"`{col['name']}`, {m.group(1)} distinct values, most common first" in text
+            shown = f"{m.group(1)} distinct values" if tabulated else new.rstrip(".")
+            text = row.sub(lambda r: r.group(1) + shown + " |", text)
             changed += 1
         cpath.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
         guide.write_text(text)

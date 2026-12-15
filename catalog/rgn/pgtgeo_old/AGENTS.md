@@ -43,22 +43,22 @@ LIMIT 10;
 | `denumpropr` | VARCHAR | 1,636 distinct values; most frequent `Recea`, `Budai`, `Hirtop` |
 | `nrmarc` | VARCHAR | 1,370 distinct values; most frequent `0`, `14329`, `10730` |
 | `tipcent` | VARCHAR | 159 distinct values; most frequent `М1`, `5г.р.`, `8г.р.` |
-| `starea` | VARCHAR | 5 distinct values; most frequent `Не обследован`, `Сохранен`, `Не найден` |
+| `starea` | VARCHAR | 5 distinct values |
 | `clasa` | VARCHAR | 34 distinct values |
 | `locatia` | VARCHAR | 11,632 distinct values |
 | `abris` | VARCHAR | 11,731 distinct values; most frequent `10003_2256.bmp`, `10003_2257.bmp`, `10003_2258.bmp` |
 | `e` | DOUBLE | 31,318 distinct values; range -37,867.1 to 6.2839e+06 |
 | `n` | DOUBLE | 31,958 distinct values; range -0 to 5.37665e+06 |
 | `hn` | DOUBLE | 30,647 distinct values; range -33.424 to 428.221 |
-| `codclasniv` | BIGINT | 24 distinct values; range 1 to 25 |
+| `codclasniv` | BIGINT | 24 distinct values |
 | `codlucru` | BIGINT | 9,542 distinct values; range 0 to 523,992 |
 | `n99` | DOUBLE | 35,731 distinct values; range 31,843.6 to 376,263 |
 | `e99` | DOUBLE | 35,578 distinct values; range 64,573 to 337,308 |
 | `he` | DOUBLE | 22,166 distinct values; range -0 to 460.737 |
-| `hemet` | BIGINT | 3 distinct values; range 1 to 3 |
+| `hemet` | BIGINT | 3 distinct values |
 | `codclasne9` | BIGINT | 32 distinct values. **The source publishes no code list**, so the meaning is unknown |
 | `registerda` | VARCHAR | 144 distinct values; most frequent `2006/11/22 00:00:00.000`, `2004/06/24 00:00:00.000`, `2004/03/17 00:00:00.000` |
-| `username` | VARCHAR | 5 distinct values; most frequent `IMONIN`, `COTOROBAI`, `CASTORNAIA` |
+| `username` | VARCHAR | 5 distinct values |
 | `lastchange` | VARCHAR | 82 distinct values; most frequent `2007/07/19 00:00:00.000`, `2009/12/01 00:00:00.000`, `2008/10/29 00:00:00.000` |
 | `lastchan_1` | VARCHAR | 5 distinct values; most frequent `GEODEZYREG`, `CASTORNAIA`, `MARCOVA` |
 | `name` | VARCHAR | 561 distinct values |

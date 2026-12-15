@@ -44,7 +44,7 @@ LIMIT 10;
 | `codcadastr` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `codtip_name` | VARCHAR | 2 distinct values |
 | `nrtitul` | VARCHAR | 1,252 distinct values; most frequent `1`, `2`, `3` |
-| `codtip` | BIGINT | 2 distinct values; range 20 to 25 |
+| `codtip` | BIGINT | 2 distinct values |
 | `suprafata` | DOUBLE | 47,827 distinct values; range 0.004 to 3,604.85 |
 | `type_style` | BIGINT | 2 distinct values. **The source publishes no code list**, so the meaning is unknown |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |

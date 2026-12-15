@@ -38,7 +38,7 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `intreprinderea_silvica` | VARCHAR | 24 distinct values; most frequent `Tighina`, `Hincesti-Silva`, `Silva-Centru Ungheni` |
+| `intreprinderea_silvica` | VARCHAR | 24 distinct values |
 | `trupul` | VARCHAR | 3,143 distinct values; most frequent `TR. La Iaz`, `Tr. La Iaz`, `Tr. Ponoare` |
 | `proprietate` | VARCHAR | A single value throughout: `Moldsilva` |
 | `suprafata` | VARCHAR | 2,895 distinct values; most frequent `1 ha`, `12 ha`, `7.7 ha` |

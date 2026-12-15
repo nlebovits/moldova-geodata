@@ -43,7 +43,7 @@ LIMIT 10;
 | `suprafata` | DOUBLE | 3,601 distinct values; range 0.0120033 to 5,574.27 |
 | `proprietat` | VARCHAR | A single value throughout: `Moldsilva` |
 | `up` | VARCHAR | 83 distinct values; most frequent `UP Fălești`, `UP Cimișlia`, `UP Leova` |
-| `data` | VARCHAR | 11 distinct values; most frequent `2015-12-31Z`, `2019-12-31Z`, `2014-12-31Z` |
+| `data` | VARCHAR | 11 distinct values |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 

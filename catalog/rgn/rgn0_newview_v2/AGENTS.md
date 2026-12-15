@@ -39,15 +39,15 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `id` | BIGINT | 5 distinct values; range 1 to 5 |
-| `Nr. d/o` | BIGINT | 5 distinct values; range 1 to 5 |
-| `Denumirea` | VARCHAR | 5 distinct values, one per row; for example `Cheltuitorul Nou`, `Giurgiulesti`, `Otaci` |
+| `id` | BIGINT | 5 distinct values |
+| `Nr. d/o` | BIGINT | 5 distinct values |
+| `Denumirea` | VARCHAR | 5 distinct values |
 | `Număr de lucru` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `Ordinului rețelei` | BIGINT | A single value throughout: `0` |
 | `Numărul mărcii` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `Tipul centrului` | VARCHAR | A single value throughout: `Тур` |
 | `Starea punctului` | VARCHAR | A single value throughout: `bună` |
-| `N99` | DOUBLE | 5 distinct values; range 39,600.9 to 362,746 |
+| `N99` | DOUBLE | 5 distinct values |
 | `E99` | DOUBLE | 5 distinct values; range 152,651 to 324,569 |
 | `Cota ellipsoidală` | DOUBLE | 5 distinct values; range 162.117 to 302.884 |
 | `Cota Baltică  a.1977` | DOUBLE | 5 distinct values; range 133.036 to 270.211 |

@@ -41,7 +41,7 @@ LIMIT 10;
 |---|---|---|
 | `layer_code` | BIGINT | 50 distinct values. **The source publishes no code list**, so the meaning is unknown |
 | `remarks` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
-| `text` | VARCHAR | 14 distinct values; most frequent `tract.`, `cresc.anim.`, `şc.` |
+| `text` | VARCHAR | 14 distinct values |
 | `angle` | DOUBLE | 55,254 distinct values; range -90 to 90 |
 | `geometry` | GEOMETRY('OGC:CRS84') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
