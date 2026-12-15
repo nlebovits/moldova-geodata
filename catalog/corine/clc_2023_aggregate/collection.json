@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1393,
-      "file:checksum": "122092b79dccef80d625623d61e307fb0a6cb5d09730f264f460dcf6369bd0eb9ef0",
+      "file:size": 1541,
+      "file:checksum": "122008748509713d0970aae7bc7f9888f42e40c40ad27d37c731ea5204dcb4853480",
       "description": "MapLibre style for Corine Land Cover 2023, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -182,8 +182,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Corine Land Cover 2023 by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1812,
-      "file:checksum": "1220ec609a0f14caa2e5546316a97aaebab92a0004cd29831b897094a6596e857324"
+      "file:size": 1970,
+      "file:checksum": "12200a53139a6acc2b75dae043b43b51d6476c0f05c4b428426d85dd18054f130a85"
     }
   },
   "portolan:styles": [

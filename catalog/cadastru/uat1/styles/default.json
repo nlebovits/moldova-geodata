@@ -21,5 +21,8 @@
         "fill-outline-color": "#2266cc"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for ATU-1 (towns, communes and villages), converted from the publisher's GeoServer SLD where one exists."
+  }
 }

@@ -132,8 +132,8 @@
         "style",
         "default"
       ],
-      "file:size": 3848,
-      "file:checksum": "122018b193c7da50941f79563404701ba14c2a356ce6b7259238459d7de57366b812",
+      "file:size": 4010,
+      "file:checksum": "1220035f282bbebd0c6259ca2376ffaec50bf45e5282d10fa6860363cbfa63e0fdb5",
       "description": "MapLibre style for Principal tree species (forest fund), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -177,8 +177,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Specii de baza (Fond silvic) by `virsta`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
-      "file:size": 2324,
-      "file:checksum": "12209c4d80d6a61e20cd5c8dbdcf44aacfd05794f866400262d689b46cd282e6576f"
+      "file:size": 2505,
+      "file:checksum": "122051edee9ecdc7f590aa063dcdf1b90801bdffb0399f48037efab8854b939cc284"
     }
   },
   "portolan:styles": [

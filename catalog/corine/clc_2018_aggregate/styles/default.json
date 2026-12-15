@@ -73,5 +73,8 @@
         "fill-opacity": 1.0
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Corine Land Cover 2018, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

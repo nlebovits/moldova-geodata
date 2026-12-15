@@ -251,8 +251,8 @@
         "style",
         "default"
       ],
-      "file:size": 2050,
-      "file:checksum": "122084a1e7299c565b3c7c88e951aef98184050fa735e7332280199568bf89643ba3",
+      "file:size": 2186,
+      "file:checksum": "122069941c38f9c228259e052c0bbd2ccd57576f627c68dbbda2dda3a6f57ebee699",
       "description": "MapLibre style for pgtgeo-old, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -296,8 +296,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Rgn Pgtgeo Old by `starea`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1701,
-      "file:checksum": "1220d745148d14fe5ab1537225ec50c0edd2b575fa9828fb70664ced526984d73c60"
+      "file:size": 1850,
+      "file:checksum": "1220bf7bf272d931fe49d3cf8b75f1863b3867d1d777a69fc1b900900e4ed1e3577c"
     }
   },
   "portolan:styles": [

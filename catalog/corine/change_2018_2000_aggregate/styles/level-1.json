@@ -85,6 +85,7 @@
         "value": "ARTIFICIAL SURFACES",
         "color": "#e6004d"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring Corine Change 2018 2000 Aggregate by `level_1`, one colour per value. The publisher's cartography is the `default` style."
   }
 }

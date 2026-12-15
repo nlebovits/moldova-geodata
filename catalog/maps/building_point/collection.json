@@ -129,8 +129,8 @@
         "style",
         "default"
       ],
-      "file:size": 6750,
-      "file:checksum": "1220f3757289bb2f8c022256ee237e3e34c6953ba1ff941eef687abec5d207152ed5",
+      "file:size": 6906,
+      "file:checksum": "1220032235a3cc38c7f070529e663543c9f19cb91b541c8a3d608904fb0202aaa96f",
       "description": "MapLibre style for Map 1:50 000: Building (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

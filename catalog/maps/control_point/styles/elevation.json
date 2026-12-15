@@ -112,6 +112,7 @@
         "value": "0 or missing",
         "color": "#b0b0b0"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring Map 1:50 000: Control (point) by `elevation`, five classes at the measured quintiles. The publisher's cartography is the `default` style."
   }
 }

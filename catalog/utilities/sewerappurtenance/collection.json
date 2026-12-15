@@ -117,8 +117,8 @@
         "style",
         "default"
       ],
-      "file:size": 1371,
-      "file:checksum": "1220c532d876e1588d7f575d05b6b5011b5d1697f91e9932de984bc677893591101f",
+      "file:size": 1515,
+      "file:checksum": "1220e0ddb04b881f751e36a96262c78f5369ef85452cc2788d506a79da2e9693334c",
       "description": "MapLibre style for Sewer appurtenance, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

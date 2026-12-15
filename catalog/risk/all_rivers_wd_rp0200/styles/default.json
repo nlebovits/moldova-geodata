@@ -20,5 +20,8 @@
         "fill-opacity": 1.0
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Flooding, 0.5% annual probability, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

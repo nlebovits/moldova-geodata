@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1393,
-      "file:checksum": "1220852b1a5db2df5befcd8e3bf5551227a14cf2200955df5b1d0443f95a73b9b45a",
+      "file:size": 1541,
+      "file:checksum": "1220462ae02ee7850faada1a94bf97db9b93311d8511959af2b640c5b103ef655493",
       "description": "MapLibre style for Corine Land Cover 2018, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -182,8 +182,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Corine Land Cover 2018 by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1812,
-      "file:checksum": "12207a372134ed7c5e3fc34337942b2447cc62b9781bbe453985ff8803507c0b583d"
+      "file:size": 1970,
+      "file:checksum": "1220fe6ea04e3a425df1caaadd1f2a91a254b24031c2d5cedb3acfe71b2c0588240a"
     }
   },
   "portolan:styles": [

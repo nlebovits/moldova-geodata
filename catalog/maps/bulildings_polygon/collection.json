@@ -119,8 +119,8 @@
         "style",
         "default"
       ],
-      "file:size": 3089,
-      "file:checksum": "1220cda94f5d064c84a93bfe40430834cdf0fc05ea3f819f1dbfb4e83bc6f04a98bf",
+      "file:size": 3249,
+      "file:checksum": "122090d22fb996ad02151719de13ae975abe1bc1a44138067349627f8c64fc3c943b",
       "description": "MapLibre style for Map 1:50 000: Bulildings (polygon), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

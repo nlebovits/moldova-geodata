@@ -117,8 +117,8 @@
         "style",
         "default"
       ],
-      "file:size": 468,
-      "file:checksum": "1220571a1dec8ef7cf5c196089a840f41314b99fc505488a091f628c9031418dad3e",
+      "file:size": 639,
+      "file:checksum": "12204f431c4ae76c161df2354b5bf3c6e56f676dcaf512c43082a293789f3d5da847",
       "description": "MapLibre style for Geographic grid 1:5 000, Gauss–Krüger GK63, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

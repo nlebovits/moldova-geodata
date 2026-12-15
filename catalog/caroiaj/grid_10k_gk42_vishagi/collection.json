@@ -117,8 +117,8 @@
         "style",
         "default"
       ],
-      "file:size": 494,
-      "file:checksum": "1220e471f74338770e12441f494ebd04161e6758d4e2e859ba7f9408ea9ec2821582",
+      "file:size": 675,
+      "file:checksum": "12203266b0675a6a15ebbb04f06a0a548b51fbfc852edd12ef54a293257391dac110",
       "description": "MapLibre style for Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

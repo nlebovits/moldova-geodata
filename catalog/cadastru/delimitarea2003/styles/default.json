@@ -43,5 +43,8 @@
         ]
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Delimitation (2003), converted from the publisher's GeoServer SLD where one exists."
+  }
 }

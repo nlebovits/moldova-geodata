@@ -187,5 +187,8 @@
         "fill-outline-color": "#afb38a"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Map 1:50 000: Landuse (area), converted from the publisher's GeoServer SLD where one exists."
+  }
 }

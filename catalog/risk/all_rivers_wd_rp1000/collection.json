@@ -132,8 +132,8 @@
         "style",
         "default"
       ],
-      "file:size": 449,
-      "file:checksum": "122078fd0db263f757ce7caca479b0bab2f79defb2893401f5e9dadd623c259a927f",
+      "file:size": 608,
+      "file:checksum": "1220c548f90c121d1764b289709a5ae7a586b257bafa048c05bb71773ddbe834e688",
       "description": "MapLibre style for Flooding, 0.1% annual probability, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

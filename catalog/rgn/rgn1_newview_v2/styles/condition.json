@@ -58,6 +58,7 @@
         "value": "distrus",
         "color": "#d73027"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring Puncte ale retelei geodezice nationale de ordinul 1 by `Starea punctului`, one colour per value. The publisher's cartography is the `default` style."
   }
 }

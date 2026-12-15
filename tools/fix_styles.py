@@ -20,6 +20,8 @@ Adapted from the portolan-migrate skill's reference fix_styles.py. Idempotent.
 4. The geodetic network styles (rgn/*) draw a white halo circle under the
    mark with no stroke, which is invisible on a white background. The halo
    gets a stroke in the mark's colour.
+5. No style carried a description, so a client that lists styles could only
+   show a file name. Each gets `metadata.description` from its STAC asset.
 """
 
 from __future__ import annotations
@@ -81,6 +83,10 @@ def main() -> None:
                 if (src.get("url"), src.get("minzoom"), src.get("maxzoom")) != (url, lo, hi):
                     src.update({"type": "vector", "url": url, "minzoom": lo, "maxzoom": hi})
                     sourced += 1
+            asset = next((a for a in doc["assets"].values()
+                          if a.get("href", "").removeprefix("./") == f"styles/{spath.name}"), {})
+            if asset.get("description"):
+                style.setdefault("metadata", {})["description"] = asset["description"]
             layers = style.get("layers", [])
             for layer in layers:
                 paint = layer.get("paint") or {}

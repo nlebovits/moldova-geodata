@@ -21,5 +21,8 @@
         "fill-outline-color": "#F57C00"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Management boundaries of Moldovan forestry entities, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

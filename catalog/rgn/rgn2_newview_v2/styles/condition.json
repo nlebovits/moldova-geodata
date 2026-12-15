@@ -64,6 +64,7 @@
         "value": "nedepistat",
         "color": "#fc8d59"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring Puncte ale retelei geodezice nationale de ordinul 2 by `Starea punctului`, one colour per value. The publisher's cartography is the `default` style."
   }
 }

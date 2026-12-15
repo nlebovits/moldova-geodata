@@ -196,8 +196,8 @@
         "style",
         "default"
       ],
-      "file:size": 487,
-      "file:checksum": "1220cab99fbe2ffbefe531b2ffc1a96b40b1c225cefad9fbc5e8e484b6c4026bca6d",
+      "file:size": 649,
+      "file:checksum": "1220c6e85df15dbf04e41cb38fd37b34fd4e5d3979f6e31e275337cfde007bbdaa41",
       "description": "MapLibre style for ATU-1 (towns, communes and villages), converted from the publisher's GeoServer SLD where one exists."
     }
   },

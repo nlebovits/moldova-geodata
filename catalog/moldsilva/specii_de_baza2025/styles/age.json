@@ -121,6 +121,7 @@
         "value": "0 or missing",
         "color": "#b0b0b0"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring specii_de _baza2025 by `vârsta`, five classes at the measured quintiles. The publisher's cartography is the `default` style."
   }
 }

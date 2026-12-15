@@ -162,8 +162,8 @@
         "style",
         "default"
       ],
-      "file:size": 480,
-      "file:checksum": "1220c7f1f8059b81b5456f01c359c492a1b0748334b14af55ad57b34307891b3838f",
+      "file:size": 619,
+      "file:checksum": "12202ba34343a24a3f8f1237c28b5c00a8faab556e97a46a74abb9b5e8c149c9d9ce",
       "description": "MapLibre style for Water Manhole, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -207,8 +207,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Water Manhole by `manholeType`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1200,
-      "file:checksum": "1220e94465821ad09b3d7889c7e3e96034eed91733f924e23fae24febbdf18826b29"
+      "file:size": 1353,
+      "file:checksum": "1220ceffb558f0756217e8864097d744f55f4e60c17430abc9b2c1b97ff5d7111499"
     }
   },
   "portolan:styles": [

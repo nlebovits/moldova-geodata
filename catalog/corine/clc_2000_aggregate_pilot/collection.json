@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1225,
-      "file:checksum": "1220f228041c5647f9b98c36a148f34688069143a71ae14a43c93574b142c06cae3a",
+      "file:size": 1379,
+      "file:checksum": "12201b579ba649ed6399b5964fe8508d49a4a434487bf35d5f06911cef51f83cc91f",
       "description": "MapLibre style for Corine Land Cover 2000 Pilot, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -182,8 +182,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Corine Land Cover 2000 Pilot by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1836,
-      "file:checksum": "1220fcec2cc05cf1dea546d70f43d95bbbc84f899cb51887a72d11ec16609d6ba0c1"
+      "file:size": 2000,
+      "file:checksum": "1220af5f7ad4098d5530c008ee7dea440f76e3167b9b57c26314a05896f0f74e63a3"
     }
   },
   "portolan:styles": [

@@ -66,5 +66,8 @@
       },
       "portolan:legend_only": true
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Water appurtenance, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

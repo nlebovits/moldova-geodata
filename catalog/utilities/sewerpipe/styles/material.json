@@ -98,6 +98,7 @@
         "value": "concrete",
         "color": "#882255"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring Sewer Pipe by `pipeMaterialType`, one colour per value. The publisher's cartography is the `default` style."
   }
 }

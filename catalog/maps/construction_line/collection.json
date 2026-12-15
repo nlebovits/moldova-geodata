@@ -119,8 +119,8 @@
         "style",
         "default"
       ],
-      "file:size": 2121,
-      "file:checksum": "1220896b5a9a9b920f045a05239ea28340ff73f3db3c2fa45f16974f1fe76f97a2e4",
+      "file:size": 2280,
+      "file:checksum": "1220be8502c04ab380c955bca7425b5156ab0b4083b20187b2bff7be4f3eec18b29a",
       "description": "MapLibre style for Map 1:50 000: Construction (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

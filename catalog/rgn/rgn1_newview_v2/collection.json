@@ -182,8 +182,8 @@
         "style",
         "default"
       ],
-      "file:size": 795,
-      "file:checksum": "1220498a56e46d97e55befd2c5d3d3b112927aadfac593981d76492e9efc7fb40046",
+      "file:size": 962,
+      "file:checksum": "122094e8088df0ec31eb9f93f8a0b5df072bf700a040da76da4ae0052fa03f4bb361",
       "description": "MapLibre style for National geodetic network points, order 1, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -227,8 +227,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Puncte ale retelei geodezice nationale de ordinul 1 by `Starea punctului`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1231,
-      "file:checksum": "1220163bcf1a1e112b2d2844d937a4ed8c1b3674ab5a6a017795bf3a181e856b1dd4"
+      "file:size": 1427,
+      "file:checksum": "12205473ea0ea1dd4e9b97aadd015eeac53ab16e03cb93dcd4c5c5883c5159618ae9"
     }
   },
   "portolan:styles": [

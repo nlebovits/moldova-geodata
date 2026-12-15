@@ -21,5 +21,8 @@
         "line-opacity": 0.8
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Map 1:50 000: Hydrography names, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

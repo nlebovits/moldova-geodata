@@ -81,5 +81,8 @@
         "text-color": "#323232"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Grid MOLDREF99, 500 m spacing, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

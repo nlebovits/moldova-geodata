@@ -369,5 +369,8 @@
       },
       "portolan:legend_only": true
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Map 1:50 000: Building (point), converted from the publisher's GeoServer SLD where one exists."
+  }
 }

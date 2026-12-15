@@ -79,6 +79,7 @@
         "value": "RN Plaiul Fagului",
         "color": "#CC79A7"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring Combatere daunatorilio pentru 2020 (aerian) by `ocolul_silvic`, one colour per value. The publisher's cartography is the `default` style."
   }
 }

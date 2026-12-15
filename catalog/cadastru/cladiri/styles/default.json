@@ -21,5 +21,8 @@
         "fill-outline-color": "#095753"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Buildings (structures), converted from the publisher's GeoServer SLD where one exists."
+  }
 }

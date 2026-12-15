@@ -36,5 +36,8 @@
         "fill-outline-color": "#232323"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Built fund, Chișinău municipality, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

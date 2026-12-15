@@ -21,5 +21,8 @@
         "line-opacity": 1.0
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

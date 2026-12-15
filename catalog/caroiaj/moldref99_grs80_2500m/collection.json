@@ -117,8 +117,8 @@
         "style",
         "default"
       ],
-      "file:size": 505,
-      "file:checksum": "1220f17660e3e536078d0f15dff5e2a783b77cba76de1d69ff55e1a353ce0e68a189",
+      "file:size": 659,
+      "file:checksum": "1220ebe83cfa9521ebbe59448114ef32373e319f268e869aa936e3caffd29f98b235",
       "description": "MapLibre style for Grid MOLDREF99-GRS80, 2500 m, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

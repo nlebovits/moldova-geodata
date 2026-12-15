@@ -85,6 +85,7 @@
         "value": "ARTIFICIAL SURFACES",
         "color": "#e6004d"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring Land Cover Change 2018-2023 by `level_1`, one colour per value. The publisher's cartography is the `default` style."
   }
 }

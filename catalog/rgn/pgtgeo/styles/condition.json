@@ -76,6 +76,7 @@
         "value": "S-a păstrat centrul de jos",
         "color": "#91cf60"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring Rgn Pgtgeo by `starea`, one colour per value. The publisher's cartography is the `default` style."
   }
 }

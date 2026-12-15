@@ -21,5 +21,8 @@
         "fill-outline-color": "#a44d6b"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for ATU-1 (locality built-up area), converted from the publisher's GeoServer SLD where one exists."
+  }
 }

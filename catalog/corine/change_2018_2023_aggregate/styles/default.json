@@ -49,5 +49,8 @@
         "fill-opacity": 1.0
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Land Cover Change 2018-2023, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

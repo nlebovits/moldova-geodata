@@ -21,5 +21,8 @@
         "fill-outline-color": "#2266cc"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Map 1:50 000: State border (polygon), converted from the publisher's GeoServer SLD where one exists."
+  }
 }

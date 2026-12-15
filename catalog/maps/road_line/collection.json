@@ -119,8 +119,8 @@
         "style",
         "default"
       ],
-      "file:size": 2413,
-      "file:checksum": "12202d1c02fa26e208881bf441b168290f3221d13a7cea124be86de844f15ba6e46a",
+      "file:size": 2564,
+      "file:checksum": "12200ab681072d49d920f1b8c6c9d6da61c6882a44dffcfe3380e93d91dd06322cf2",
       "description": "MapLibre style for Map 1:50 000: Road (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

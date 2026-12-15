@@ -147,8 +147,8 @@
         "style",
         "default"
       ],
-      "file:size": 499,
-      "file:checksum": "12205dd06d81bd3f8f1c739e9bf31bb3058eca8b438316ac956ac158c4f361b12c16",
+      "file:size": 661,
+      "file:checksum": "12205fa1296652587cd8256f703b0b122697bcaa7a597277c7676d23b99cb0c5bebc",
       "description": "MapLibre style for Map 1:50 000: State border (polygon), converted from the publisher's GeoServer SLD where one exists."
     }
   },

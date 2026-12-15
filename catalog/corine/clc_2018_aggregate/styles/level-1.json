@@ -85,6 +85,7 @@
         "value": "WETLANDS",
         "color": "#a6a6ff"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring Corine Land Cover 2018 by `level_1`, one colour per value. The publisher's cartography is the `default` style."
   }
 }

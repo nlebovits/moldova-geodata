@@ -161,8 +161,8 @@
         "style",
         "default"
       ],
-      "file:size": 460,
-      "file:checksum": "12202ee17c8773904b20a3958bf315afd6b2f2391a7cc26e8216998f3c576da9749e",
+      "file:size": 596,
+      "file:checksum": "1220df6d4bd00401cb7d540c2f8251181e654b8f5926372450cdae833a6d282f206e",
       "description": "MapLibre style for Water pipe, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -206,8 +206,8 @@
         "style"
       ],
       "description": "MapLibre style colouring WaterPipe by `pipeMaterialType`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1679,
-      "file:checksum": "1220684639018979aabb9459527c8b2809cd667b42229b2526c5310b80e8579f8b16"
+      "file:size": 1833,
+      "file:checksum": "1220e63b6a2a4a2996dc97171b439dcb4a2d6d0c1b88a7734b241a78e95b2e1d275e"
     },
     "styles/diameter": {
       "href": "./styles/diameter.json",
@@ -217,8 +217,8 @@
         "style"
       ],
       "description": "MapLibre style colouring WaterPipe by `pipeDiameter`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
-      "file:size": 2070,
-      "file:checksum": "12207000b860a52a51e991449180df9d9cabb6887360c7fc3c26b46a4d28392091a0"
+      "file:size": 2238,
+      "file:checksum": "12208574d430a37deb4369a43aaa61d9c44160697eb330e23bfb10d86308363e2e70"
     }
   },
   "portolan:styles": [

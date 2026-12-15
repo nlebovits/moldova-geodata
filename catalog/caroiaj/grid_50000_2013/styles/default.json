@@ -41,5 +41,8 @@
         "text-color": "#ff0000"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Grid 1:50 000, 2013, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

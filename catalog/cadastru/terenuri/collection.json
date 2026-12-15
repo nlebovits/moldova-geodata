@@ -185,8 +185,8 @@
         "style",
         "default"
       ],
-      "file:size": 897,
-      "file:checksum": "1220d07e017a679b6f931977c381eb80c394f3d1e4e8bcd3f3556ad13117252d18c4",
+      "file:size": 1055,
+      "file:checksum": "12208adc622ef18a4207a9f179ef77dfdf3b49ca8a665530629c489b014499e0c52a",
       "description": "MapLibre style for Land parcels (cadastral parcels), converted from the publisher's GeoServer SLD where one exists."
     },
     "cadastru_data_terenuri-tiles-thumbnail": {

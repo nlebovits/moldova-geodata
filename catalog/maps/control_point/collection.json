@@ -129,8 +129,8 @@
         "style",
         "default"
       ],
-      "file:size": 2239,
-      "file:checksum": "12202045f0d9dff4c287c8910e945b6a75c0f7ddc994d237fc5e57875e31a09ef4cb",
+      "file:size": 2394,
+      "file:checksum": "1220f57d058ad45517954509faa00ccc5fe51a93be08f8ba38dd5d44c823a72659de",
       "description": "MapLibre style for Map 1:50 000: Control (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -174,8 +174,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Map 1:50 000: Control (point) by `elevation`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
-      "file:size": 2180,
-      "file:checksum": "1220b1a8a656f3dfac551fc219a4dad27144703fa0d31947775e55b29ac803cd164b"
+      "file:size": 2365,
+      "file:checksum": "12204f44d171defefaeb1d0345b4531d96f31128768f9ef2a6dae003d01691ed60dd"
     }
   },
   "portolan:styles": [

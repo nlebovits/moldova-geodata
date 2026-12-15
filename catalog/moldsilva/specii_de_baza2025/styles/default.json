@@ -172,5 +172,8 @@
         "text-halo-width": 2.0
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Principal tree species, 2025, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

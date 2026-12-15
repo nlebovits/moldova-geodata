@@ -21,5 +21,8 @@
         "fill-outline-color": "#23570a"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for State Forest Fund boundary, corrected, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

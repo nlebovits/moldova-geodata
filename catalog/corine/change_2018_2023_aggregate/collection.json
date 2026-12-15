@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 977,
-      "file:checksum": "1220c2edc9520e8b141ce2d43c69ef59ed206cb4826195a98c24decc37d4e10793bf",
+      "file:size": 1130,
+      "file:checksum": "122061862f1927b6419aee307dd96f32fe858a7135a48be3deb5659747514c5721dd",
       "description": "MapLibre style for Land Cover Change 2018-2023, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -182,8 +182,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Land Cover Change 2018-2023 by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1841,
-      "file:checksum": "1220e76c0dc47acce6880c4bc8787156006405848a2929e6d5d9de887dd7eb239999"
+      "file:size": 2004,
+      "file:checksum": "1220517cdfa540e0c93380389dadb7b29a8829f9c1e22f24ef6d4147e1f5749b735c"
     }
   },
   "portolan:styles": [

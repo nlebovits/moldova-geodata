@@ -58,6 +58,7 @@
         "value": "handhole",
         "color": "#D55E00"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring Water Manhole by `manholeType`, one colour per value. The publisher's cartography is the `default` style."
   }
 }

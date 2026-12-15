@@ -204,8 +204,8 @@
         "style",
         "default"
       ],
-      "file:size": 474,
-      "file:checksum": "1220a814776084d4cc3e42ecb74b288a0213f93478de61655075953c124e9fe8d8da",
+      "file:size": 613,
+      "file:checksum": "1220ad3951582dba1d18632d124bd517420cba17d033d751911f92e3fcf0129cb95b",
       "description": "MapLibre style for Base map 2017, converted from the publisher's GeoServer SLD where one exists."
     },
     "maps_base_map_2017-tiles-thumbnail": {

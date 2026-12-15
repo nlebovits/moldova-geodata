@@ -34,5 +34,8 @@
         "circle-opacity": 1.0
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for National geodetic network points, order 0, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

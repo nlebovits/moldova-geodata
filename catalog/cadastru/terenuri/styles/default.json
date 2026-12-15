@@ -38,5 +38,8 @@
         "fill-outline-color": "#7a7a6a"
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Land parcels (cadastral parcels), converted from the publisher's GeoServer SLD where one exists."
+  }
 }

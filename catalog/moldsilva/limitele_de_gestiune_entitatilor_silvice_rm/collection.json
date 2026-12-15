@@ -132,8 +132,8 @@
         "style",
         "default"
       ],
-      "file:size": 540,
-      "file:checksum": "1220502b1bf53703ee3a3218f5f5045979440dbde60431d39f93efe8abb79b3ff903",
+      "file:size": 717,
+      "file:checksum": "1220a08dab2a9536c7b4aa938e098d172979ed6ca649204a582e73365acc95723889",
       "description": "MapLibre style for Management boundaries of Moldovan forestry entities, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

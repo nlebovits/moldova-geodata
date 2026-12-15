@@ -21,5 +21,8 @@
         "line-opacity": 1.0
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Historic core, Chișinău municipality, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

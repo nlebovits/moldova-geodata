@@ -114,8 +114,8 @@
         "style",
         "default"
       ],
-      "file:size": 1270,
-      "file:checksum": "12207550ca0739e31e98fdaa32a1c7a2c657d2718e5d181fd2fdedbe552d2d3d15d7",
+      "file:size": 1424,
+      "file:checksum": "1220968ed2bbede22ad5690df5877ebb0111742866c3154a72b2fbbd86af27e381e4",
       "description": "MapLibre style for Map 1:50 000: Airport (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

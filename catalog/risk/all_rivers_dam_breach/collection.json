@@ -132,8 +132,8 @@
         "style",
         "default"
       ],
-      "file:size": 453,
-      "file:checksum": "122075cc8f8c7b504981b06c34b212c2de8900091cc5b7246b905017df9018355e4e",
+      "file:size": 597,
+      "file:checksum": "1220ae18e5dcdca218edf29621cde0f247d056ea1ceca7d3b4fadcd4c35cdb780cd9",
       "description": "MapLibre style for Dam-break flooding, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

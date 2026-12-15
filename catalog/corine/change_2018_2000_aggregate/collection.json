@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1121,
-      "file:checksum": "1220f07577a02aebf160740137cd5ee778cd17355332fed117136fc00c02ddee8eeb",
+      "file:size": 1274,
+      "file:checksum": "122018bd7a04380eba7fab4294e8dfe64471ada6235c2f95e5129bf93dbd61c60eda",
       "description": "MapLibre style for Land cover change 2000-2018, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -182,8 +182,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Corine Change 2018 2000 Aggregate by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1847,
-      "file:checksum": "122055f4e2f86422284d074e423f3cf50ab6f4c61acb37902853bea4050aff967443"
+      "file:size": 2016,
+      "file:checksum": "122045fc0a4f3299cbf865fb2d4a56014838f1674f56e543ceb09807ee56dc192192"
     }
   },
   "portolan:styles": [

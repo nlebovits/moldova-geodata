@@ -136,8 +136,8 @@
         "style",
         "default"
       ],
-      "file:size": 932,
-      "file:checksum": "1220d58933fb620f975542ef1e7d962973b377e5e947adc0fbf53486291047da76cc",
+      "file:size": 1077,
+      "file:checksum": "1220ef63812b568e0657d30f0d8c013c6a00210ec48175a2edd56f427c0b12824e3a",
       "description": "MapLibre style for Grid 1:50 000, 2013, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

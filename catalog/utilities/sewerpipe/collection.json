@@ -167,8 +167,8 @@
         "style",
         "default"
       ],
-      "file:size": 460,
-      "file:checksum": "1220871523ee28c0b4053a7aed6124e53023d9e3f1eac7d4ba3eb0b6a252cde1f67c",
+      "file:size": 596,
+      "file:checksum": "1220f10480bad8051876bf804f89daef167ac009da314d04297e795d8991fbdf7e3e",
       "description": "MapLibre style for Sewer Pipe, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -212,8 +212,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Sewer Pipe by `pipeMaterialType`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1904,
-      "file:checksum": "12207277688931942aae181416ae607bdd20090de7dc6c4007c50d2407bf58033d29"
+      "file:size": 2059,
+      "file:checksum": "122071db0beed7ed08ddd3ec84c81764916169ba13ae5769a828e9eff8f8bdc3beab"
     },
     "styles/diameter": {
       "href": "./styles/diameter.json",
@@ -223,8 +223,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Sewer Pipe by `pipeDiameter`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
-      "file:size": 2081,
-      "file:checksum": "1220c3ccd6da86ad8b380ae6f33bdc5986866e33c8a75b76aacca75c6788a7c3524b"
+      "file:size": 2250,
+      "file:checksum": "12203243eb156cfe03f4616bff15472567d10a11a2ae3a08913f732c19ea2755f0e3"
     }
   },
   "portolan:styles": [

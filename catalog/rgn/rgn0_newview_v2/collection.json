@@ -182,8 +182,8 @@
         "style",
         "default"
       ],
-      "file:size": 795,
-      "file:checksum": "1220c616eee345cdb0171db00dcc62fea0e231d4c8d570f6fd02d9e1d6f05c0532b9",
+      "file:size": 962,
+      "file:checksum": "12204bb34df0a8b02238f68dd0b4046782cc8ed0f7ad51fcc916d0ee290c5bbb10b2",
       "description": "MapLibre style for National geodetic network points, order 0, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

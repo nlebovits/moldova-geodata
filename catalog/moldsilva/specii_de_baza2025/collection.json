@@ -206,8 +206,8 @@
         "style",
         "default"
       ],
-      "file:size": 3367,
-      "file:checksum": "1220bba99209d00fa40b819cf975bd4e9e4bef42262f8a6144ac725b240fb8ec0d7a",
+      "file:size": 3521,
+      "file:checksum": "122023e6c35e7676262673243ca6eb55b972a5c5fb9b347e35d67dd7c228013ca4f8",
       "description": "MapLibre style for Principal tree species, 2025, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -251,8 +251,8 @@
         "style"
       ],
       "description": "MapLibre style colouring specii_de _baza2025 by `vârsta`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
-      "file:size": 2332,
-      "file:checksum": "1220c8d34897787fa3137373ccb8f6315b097c69bf5948c393e2e9b4f1acaaf1238d"
+      "file:size": 2505,
+      "file:checksum": "12203995846c84497ac8540fd6640d17fbb2d4e56345daf41d158c52a9b00434dc7c"
     }
   },
   "portolan:styles": [

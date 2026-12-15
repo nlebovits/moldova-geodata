@@ -21,5 +21,8 @@
         "circle-opacity": 0.8
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Addresses (reference point), converted from the publisher's GeoServer SLD where one exists."
+  }
 }

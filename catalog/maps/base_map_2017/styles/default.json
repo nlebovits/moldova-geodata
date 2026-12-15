@@ -21,5 +21,8 @@
         "line-opacity": 0.8
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Base map 2017, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

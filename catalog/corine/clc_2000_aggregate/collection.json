@@ -136,8 +136,8 @@
         "style",
         "default"
       ],
-      "file:size": 1393,
-      "file:checksum": "12209b3df70f59fb18b019c9d877579989c77dfdbc2aa8d933d6bd062f597b9a850e",
+      "file:size": 1541,
+      "file:checksum": "122083ec05ca35e0f5a2cac0cf4179913cc797d50dabfeaa68176f426eac00e2afac",
       "description": "MapLibre style for Corine Land Cover 2000, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -181,8 +181,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Corine Clc 2000 Aggregate by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1815,
-      "file:checksum": "12200e64af6abb2459b6ca9843fdf6cdff90ad7f81d739c0f9e285dfa6a2cae2e400"
+      "file:size": 1976,
+      "file:checksum": "1220cda35eba8381a8751b05597bec25763cd1a54b53bef5ba6eef1f5427f77e581e"
     }
   },
   "portolan:styles": [

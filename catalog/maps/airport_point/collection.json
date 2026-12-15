@@ -119,8 +119,8 @@
         "style",
         "default"
       ],
-      "file:size": 1116,
-      "file:checksum": "1220753f4c5b55fd637842c5c2ef067213838c6b8e4f2ab6f143b6399f591c7ec97f",
+      "file:size": 1271,
+      "file:checksum": "1220c16c3c88cac370746466199642b8a49198551f9e3722ab1f86d90560ba74ad74",
       "description": "MapLibre style for Map 1:50 000: Airport (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

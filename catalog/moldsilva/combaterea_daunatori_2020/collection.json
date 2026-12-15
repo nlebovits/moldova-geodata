@@ -132,8 +132,8 @@
         "style",
         "default"
       ],
-      "file:size": 1420,
-      "file:checksum": "1220436eb7f1737a0d4dcc1557f1a9c1763db531b6539e17fcccd5cbf7418433a46b",
+      "file:size": 1573,
+      "file:checksum": "12208d989b5db65c3fd8e14bd23d8bccd5d54b8702ed25313dd5fe424d1ceed7aaf2",
       "description": "MapLibre style for Pest control, 2020 (aerial), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -177,8 +177,8 @@
         "style"
       ],
       "description": "MapLibre style colouring Combatere daunatorilio pentru 2020 (aerian) by `ocolul_silvic`, one colour per value. The publisher's cartography is the `default` style.",
-      "file:size": 1724,
-      "file:checksum": "1220fe3bf482ac44eaea83ce064e525b2e9b2097bd1f21dfc9c19d77190b4b01c9d3"
+      "file:size": 1909,
+      "file:checksum": "1220f00ec89e047d29b47852cb86966106cebce25b51d928699c0ab60ba4dd353594"
     }
   },
   "portolan:styles": [

@@ -178,6 +178,11 @@ def main() -> None:
                 json.dumps(style, indent=2, ensure_ascii=False) + "\n")
             how = ("one colour per value" if kind == "categorical"
                    else "five classes at the measured quintiles")
+            style["metadata"]["description"] = (
+                f"MapLibre style colouring {doc['title']} by `{column}`, {how}. "
+                "The publisher's cartography is the `default` style.")
+            (cdir / "styles" / f"{name}.json").write_text(
+                json.dumps(style, indent=2, ensure_ascii=False) + "\n")
             doc["assets"][f"styles/{name}"] = {
                 "href": f"./styles/{name}.json",
                 "type": "application/vnd.mapbox.style+json",

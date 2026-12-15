@@ -21,5 +21,8 @@
         "circle-opacity": 1.0
       }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "MapLibre style for Sewer manhole, converted from the publisher's GeoServer SLD where one exists."
+  }
 }

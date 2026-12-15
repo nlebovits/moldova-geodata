@@ -86,6 +86,7 @@
         "value": "concrete",
         "color": "#000000"
       }
-    ]
+    ],
+    "description": "MapLibre style colouring WaterPipe by `pipeMaterialType`, one colour per value. The publisher's cartography is the `default` style."
   }
 }
