@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -138,7 +138,9 @@
       "file:checksum": "12203200a59173e05cfcc5ca81aaff92a783e61dcc083fa6118b9984e00648c7107e",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Sewer manhole (GeoParquet)",
+      "description": "Sewer manhole as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -148,7 +150,8 @@
         "style"
       ],
       "file:size": 378,
-      "file:checksum": "12207475e5ae856e6ee29b9db84c9fd86f230a64a9e10554d4ded031c831157455f2"
+      "file:checksum": "12207475e5ae856e6ee29b9db84c9fd86f230a64a9e10554d4ded031c831157455f2",
+      "description": "MapLibre style for Sewer manhole, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -158,27 +161,30 @@
         "legend"
       ],
       "file:size": 278,
-      "file:checksum": "1220a31d60292ec45d1c56e95f91dba064d278a85e3449023ede140aa131bbe17ae1"
+      "file:checksum": "1220a31d60292ec45d1c56e95f91dba064d278a85e3449023ede140aa131bbe17ae1",
+      "description": "Legend for Sewer manhole, from the publisher's WMS GetLegendGraphic response."
     },
     "utilities_sewermanhole-tiles": {
       "href": "./utilities_sewermanhole.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "utilities_sewermanhole (vector tiles)",
+      "title": "Sewer manhole (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 69331,
-      "file:checksum": "12206c2e92a1d9bd7e157b6d930dbb3999fd61c714e84e475c9026395ae1ce536d90"
+      "file:checksum": "12206c2e92a1d9bd7e157b6d930dbb3999fd61c714e84e475c9026395ae1ce536d90",
+      "description": "Sewer manhole as PMTiles vector tiles in Web Mercator, for map display."
     },
     "utilities_sewermanhole-tiles-thumbnail": {
       "href": "./utilities_sewermanhole.thumb.jpg",
       "type": "image/jpeg",
-      "title": "utilities_sewermanhole (vector tiles) (thumbnail)",
+      "title": "Sewer manhole (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 49923,
-      "file:checksum": "12208fb87a89bc32563d1390465d5df9d9f993d81ae1014c5b26b6584bc11fca9951"
+      "file:checksum": "12208fb87a89bc32563d1390465d5df9d9f993d81ae1014c5b26b6584bc11fca9951",
+      "description": "Preview image of Sewer manhole, rendered with the default style."
     }
   },
   "portolan:styles": [

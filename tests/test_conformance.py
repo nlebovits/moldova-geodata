@@ -41,6 +41,12 @@ if shutil.which("rashid") is None:
     print("      CI installs it and enforces this.")
     raise SystemExit(0)
 
+RASHID_MIN, RASHID_MAX = (0, 5, 2), (0, 6, 0)
+version_out = subprocess.run(["rashid", "--version"], capture_output=True, text=True).stdout
+version = tuple(int(x) for x in version_out.split("version", 1)[1].split()[0].split("."))
+if not RASHID_MIN <= version < RASHID_MAX:
+    raise SystemExit(f"rashid {version} is outside the pinned range >=0.5.2,<0.6.0")
+
 result = subprocess.run(
     ["rashid", "check", str(target), "--no-data", "--json"],
     capture_output=True,

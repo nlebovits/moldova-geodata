@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -118,7 +118,9 @@
       "file:checksum": "1220a3923407943cfd50a2955d314aa55340e4ea4f12e5a0063843fae8f171f05f72",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Corine Land Cover 2018 (GeoParquet)",
+      "description": "Corine Land Cover 2018 as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +130,8 @@
         "style"
       ],
       "file:size": 1289,
-      "file:checksum": "122077134d2ea51e4e0bf79f3e548f420c5dd66a2d0b5134755ee44294551da3727a"
+      "file:checksum": "122077134d2ea51e4e0bf79f3e548f420c5dd66a2d0b5134755ee44294551da3727a",
+      "description": "MapLibre style for Corine Land Cover 2018, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -138,27 +141,30 @@
         "legend"
       ],
       "file:size": 10520,
-      "file:checksum": "122098597ca357d81a03ed0e44b5c3efa10f02447531a96d6ac6540093e2f7302ae2"
+      "file:checksum": "122098597ca357d81a03ed0e44b5c3efa10f02447531a96d6ac6540093e2f7302ae2",
+      "description": "Legend for Corine Land Cover 2018, from the publisher's WMS GetLegendGraphic response."
     },
     "corine_clc_2018_aggregate-tiles": {
       "href": "./corine_clc_2018_aggregate.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "corine_clc_2018_aggregate (vector tiles)",
+      "title": "Corine Land Cover 2018 (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 5607825,
-      "file:checksum": "122008152dc38d94fa959b476b5ee3f0e4af7678492eab92860c176c8fe4fd2dd27b"
+      "file:checksum": "122008152dc38d94fa959b476b5ee3f0e4af7678492eab92860c176c8fe4fd2dd27b",
+      "description": "Corine Land Cover 2018 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "corine_clc_2018_aggregate-tiles-thumbnail": {
       "href": "./corine_clc_2018_aggregate.thumb.jpg",
       "type": "image/jpeg",
-      "title": "corine_clc_2018_aggregate (vector tiles) (thumbnail)",
+      "title": "Corine Land Cover 2018 (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 321412,
-      "file:checksum": "1220a38ba7b928614a8407e8bc8650f531cb43fea5ed25467dc2aa488bd309a494b5"
+      "file:checksum": "1220a38ba7b928614a8407e8bc8650f531cb43fea5ed25467dc2aa488bd309a494b5",
+      "description": "Preview image of Corine Land Cover 2018, rendered with the default style."
     }
   },
   "portolan:styles": [

@@ -43,11 +43,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -209,7 +209,9 @@
       "file:checksum": "1220c0093ca0ede6cfaa9e9ab11dbbf68ab9e36f8ec456f38515644345c5074f629f",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "pgtgeo-old (GeoParquet)",
+      "description": "pgtgeo-old as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -219,7 +221,8 @@
         "style"
       ],
       "file:size": 1957,
-      "file:checksum": "1220b2e289a2a860c702e81ec2ffea49a0841eceea51e5d3bc7493c9cf6ecd73be58"
+      "file:checksum": "1220b2e289a2a860c702e81ec2ffea49a0841eceea51e5d3bc7493c9cf6ecd73be58",
+      "description": "MapLibre style for pgtgeo-old, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -229,27 +232,30 @@
         "legend"
       ],
       "file:size": 2119,
-      "file:checksum": "122003294db799d9703a292513ab3eba828c771fa7c087f46acfde23bdebb8e259c0"
+      "file:checksum": "122003294db799d9703a292513ab3eba828c771fa7c087f46acfde23bdebb8e259c0",
+      "description": "Legend for pgtgeo-old, from the publisher's WMS GetLegendGraphic response."
     },
     "rgn_pgtgeo_old-tiles": {
       "href": "./rgn_pgtgeo_old.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "rgn_pgtgeo_old (vector tiles)",
+      "title": "pgtgeo-old (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 11451170,
-      "file:checksum": "1220e55ab0ad0b3e8ebc623ae667a30d488979286bd56349454c2e302ba169e21bb0"
+      "file:checksum": "1220e55ab0ad0b3e8ebc623ae667a30d488979286bd56349454c2e302ba169e21bb0",
+      "description": "pgtgeo-old as PMTiles vector tiles in Web Mercator, for map display."
     },
     "rgn_pgtgeo_old-tiles-thumbnail": {
       "href": "./rgn_pgtgeo_old.thumb.jpg",
       "type": "image/jpeg",
-      "title": "rgn_pgtgeo_old (vector tiles) (thumbnail)",
+      "title": "pgtgeo-old (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 84252,
-      "file:checksum": "1220f0fcb30bba72a0e1e0c0993a0203aa66a04b9f0081f9076af0567383a9a09da5"
+      "file:checksum": "1220f0fcb30bba72a0e1e0c0993a0203aa66a04b9f0081f9076af0567383a9a09da5",
+      "description": "Preview image of pgtgeo-old, rendered with the default style."
     }
   },
   "portolan:styles": [

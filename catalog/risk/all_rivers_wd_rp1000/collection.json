@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -114,7 +114,9 @@
       "file:checksum": "122001f5a7f3d66f1376e20b425a0c26bfe38eb25944d151ce6d9c0e3422b9553aa2",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Flooding, 0.1% annual probability (GeoParquet)",
+      "description": "Flooding, 0.1% annual probability as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -124,7 +126,8 @@
         "style"
       ],
       "file:size": 344,
-      "file:checksum": "1220b109827c658636646d01838fbf9df66be8a14d33ef0e35f8caaa7b690d590d30"
+      "file:checksum": "1220b109827c658636646d01838fbf9df66be8a14d33ef0e35f8caaa7b690d590d30",
+      "description": "MapLibre style for Flooding, 0.1% annual probability, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -134,27 +137,30 @@
         "legend"
       ],
       "file:size": 88,
-      "file:checksum": "122048fe0b098f2150acc9660086e61f9b454e123a5de9ae5075d2b721e4b3c35b5f"
+      "file:checksum": "122048fe0b098f2150acc9660086e61f9b454e123a5de9ae5075d2b721e4b3c35b5f",
+      "description": "Legend for Flooding, 0.1% annual probability, from the publisher's WMS GetLegendGraphic response."
     },
     "risk_all_rivers_wd_rp1000-tiles": {
       "href": "./risk_all_rivers_wd_rp1000.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "risk_all_rivers_wd_rp1000 (vector tiles)",
+      "title": "Flooding, 0.1% annual probability (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 2444295,
-      "file:checksum": "12208216ada9c3712b4dde2413d33bdec9e271edea2528329f789fc2f4616ab20ab5"
+      "file:checksum": "12208216ada9c3712b4dde2413d33bdec9e271edea2528329f789fc2f4616ab20ab5",
+      "description": "Flooding, 0.1% annual probability as PMTiles vector tiles in Web Mercator, for map display."
     },
     "risk_all_rivers_wd_rp1000-tiles-thumbnail": {
       "href": "./risk_all_rivers_wd_rp1000.thumb.jpg",
       "type": "image/jpeg",
-      "title": "risk_all_rivers_wd_rp1000 (vector tiles) (thumbnail)",
+      "title": "Flooding, 0.1% annual probability (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 93422,
-      "file:checksum": "122069fb87e3fb6a161a22db94f717404cb1cdb9143eac179b56aefe02a7746c9896"
+      "file:checksum": "122069fb87e3fb6a161a22db94f717404cb1cdb9143eac179b56aefe02a7746c9896",
+      "description": "Preview image of Flooding, 0.1% annual probability, rendered with the default style."
     }
   },
   "portolan:styles": [

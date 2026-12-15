@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -145,7 +145,9 @@
       "file:checksum": "12208521fa4a8d17ecac050fca09371dfbaa9021158c5a8d0f12d94fcfec63683fd8",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "ATU-1 (towns, communes and villages) (GeoParquet)",
+      "description": "ATU-1 (towns, communes and villages) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -155,27 +157,30 @@
         "legend"
       ],
       "file:size": 405,
-      "file:checksum": "1220fe7815dbcfc20ab7af3834ca63cdf6fb8130925a2a1048c80c9eab77db111362"
+      "file:checksum": "1220fe7815dbcfc20ab7af3834ca63cdf6fb8130925a2a1048c80c9eab77db111362",
+      "description": "Legend for ATU-1 (towns, communes and villages), from the publisher's WMS GetLegendGraphic response."
     },
     "cadastru_data_uat1-tiles": {
       "href": "./cadastru_data_uat1.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "cadastru_data_uat1 (vector tiles)",
+      "title": "ATU-1 (towns, communes and villages) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 1000575,
-      "file:checksum": "1220a153e77bd695e2a93657c5ee0ebb551292fa3013e0a1989bb2350c31f1459ccb"
+      "file:checksum": "1220a153e77bd695e2a93657c5ee0ebb551292fa3013e0a1989bb2350c31f1459ccb",
+      "description": "ATU-1 (towns, communes and villages) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_uat1-tiles-thumbnail": {
       "href": "./cadastru_data_uat1.thumb.jpg",
       "type": "image/jpeg",
-      "title": "cadastru_data_uat1 (vector tiles) (thumbnail)",
+      "title": "ATU-1 (towns, communes and villages) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 112536,
-      "file:checksum": "12206dd7893811834edf88262cdbee842a8f69366813bddaa563bdd3e43a2d9cd078"
+      "file:checksum": "12206dd7893811834edf88262cdbee842a8f69366813bddaa563bdd3e43a2d9cd078",
+      "description": "Preview image of ATU-1 (towns, communes and villages), rendered with the default style."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -185,7 +190,8 @@
         "style"
       ],
       "file:size": 435,
-      "file:checksum": "1220db7e7971f80475d4ad18d1bd5f75a157ddf3b62473a83f69530595d84e8c4ce9"
+      "file:checksum": "1220db7e7971f80475d4ad18d1bd5f75a157ddf3b62473a83f69530595d84e8c4ce9",
+      "description": "MapLibre style for ATU-1 (towns, communes and villages), converted from the publisher's GeoServer SLD where one exists."
     }
   },
   "providers": [

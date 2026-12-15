@@ -44,10 +44,10 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
@@ -152,7 +152,9 @@
       "file:checksum": "122093c3b2f0719d4f5d883deded993028929497840652ae7d0af3cc2492aa2f679b",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Buildings (structures) (GeoParquet)",
+      "description": "Buildings (structures) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -162,7 +164,8 @@
         "style"
       ],
       "file:size": 375,
-      "file:checksum": "1220d13153846080b00de6376e13af8dda493791966549db9affa9113f93a1fbd836"
+      "file:checksum": "1220d13153846080b00de6376e13af8dda493791966549db9affa9113f93a1fbd836",
+      "description": "MapLibre style for Buildings (structures), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -172,7 +175,8 @@
         "legend"
       ],
       "file:size": 147,
-      "file:checksum": "12201d2f660a31c52141650f7aa28053880498018d60f31e503637487b0ef51d1dd9"
+      "file:checksum": "12201d2f660a31c52141650f7aa28053880498018d60f31e503637487b0ef51d1dd9",
+      "description": "Legend for Buildings (structures), from the publisher's WMS GetLegendGraphic response."
     },
     "documentation": {
       "href": "./README.md",
@@ -181,27 +185,31 @@
       "file:checksum": "12202f92aecdbed699018ea22b6a787268b3c321c5c8789e10d28afdc6b59cf774f0",
       "roles": [
         "documentation"
-      ]
+      ],
+      "description": "Readme for Buildings (structures): what the data is, where it came from, and its limits.",
+      "title": "Buildings (structures) (README)"
     },
     "cadastru_data_cladiri-tiles": {
       "href": "./cadastru_data_cladiri.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "PMTiles for cadastru_data_cladiri",
+      "title": "Buildings (structures) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 114891612,
-      "file:checksum": "12203f2ee3d0bb40c141b9f1c09081ea97ede95e4f059644cd3fd1b05763f5ed8717"
+      "file:checksum": "12203f2ee3d0bb40c141b9f1c09081ea97ede95e4f059644cd3fd1b05763f5ed8717",
+      "description": "Buildings (structures) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_cladiri-tiles-thumbnail": {
       "href": "./cadastru_data_cladiri.thumb.png",
       "type": "image/png",
-      "title": "Thumbnail for cadastru_data_cladiri",
+      "title": "Buildings (structures) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
-      "file:size": 406480,
-      "file:checksum": "1220f4545be8a6366ef85d8070cac1c1b76b5ceb84bc11becb3753ad831f314d28bb"
+      "file:size": 787064,
+      "file:checksum": "1220f4545be8a6366ef85d8070cac1c1b76b5ceb84bc11becb3753ad831f314d28bb",
+      "description": "Preview image of Buildings (structures), rendered with the default style."
     }
   },
   "providers": [

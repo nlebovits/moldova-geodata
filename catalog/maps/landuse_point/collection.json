@@ -43,9 +43,9 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
@@ -123,7 +123,9 @@
       "file:checksum": "122035af76b96e2ca668ffc5c2ab8ad23b82fd7e7957619c2aecbbd00dd413b11ae5",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Map 1:50 000: Landuse (point) (GeoParquet)",
+      "description": "Map 1:50 000: Landuse (point) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -133,7 +135,8 @@
         "style"
       ],
       "file:size": 2458,
-      "file:checksum": "122036cea58979cd88956ea3ad47a5babc8db749713d5660605a3f26a58f9ced7669"
+      "file:checksum": "122036cea58979cd88956ea3ad47a5babc8db749713d5660605a3f26a58f9ced7669",
+      "description": "MapLibre style for Map 1:50 000: Landuse (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -143,27 +146,30 @@
         "legend"
       ],
       "file:size": 2590,
-      "file:checksum": "122027292bbab4a5dbc93edf771e6b16cfaed8608606059db38cf03dda92c83bfdb2"
+      "file:checksum": "122027292bbab4a5dbc93edf771e6b16cfaed8608606059db38cf03dda92c83bfdb2",
+      "description": "Legend for Map 1:50 000: Landuse (point), from the publisher's WMS GetLegendGraphic response."
     },
     "maps_landuse_point-tiles": {
       "href": "./maps_landuse_point.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "maps_landuse_point (vector tiles)",
+      "title": "Map 1:50 000: Landuse (point) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 71458,
-      "file:checksum": "12207b1b61bb97759ada79afaccf2127c04a39ec06b1de50c1145be3e2dbae8abd10"
+      "file:checksum": "12207b1b61bb97759ada79afaccf2127c04a39ec06b1de50c1145be3e2dbae8abd10",
+      "description": "Map 1:50 000: Landuse (point) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_landuse_point-tiles-thumbnail": {
       "href": "./maps_landuse_point.thumb.jpg",
       "type": "image/jpeg",
-      "title": "maps_landuse_point (vector tiles) (thumbnail)",
+      "title": "Map 1:50 000: Landuse (point) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 65670,
-      "file:checksum": "12208050bfa1d17881f18f3680fecf149be143937a7b0080bdd909bab92d837081ec"
+      "file:checksum": "12208050bfa1d17881f18f3680fecf149be143937a7b0080bdd909bab92d837081ec",
+      "description": "Preview image of Map 1:50 000: Landuse (point), rendered with the default style."
     }
   },
   "portolan:styles": [

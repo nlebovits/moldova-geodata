@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -102,7 +102,9 @@
       "file:checksum": "122002b3e38a12aa957bebb623e8a0cf082902bcf2777d9ec645b378f7131b309b98",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI (GeoParquet)",
+      "description": "Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -112,7 +114,8 @@
         "style"
       ],
       "file:size": 382,
-      "file:checksum": "12208b70f9047b0aa7a745d6da45a3d46e72e09cc463ebb47349184cadc97020525e"
+      "file:checksum": "12208b70f9047b0aa7a745d6da45a3d46e72e09cc463ebb47349184cadc97020525e",
+      "description": "MapLibre style for Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -122,27 +125,30 @@
         "legend"
       ],
       "file:size": 290,
-      "file:checksum": "12208f09e33519d8323f26424d246a3e38a8b4edca0b9fc21b2b33a234b630664035"
+      "file:checksum": "12208f09e33519d8323f26424d246a3e38a8b4edca0b9fc21b2b33a234b630664035",
+      "description": "Legend for Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI, from the publisher's WMS GetLegendGraphic response."
     },
     "caroiaj_caroiaj_10k_gk42_vishagi-tiles": {
       "href": "./caroiaj_caroiaj_10k_gk42_vishagi.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "caroiaj_caroiaj_10k_gk42_vishagi (vector tiles)",
+      "title": "Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 9303,
-      "file:checksum": "1220fc6af29f57b88c6d8e906cd1038b55cd869b78cd0bf0c294d076711a92bd4fb6"
+      "file:checksum": "1220fc6af29f57b88c6d8e906cd1038b55cd869b78cd0bf0c294d076711a92bd4fb6",
+      "description": "Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI as PMTiles vector tiles in Web Mercator, for map display."
     },
     "caroiaj_caroiaj_10k_gk42_vishagi-tiles-thumbnail": {
       "href": "./caroiaj_caroiaj_10k_gk42_vishagi.thumb.jpg",
       "type": "image/jpeg",
-      "title": "caroiaj_caroiaj_10k_gk42_vishagi (vector tiles) (thumbnail)",
+      "title": "Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 90210,
-      "file:checksum": "1220db124a800cc6277568bfebad8022e2f7acb3cd97c1b6b7f478e19cd54835693a"
+      "file:checksum": "1220db124a800cc6277568bfebad8022e2f7acb3cd97c1b6b7f478e19cd54835693a",
+      "description": "Preview image of Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI, rendered with the default style."
     }
   },
   "portolan:styles": [

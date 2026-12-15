@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -114,7 +114,9 @@
       "file:checksum": "12200b8e70268e644231a35b95b2482d33e0020b4acbeb429fbb7131dd46a84ce597",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Principal tree species (forest fund) (GeoParquet)",
+      "description": "Principal tree species (forest fund) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -124,7 +126,8 @@
         "style"
       ],
       "file:size": 3745,
-      "file:checksum": "1220eba8b970d8841795e94d0d66c427d6dd3ecc3cd3aef4a86a6f88536c851480f3"
+      "file:checksum": "1220eba8b970d8841795e94d0d66c427d6dd3ecc3cd3aef4a86a6f88536c851480f3",
+      "description": "MapLibre style for Principal tree species (forest fund), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -134,27 +137,30 @@
         "legend"
       ],
       "file:size": 6454,
-      "file:checksum": "12204e6b968d9435aab6f5b0c8de2f3091e8a4647934cc25fa664cbf92893157b9ae"
+      "file:checksum": "12204e6b968d9435aab6f5b0c8de2f3091e8a4647934cc25fa664cbf92893157b9ae",
+      "description": "Legend for Principal tree species (forest fund), from the publisher's WMS GetLegendGraphic response."
     },
     "moldsilva_specii_de_baza-tiles": {
       "href": "./moldsilva_specii_de_baza.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "moldsilva_specii_de_baza (vector tiles)",
+      "title": "Principal tree species (forest fund) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 15387653,
-      "file:checksum": "122054fd1e6dee9ec165feade1e30a091feee94cdf835a83526ca9db9c6f41589cfa"
+      "file:checksum": "122054fd1e6dee9ec165feade1e30a091feee94cdf835a83526ca9db9c6f41589cfa",
+      "description": "Principal tree species (forest fund) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "moldsilva_specii_de_baza-tiles-thumbnail": {
       "href": "./moldsilva_specii_de_baza.thumb.jpg",
       "type": "image/jpeg",
-      "title": "moldsilva_specii_de_baza (vector tiles) (thumbnail)",
+      "title": "Principal tree species (forest fund) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 77841,
-      "file:checksum": "12209aeee5441060c73193e02565de334becceacaddbb1ed27ee517f6b27b908dfc7"
+      "file:checksum": "12209aeee5441060c73193e02565de334becceacaddbb1ed27ee517f6b27b908dfc7",
+      "description": "Preview image of Principal tree species (forest fund), rendered with the default style."
     }
   },
   "portolan:styles": [

@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -141,7 +141,9 @@
       "file:checksum": "1220107636917512e57714a4b28e2e30273e3d2af376d2055cf9425302f089d704da",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Streets (street segments) (GeoParquet)",
+      "description": "Streets (street segments) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -151,7 +153,8 @@
         "style"
       ],
       "file:size": 1097,
-      "file:checksum": "12204a7364658181efb9ab79f5060f17fceac8d6fbdc5bdaf0bed58d7e1e859f4154"
+      "file:checksum": "12204a7364658181efb9ab79f5060f17fceac8d6fbdc5bdaf0bed58d7e1e859f4154",
+      "description": "MapLibre style for Streets (street segments), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -161,27 +164,30 @@
         "legend"
       ],
       "file:size": 325,
-      "file:checksum": "12206dfa80876ca9b2093822b4fde3a255e306464ae4e15888d8223b6ae7981b576f"
+      "file:checksum": "12206dfa80876ca9b2093822b4fde3a255e306464ae4e15888d8223b6ae7981b576f",
+      "description": "Legend for Streets (street segments), from the publisher's WMS GetLegendGraphic response."
     },
     "cadastru_data_strazi_rm-tiles": {
       "href": "./cadastru_data_strazi_rm.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "cadastru_data_strazi_rm (vector tiles)",
+      "title": "Streets (street segments) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 13827720,
-      "file:checksum": "12202d76919aede26b3d22500200eb04a96f52c123690be8a3ad0a8e1fc9037a9840"
+      "file:checksum": "12202d76919aede26b3d22500200eb04a96f52c123690be8a3ad0a8e1fc9037a9840",
+      "description": "Streets (street segments) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_strazi_rm-tiles-thumbnail": {
       "href": "./cadastru_data_strazi_rm.thumb.jpg",
       "type": "image/jpeg",
-      "title": "cadastru_data_strazi_rm (vector tiles) (thumbnail)",
+      "title": "Streets (street segments) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 172508,
-      "file:checksum": "12209c73fc6f701b7d90dda55e2e4e816011900d824c7ce63dea57098a3034648ab0"
+      "file:checksum": "12209c73fc6f701b7d90dda55e2e4e816011900d824c7ce63dea57098a3034648ab0",
+      "description": "Preview image of Streets (street segments), rendered with the default style."
     }
   },
   "providers": [

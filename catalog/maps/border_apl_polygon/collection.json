@@ -43,9 +43,9 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
@@ -103,7 +103,9 @@
       "file:checksum": "122049fa760d82759d8edaa84266f068bc5df510e6339c627a507e0e31a26f6cdf28",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Map 1:50 000: Administrative borders (polygon) (GeoParquet)",
+      "description": "Map 1:50 000: Administrative borders (polygon) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -113,27 +115,30 @@
         "legend"
       ],
       "file:size": 132,
-      "file:checksum": "12207c566f24889795743d0e9499c53e3999672f79390e1129fbe2ae2c6b8a4c3f22"
+      "file:checksum": "12207c566f24889795743d0e9499c53e3999672f79390e1129fbe2ae2c6b8a4c3f22",
+      "description": "Legend for Map 1:50 000: Administrative borders (polygon), from the publisher's WMS GetLegendGraphic response."
     },
     "maps_border_apl_polygon-tiles": {
       "href": "./maps_border_apl_polygon.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "maps_border_apl_polygon (vector tiles)",
+      "title": "Map 1:50 000: Administrative borders (polygon) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 175941,
-      "file:checksum": "12205d52fefc82c00992a717800c4c552efedaf592e770ba62db8b2199b7fc9db7ca"
+      "file:checksum": "12205d52fefc82c00992a717800c4c552efedaf592e770ba62db8b2199b7fc9db7ca",
+      "description": "Map 1:50 000: Administrative borders (polygon) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_border_apl_polygon-tiles-thumbnail": {
       "href": "./maps_border_apl_polygon.thumb.jpg",
       "type": "image/jpeg",
-      "title": "maps_border_apl_polygon (vector tiles) (thumbnail)",
+      "title": "Map 1:50 000: Administrative borders (polygon) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 83755,
-      "file:checksum": "1220ff71328da95fcc966f25aba5e884cbcf58896a2e86d4bc92b502a8e54cb310c1"
+      "file:checksum": "1220ff71328da95fcc966f25aba5e884cbcf58896a2e86d4bc92b502a8e54cb310c1",
+      "description": "Preview image of Map 1:50 000: Administrative borders (polygon), rendered with the default style."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -143,7 +148,8 @@
         "style"
       ],
       "file:size": 450,
-      "file:checksum": "122022296ab9e7545ce0d7fbb4f15c01f9366c9c4e5262a3f66184aa351d2f98ea7d"
+      "file:checksum": "122022296ab9e7545ce0d7fbb4f15c01f9366c9c4e5262a3f66184aa351d2f98ea7d",
+      "description": "MapLibre style for Map 1:50 000: Administrative borders (polygon), converted from the publisher's GeoServer SLD where one exists."
     }
   },
   "portolan:legends": [

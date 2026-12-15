@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -102,7 +102,9 @@
       "file:checksum": "1220bf52bd20fa809c03a05d3637479a5abe58308c714c4a051722ba9053befcdd4d",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Sewer appurtenance (GeoParquet)",
+      "description": "Sewer appurtenance as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -112,7 +114,8 @@
         "style"
       ],
       "file:size": 1265,
-      "file:checksum": "122011794d43f66a05b482cf0a07e097de4cb98f5c70133b3cc3bedbca8d423c76af"
+      "file:checksum": "122011794d43f66a05b482cf0a07e097de4cb98f5c70133b3cc3bedbca8d423c76af",
+      "description": "MapLibre style for Sewer appurtenance, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -122,27 +125,30 @@
         "legend"
       ],
       "file:size": 1094,
-      "file:checksum": "1220f3e6f8968e650fefc52160d56cecd705823af54d83f12c316979bf6c6b9e9e84"
+      "file:checksum": "1220f3e6f8968e650fefc52160d56cecd705823af54d83f12c316979bf6c6b9e9e84",
+      "description": "Legend for Sewer appurtenance, from the publisher's WMS GetLegendGraphic response."
     },
     "utilities_sewerappurtenance-tiles": {
       "href": "./utilities_sewerappurtenance.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "utilities_sewerappurtenance (vector tiles)",
+      "title": "Sewer appurtenance (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 6659,
-      "file:checksum": "1220dca3d9b64df75ff66900c11264a20751d5541c4631474835d36313c76ec01203"
+      "file:checksum": "1220dca3d9b64df75ff66900c11264a20751d5541c4631474835d36313c76ec01203",
+      "description": "Sewer appurtenance as PMTiles vector tiles in Web Mercator, for map display."
     },
     "utilities_sewerappurtenance-tiles-thumbnail": {
       "href": "./utilities_sewerappurtenance.thumb.jpg",
       "type": "image/jpeg",
-      "title": "utilities_sewerappurtenance (vector tiles) (thumbnail)",
+      "title": "Sewer appurtenance (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 62638,
-      "file:checksum": "12205acf4018d8414acc27a02323cf700eb305e275602d3c0ab7c1675dfe9a7c01e4"
+      "file:checksum": "12205acf4018d8414acc27a02323cf700eb305e275602d3c0ab7c1675dfe9a7c01e4",
+      "description": "Preview image of Sewer appurtenance, rendered with the default style."
     }
   },
   "portolan:styles": [

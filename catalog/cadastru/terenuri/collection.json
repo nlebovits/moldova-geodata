@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -98,7 +98,7 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "portolan:total_size_bytes": 955148884,
+  "portolan:total_size_bytes": 1142915259,
   "portolan:asset_count": 2,
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 12,
@@ -135,13 +135,15 @@
   "license": "CC-BY-4.0",
   "assets": {
     "cadastru_data_terenuri": {
-      "href": "./cadastru_data_terenuri.pmtiles",
-      "type": "application/vnd.pmtiles",
-      "file:size": 955147371,
-      "file:checksum": "122043d2288d9362621e9399ac87bedf4b48a60827ac60b67a4e9f821b257e047449",
+      "href": "./cadastru_data_terenuri.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 432481838,
+      "file:checksum": "1220d0f1375f2fdb265a3605d5856831d1cd6619125172049d3f3964bc12316642d2",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Land parcels (cadastral parcels) (GeoParquet)",
+      "description": "Land parcels (cadastral parcels) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "documentation": {
       "href": "./README.md",
@@ -150,17 +152,20 @@
       "file:checksum": "1220f3cc852ccea80c0615cc3eadafa100514d4cf640ad3a823c4bfca3c09565607c",
       "roles": [
         "documentation"
-      ]
+      ],
+      "description": "Readme for Land parcels (cadastral parcels): what the data is, where it came from, and its limits.",
+      "title": "Land parcels (cadastral parcels) (README)"
     },
     "cadastru_data_terenuri-tiles": {
       "href": "./cadastru_data_terenuri.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "PMTiles for cadastru_data_terenuri",
+      "title": "Land parcels (cadastral parcels) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 710433421,
-      "file:checksum": "1220fefa16f50f171f96d11274128ecd374904ca7839c4e9824a83ce27bb48320844"
+      "file:checksum": "1220fefa16f50f171f96d11274128ecd374904ca7839c4e9824a83ce27bb48320844",
+      "description": "Land parcels (cadastral parcels) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -170,17 +175,19 @@
         "style"
       ],
       "file:size": 795,
-      "file:checksum": "1220614b970ba9bf00338d9627873f5ec34d8d48f203bd21cd49f858c7979e8eb588"
+      "file:checksum": "1220614b970ba9bf00338d9627873f5ec34d8d48f203bd21cd49f858c7979e8eb588",
+      "description": "MapLibre style for Land parcels (cadastral parcels), converted from the publisher's GeoServer SLD where one exists."
     },
     "cadastru_data_terenuri-tiles-thumbnail": {
       "href": "./cadastru_data_terenuri.thumb.png",
       "type": "image/png",
-      "title": "Thumbnail for cadastru_data_terenuri",
+      "title": "Land parcels (cadastral parcels) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
-      "file:size": 424629,
-      "file:checksum": "1220537629737aaf8fe064bfa6ae33e4190d46ba3ff35129a2c3d89aba30fb9b3b0f"
+      "file:size": 599793,
+      "file:checksum": "1220537629737aaf8fe064bfa6ae33e4190d46ba3ff35129a2c3d89aba30fb9b3b0f",
+      "description": "Preview image of Land parcels (cadastral parcels), rendered with the default style."
     }
   },
   "updated": "2026-08-16T00:00:00Z",

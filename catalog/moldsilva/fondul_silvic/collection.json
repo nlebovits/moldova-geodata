@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -114,7 +114,9 @@
       "file:checksum": "1220c2bf170df433e5c1f6b821600945d0c70a527c83f7106b69f9a9c725ad7dcf7e",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Forest fund (ICAS) (GeoParquet)",
+      "description": "Forest fund (ICAS) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -124,7 +126,8 @@
         "style"
       ],
       "file:size": 2066,
-      "file:checksum": "122006e5fc448432ca2dcb712f0bacd0e85b40368541715ffd22b70ff59a6125d1c0"
+      "file:checksum": "122006e5fc448432ca2dcb712f0bacd0e85b40368541715ffd22b70ff59a6125d1c0",
+      "description": "MapLibre style for Forest fund (ICAS), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -134,27 +137,30 @@
         "legend"
       ],
       "file:size": 109,
-      "file:checksum": "12203b285525050e40120699009ef31d6dafbb0175dbc5467e60d0b4aa23a41f962b"
+      "file:checksum": "12203b285525050e40120699009ef31d6dafbb0175dbc5467e60d0b4aa23a41f962b",
+      "description": "Legend for Forest fund (ICAS), from the publisher's WMS GetLegendGraphic response."
     },
     "moldsilva_fondul_silvic-tiles": {
       "href": "./moldsilva_fondul_silvic.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "moldsilva_fondul_silvic (vector tiles)",
+      "title": "Forest fund (ICAS) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 1602359,
-      "file:checksum": "1220876c6b01c2c968525f0e275d6f07e6128f1f0ef2f9a882374c92b6f221aba6e5"
+      "file:checksum": "1220876c6b01c2c968525f0e275d6f07e6128f1f0ef2f9a882374c92b6f221aba6e5",
+      "description": "Forest fund (ICAS) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "moldsilva_fondul_silvic-tiles-thumbnail": {
       "href": "./moldsilva_fondul_silvic.thumb.jpg",
       "type": "image/jpeg",
-      "title": "moldsilva_fondul_silvic (vector tiles) (thumbnail)",
+      "title": "Forest fund (ICAS) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 118651,
-      "file:checksum": "12209755753e115890b2c17894103a7a86333089ec332d582b7af88f36b5a961418e"
+      "file:checksum": "12209755753e115890b2c17894103a7a86333089ec332d582b7af88f36b5a961418e",
+      "description": "Preview image of Forest fund (ICAS), rendered with the default style."
     }
   },
   "portolan:styles": [

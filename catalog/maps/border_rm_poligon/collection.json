@@ -43,9 +43,9 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
@@ -99,7 +99,9 @@
       "file:checksum": "122004364f9950032063d58f4f0fd5deeb9a1296460b213d96dc55ea28834eeac0de",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Map 1:50 000: State border (polygon) (GeoParquet)",
+      "description": "Map 1:50 000: State border (polygon) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -109,27 +111,30 @@
         "legend"
       ],
       "file:size": 130,
-      "file:checksum": "1220222d5347df3b9e131a89ad50011ecbf4f1ebc25a4ed83fb6e9c270e6983515e5"
+      "file:checksum": "1220222d5347df3b9e131a89ad50011ecbf4f1ebc25a4ed83fb6e9c270e6983515e5",
+      "description": "Legend for Map 1:50 000: State border (polygon), from the publisher's WMS GetLegendGraphic response."
     },
     "maps_border_rm_poligon-tiles": {
       "href": "./maps_border_rm_poligon.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "maps_border_rm_poligon (vector tiles)",
+      "title": "Map 1:50 000: State border (polygon) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 43429,
-      "file:checksum": "1220940adad5d87f0da33bb2f5d372c3e5a95569158b078abbdb504816e4b0a31c8b"
+      "file:checksum": "1220940adad5d87f0da33bb2f5d372c3e5a95569158b078abbdb504816e4b0a31c8b",
+      "description": "Map 1:50 000: State border (polygon) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_border_rm_poligon-tiles-thumbnail": {
       "href": "./maps_border_rm_poligon.thumb.jpg",
       "type": "image/jpeg",
-      "title": "maps_border_rm_poligon (vector tiles) (thumbnail)",
+      "title": "Map 1:50 000: State border (polygon) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 65958,
-      "file:checksum": "1220a9bda5d1904b72544dce33014c9d9eaf2071db36c3239feaa07335dbb36b3cf0"
+      "file:checksum": "1220a9bda5d1904b72544dce33014c9d9eaf2071db36c3239feaa07335dbb36b3cf0",
+      "description": "Preview image of Map 1:50 000: State border (polygon), rendered with the default style."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -139,7 +144,8 @@
         "style"
       ],
       "file:size": 447,
-      "file:checksum": "1220e0fc935e26a03ebc347009eaf9c1c860c288af8a69e0c2182f26600cf81ef364"
+      "file:checksum": "1220e0fc935e26a03ebc347009eaf9c1c860c288af8a69e0c2182f26600cf81ef364",
+      "description": "MapLibre style for Map 1:50 000: State border (polygon), converted from the publisher's GeoServer SLD where one exists."
     }
   },
   "portolan:legends": [

@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -142,7 +142,9 @@
       "file:checksum": "12204357e086ec6cdb0b3c5523cf8b9d93ccd3356f40b753af3a6936413d5e06c9fa",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Sewer Pipe (GeoParquet)",
+      "description": "Sewer Pipe as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -152,7 +154,8 @@
         "style"
       ],
       "file:size": 361,
-      "file:checksum": "1220181cc009c53a852d33976cb0ae606b1451ebcdf6b1c9420714eb6e26a2c25e59"
+      "file:checksum": "1220181cc009c53a852d33976cb0ae606b1451ebcdf6b1c9420714eb6e26a2c25e59",
+      "description": "MapLibre style for Sewer Pipe, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -162,27 +165,30 @@
         "legend"
       ],
       "file:size": 361,
-      "file:checksum": "1220e0f41da552ab5f6c89e8eb5f403c4b5a0fa50e5848a4d07b3e3c9937c86d11ee"
+      "file:checksum": "1220e0f41da552ab5f6c89e8eb5f403c4b5a0fa50e5848a4d07b3e3c9937c86d11ee",
+      "description": "Legend for Sewer Pipe, from the publisher's WMS GetLegendGraphic response."
     },
     "utilities_sewerpipe-tiles": {
       "href": "./utilities_sewerpipe.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "utilities_sewerpipe (vector tiles)",
+      "title": "Sewer Pipe (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 367329,
-      "file:checksum": "1220dbf959e6b46553f6fa501161e19f9d87b99034f931fa1280e8cfe6fdc0751dbf"
+      "file:checksum": "1220dbf959e6b46553f6fa501161e19f9d87b99034f931fa1280e8cfe6fdc0751dbf",
+      "description": "Sewer Pipe as PMTiles vector tiles in Web Mercator, for map display."
     },
     "utilities_sewerpipe-tiles-thumbnail": {
       "href": "./utilities_sewerpipe.thumb.jpg",
       "type": "image/jpeg",
-      "title": "utilities_sewerpipe (vector tiles) (thumbnail)",
+      "title": "Sewer Pipe (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 45809,
-      "file:checksum": "122016d2e043bb4a006a9b72ff9f46b662ae5d3b5ba5d50492647fb31d4d088145ad"
+      "file:checksum": "122016d2e043bb4a006a9b72ff9f46b662ae5d3b5ba5d50492647fb31d4d088145ad",
+      "description": "Preview image of Sewer Pipe, rendered with the default style."
     }
   },
   "portolan:styles": [

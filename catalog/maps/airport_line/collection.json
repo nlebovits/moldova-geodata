@@ -43,9 +43,9 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
@@ -99,7 +99,9 @@
       "file:checksum": "1220a550a3c3adb29f2388f2429561f0479b8e4d917fe7314785471d41a1449dd7bb",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Map 1:50 000: Airport (line) (GeoParquet)",
+      "description": "Map 1:50 000: Airport (line) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -109,7 +111,8 @@
         "style"
       ],
       "file:size": 1174,
-      "file:checksum": "122033239c58afe358d7a547fc78b0e35b01b6e0d037446a4eb35adaf664b7610f0b"
+      "file:checksum": "122033239c58afe358d7a547fc78b0e35b01b6e0d037446a4eb35adaf664b7610f0b",
+      "description": "MapLibre style for Map 1:50 000: Airport (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -119,27 +122,30 @@
         "legend"
       ],
       "file:size": 854,
-      "file:checksum": "12207e9e7ac968b2bfbcf1905339e6fc48dfe3169fc036508ff3556293fd803e2ba8"
+      "file:checksum": "12207e9e7ac968b2bfbcf1905339e6fc48dfe3169fc036508ff3556293fd803e2ba8",
+      "description": "Legend for Map 1:50 000: Airport (line), from the publisher's WMS GetLegendGraphic response."
     },
     "maps_airport_line-tiles": {
       "href": "./maps_airport_line.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "maps_airport_line (vector tiles)",
+      "title": "Map 1:50 000: Airport (line) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 4689,
-      "file:checksum": "1220b553ac3bc6ea11489784e6435d9e2410bc21f5d8a485c26fee841f208533c7c6"
+      "file:checksum": "1220b553ac3bc6ea11489784e6435d9e2410bc21f5d8a485c26fee841f208533c7c6",
+      "description": "Map 1:50 000: Airport (line) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_airport_line-tiles-thumbnail": {
       "href": "./maps_airport_line.thumb.jpg",
       "type": "image/jpeg",
-      "title": "maps_airport_line (vector tiles) (thumbnail)",
+      "title": "Map 1:50 000: Airport (line) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 56734,
-      "file:checksum": "1220fbc94947ce573945457c6b6d19f17baac128c959fc6d6c780fea4058f3242fef"
+      "file:checksum": "1220fbc94947ce573945457c6b6d19f17baac128c959fc6d6c780fea4058f3242fef",
+      "description": "Preview image of Map 1:50 000: Airport (line), rendered with the default style."
     }
   },
   "portolan:styles": [

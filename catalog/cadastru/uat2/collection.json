@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -141,7 +141,9 @@
       "file:checksum": "1220bfcba36d48906ce15885701bbbdc8b202ef8c9cc3f064d32ceef90f3ffaf873d",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "ATU-2 (raions and municipalities) (GeoParquet)",
+      "description": "ATU-2 (raions and municipalities) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -151,27 +153,30 @@
         "legend"
       ],
       "file:size": 407,
-      "file:checksum": "1220a9e42eb52f0f010836e8593ea70d880021370837a3a2e11d2dfdcf3f29039bd2"
+      "file:checksum": "1220a9e42eb52f0f010836e8593ea70d880021370837a3a2e11d2dfdcf3f29039bd2",
+      "description": "Legend for ATU-2 (raions and municipalities), from the publisher's WMS GetLegendGraphic response."
     },
     "cadastru_data_uat2-tiles": {
       "href": "./cadastru_data_uat2.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "cadastru_data_uat2 (vector tiles)",
+      "title": "ATU-2 (raions and municipalities) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 187994,
-      "file:checksum": "12204c7e556f4209b66c7115ad3b8d84e5990d5436ec63f276573998875fda949516"
+      "file:checksum": "12204c7e556f4209b66c7115ad3b8d84e5990d5436ec63f276573998875fda949516",
+      "description": "ATU-2 (raions and municipalities) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_uat2-tiles-thumbnail": {
       "href": "./cadastru_data_uat2.thumb.jpg",
       "type": "image/jpeg",
-      "title": "cadastru_data_uat2 (vector tiles) (thumbnail)",
+      "title": "ATU-2 (raions and municipalities) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 83684,
-      "file:checksum": "122056bac921517cf712f84f41075e38d007bf131b8b74e4fb51ad20b40829123467"
+      "file:checksum": "122056bac921517cf712f84f41075e38d007bf131b8b74e4fb51ad20b40829123467",
+      "description": "Preview image of ATU-2 (raions and municipalities), rendered with the default style."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -181,7 +186,8 @@
         "style"
       ],
       "file:size": 435,
-      "file:checksum": "1220163962b7960255605f7851e9e5089c16b8794a7d8ec1f4033314d2617b6529e8"
+      "file:checksum": "1220163962b7960255605f7851e9e5089c16b8794a7d8ec1f4033314d2617b6529e8",
+      "description": "MapLibre style for ATU-2 (raions and municipalities), converted from the publisher's GeoServer SLD where one exists."
     }
   },
   "providers": [

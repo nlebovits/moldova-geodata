@@ -49,7 +49,7 @@ indicate endorsement of this mirror.
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install 'rashid==0.1.6' stac-check
+.venv/bin/pip install 'rashid==0.5.2' stac-check
 python3 tests/run_all.py
 python3 tools/publish.py             # dry run
 python3 tools/publish.py --confirm   # requires AWS credentials

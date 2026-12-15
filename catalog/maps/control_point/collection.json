@@ -43,9 +43,9 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
@@ -111,7 +111,9 @@
       "file:checksum": "122016bf3c3212185b41aab76a7597e062750079510f488bf0d9056eba543959b3cb",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Map 1:50 000: Control (point) (GeoParquet)",
+      "description": "Map 1:50 000: Control (point) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -121,7 +123,8 @@
         "style"
       ],
       "file:size": 2142,
-      "file:checksum": "1220cf7013bfa571448bcef8f3dac423659079d74377b8e56361d01cea0d14bc193f"
+      "file:checksum": "1220cf7013bfa571448bcef8f3dac423659079d74377b8e56361d01cea0d14bc193f",
+      "description": "MapLibre style for Map 1:50 000: Control (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -131,27 +134,30 @@
         "legend"
       ],
       "file:size": 2344,
-      "file:checksum": "1220f14acdc2c59e64a10ff739b2b50cff067efb93734f9c839d053a63c036904b43"
+      "file:checksum": "1220f14acdc2c59e64a10ff739b2b50cff067efb93734f9c839d053a63c036904b43",
+      "description": "Legend for Map 1:50 000: Control (point), from the publisher's WMS GetLegendGraphic response."
     },
     "maps_control_point-tiles": {
       "href": "./maps_control_point.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "maps_control_point (vector tiles)",
+      "title": "Map 1:50 000: Control (point) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 18703,
-      "file:checksum": "12206afa7b5f913fd2cafbba799e62b0bb16b16e298aa8e62d30084741f3b127a3f4"
+      "file:checksum": "12206afa7b5f913fd2cafbba799e62b0bb16b16e298aa8e62d30084741f3b127a3f4",
+      "description": "Map 1:50 000: Control (point) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_control_point-tiles-thumbnail": {
       "href": "./maps_control_point.thumb.jpg",
       "type": "image/jpeg",
-      "title": "maps_control_point (vector tiles) (thumbnail)",
+      "title": "Map 1:50 000: Control (point) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 52728,
-      "file:checksum": "122099e5d29264c837eab9b82343afb036b2ffecaabcdc59c37ccc60a6bdd66c44e9"
+      "file:checksum": "122099e5d29264c837eab9b82343afb036b2ffecaabcdc59c37ccc60a6bdd66c44e9",
+      "description": "Preview image of Map 1:50 000: Control (point), rendered with the default style."
     }
   },
   "portolan:styles": [

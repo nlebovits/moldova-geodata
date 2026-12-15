@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -142,7 +142,9 @@
       "file:checksum": "1220dbf1a30321e7a8ffc56f4138e8822b9158cb6a79582c478430b14098c0fa3261",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Grid MOLDREF99, 500 m spacing (GeoParquet)",
+      "description": "Grid MOLDREF99, 500 m spacing as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -152,7 +154,8 @@
         "style"
       ],
       "file:size": 1504,
-      "file:checksum": "1220e04fdc97eb05926d06d3fcc95538bfed3cc05b9030a22a0c23d6a7ccdc6fe34d"
+      "file:checksum": "1220e04fdc97eb05926d06d3fcc95538bfed3cc05b9030a22a0c23d6a7ccdc6fe34d",
+      "description": "MapLibre style for Grid MOLDREF99, 500 m spacing, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -162,27 +165,30 @@
         "legend"
       ],
       "file:size": 682,
-      "file:checksum": "12201c9d095ad4a6b1fa3c80207bc7f121af4f1c444684de1deecadf578f7fcf90f4"
+      "file:checksum": "12201c9d095ad4a6b1fa3c80207bc7f121af4f1c444684de1deecadf578f7fcf90f4",
+      "description": "Legend for Grid MOLDREF99, 500 m spacing, from the publisher's WMS GetLegendGraphic response."
     },
     "caroiaj_caroiaj_mr99_retea_500_lch-tiles": {
       "href": "./caroiaj_caroiaj_mr99_retea_500_lch.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "caroiaj_caroiaj_mr99_retea_500_lch (vector tiles)",
+      "title": "Grid MOLDREF99, 500 m spacing (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 441722,
-      "file:checksum": "1220de2af4dc20c8b7dd36ac6e15b0cdb151bfbca972fe7cac41795df0acf0fdb186"
+      "file:checksum": "1220de2af4dc20c8b7dd36ac6e15b0cdb151bfbca972fe7cac41795df0acf0fdb186",
+      "description": "Grid MOLDREF99, 500 m spacing as PMTiles vector tiles in Web Mercator, for map display."
     },
     "caroiaj_caroiaj_mr99_retea_500_lch-tiles-thumbnail": {
       "href": "./caroiaj_caroiaj_mr99_retea_500_lch.thumb.jpg",
       "type": "image/jpeg",
-      "title": "caroiaj_caroiaj_mr99_retea_500_lch (vector tiles) (thumbnail)",
+      "title": "Grid MOLDREF99, 500 m spacing (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 180041,
-      "file:checksum": "122023b045bdee7912d9bd0518cd9cc6847adc9550e446d7651c823d94c7c270d51d"
+      "file:checksum": "122023b045bdee7912d9bd0518cd9cc6847adc9550e446d7651c823d94c7c270d51d",
+      "description": "Preview image of Grid MOLDREF99, 500 m spacing, rendered with the default style."
     }
   },
   "portolan:styles": [

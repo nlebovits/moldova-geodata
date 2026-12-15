@@ -43,11 +43,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -197,7 +197,9 @@
       "file:checksum": "1220407870331deea51f790b3a9ee215e5dd68489b60fb97e9755aaa766768c877d1",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Built fund, Chișinău municipality (GeoParquet)",
+      "description": "Built fund, Chișinău municipality as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -207,7 +209,8 @@
         "style"
       ],
       "file:size": 669,
-      "file:checksum": "12207dfb03f81ce1b7c6e201be0eb7c822ccca4d09928a945c54405f6dc9a22322e2"
+      "file:checksum": "12207dfb03f81ce1b7c6e201be0eb7c822ccca4d09928a945c54405f6dc9a22322e2",
+      "description": "MapLibre style for Built fund, Chișinău municipality, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -217,7 +220,8 @@
         "legend"
       ],
       "file:size": 132,
-      "file:checksum": "122011a6d58bc078ea7d276d821f5ec4584b13118b1e122b507712f9a260a3687a90"
+      "file:checksum": "122011a6d58bc078ea7d276d821f5ec4584b13118b1e122b507712f9a260a3687a90",
+      "description": "Legend for Built fund, Chișinău municipality, from the publisher's WMS GetLegendGraphic response."
     },
     "sources/fond_construit.sld": {
       "href": "./sources/fond_construit.sld",
@@ -228,27 +232,30 @@
         "style-source"
       ],
       "file:size": 5930,
-      "file:checksum": "1220eb90a23028398754976cec51410e74012732977c8885d53cc2c8a3bb2e18817c"
+      "file:checksum": "1220eb90a23028398754976cec51410e74012732977c8885d53cc2c8a3bb2e18817c",
+      "description": "The publisher's original SLD for Built fund, Chișinău municipality, kept as the source of the MapLibre style."
     },
     "primaria_chisinau_fond_construit-tiles": {
       "href": "./primaria_chisinau_fond_construit.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "primaria_chisinau_fond_construit (vector tiles)",
+      "title": "Built fund, Chișinău municipality (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 191816,
-      "file:checksum": "12208fc780268dde3259fea1cea0673b7ce67d1f5f4c75112972770601b949862662"
+      "file:checksum": "12208fc780268dde3259fea1cea0673b7ce67d1f5f4c75112972770601b949862662",
+      "description": "Built fund, Chișinău municipality as PMTiles vector tiles in Web Mercator, for map display."
     },
     "primaria_chisinau_fond_construit-tiles-thumbnail": {
       "href": "./primaria_chisinau_fond_construit.thumb.jpg",
       "type": "image/jpeg",
-      "title": "primaria_chisinau_fond_construit (vector tiles) (thumbnail)",
+      "title": "Built fund, Chișinău municipality (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 118715,
-      "file:checksum": "122023338168c692dadf489d0097707e56869e84b4269d4495aefd9fcdf0fc2e76f4"
+      "file:checksum": "122023338168c692dadf489d0097707e56869e84b4269d4495aefd9fcdf0fc2e76f4",
+      "description": "Preview image of Built fund, Chișinău municipality, rendered with the default style."
     }
   },
   "portolan:styles": [

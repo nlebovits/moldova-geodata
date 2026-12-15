@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -114,7 +114,9 @@
       "file:checksum": "12209ffe91af720e75598252e0df1b4b5c125dc2a662c777f754de62905c372e321b",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Dam-break flooding (GeoParquet)",
+      "description": "Dam-break flooding as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -124,7 +126,8 @@
         "style"
       ],
       "file:size": 347,
-      "file:checksum": "1220764cdc64f46f47ef07305a9ee177485a17d94de5ad135f394b57b1e5211a567b"
+      "file:checksum": "1220764cdc64f46f47ef07305a9ee177485a17d94de5ad135f394b57b1e5211a567b",
+      "description": "MapLibre style for Dam-break flooding, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -134,27 +137,30 @@
         "legend"
       ],
       "file:size": 89,
-      "file:checksum": "1220cf5031f46215fdc9a63cf0625ad03a30c2aa1fe865980b6db4b33c91b44a0f9f"
+      "file:checksum": "1220cf5031f46215fdc9a63cf0625ad03a30c2aa1fe865980b6db4b33c91b44a0f9f",
+      "description": "Legend for Dam-break flooding, from the publisher's WMS GetLegendGraphic response."
     },
     "risk_all_rivers_dam_breach-tiles": {
       "href": "./risk_all_rivers_dam_breach.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "risk_all_rivers_dam_breach (vector tiles)",
+      "title": "Dam-break flooding (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 1374943,
-      "file:checksum": "12204989cfbfa0ca8f2b347c430aba467b4f4adccf2f5e8ad3add32e6aeafe05b4f4"
+      "file:checksum": "12204989cfbfa0ca8f2b347c430aba467b4f4adccf2f5e8ad3add32e6aeafe05b4f4",
+      "description": "Dam-break flooding as PMTiles vector tiles in Web Mercator, for map display."
     },
     "risk_all_rivers_dam_breach-tiles-thumbnail": {
       "href": "./risk_all_rivers_dam_breach.thumb.jpg",
       "type": "image/jpeg",
-      "title": "risk_all_rivers_dam_breach (vector tiles) (thumbnail)",
+      "title": "Dam-break flooding (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 82786,
-      "file:checksum": "12204f81712d18427e0e05786fb29bab179c4b59a7a202afcca2bdd1ffe487909b81"
+      "file:checksum": "12204f81712d18427e0e05786fb29bab179c4b59a7a202afcca2bdd1ffe487909b81",
+      "description": "Preview image of Dam-break flooding, rendered with the default style."
     }
   },
   "portolan:styles": [

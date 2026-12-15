@@ -44,11 +44,11 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
   "proj:epsg": 4026,
@@ -102,7 +102,9 @@
       "file:checksum": "1220c11432cb6df652b8ea09a891b48341d3449fd4caa488c9ff53c8f2ebc98e4cc5",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Grid MOLDREF99-GRS80, 2500 m (GeoParquet)",
+      "description": "Grid MOLDREF99-GRS80, 2500 m as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -112,7 +114,8 @@
         "style"
       ],
       "file:size": 388,
-      "file:checksum": "1220219d61565aaed9bf5f3a4072561fbe99e1336ca822aabe88f5490b78e50e5a58"
+      "file:checksum": "1220219d61565aaed9bf5f3a4072561fbe99e1336ca822aabe88f5490b78e50e5a58",
+      "description": "MapLibre style for Grid MOLDREF99-GRS80, 2500 m, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -122,27 +125,30 @@
         "legend"
       ],
       "file:size": 299,
-      "file:checksum": "12204a2e2f2342d16bf894d3b11a763224dafcefc3e0ee79ff7c7e21863394081c0e"
+      "file:checksum": "12204a2e2f2342d16bf894d3b11a763224dafcefc3e0ee79ff7c7e21863394081c0e",
+      "description": "Legend for Grid MOLDREF99-GRS80, 2500 m, from the publisher's WMS GetLegendGraphic response."
     },
     "caroiaj_caroiaj_moldref99_grs80_2500m-tiles": {
       "href": "./caroiaj_caroiaj_moldref99_grs80_2500m.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "caroiaj_caroiaj_moldref99_grs80_2500m (vector tiles)",
+      "title": "Grid MOLDREF99-GRS80, 2500 m (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 587613,
-      "file:checksum": "12205cebe96207df57f630b58feca9a9537fa15a39cdfe61b69c1887fdf19e153586"
+      "file:checksum": "12205cebe96207df57f630b58feca9a9537fa15a39cdfe61b69c1887fdf19e153586",
+      "description": "Grid MOLDREF99-GRS80, 2500 m as PMTiles vector tiles in Web Mercator, for map display."
     },
     "caroiaj_caroiaj_moldref99_grs80_2500m-tiles-thumbnail": {
       "href": "./caroiaj_caroiaj_moldref99_grs80_2500m.thumb.jpg",
       "type": "image/jpeg",
-      "title": "caroiaj_caroiaj_moldref99_grs80_2500m (vector tiles) (thumbnail)",
+      "title": "Grid MOLDREF99-GRS80, 2500 m (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 221008,
-      "file:checksum": "1220e6e45f9aa221b90206ea129c7ed914fa4a19de9d014e5175ae4f91c40a981c59"
+      "file:checksum": "1220e6e45f9aa221b90206ea129c7ed914fa4a19de9d014e5175ae4f91c40a981c59",
+      "description": "Preview image of Grid MOLDREF99-GRS80, 2500 m, rendered with the default style."
     }
   },
   "portolan:styles": [

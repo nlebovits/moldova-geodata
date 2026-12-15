@@ -43,9 +43,9 @@
     }
   ],
   "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://schemas.portolan-sdi.org/portolan/v0.1.1/schema.json",
     "https://stac-extensions.github.io/language/v1.0.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
@@ -99,7 +99,9 @@
       "file:checksum": "12203f7e385f2aa78d1986b198ca00630f8a0158feee2aa2c5acfa8396cf0812a435",
       "roles": [
         "data"
-      ]
+      ],
+      "title": "Map 1:50 000: Road (polygon) (GeoParquet)",
+      "description": "Map 1:50 000: Road (polygon) as GeoParquet in the source CRS, MOLDREF99 / Moldova TM (EPSG:4026), Hilbert-ordered with a bbox column."
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -109,7 +111,8 @@
         "style"
       ],
       "file:size": 375,
-      "file:checksum": "122069ae65d9295ec246a512b08a70a950f9b8459a49a1e579598cfed4604dddc9ed"
+      "file:checksum": "122069ae65d9295ec246a512b08a70a950f9b8459a49a1e579598cfed4604dddc9ed",
+      "description": "MapLibre style for Map 1:50 000: Road (polygon), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
       "href": "./legends/source.png",
@@ -119,27 +122,30 @@
         "legend"
       ],
       "file:size": 105,
-      "file:checksum": "122016715d53b28b955ecef7d1f233c4ae01cafbdc5e05c8e97af0c4cca029e4007e"
+      "file:checksum": "122016715d53b28b955ecef7d1f233c4ae01cafbdc5e05c8e97af0c4cca029e4007e",
+      "description": "Legend for Map 1:50 000: Road (polygon), from the publisher's WMS GetLegendGraphic response."
     },
     "maps_road_polygon-tiles": {
       "href": "./maps_road_polygon.pmtiles",
       "type": "application/vnd.pmtiles",
-      "title": "maps_road_polygon (vector tiles)",
+      "title": "Map 1:50 000: Road (polygon) (vector tiles)",
       "roles": [
         "visual"
       ],
       "file:size": 2659,
-      "file:checksum": "1220977cec3a80562749dcba9dbbcd35c99139e5bee2cc10f17de612034e6e0da096"
+      "file:checksum": "1220977cec3a80562749dcba9dbbcd35c99139e5bee2cc10f17de612034e6e0da096",
+      "description": "Map 1:50 000: Road (polygon) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_road_polygon-tiles-thumbnail": {
       "href": "./maps_road_polygon.thumb.jpg",
       "type": "image/jpeg",
-      "title": "maps_road_polygon (vector tiles) (thumbnail)",
+      "title": "Map 1:50 000: Road (polygon) (thumbnail)",
       "roles": [
         "thumbnail"
       ],
       "file:size": 77660,
-      "file:checksum": "122027160f092d1eba05811dab859480e35fd1bc0a45788df7e230592bf328937689"
+      "file:checksum": "122027160f092d1eba05811dab859480e35fd1bc0a45788df7e230592bf328937689",
+      "description": "Preview image of Map 1:50 000: Road (polygon), rendered with the default style."
     }
   },
   "portolan:styles": [
