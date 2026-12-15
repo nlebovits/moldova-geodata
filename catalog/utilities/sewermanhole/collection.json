@@ -162,8 +162,8 @@
         "style",
         "default"
       ],
-      "file:size": 378,
-      "file:checksum": "12207475e5ae856e6ee29b9db84c9fd86f230a64a9e10554d4ded031c831157455f2",
+      "file:size": 480,
+      "file:checksum": "122038b3b5f153fe815c17618cd091e3356ad276dfa29359b482a44d2d0848fa20e3",
       "description": "MapLibre style for Sewer manhole, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

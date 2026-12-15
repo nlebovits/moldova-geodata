@@ -3,7 +3,10 @@
   "name": "icas_fondsilvic",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../moldsilva_hotarul_fondului_silvic_de_stat_corectat.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 10
     }
   },
   "layers": [

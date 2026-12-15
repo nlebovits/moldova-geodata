@@ -3,7 +3,10 @@
   "name": "hydro_point",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../maps_hydrography_point.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 6
     }
   },
   "layers": [

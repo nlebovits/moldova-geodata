@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 865,
-      "file:checksum": "1220587be8cceee2428debd7d0cd56a95af901c2658952fc63a1407c4b2e9138caec",
+      "file:size": 976,
+      "file:checksum": "122008ad14ca874576fdc8a385fdee6dfdf733e25fa9c9afc88bc0c12a17ba4a583f",
       "description": "MapLibre style for Land Cover Change 2018-2023, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -170,8 +170,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 79947,
-      "file:checksum": "1220f55f7d2a1449a0cd0a2a9783a1ba2f7b269e280c74588a7bbbeeb2907b544d26",
+      "file:size": 75760,
+      "file:checksum": "12200958777a8e38e90139a97820b1234aa6b29b528f22172a8c7deb2e71f9bc5098",
       "description": "Preview image of Land Cover Change 2018-2023, rendered with the default style."
     }
   },

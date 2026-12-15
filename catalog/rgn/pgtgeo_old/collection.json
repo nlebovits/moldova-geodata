@@ -251,8 +251,8 @@
         "style",
         "default"
       ],
-      "file:size": 1957,
-      "file:checksum": "1220b2e289a2a860c702e81ec2ffea49a0841eceea51e5d3bc7493c9cf6ecd73be58",
+      "file:size": 2049,
+      "file:checksum": "122013a7544c3e9f888904cf4f24b15e5d9eb4f9dc52d61dea9e1ac646ec4e2dbf26",
       "description": "MapLibre style for pgtgeo-old, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

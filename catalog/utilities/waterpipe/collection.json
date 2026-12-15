@@ -161,8 +161,8 @@
         "style",
         "default"
       ],
-      "file:size": 361,
-      "file:checksum": "12208dbf49a74245db55f4181f716ce61aa65743a270d7a978e3625b4ac33b82e544",
+      "file:size": 460,
+      "file:checksum": "1220e1dd500b0101d56f1fbfe094e31d0d716d1d196fde221e5f96d41ff1ce0df48a",
       "description": "MapLibre style for Water pipe, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

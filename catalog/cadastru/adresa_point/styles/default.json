@@ -4,7 +4,9 @@
   "sources": {
     "data": {
       "type": "vector",
-      "url": "../cadastru_data_adresa_point.pmtiles"
+      "url": "pmtiles://../cadastru_data_adresa_point.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 10
     }
   },
   "layers": [

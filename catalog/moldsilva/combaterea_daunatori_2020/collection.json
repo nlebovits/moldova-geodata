@@ -132,8 +132,8 @@
         "style",
         "default"
       ],
-      "file:size": 1305,
-      "file:checksum": "1220cecbef02702333de0171ab57fbdf6205f904d23817d376e41983246c68e920c0",
+      "file:size": 1419,
+      "file:checksum": "1220bd95719e08aec6e28e7aba9a61b7b97f5690eee000ae634f7562584fb58d75e7",
       "description": "MapLibre style for Pest control, 2020 (aerial), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

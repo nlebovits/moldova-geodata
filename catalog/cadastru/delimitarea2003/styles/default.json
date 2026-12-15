@@ -3,7 +3,10 @@
   "name": "delimitare2003",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../cadastru_data_delimitarea2003.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 11
     }
   },
   "layers": [

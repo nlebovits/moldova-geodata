@@ -3,7 +3,10 @@
   "name": "Harta de bază 2017",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../maps_base_map_2017.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
     }
   },
   "layers": [

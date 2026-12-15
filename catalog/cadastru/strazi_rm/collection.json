@@ -158,8 +158,8 @@
         "style",
         "default"
       ],
-      "file:size": 1097,
-      "file:checksum": "12204a7364658181efb9ab79f5060f17fceac8d6fbdc5bdaf0bed58d7e1e859f4154",
+      "file:size": 1200,
+      "file:checksum": "1220e114296ce3b5e78b9374928436fc67741c1a982a667836d7eed3b4a80d86484c",
       "description": "MapLibre style for Streets (street segments), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

@@ -206,8 +206,8 @@
         "style",
         "default"
       ],
-      "file:size": 3260,
-      "file:checksum": "12207ae5896ee64254bcbc824f23c82777b13c533d78bf0b83279e66aef39d527e2a",
+      "file:size": 3367,
+      "file:checksum": "12206f85a5feef243d586ea542a33878c5a5eaaa78fd6073790a88b46eddf1a0792b",
       "description": "MapLibre style for Principal tree species, 2025, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

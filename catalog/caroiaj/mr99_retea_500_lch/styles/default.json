@@ -3,7 +3,10 @@
   "name": "Caroiaj_MR99_Retea_500_LCh",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../caroiaj_caroiaj_mr99_retea_500_lch.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 8
     }
   },
   "layers": [

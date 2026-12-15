@@ -119,8 +119,8 @@
         "style",
         "default"
       ],
-      "file:size": 1301,
-      "file:checksum": "1220185d40f9b36c5d85aacb28a2eb265cea64beefa4240a4d805ee063b0fde937ed",
+      "file:size": 1401,
+      "file:checksum": "12207b934e374640b76770c842d5adf08884a9978bf6d768c627de9d1107901f9093",
       "description": "MapLibre style for Map 1:50 000: Hydrography (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

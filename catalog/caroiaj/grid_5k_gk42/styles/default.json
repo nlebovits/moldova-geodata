@@ -3,7 +3,10 @@
   "name": "caroiaj5k42",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../caroiaj_caroiaj_5k_gk42.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4
     }
   },
   "layers": [

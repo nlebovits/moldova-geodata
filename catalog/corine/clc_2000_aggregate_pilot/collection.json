@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1115,
-      "file:checksum": "122031516c5ed73819f09d605c6d829a794b8f032e61e0f7b9ea747520e10d38737b",
+      "file:size": 1224,
+      "file:checksum": "1220c9098b56db70d89f4f2b12740019748920a78cc69da62b9d5818bcd8992be3d1",
       "description": "MapLibre style for Corine Land Cover 2000 Pilot, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

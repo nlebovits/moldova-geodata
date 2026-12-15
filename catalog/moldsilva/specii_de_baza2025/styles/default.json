@@ -3,7 +3,10 @@
   "name": "specii_test",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../moldsilva_specii_de_baza2025.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 11
     }
   },
   "layers": [

@@ -3,7 +3,10 @@
   "name": "control_point",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../maps_control_point.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 3
     }
   },
   "layers": [

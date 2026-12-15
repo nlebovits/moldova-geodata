@@ -3,7 +3,10 @@
   "name": "clc_legend_test",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../corine_clc_2018_aggregate.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 9
     }
   },
   "layers": [

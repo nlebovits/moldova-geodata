@@ -3,7 +3,10 @@
   "name": "SewerAppurtenance",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../utilities_sewerappurtenance.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 12
     }
   },
   "layers": [

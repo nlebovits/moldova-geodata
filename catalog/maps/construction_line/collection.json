@@ -119,8 +119,8 @@
         "style",
         "default"
       ],
-      "file:size": 2020,
-      "file:checksum": "122004612715d0720510f87afa5ec6b5f9011ad44c63f9b60979be3f3a4cf497de14",
+      "file:size": 2121,
+      "file:checksum": "12204c739e374ff28f1c969e3f1ca9e1b4309a2d0729a2f6650d646d35470cae360e",
       "description": "MapLibre style for Map 1:50 000: Construction (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -152,8 +152,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 66733,
-      "file:checksum": "1220650e6e26d99e094e406dd735165d2ba221256456c63da7bb130d4fb7fe5c4c75",
+      "file:size": 85128,
+      "file:checksum": "12200dcfe53d9bb3d1e49028f9dc5d47e047d22ab28a378ac1c21dbfb5340805d9c4",
       "description": "Preview image of Map 1:50 000: Construction (line), rendered with the default style."
     }
   },

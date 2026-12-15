@@ -3,7 +3,10 @@
   "name": "Inundatii1000",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../risk_all_rivers_wd_rp1000.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 12
     }
   },
   "layers": [

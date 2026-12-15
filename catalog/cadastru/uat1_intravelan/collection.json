@@ -158,8 +158,8 @@
         "style",
         "default"
       ],
-      "file:size": 391,
-      "file:checksum": "1220810ab734f06743facd0532965573b2fbe25dcb42a9c98d46183dc2cc6ec95830",
+      "file:size": 500,
+      "file:checksum": "1220a008846758fcc4081cbbb417a07754b453cb0b4d3216a783678a166ffdb9fe24",
       "description": "MapLibre style for ATU-1 (locality built-up area), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

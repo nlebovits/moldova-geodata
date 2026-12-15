@@ -3,7 +3,10 @@
   "name": "road_poly",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../maps_road_polygon.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 16
     }
   },
   "layers": [

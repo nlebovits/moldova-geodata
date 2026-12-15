@@ -117,8 +117,8 @@
         "style",
         "default"
       ],
-      "file:size": 1355,
-      "file:checksum": "1220f7e4086bd496379bb181429526ec8e9de91125cd6932fa43051e926936119be4",
+      "file:size": 1462,
+      "file:checksum": "1220f3f3dcb903297cc026faf96d4bf1f9e0a3847df0556ee51fd28fb4c7a76ede9f",
       "description": "MapLibre style for Water appurtenance, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

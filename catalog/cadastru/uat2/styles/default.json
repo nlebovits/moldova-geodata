@@ -4,7 +4,9 @@
   "sources": {
     "data": {
       "type": "vector",
-      "url": "../cadastru_data_uat2.pmtiles"
+      "url": "pmtiles://../cadastru_data_uat2.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 9
     }
   },
   "layers": [

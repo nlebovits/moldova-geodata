@@ -183,8 +183,8 @@
         "style",
         "default"
       ],
-      "file:size": 756,
-      "file:checksum": "1220a93e05fb63b8db9f4afe6d88d4d7ff801756b68192ebeca0b5c8084998cc832e",
+      "file:size": 865,
+      "file:checksum": "1220ae3c06fc32186f4530d650a92fe5d91199e3918b25fb048f4b83395eee3ee56a",
       "description": "MapLibre style for Delimitation (2003), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

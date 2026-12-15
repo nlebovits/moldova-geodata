@@ -4,7 +4,9 @@
   "sources": {
     "data": {
       "type": "vector",
-      "url": "../maps_hydrography_polygon.pmtiles"
+      "url": "pmtiles://../maps_hydrography_polygon.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 11
     }
   },
   "layers": [

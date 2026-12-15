@@ -144,8 +144,8 @@
         "style",
         "default"
       ],
-      "file:size": 2458,
-      "file:checksum": "122036cea58979cd88956ea3ad47a5babc8db749713d5660605a3f26a58f9ced7669",
+      "file:size": 2554,
+      "file:checksum": "1220b3d7d32baabccfe5e1da1308f5988036cab8a4e89cbb361a939fbd7092534c2c",
       "description": "MapLibre style for Map 1:50 000: Landuse (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

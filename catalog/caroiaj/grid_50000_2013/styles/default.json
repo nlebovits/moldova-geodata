@@ -3,7 +3,10 @@
   "name": "style_caroiaj_50k_2013",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../caroiaj_caroiaj_50000_2013.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 1
     }
   },
   "layers": [

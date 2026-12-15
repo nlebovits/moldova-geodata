@@ -191,8 +191,8 @@
         "style",
         "default"
       ],
-      "file:size": 435,
-      "file:checksum": "1220163962b7960255605f7851e9e5089c16b8794a7d8ec1f4033314d2617b6529e8",
+      "file:size": 486,
+      "file:checksum": "1220cd2a30698d50f004d843e9877d1489c8ee9c45a3bbca520ebb1db09eeba66422",
       "description": "MapLibre style for ATU-2 (raions and municipalities), converted from the publisher's GeoServer SLD where one exists."
     }
   },

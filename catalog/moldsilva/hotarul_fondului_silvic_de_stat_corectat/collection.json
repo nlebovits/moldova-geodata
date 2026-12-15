@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 412,
-      "file:checksum": "122062d1e111d8b49e11ff290b74631fae8016ce8b3a5f89da22da87aa948861c79b",
+      "file:size": 542,
+      "file:checksum": "12202fa6f0bfe5999ae6db6230706a51b8eaff87e85e588c69021197fbaf8184d28f",
       "description": "MapLibre style for State Forest Fund boundary, corrected, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

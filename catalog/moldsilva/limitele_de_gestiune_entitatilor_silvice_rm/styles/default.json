@@ -3,7 +3,10 @@
   "name": "polygon",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../moldsilva_limitele_de_gestiune_entitatilor_silvice_rm.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 9
     }
   },
   "layers": [

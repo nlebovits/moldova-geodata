@@ -4,7 +4,9 @@
   "sources": {
     "data": {
       "type": "vector",
-      "url": "../maps_border_apl_polygon.pmtiles"
+      "url": "pmtiles://../maps_border_apl_polygon.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 9
     }
   },
   "layers": [

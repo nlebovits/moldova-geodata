@@ -132,8 +132,8 @@
         "style",
         "default"
       ],
-      "file:size": 2066,
-      "file:checksum": "122006e5fc448432ca2dcb712f0bacd0e85b40368541715ffd22b70ff59a6125d1c0",
+      "file:size": 2169,
+      "file:checksum": "122000c1492ddea7542aab14e4fea6620809a742adfc9ce8b310d6d12b9ea82111fa",
       "description": "MapLibre style for Forest fund (ICAS), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

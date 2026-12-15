@@ -182,8 +182,8 @@
         "style",
         "default"
       ],
-      "file:size": 618,
-      "file:checksum": "12208623dbc52de02fd2ddbbddf287908a9f04848f447c62f5a67c608c101d0dda78",
+      "file:size": 794,
+      "file:checksum": "1220679cbfb1bb7865d8f005b691154cbe4559b572bb497730ce9749b2c5151deec9",
       "description": "MapLibre style for National geodetic network points, order 0, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -215,8 +215,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 58759,
-      "file:checksum": "12203417e6dea60227ed46b7aca5e7d2731a467d0329c48862594541baadd848ee3c",
+      "file:size": 52614,
+      "file:checksum": "1220daa441c1d7268679d96bcd7b55c615306b8eb3309124a82aef946731e966cc03",
       "description": "Preview image of National geodetic network points, order 0, rendered with the default style."
     }
   },

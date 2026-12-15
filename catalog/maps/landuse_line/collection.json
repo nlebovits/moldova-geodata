@@ -114,8 +114,8 @@
         "style",
         "default"
       ],
-      "file:size": 1378,
-      "file:checksum": "1220ef26b95d397cf293a6894a3ceb6a59ee2268c41bb1983ff691670dce574acc61",
+      "file:size": 1474,
+      "file:checksum": "1220561dccadeebbeefc73a3ef4e125ace63851dd7dfcf82d3aa07a97fd4e355b7f4",
       "description": "MapLibre style for Map 1:50 000: Landuse (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1289,
-      "file:checksum": "1220923b105d55199f7d7e679b823bcc6cc5e6b4e5a40ae39e1f6875ebb75b87b826",
+      "file:size": 1392,
+      "file:checksum": "12201218fd8f3d0ce8801a1eafac78f28da98bc7819447e246cbb20a2ff9b4c6029f",
       "description": "MapLibre style for Corine Land Cover 2023, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

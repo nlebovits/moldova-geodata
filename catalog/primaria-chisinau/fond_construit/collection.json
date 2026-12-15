@@ -236,8 +236,8 @@
         "style",
         "default"
       ],
-      "file:size": 669,
-      "file:checksum": "12207dfb03f81ce1b7c6e201be0eb7c822ccca4d09928a945c54405f6dc9a22322e2",
+      "file:size": 781,
+      "file:checksum": "1220a924a8fdaefe5ed8644bbaa7151d0c4326663c765a54d29ec76fe0980bf5b210",
       "description": "MapLibre style for Built fund, Chișinău municipality, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

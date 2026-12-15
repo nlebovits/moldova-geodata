@@ -3,7 +3,10 @@
   "name": "Terenuri după folosință",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../cadastru_data_terenuri.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 11
     }
   },
   "layers": [

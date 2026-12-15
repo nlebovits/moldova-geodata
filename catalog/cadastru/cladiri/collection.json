@@ -169,8 +169,8 @@
         "style",
         "default"
       ],
-      "file:size": 375,
-      "file:checksum": "1220d13153846080b00de6376e13af8dda493791966549db9affa9113f93a1fbd836",
+      "file:size": 476,
+      "file:checksum": "12200f65f40f1fe1fe100096951aebebf231c33c737440513fcde3403a7ff87fb6fb",
       "description": "MapLibre style for Buildings (structures), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

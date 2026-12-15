@@ -167,8 +167,8 @@
         "style",
         "default"
       ],
-      "file:size": 1504,
-      "file:checksum": "1220e04fdc97eb05926d06d3fcc95538bfed3cc05b9030a22a0c23d6a7ccdc6fe34d",
+      "file:size": 1617,
+      "file:checksum": "122004b1df21f3c900651be40896e47208a8c5e0acaccb47ce6545ab6577a88f8285",
       "description": "MapLibre style for Grid MOLDREF99, 500 m spacing, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

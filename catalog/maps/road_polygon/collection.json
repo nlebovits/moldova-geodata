@@ -114,8 +114,8 @@
         "style",
         "default"
       ],
-      "file:size": 375,
-      "file:checksum": "122069ae65d9295ec246a512b08a70a950f9b8459a49a1e579598cfed4604dddc9ed",
+      "file:size": 471,
+      "file:checksum": "12209a10e8651252c4b327485210634137eb6466bb73f4011853f1716c62fcdeaea3",
       "description": "MapLibre style for Map 1:50 000: Road (polygon), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

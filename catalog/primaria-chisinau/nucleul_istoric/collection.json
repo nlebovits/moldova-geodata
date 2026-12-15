@@ -127,8 +127,8 @@
         "style",
         "default"
       ],
-      "file:size": 381,
-      "file:checksum": "12206279f0248ea08cd3f1cdaa42d41027c6a2c721bb26d677e3d4d26e99a33ecaa7",
+      "file:size": 494,
+      "file:checksum": "12207694a20c55d1464c702d05cb5aae1383d0e7bb682861cd9eb81b50a3f8b2f5cd",
       "description": "MapLibre style for Historic core, Chișinău municipality, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

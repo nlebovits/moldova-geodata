@@ -3,7 +3,10 @@
   "name": "hydro_line",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../maps_hydrography_line.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 10
     }
   },
   "layers": [

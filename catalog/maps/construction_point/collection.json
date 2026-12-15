@@ -124,8 +124,8 @@
         "style",
         "default"
       ],
-      "file:size": 3526,
-      "file:checksum": "1220ac8c10165db7a0572188dcf07ce96cea7880baad9de81908cfddcd642325464c",
+      "file:size": 3627,
+      "file:checksum": "12206de6334b6a0dff3d7841e932caefeba93fbfe8b0bef9d0d2cc0b561751ec9e07",
       "description": "MapLibre style for Map 1:50 000: Construction (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

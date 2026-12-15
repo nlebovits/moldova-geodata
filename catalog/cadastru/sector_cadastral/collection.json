@@ -203,8 +203,8 @@
         "style",
         "default"
       ],
-      "file:size": 891,
-      "file:checksum": "1220bde87d7155658360fb67ef5016df1b923d7ae9ca67c2f3e9c71888e8bb9d9a6f",
+      "file:size": 1001,
+      "file:checksum": "12201ba8401d47c963ed64af0839303303a6fd6831c331ad5400f1e73931ece43d09",
       "description": "MapLibre style for Cadastral sectors, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

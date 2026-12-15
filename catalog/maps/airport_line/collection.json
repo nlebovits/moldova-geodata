@@ -114,8 +114,8 @@
         "style",
         "default"
       ],
-      "file:size": 1174,
-      "file:checksum": "122033239c58afe358d7a547fc78b0e35b01b6e0d037446a4eb35adaf664b7610f0b",
+      "file:size": 1270,
+      "file:checksum": "12204684eec4087c6132da60f41259c28ef8a6301c34e70814d668b9c4ee08b316b2",
       "description": "MapLibre style for Map 1:50 000: Airport (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -147,8 +147,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 56734,
-      "file:checksum": "1220fbc94947ce573945457c6b6d19f17baac128c959fc6d6c780fea4058f3242fef",
+      "file:size": 41821,
+      "file:checksum": "122044a28f50c01f7d8805f6eac8752d447a80fbfe8dcea6fee16e370efa26b31c03",
       "description": "Preview image of Map 1:50 000: Airport (line), rendered with the default style."
     }
   },

@@ -129,8 +129,8 @@
         "style",
         "default"
       ],
-      "file:size": 2142,
-      "file:checksum": "1220cf7013bfa571448bcef8f3dac423659079d74377b8e56361d01cea0d14bc193f",
+      "file:size": 2238,
+      "file:checksum": "1220bb8fc1418bc295367d0f687d01c2251ca6aa60297f8931b01177f2235c85849b",
       "description": "MapLibre style for Map 1:50 000: Control (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

@@ -124,8 +124,8 @@
         "style",
         "default"
       ],
-      "file:size": 2861,
-      "file:checksum": "12203edd65af2051ccb4cdfeafd8521a7012cb01ebf206392b9ad88775d4b6532c46",
+      "file:size": 2961,
+      "file:checksum": "12202e59695cbac309ccf4839b294a1a72a3f7be5d0a41b4049d4e4de41a0f6a9f70",
       "description": "MapLibre style for Map 1:50 000: Hydrography (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

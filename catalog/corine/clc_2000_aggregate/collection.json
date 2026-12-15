@@ -136,8 +136,8 @@
         "style",
         "default"
       ],
-      "file:size": 1289,
-      "file:checksum": "122014306151f5d12ce8eb326464010c18bca4f4a7b558b2ee6b192157e76cbb393b",
+      "file:size": 1392,
+      "file:checksum": "122060411253ba59bf9ca5274efd288517eca2c45aa842846235afa80816a01988a8",
       "description": "MapLibre style for Corine Land Cover 2000, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

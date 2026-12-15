@@ -157,8 +157,8 @@
         "style",
         "default"
       ],
-      "file:size": 453,
-      "file:checksum": "122006d1475145c9708b52a64053476cf608ae13003ce18131ac3e9e7fc9fbfc415c",
+      "file:size": 505,
+      "file:checksum": "1220b145a9841f03f6701252097bd059a682fec9a991538c411894af12f1f7667db0",
       "description": "MapLibre style for Map 1:50 000: Hydrography (polygon), converted from the publisher's GeoServer SLD where one exists."
     }
   },

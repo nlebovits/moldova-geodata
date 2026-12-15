@@ -162,8 +162,8 @@
         "style",
         "default"
       ],
-      "file:size": 378,
-      "file:checksum": "1220231156e503651f6de2311af94b31d90b8a0a91d5b2b3e6ade517a85141320035",
+      "file:size": 480,
+      "file:checksum": "1220cd9a8a7e45d6eb4802030c4dced61e32d57c4cc2b05c803953ac1d112f0b3044",
       "description": "MapLibre style for Water Manhole, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

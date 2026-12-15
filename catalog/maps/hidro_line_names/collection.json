@@ -147,8 +147,8 @@
         "style",
         "default"
       ],
-      "file:size": 428,
-      "file:checksum": "1220ff1b9c553a3688bb66dd47fae816b11bb3584c211872baff2a1f6aebe980c3d4",
+      "file:size": 479,
+      "file:checksum": "122076028eec5ea3b28a353ecce4c1214e7a4674c1da2cc991aedfa654dbe4aa938f",
       "description": "MapLibre style for Map 1:50 000: Hydrography names, converted from the publisher's GeoServer SLD where one exists."
     }
   },

@@ -159,8 +159,8 @@
         "style",
         "default"
       ],
-      "file:size": 454,
-      "file:checksum": "122013eae0871887a67366392697e53c07e31412197c18a93e4cb927eee05fd36142",
+      "file:size": 506,
+      "file:checksum": "12208507bb1571b40143177715bde0511cff980155e4b3d1cdd076311e179ab6f8da",
       "description": "MapLibre style for Addresses (reference point), converted from the publisher's GeoServer SLD where one exists."
     }
   },

@@ -3,7 +3,10 @@
   "name": "airport_point",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../maps_airport_point.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 1
     }
   },
   "layers": [

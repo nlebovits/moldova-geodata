@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1009,
-      "file:checksum": "12204dbda5bcb2545ecd48c0334caa379f597e5bae6be3b546e5d0a9e08484826de1",
+      "file:size": 1120,
+      "file:checksum": "1220a80b65793d8d739d85ac69c7afbfdcbbf0cb42fa06c38fe6377d4e25bb4a95c7",
       "description": "MapLibre style for Land cover change 2000-2018, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

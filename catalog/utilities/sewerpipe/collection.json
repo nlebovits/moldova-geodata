@@ -167,8 +167,8 @@
         "style",
         "default"
       ],
-      "file:size": 361,
-      "file:checksum": "1220181cc009c53a852d33976cb0ae606b1451ebcdf6b1c9420714eb6e26a2c25e59",
+      "file:size": 460,
+      "file:checksum": "12208ad6c2eddd75ec3445053f223521278d64026b963d0e27f5860a5f53e2c14196",
       "description": "MapLibre style for Sewer Pipe, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

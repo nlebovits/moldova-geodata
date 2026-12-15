@@ -3,7 +3,10 @@
   "name": "caroiaj_5K_MOLDREF",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../caroiaj_caroiaj_moldref99_grs80_2500m.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4
     }
   },
   "layers": [

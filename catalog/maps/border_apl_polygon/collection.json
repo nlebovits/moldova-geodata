@@ -152,8 +152,8 @@
         "style",
         "default"
       ],
-      "file:size": 450,
-      "file:checksum": "122022296ab9e7545ce0d7fbb4f15c01f9366c9c4e5262a3f66184aa351d2f98ea7d",
+      "file:size": 501,
+      "file:checksum": "1220c09d3708f45a4ee4ef30cd515fc9f799e26e9f68edb02d208d35fdbbb5586c2e",
       "description": "MapLibre style for Map 1:50 000: Administrative borders (polygon), converted from the publisher's GeoServer SLD where one exists."
     }
   },

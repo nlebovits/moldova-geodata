@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1289,
-      "file:checksum": "122077134d2ea51e4e0bf79f3e548f420c5dd66a2d0b5134755ee44294551da3727a",
+      "file:size": 1392,
+      "file:checksum": "1220d893d9300552a5c4de56464ce965a7bc4f0d5bbd380092b4f3f91e7a2add0416",
       "description": "MapLibre style for Corine Land Cover 2018, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {

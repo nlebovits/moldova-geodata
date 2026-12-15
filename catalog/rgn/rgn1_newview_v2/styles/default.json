@@ -3,7 +3,10 @@
   "name": "rgn1",
   "sources": {
     "data": {
-      "type": "vector"
+      "type": "vector",
+      "url": "pmtiles://../rgn_rgn1_newview_v2.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 1
     }
   },
   "layers": [
@@ -15,7 +18,9 @@
       "paint": {
         "circle-color": "#ffffff",
         "circle-radius": 10.5,
-        "circle-opacity": 1.0
+        "circle-opacity": 1.0,
+        "circle-stroke-color": "#1f78b4",
+        "circle-stroke-width": 1.5
       }
     },
     {

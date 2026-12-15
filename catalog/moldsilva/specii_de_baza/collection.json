@@ -132,8 +132,8 @@
         "style",
         "default"
       ],
-      "file:size": 3745,
-      "file:checksum": "1220eba8b970d8841795e94d0d66c427d6dd3ecc3cd3aef4a86a6f88536c851480f3",
+      "file:size": 3848,
+      "file:checksum": "1220fe3f03b0a6aaed287d2e3cd92c3dfb3ccd898576ce8db693df1db3d4cbb107e5",
       "description": "MapLibre style for Principal tree species (forest fund), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
