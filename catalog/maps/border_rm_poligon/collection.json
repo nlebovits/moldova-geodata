@@ -124,8 +124,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 43429,
-      "file:checksum": "1220940adad5d87f0da33bb2f5d372c3e5a95569158b078abbdb504816e4b0a31c8b",
+      "file:size": 248591,
+      "file:checksum": "1220988b5a93c5bce5759dd7c1f0cd85b81df0c1a9c63e9f63efe4222f1450603a0f",
       "description": "Map 1:50 000: State border (polygon) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_border_rm_poligon-tiles-thumbnail": {
@@ -147,8 +147,8 @@
         "style",
         "default"
       ],
-      "file:size": 498,
-      "file:checksum": "1220e76b069d245ab5d2f3b94b6502d53d5ec86a19906b9e9cbda71ce345363a12c0",
+      "file:size": 499,
+      "file:checksum": "12205dd06d81bd3f8f1c739e9bf31bb3058eca8b438316ac956ac158c4f361b12c16",
       "description": "MapLibre style for Map 1:50 000: State border (polygon), converted from the publisher's GeoServer SLD where one exists."
     }
   },

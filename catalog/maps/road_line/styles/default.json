@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../maps_road_line.pmtiles",
       "minzoom": 0,
-      "maxzoom": 10
+      "maxzoom": 13
     }
   },
   "layers": [

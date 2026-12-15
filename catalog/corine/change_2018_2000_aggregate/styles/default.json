@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../corine_change_2018_2000_aggregate.pmtiles",
       "minzoom": 0,
-      "maxzoom": 9
+      "maxzoom": 13
     }
   },
   "layers": [

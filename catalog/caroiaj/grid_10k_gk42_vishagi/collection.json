@@ -60,7 +60,7 @@
     {
       "name": "nomencl",
       "type": "string",
-      "description": "388 distinct values."
+      "description": "388 distinct values; most frequent `L-35-10-А-а-1`, `L-35-10-А-а-2`, `L-35-10-А-а-3`."
     },
     {
       "name": "geometry",
@@ -117,8 +117,8 @@
         "style",
         "default"
       ],
-      "file:size": 493,
-      "file:checksum": "1220201c689febe82f6c5bbfb1d91378fc0a5051cac58cfa365c9fd705226b8e4e5a",
+      "file:size": 494,
+      "file:checksum": "1220e471f74338770e12441f494ebd04161e6758d4e2e859ba7f9408ea9ec2821582",
       "description": "MapLibre style for Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -139,8 +139,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 9303,
-      "file:checksum": "1220fc6af29f57b88c6d8e906cd1038b55cd869b78cd0bf0c294d076711a92bd4fb6",
+      "file:size": 240209,
+      "file:checksum": "1220abf493a79b0aeb4da6fb23c76f6ac51d643e59bdbf6c8b84296710d610ac5d41",
       "description": "Geographic grid 1:10 000, Gauss–Krüger GK42, VISHAGI as PMTiles vector tiles in Web Mercator, for map display."
     },
     "caroiaj_caroiaj_10k_gk42_vishagi-tiles-thumbnail": {

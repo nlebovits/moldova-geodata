@@ -132,7 +132,7 @@
         "default"
       ],
       "file:size": 448,
-      "file:checksum": "1220d66b674546ea0669d9fe87b029d492b2454759acddc0ccbc40635329d7d2ec15",
+      "file:checksum": "122071099cf5afcd2408eda23d0c348179bfdac16035b4bf8d76f6bb31e21f53a6fa",
       "description": "MapLibre style for Flooding, 1% annual probability, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -153,8 +153,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 2955017,
-      "file:checksum": "1220491392dc95a157d5803a67edbaca17995ae4804f8d934bc1d0db9f8130218d45",
+      "file:size": 4271197,
+      "file:checksum": "12207c532fa6a2b213d620909ab3c52c9bad876c789a3007037708d58df8d9248899",
       "description": "Flooding, 1% annual probability as PMTiles vector tiles in Web Mercator, for map display."
     },
     "risk_all_rivers_wd_rp0100-tiles-thumbnail": {

@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../moldsilva_combaterea_daunatori_2020.pmtiles",
       "minzoom": 0,
-      "maxzoom": 9
+      "maxzoom": 13
     }
   },
   "layers": [

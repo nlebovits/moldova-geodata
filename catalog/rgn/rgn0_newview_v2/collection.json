@@ -60,17 +60,17 @@
     {
       "name": "id",
       "type": "int64",
-      "description": "5 distinct values."
+      "description": "5 distinct values; range 1 to 5."
     },
     {
       "name": "Nr. d/o",
       "type": "int64",
-      "description": "5 distinct values."
+      "description": "5 distinct values; range 1 to 5."
     },
     {
       "name": "Denumirea",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `Cheltuitorul Nou`, `Giurgiulesti`, `Otaci`."
     },
     {
       "name": "Număr de lucru",
@@ -100,27 +100,27 @@
     {
       "name": "N99",
       "type": "double",
-      "description": "5 distinct values."
+      "description": "5 distinct values; range 39,600.9 to 362,746."
     },
     {
       "name": "E99",
       "type": "double",
-      "description": "5 distinct values."
+      "description": "5 distinct values; range 152,651 to 324,569."
     },
     {
       "name": "Cota ellipsoidală",
       "type": "double",
-      "description": "5 distinct values."
+      "description": "5 distinct values; range 162.117 to 302.884."
     },
     {
       "name": "Cota Baltică  a.1977",
       "type": "double",
-      "description": "5 distinct values."
+      "description": "5 distinct values; range 133.036 to 270.211."
     },
     {
       "name": "Ordinul nivelmentului",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `II`, `II Baltică`."
     },
     {
       "name": "descriere",
@@ -182,8 +182,8 @@
         "style",
         "default"
       ],
-      "file:size": 794,
-      "file:checksum": "1220679cbfb1bb7865d8f005b691154cbe4559b572bb497730ce9749b2c5151deec9",
+      "file:size": 795,
+      "file:checksum": "1220c616eee345cdb0171db00dcc62fea0e231d4c8d570f6fd02d9e1d6f05c0532b9",
       "description": "MapLibre style for National geodetic network points, order 0, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -204,8 +204,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 2384,
-      "file:checksum": "12206198f4466289ebe5eb6a4099fd2871f65f254c75639122bc396f4bab5cf6e173",
+      "file:size": 34581,
+      "file:checksum": "12201128de3378c8b16100d1fc59d9de74153061bc8df7dfe6ed4e16bfa054254d8e",
       "description": "National geodetic network points, order 0 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "rgn_rgn0_newview_v2-tiles-thumbnail": {

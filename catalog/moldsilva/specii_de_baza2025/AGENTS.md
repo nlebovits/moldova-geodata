@@ -21,10 +21,9 @@ Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 `89,635` features extracted from `moldsilva:specii_de _baza2025` on the geodata.gov.md GeoServer over
 WFS 2.0.0 on 2026-08-16, and verified against the server's own feature count.
 
-Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**: projected, in metres, and
-the source's own system. They are not reprojected. `ST_Area` returns square metres
-directly, and a spatial predicate written against a WGS84 envelope will match
-nothing without raising an error.
+Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**, in metres, as the source
+serves them. A WGS84 envelope matches nothing and raises no error; see the
+catalog guide's [Data access](../../AGENTS.md#data-access) section to transform.
 
 ## Access
 
@@ -40,25 +39,25 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `unitatea_a` | VARCHAR | 6,802 distinct values |
-| `suprafata` | DOUBLE | 89,608 distinct values |
-| `vârsta` | BIGINT | 160 distinct values |
-| `consistent` | VARCHAR | 18 distinct values |
-| `clp` | BIGINT | 6 distinct values |
-| `lp` | VARCHAR | 40 distinct values |
-| `specia` | VARCHAR | 60 distinct values |
-| `compozitia` | VARCHAR | 20,546 distinct values |
-| `inclinarea` | BIGINT | 135 distinct values |
-| `sol` | BIGINT | 62 distinct values |
-| `eroziunea` | VARCHAR | 9 distinct values |
-| `flora` | BIGINT | 25 distinct values |
-| `tst` | BIGINT | 46 distinct values |
-| `tp` | BIGINT | 75 distinct values |
-| `litiera` | BIGINT | 7 distinct values |
+| `unitatea_a` | VARCHAR | 6,802 distinct values; most frequent `23A`, `24A`, `25A` |
+| `suprafata` | DOUBLE | 89,608 distinct values; range 6.76803e-05 to 100.187 |
+| `vârsta` | BIGINT | 160 distinct values; range 0 to 205 |
+| `consistent` | VARCHAR | 18 distinct values; most frequent `0.8`, `0.7`, `0` |
+| `clp` | BIGINT | 6 distinct values; range 0 to 5 |
+| `lp` | VARCHAR | 40 distinct values; most frequent `46`, `48`, `47` |
+| `specia` | VARCHAR | 60 distinct values; most frequent `SC`, `ST`, `GO` |
+| `compozitia` | VARCHAR | 20,546 distinct values; most frequent `0`, `SC10`, `SC9DT1` |
+| `inclinarea` | BIGINT | 135 distinct values; range 0 to 225 |
+| `sol` | BIGINT | 62 distinct values; range 0 to 9,901 |
+| `eroziunea` | VARCHAR | 9 distinct values; most frequent `S1`, `S2`, `S3` |
+| `flora` | BIGINT | 25 distinct values; range 0 to 95 |
+| `tst` | BIGINT | 46 distinct values; range 0 to 14,840 |
+| `tp` | BIGINT | 75 distinct values; range 0 to 12,426 |
+| `litiera` | BIGINT | 7 distinct values; range 0 to 6 |
 | `proprietat` | VARCHAR | A single value throughout: `Moldsilva` |
-| `up` | VARCHAR | 83 distinct values |
-| `data` | VARCHAR | 11 distinct values |
-| `denumirea` | VARCHAR | 57 distinct values |
+| `up` | VARCHAR | 83 distinct values; most frequent `RN Pădurea Domneasca`, `UP Vărzărești`, `UP Talmaza` |
+| `data` | VARCHAR | 11 distinct values; most frequent `2015-12-31Z`, `2014-12-31Z`, `2019-12-31Z` |
+| `denumirea` | VARCHAR | 57 distinct values; most frequent `Salcâm`, `Stejar pedunculat`, `Gorun` |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 
@@ -115,8 +114,29 @@ LIMIT 10;
 | `None` | 3,873 |
 | `93` | 2,514 |
 
+<!-- geometry:start -->
+## Geometry
+
+Measured over every row of the published file by `tools/measure_geometry.py`.
+
+- Types: 89,635 `POLYGON`.
+- Extent (EPSG:4026): x 69,339 to 333,395 m, y 37,096 to 372,289 m (264.1 × 335.2 km).
+- Polygon area: median 15,951 m², range 1 m² to 1.00 km².
+<!-- geometry:end -->
+
+<!-- styles:start -->
+## Styles
+
+`styles/default.json` is the default style, converted from the publisher's
+GeoServer SLD where one exists.
+
+- `styles/age.json` colours by `vârsta`, five classes at the measured quintiles.
+<!-- styles:end -->
+
 ## Data quality
 
+- Every row has a geometry: the Parquet footer statistics record no nulls
+  in `geometry`.
 - Feature count matches the server's `resultType=hits` exactly, so nothing was
   lost to a capped WFS response.
 - `proprietat` carry one value throughout, so they cannot discriminate.
@@ -139,64 +159,15 @@ FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/moldsilva/
 GROUP BY 1 ORDER BY n DESC;
 ```
 
-Rows carrying geometry. Some layers hold null geometries, so filter before a
-spatial predicate:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
-SELECT count(*)
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/moldsilva/specii_de_baza2025/moldsilva_specii_de_baza2025.parquet')
-WHERE geometry IS NOT NULL;
-```
-
 ## Spatial filtering
 
-This file is Hilbert-ordered and carries a `bbox` struct with GeoParquet 1.1
-covering metadata. That combination makes row groups spatially coherent, so a
-bounding-box predicate lets the reader skip most of the file unread.
-
-DuckDB does not apply it for you. Writing it yourself is worth 3-7x on a spatial
-query, measured on this catalog:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
--- bbox first, then the exact test on what survives
-SELECT count(*)
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/moldsilva/specii_de_baza2025/moldsilva_specii_de_baza2025.parquet')
-WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
-  AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
-  AND ST_Within(geometry, ST_MakeEnvelope(200000, 180000, 210000, 190000));
-```
-
-Coordinates are metres, so those bounds are a 10 km box.
+The file is Hilbert-ordered and has a `bbox` covering column. Filter on `bbox`
+before the exact predicate. The query and its measured speed-up are in the
+catalog guide's [Spatial filtering](../../AGENTS.md#spatial-filtering) section.
 
 ## Related collections
 
-`cadastru/uat2` holds the 35 second-level administrative units and is the join
-target for anything aggregated by raion or municipality. Both sides are EPSG:4026,
-so a spatial join needs no transform. Prefilter on each raion's bounds so the
-expensive predicate runs on a fraction of the rows:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
-WITH units AS (
-  SELECT name, geometry,
-         ST_XMin(geometry) x0, ST_YMin(geometry) y0,
-         ST_XMax(geometry) x1, ST_YMax(geometry) y1
-  FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/uat2/cadastru_data_uat2.parquet')
-)
-SELECT u.name, count(*) AS n
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/moldsilva/specii_de_baza2025/moldsilva_specii_de_baza2025.parquet') x
-JOIN units u
-  ON x.bbox.xmin BETWEEN u.x0 AND u.x1
- AND x.bbox.ymin BETWEEN u.y0 AND u.y1
- AND ST_Within(ST_Centroid(x.geometry), u.geometry)
-GROUP BY u.name
-ORDER BY n DESC;
-```
-
-The catalog's own [AGENTS.md](../../AGENTS.md) covers the join keys and the quirks
-that apply across every collection here.
+The other collections in `moldsilva` are listed in the [subcatalog guide](../AGENTS.md).
+To aggregate by raion or municipality, join to `cadastru/uat2`, which is also
+EPSG:4026. The bbox-prefiltered join is in the catalog guide's
+[Joins](../../AGENTS.md#joins) section.

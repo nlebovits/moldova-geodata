@@ -60,12 +60,12 @@
     {
       "name": "codcadastral",
       "type": "double",
-      "description": "21,374 distinct values."
+      "description": "21,374 distinct values; range 100,101 to 9.63632e+06."
     },
     {
       "name": "codcolect",
       "type": "int64",
-      "description": "10 distinct values."
+      "description": "10 distinct values; range 0 to 808."
     },
     {
       "name": "mi_style",
@@ -75,7 +75,7 @@
     {
       "name": "tco",
       "type": "double",
-      "description": "41 distinct values."
+      "description": "41 distinct values; range 100 to 9,603."
     },
     {
       "name": "registerdate",
@@ -85,7 +85,7 @@
     {
       "name": "username",
       "type": "string",
-      "description": "13 distinct values."
+      "description": "13 distinct values; most frequent `USBABALICIA`, `EFREMENCO`, `USBARACP`."
     },
     {
       "name": "lastchangedate",
@@ -95,7 +95,7 @@
     {
       "name": "lastchangeuser",
       "type": "string",
-      "description": "7 distinct values."
+      "description": "7 distinct values; most frequent `USISACL`, `EFREMENCO`, `USBABALICIA`."
     },
     {
       "name": "canmodifiyuser",
@@ -105,7 +105,7 @@
     {
       "name": "approved_status",
       "type": "int64",
-      "description": "2 distinct values."
+      "description": "2 distinct values; range 1 to 2."
     },
     {
       "name": "approved_date",
@@ -115,7 +115,7 @@
     {
       "name": "approved_user",
       "type": "string",
-      "description": "3 distinct values."
+      "description": "3 distinct values; most frequent `USISACL`, `EFREMENCO`, `EFREMENCON`."
     },
     {
       "name": "geometry",
@@ -204,7 +204,7 @@
         "default"
       ],
       "file:size": 1001,
-      "file:checksum": "12201ba8401d47c963ed64af0839303303a6fd6831c331ad5400f1e73931ece43d09",
+      "file:checksum": "1220e576d17514f2efe07ea45b1dd42f963063448827a1ea04fe8b83ca9000a8898b",
       "description": "MapLibre style for Cadastral sectors, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -225,8 +225,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 8223996,
-      "file:checksum": "1220d1000e67dae0145340a3139a158ae360484c09f1f28e55d84f1282ed156a11a0",
+      "file:size": 20315836,
+      "file:checksum": "1220385a29b2bf7a67347357fdd4b317b4bfd539936d96867aec9f137aaf5c42ed1a",
       "description": "Cadastral sectors as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_sector_cadastral-tiles-thumbnail": {

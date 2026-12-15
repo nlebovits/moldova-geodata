@@ -173,8 +173,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1000575,
-      "file:checksum": "1220a153e77bd695e2a93657c5ee0ebb551292fa3013e0a1989bb2350c31f1459ccb",
+      "file:size": 4287500,
+      "file:checksum": "1220c33cf2a48d42aa8a6aea4e24cf4b3138815a429a69835dc4f974c523b0bc3d09",
       "description": "ATU-1 (towns, communes and villages) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_uat1-tiles-thumbnail": {
@@ -196,8 +196,8 @@
         "style",
         "default"
       ],
-      "file:size": 486,
-      "file:checksum": "1220ead2ca7d8723f379a045ab878932799d34972c79b634a4202f6a5eea6a2634ee",
+      "file:size": 487,
+      "file:checksum": "1220cab99fbe2ffbefe531b2ffc1a96b40b1c225cefad9fbc5e8e484b6c4026bca6d",
       "description": "MapLibre style for ATU-1 (towns, communes and villages), converted from the publisher's GeoServer SLD where one exists."
     }
   },

@@ -60,22 +60,22 @@
     {
       "name": "objectid",
       "type": "int64",
-      "description": "19 distinct values."
+      "description": "19 distinct values; range 1 to 19."
     },
     {
       "name": "river",
       "type": "string",
-      "description": "19 distinct values."
+      "description": "19 distinct values; most frequent `Bic`, `Botna`, `Calmatui`."
     },
     {
       "name": "shape_length",
       "type": "double",
-      "description": "19 distinct values."
+      "description": "19 distinct values; range 89,420.8 to 3.09338e+06."
     },
     {
       "name": "shape_area",
       "type": "double",
-      "description": "19 distinct values."
+      "description": "19 distinct values; range 5.40006e+06 to 1.04855e+09."
     },
     {
       "name": "geometry",
@@ -133,7 +133,7 @@
         "default"
       ],
       "file:size": 448,
-      "file:checksum": "1220a58b224ecf0d5f206a79a49387536906bf4f1426c5315c00a6a76b682a687804",
+      "file:checksum": "1220b824b443f1ad5cbefb3c184abcda374f1f3d518fa7eb18e792c480509b90c065",
       "description": "MapLibre style for Flooding, 0.5% annual probability, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -154,8 +154,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 2743195,
-      "file:checksum": "1220b61668686f0f15632eb2ea945729362608bdd78d2fcbf8102eb6dbca0d924c2c",
+      "file:size": 3975978,
+      "file:checksum": "1220abd718d900bcf8e4e516932dad68fc1f45ad937eaeadc349881a01fb0fdc4b44",
       "description": "Flooding, 0.5% annual probability as PMTiles vector tiles in Web Mercator, for map display."
     },
     "risk_all_rivers_wd_rp0200-tiles-thumbnail": {

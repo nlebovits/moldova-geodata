@@ -120,7 +120,7 @@
         "default"
       ],
       "file:size": 2413,
-      "file:checksum": "12207d61e509cf55fbf05e4009edd46aae574d82cbc857a6d29b5f38581891c5225a",
+      "file:checksum": "12202d1c02fa26e208881bf441b168290f3221d13a7cea124be86de844f15ba6e46a",
       "description": "MapLibre style for Map 1:50 000: Road (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -141,8 +141,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 15191585,
-      "file:checksum": "12209a30084d169a032357484dc9a84ba686e278bad59f181ff1deb8d7805017bdef",
+      "file:size": 30675236,
+      "file:checksum": "12201379ac7eb1dbc0d39489dfab24ec8fde327cf6e0a3161a672b686db6d9972043",
       "description": "Map 1:50 000: Road (line) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_road_line-tiles-thumbnail": {

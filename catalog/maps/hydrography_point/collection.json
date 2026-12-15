@@ -119,8 +119,8 @@
         "style",
         "default"
       ],
-      "file:size": 1401,
-      "file:checksum": "12207b934e374640b76770c842d5adf08884a9978bf6d768c627de9d1107901f9093",
+      "file:size": 1402,
+      "file:checksum": "1220cc0163c2637056cbdf99e64f12b01b2bbf0b0dfb43600fc9905906e6d1423156",
       "description": "MapLibre style for Map 1:50 000: Hydrography (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -141,8 +141,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 40992,
-      "file:checksum": "12205f8a678080f69475e248dca2e4d6af12e171de581c56a52a3bbfd5c117a12257",
+      "file:size": 533659,
+      "file:checksum": "1220bae4a4ff83c9b0fe90e048741ad07be7e931c36c949f1cd47f1c54d9ff3edaab",
       "description": "Map 1:50 000: Hydrography (point) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_hydrography_point-tiles-thumbnail": {

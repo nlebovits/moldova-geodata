@@ -62,12 +62,12 @@
     {
       "name": "name",
       "type": "string",
-      "description": "8 distinct values."
+      "description": "8 distinct values; most frequent `Днестр`, `Прут`, `L. acml. Dubăsari`."
     },
     {
       "name": "name_rum",
       "type": "string",
-      "description": "9 distinct values."
+      "description": "9 distinct values; most frequent `Nistru`, `Prut`, `Iagorlîc`."
     },
     {
       "name": "geometry",
@@ -134,8 +134,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1094531,
-      "file:checksum": "12208c7e23bca56a13b00c44b1cb1ecff3bfb53d4cf41f4e71dbdc272a58c7c3e0be",
+      "file:size": 2470596,
+      "file:checksum": "12202149922c44c53ebdcbceb3506dc724b00454486cf1c8ec62efb209de82c8af6f",
       "description": "Map 1:50 000: Hydrography (polygon) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_hydrography_polygon-tiles-thumbnail": {
@@ -158,7 +158,7 @@
         "default"
       ],
       "file:size": 505,
-      "file:checksum": "1220b145a9841f03f6701252097bd059a682fec9a991538c411894af12f1f7667db0",
+      "file:checksum": "12205f69364ce731c9bb82308634d5da33c49c1b7bfc23a19043d003758e244c8856",
       "description": "MapLibre style for Map 1:50 000: Hydrography (polygon), converted from the publisher's GeoServer SLD where one exists."
     }
   },

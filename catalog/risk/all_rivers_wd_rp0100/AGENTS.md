@@ -56,6 +56,16 @@ ORDER BY km2 DESC;
 Note `Lea_Balea`, which carries an underscore where the other names do not.
 That is the source's spelling and is preserved.
 
+<!-- geometry:start -->
+## Geometry
+
+Measured over every row of the published file by `tools/measure_geometry.py`.
+
+- Types: 19 `MULTIPOLYGON`.
+- Extent (EPSG:4026): x 68,427 to 344,380 m, y 36,413 to 373,222 m (276.0 × 336.8 km).
+- Polygon area: median 12.80 km², range 4.99 km² to 1,022.93 km².
+<!-- geometry:end -->
+
 ## Data quality
 
 - **Nineteen rows, one per river system.** Each polygon is the whole modelled

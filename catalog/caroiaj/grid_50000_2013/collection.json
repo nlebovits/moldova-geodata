@@ -59,27 +59,27 @@
     {
       "name": "objectid",
       "type": "int64",
-      "description": "71 distinct values."
+      "description": "71 distinct values; range 1 to 71."
     },
     {
       "name": "sheet_id",
       "type": "string",
-      "description": "71 distinct values."
+      "description": "71 distinct values; most frequent `L-35-02-2-B`, `L-35-02-2-D`, `L-35-02-3-A`."
     },
     {
       "name": "name",
       "type": "string",
-      "description": "70 distinct values."
+      "description": "70 distinct values; most frequent `COPCEAC`, `ANENII NOI`, `BASARABEASCA`."
     },
     {
       "name": "shape_leng",
       "type": "double",
-      "description": "67 distinct values."
+      "description": "67 distinct values; range 104,946 to 107,765."
     },
     {
       "name": "shape_area",
       "type": "double",
-      "description": "67 distinct values."
+      "description": "67 distinct values; range 6.85938e+08 to 7.25132e+08."
     },
     {
       "name": "geometry",
@@ -136,8 +136,8 @@
         "style",
         "default"
       ],
-      "file:size": 931,
-      "file:checksum": "122086f0e51429543be25f2ba53140ad414f25c43fb493cd462e7367f4559ec0a0bb",
+      "file:size": 932,
+      "file:checksum": "1220d58933fb620f975542ef1e7d962973b377e5e947adc0fbf53486291047da76cc",
       "description": "MapLibre style for Grid 1:50 000, 2013, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -158,8 +158,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 8798,
-      "file:checksum": "1220932bd3eeabc3feb9e47b22440a78ca04e95ddc7147b67ba89ab8f3c90bccd00b",
+      "file:size": 294480,
+      "file:checksum": "122074672552f19a4c6bb23604a1dd3f33fb93750169d1c8f4c414f6e8bc744208a7",
       "description": "Grid 1:50 000, 2013 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "caroiaj_caroiaj_50000_2013-tiles-thumbnail": {

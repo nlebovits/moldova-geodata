@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../moldsilva_hotarul_fondului_silvic_de_stat_corectat.pmtiles",
       "minzoom": 0,
-      "maxzoom": 10
+      "maxzoom": 13
     }
   },
   "layers": [

@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../rgn_rgn1_newview_v2.pmtiles",
       "minzoom": 0,
-      "maxzoom": 1
+      "maxzoom": 13
     }
   },
   "layers": [

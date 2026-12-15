@@ -15,3 +15,14 @@
 **RU.** Используйте полный идентификатор `primaria-chisinau/<коллекция>` и относительные ссылки документов STAC. Не считайте имя листа уникальным вне этого подкаталога.
 
 **EN.** Use the full `primaria-chisinau/<collection>` identifier and follow relative links in the STAC documents. Do not assume a leaf name is unique outside this subcatalog.
+
+<!-- collections:start -->
+## Colecții / Коллекции / Collections
+
+Row counts come from each collection's `table:row_count`.
+
+| Collection | Title | Rows |
+|---|---|---|
+| [`primaria-chisinau/fond_construit`](fond_construit/AGENTS.md) | Primaria Chisinau Fond Construit | 630 |
+| [`primaria-chisinau/nucleul_istoric`](nucleul_istoric/AGENTS.md) | Nucleul Istoric mun. Chisinau | 1 |
+<!-- collections:end -->

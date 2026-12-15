@@ -33,10 +33,15 @@ CATALOG = ROOT / "catalog"
 BASE = "https://data.source.coop/nlebovits/moldova-geodata/"
 
 
-def header_zooms(url: str) -> tuple[int, int]:
-    req = urllib.request.Request(url, headers={"Range": "bytes=0-126"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        head = r.read(127)
+def header_zooms(url: str, local: Path) -> tuple[int, int]:
+    # A local archive (for example one just rebuilt by tools/retile.py and not
+    # yet published) is what the style will be published beside, so it wins.
+    if local.is_file():
+        head = local.read_bytes()[:127]
+    else:
+        req = urllib.request.Request(url, headers={"Range": "bytes=0-126"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            head = r.read(127)
     if head[:7] != b"PMTiles" or head[7] != 3:
         raise SystemExit(f"{url}: not a PMTiles v3 archive")
     return head[100], head[101]
@@ -67,11 +72,13 @@ def main() -> None:
             continue
         pm_file = pm[0]["href"].removeprefix("./")
         url = f"pmtiles://../{pm_file}"
+        zooms: dict[str, tuple[int, int]] = {}
         for spath in sorted((cpath.parent / "styles").glob("*.json")):
             style = json.loads(spath.read_text())
             for src in style.get("sources", {}).values():
-                if src.get("url") != url or "maxzoom" not in src:
-                    lo, hi = header_zooms(f"{BASE}{rel}/{pm_file}")
+                lo, hi = zooms.get(pm_file) or zooms.setdefault(
+                    pm_file, header_zooms(f"{BASE}{rel}/{pm_file}", cpath.parent / pm_file))
+                if (src.get("url"), src.get("minzoom"), src.get("maxzoom")) != (url, lo, hi):
                     src.update({"type": "vector", "url": url, "minzoom": lo, "maxzoom": hi})
                     sourced += 1
             layers = style.get("layers", [])

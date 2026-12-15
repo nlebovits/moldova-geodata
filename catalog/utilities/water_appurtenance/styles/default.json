@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../utilities_water_appurtenance.pmtiles",
       "minzoom": 0,
-      "maxzoom": 11
+      "maxzoom": 13
     }
   },
   "layers": [

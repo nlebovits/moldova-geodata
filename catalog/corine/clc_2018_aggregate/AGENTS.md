@@ -62,6 +62,25 @@ The most common level 3 classes are transitional woodland-scrub (2,854),
 pastures (2,704), fruit trees and berry plantations (1,890), non-irrigated
 arable land (1,836), and complex cultivation patterns (1,623).
 
+<!-- geometry:start -->
+## Geometry
+
+Measured over every row of the published file by `tools/measure_geometry.py`.
+
+- Types: 15,962 `MULTIPOLYGON`.
+- Extent (EPSG:4026): x 67,509 to 335,575 m, y 36,354 to 373,225 m (268.1 × 336.9 km).
+- Polygon area: median 0.58 km², range 0.25 km² to 1,217.64 km².
+<!-- geometry:end -->
+
+<!-- styles:start -->
+## Styles
+
+`styles/default.json` is the default style, converted from the publisher's
+GeoServer SLD where one exists.
+
+- `styles/level-1.json` colours by `level_1`, one colour per value.
+<!-- styles:end -->
+
 ## Data quality
 
 - **Only 23 of the CLC nomenclature's 44 classes occur in Moldova.** The

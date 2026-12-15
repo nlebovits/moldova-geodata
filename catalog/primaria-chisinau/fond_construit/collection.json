@@ -59,42 +59,42 @@
     {
       "name": "fid",
       "type": "int64",
-      "description": "630 distinct values."
+      "description": "630 distinct values; range 70 to 17,604."
     },
     {
       "name": "codcadastr",
       "type": "string",
-      "description": "309 distinct values."
+      "description": "309 distinct values; most frequent `01002080175.02`, `01002080175.01`, `01002080159.01`."
     },
     {
       "name": "nr_constru",
       "type": "double",
-      "description": "18 distinct values."
+      "description": "18 distinct values; range 1 to 18."
     },
     {
       "name": "aria",
       "type": "string",
-      "description": "213 distinct values."
+      "description": "213 distinct values; most frequent `267 m2`, `193 m2`, `418 m2`."
     },
     {
       "name": "perioada",
       "type": "string",
-      "description": "4 distinct values."
+      "description": "4 distinct values; most frequent `post 91`, `ante 44`, `44-91`."
     },
     {
       "name": "nivele_supraterane",
       "type": "int64",
-      "description": "13 distinct values."
+      "description": "13 distinct values; range 0 to 24."
     },
     {
       "name": "nivele_subterane",
       "type": "int64",
-      "description": "2 distinct values."
+      "description": "2 distinct values; range 0 to 1."
     },
     {
       "name": "tip_acoperis",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `acoperis in pante`, `incert`, `terasat`."
     },
     {
       "name": "amplasament_parcela",
@@ -104,37 +104,37 @@
     {
       "name": "functie",
       "type": "string",
-      "description": "12 distinct values."
+      "description": "12 distinct values; most frequent `incertă`, `rezidențială`, `auxiliară`."
     },
     {
       "name": "apartenenta_stilistica",
       "type": "string",
-      "description": "8 distinct values."
+      "description": "8 distinct values; most frequent `Eclectic`, `Incert`, `Realism socialist`."
     },
     {
       "name": "valoare_accent",
       "type": "string",
-      "description": "3 distinct values."
+      "description": "3 distinct values; most frequent `nu`, `arhitectural`, `urbanistic`."
     },
     {
       "name": "calitati_imateriale",
       "type": "string",
-      "description": "3 distinct values."
+      "description": "3 distinct values; most frequent ``, `Modificat`, `Placa comemorativa`."
     },
     {
       "name": "integrare_context",
       "type": "string",
-      "description": "4 distinct values."
+      "description": "4 distinct values; most frequent `Neutră în raport cu contextul`, `Incert`, `Reper în raport cu contextul`."
     },
     {
       "name": "terenul_monumentului",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `ложь`, `истина`."
     },
     {
       "name": "sursa",
       "type": "string",
-      "description": "3 distinct values."
+      "description": "3 distinct values; most frequent `cadastru`, `topo500`, `investigatii teren`."
     },
     {
       "name": "lastmodifieddatetime",
@@ -144,17 +144,17 @@
     {
       "name": "stare_generala",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `exista`, `demolat`."
     },
     {
       "name": "stare_acoperis",
       "type": "string",
-      "description": "4 distinct values."
+      "description": "4 distinct values; most frequent `Incert`, `Autentic`, `Mutilat`."
     },
     {
       "name": "stare_fatade",
       "type": "string",
-      "description": "4 distinct values."
+      "description": "4 distinct values; most frequent `Incert`, `Mutilat`, `Degradat`."
     },
     {
       "name": "note",
@@ -164,17 +164,17 @@
     {
       "name": "componenta_artistica",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `ложь`, `истина`."
     },
     {
       "name": "imprejmuire",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `ложь`, `истина`."
     },
     {
       "name": "uuid",
       "type": "string",
-      "description": "563 distinct values."
+      "description": "563 distinct values; most frequent `bf404604-0d22-4edd-b078-b181b6`, `2296b47c-2f1c-4275-a9c6-897ce0`, `277579d9-dca5-4074-b051-ddae5c`."
     },
     {
       "name": "zona_urbana",

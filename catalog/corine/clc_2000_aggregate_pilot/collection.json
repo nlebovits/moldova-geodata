@@ -60,7 +60,7 @@
     {
       "name": "id",
       "type": "int64",
-      "description": "1,838 distinct values."
+      "description": "1,838 distinct values; range 1 to 1,838."
     },
     {
       "name": "code",
@@ -70,17 +70,17 @@
     {
       "name": "level_1",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `AGRICULTURAL AREAS`, `FOREST AND SEMI-NATURAL AREAS`, `ARTIFICIAL SURFACES`."
     },
     {
       "name": "level_2",
       "type": "string",
-      "description": "13 distinct values."
+      "description": "13 distinct values; most frequent `Permanent crops`, `Heterogeneous agricultural areas`, `Scrub and/or herbaceous associations`."
     },
     {
       "name": "level_3",
       "type": "string",
-      "description": "18 distinct values."
+      "description": "18 distinct values; most frequent `Fruit trees and berry plantations`, `Non-irrigated arable land`, `Vineyards`."
     },
     {
       "name": "geometry",
@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1224,
-      "file:checksum": "1220c9098b56db70d89f4f2b12740019748920a78cc69da62b9d5818bcd8992be3d1",
+      "file:size": 1225,
+      "file:checksum": "1220f228041c5647f9b98c36a148f34688069143a71ae14a43c93574b142c06cae3a",
       "description": "MapLibre style for Corine Land Cover 2000 Pilot, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -159,8 +159,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 579068,
-      "file:checksum": "1220476ed0f9b3da38513048d15308a85f38543d35d65d4305807d0cfaee63ded79d",
+      "file:size": 2077352,
+      "file:checksum": "1220a180d28e1a12261369de953e73882d4c964c95efcf87c362d5c9d89142477a44",
       "description": "Corine Land Cover 2000 Pilot as PMTiles vector tiles in Web Mercator, for map display."
     },
     "corine_clc_2000_aggregate_pilot-tiles-thumbnail": {
@@ -173,6 +173,17 @@
       "file:size": 216585,
       "file:checksum": "122036cda7afe679c2ddd0d1fba52fbb2f800fe8bd731ac29575efca4ece65684c7b",
       "description": "Preview image of Corine Land Cover 2000 Pilot, rendered with the default style."
+    },
+    "styles/level-1": {
+      "href": "./styles/level-1.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "CORINE level-1 class",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Corine Land Cover 2000 Pilot by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1836,
+      "file:checksum": "1220fcec2cc05cf1dea546d70f43d95bbbc84f899cb51887a72d11ec16609d6ba0c1"
     }
   },
   "portolan:styles": [

@@ -59,77 +59,77 @@
     {
       "name": "unitatea_a",
       "type": "string",
-      "description": "6,802 distinct values."
+      "description": "6,802 distinct values; most frequent `23A`, `24A`, `25A`."
     },
     {
       "name": "suprafata",
       "type": "double",
-      "description": "89,608 distinct values."
+      "description": "89,608 distinct values; range 6.76803e-05 to 100.187."
     },
     {
       "name": "vârsta",
       "type": "int64",
-      "description": "160 distinct values."
+      "description": "160 distinct values; range 0 to 205."
     },
     {
       "name": "consistent",
       "type": "string",
-      "description": "18 distinct values."
+      "description": "18 distinct values; most frequent `0.8`, `0.7`, `0`."
     },
     {
       "name": "clp",
       "type": "int64",
-      "description": "6 distinct values."
+      "description": "6 distinct values; range 0 to 5."
     },
     {
       "name": "lp",
       "type": "string",
-      "description": "40 distinct values."
+      "description": "40 distinct values; most frequent `46`, `48`, `47`."
     },
     {
       "name": "specia",
       "type": "string",
-      "description": "60 distinct values."
+      "description": "60 distinct values; most frequent `SC`, `ST`, `GO`."
     },
     {
       "name": "compozitia",
       "type": "string",
-      "description": "20,546 distinct values."
+      "description": "20,546 distinct values; most frequent `0`, `SC10`, `SC9DT1`."
     },
     {
       "name": "inclinarea",
       "type": "int64",
-      "description": "135 distinct values."
+      "description": "135 distinct values; range 0 to 225."
     },
     {
       "name": "sol",
       "type": "int64",
-      "description": "62 distinct values."
+      "description": "62 distinct values; range 0 to 9,901."
     },
     {
       "name": "eroziunea",
       "type": "string",
-      "description": "9 distinct values."
+      "description": "9 distinct values; most frequent `S1`, `S2`, `S3`."
     },
     {
       "name": "flora",
       "type": "int64",
-      "description": "25 distinct values."
+      "description": "25 distinct values; range 0 to 95."
     },
     {
       "name": "tst",
       "type": "int64",
-      "description": "46 distinct values."
+      "description": "46 distinct values; range 0 to 14,840."
     },
     {
       "name": "tp",
       "type": "int64",
-      "description": "75 distinct values."
+      "description": "75 distinct values; range 0 to 12,426."
     },
     {
       "name": "litiera",
       "type": "int64",
-      "description": "7 distinct values."
+      "description": "7 distinct values; range 0 to 6."
     },
     {
       "name": "proprietat",
@@ -139,17 +139,17 @@
     {
       "name": "up",
       "type": "string",
-      "description": "83 distinct values."
+      "description": "83 distinct values; most frequent `RN Pădurea Domneasca`, `UP Vărzărești`, `UP Talmaza`."
     },
     {
       "name": "data",
       "type": "string",
-      "description": "11 distinct values."
+      "description": "11 distinct values; most frequent `2015-12-31Z`, `2014-12-31Z`, `2019-12-31Z`."
     },
     {
       "name": "denumirea",
       "type": "string",
-      "description": "57 distinct values."
+      "description": "57 distinct values; most frequent `Salcâm`, `Stejar pedunculat`, `Gorun`."
     },
     {
       "name": "geometry",
@@ -207,7 +207,7 @@
         "default"
       ],
       "file:size": 3367,
-      "file:checksum": "12206f85a5feef243d586ea542a33878c5a5eaaa78fd6073790a88b46eddf1a0792b",
+      "file:checksum": "1220bba99209d00fa40b819cf975bd4e9e4bef42262f8a6144ac725b240fb8ec0d7a",
       "description": "MapLibre style for Principal tree species, 2025, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -228,8 +228,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 25356601,
-      "file:checksum": "1220cd7cdb927d0595de45513eedb25652945d3db4f1f728b479d147260944564c7f",
+      "file:size": 41788524,
+      "file:checksum": "1220977ff12aefba244441e4c2637c39ff11e720b0d11db2eef22afb2e32256b492b",
       "description": "Principal tree species, 2025 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "moldsilva_specii_de_baza2025-tiles-thumbnail": {
@@ -242,6 +242,17 @@
       "file:size": 106554,
       "file:checksum": "1220f888492193c6d56b33169cb3565427056e741a880f2ed081d3c21bf264199397",
       "description": "Preview image of Principal tree species, 2025, rendered with the default style."
+    },
+    "styles/age": {
+      "href": "./styles/age.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Stand age (vârsta)",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring specii_de _baza2025 by `vârsta`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
+      "file:size": 2332,
+      "file:checksum": "1220c8d34897787fa3137373ccb8f6315b097c69bf5948c393e2e9b4f1acaaf1238d"
     }
   },
   "portolan:styles": [

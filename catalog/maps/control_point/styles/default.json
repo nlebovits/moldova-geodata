@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../maps_control_point.pmtiles",
       "minzoom": 0,
-      "maxzoom": 3
+      "maxzoom": 13
     }
   },
   "layers": [

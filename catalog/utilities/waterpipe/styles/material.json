@@ -1,0 +1,91 @@
+{
+  "version": 8,
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../utilities_waterpipe.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "utilities_waterpipe",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "pipeMaterialType"
+          ],
+          "PE",
+          "#0072B2",
+          "steel",
+          "#D55E00",
+          "castIron",
+          "#009E73",
+          "PVC",
+          "#CC79A7",
+          "asbestos",
+          "#E69F00",
+          "compositeConcrete",
+          "#56B4E9",
+          "concrete",
+          "#000000",
+          "#b0b0b0"
+        ],
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          1,
+          16,
+          4
+        ]
+      }
+    }
+  ],
+  "name": "WaterPipe: Pipe material",
+  "metadata": {
+    "portolan:column": "pipeMaterialType",
+    "portolan:classification": "categorical",
+    "portolan:classes": [
+      {
+        "value": "PE",
+        "color": "#0072B2"
+      },
+      {
+        "value": "steel",
+        "color": "#D55E00"
+      },
+      {
+        "value": "castIron",
+        "color": "#009E73"
+      },
+      {
+        "value": "PVC",
+        "color": "#CC79A7"
+      },
+      {
+        "value": "asbestos",
+        "color": "#E69F00"
+      },
+      {
+        "value": "compositeConcrete",
+        "color": "#56B4E9"
+      },
+      {
+        "value": "concrete",
+        "color": "#000000"
+      }
+    ]
+  }
+}

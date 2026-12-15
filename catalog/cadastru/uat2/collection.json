@@ -168,8 +168,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 187994,
-      "file:checksum": "12204c7e556f4209b66c7115ad3b8d84e5990d5436ec63f276573998875fda949516",
+      "file:size": 1095063,
+      "file:checksum": "1220c9be8f88b82e738622574ee8c240891fae789a367ee774706b54da0cb6abf82e",
       "description": "ATU-2 (raions and municipalities) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_uat2-tiles-thumbnail": {
@@ -191,8 +191,8 @@
         "style",
         "default"
       ],
-      "file:size": 486,
-      "file:checksum": "1220cd2a30698d50f004d843e9877d1489c8ee9c45a3bbca520ebb1db09eeba66422",
+      "file:size": 487,
+      "file:checksum": "1220215fb5d76c6962fb1aac1a8d38fd786548fbcb57efd035b7accdc805c52eb728",
       "description": "MapLibre style for ATU-2 (raions and municipalities), converted from the publisher's GeoServer SLD where one exists."
     }
   },

@@ -62,7 +62,7 @@
     {
       "name": "text",
       "type": "string",
-      "description": "10 distinct values."
+      "description": "10 distinct values; most frequent `ns.`, `arg.`, `ptr.`."
     },
     {
       "name": "geometry",
@@ -120,7 +120,7 @@
         "default"
       ],
       "file:size": 2121,
-      "file:checksum": "12204c739e374ff28f1c969e3f1ca9e1b4309a2d0729a2f6650d646d35470cae360e",
+      "file:checksum": "1220896b5a9a9b920f045a05239ea28340ff73f3db3c2fa45f16974f1fe76f97a2e4",
       "description": "MapLibre style for Map 1:50 000: Construction (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -141,8 +141,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 770635,
-      "file:checksum": "12201b22db0d92db9295baec4ae4a7a6040ad2fcd345c320d4f1e0438f72ca0d7ed0",
+      "file:size": 1914016,
+      "file:checksum": "122081aec86450ee92aa7f51a4300c0eb13c9044a4bc28b09578e830c2ecb1725b2b",
       "description": "Map 1:50 000: Construction (line) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_construction_line-tiles-thumbnail": {

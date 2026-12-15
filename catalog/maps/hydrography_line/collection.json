@@ -62,7 +62,7 @@
     {
       "name": "name",
       "type": "string",
-      "description": "13 distinct values."
+      "description": "13 distinct values; most frequent `Белоч`, `Одая`, `Каменка`."
     },
     {
       "name": "name_rum",
@@ -125,7 +125,7 @@
         "default"
       ],
       "file:size": 2961,
-      "file:checksum": "12202e59695cbac309ccf4839b294a1a72a3f7be5d0a41b4049d4e4de41a0f6a9f70",
+      "file:checksum": "1220ec682f101de4f6fca425e70946a7ffce5c8fad127437d1da734b4c2e4916224d",
       "description": "MapLibre style for Map 1:50 000: Hydrography (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -146,8 +146,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1794027,
-      "file:checksum": "12207f71de4159d8418decf16a3cac65172c9ecad3ac49b6d9b1e603d5cdcec43530",
+      "file:size": 4344834,
+      "file:checksum": "1220b9da94a337acbd75965ae669d6e3d68551d21eec9e7c9ea049b65c58a915a636",
       "description": "Map 1:50 000: Hydrography (line) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_hydrography_line-tiles-thumbnail": {

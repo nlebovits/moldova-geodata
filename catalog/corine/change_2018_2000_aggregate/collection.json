@@ -60,7 +60,7 @@
     {
       "name": "id",
       "type": "int64",
-      "description": "4,867 distinct values."
+      "description": "4,867 distinct values; range 1 to 4,867."
     },
     {
       "name": "code",
@@ -70,17 +70,17 @@
     {
       "name": "level_1",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `AGRICULTURAL AREAS`, `FOREST AND SEMI-NATURAL AREAS`, `WATER BODIES`."
     },
     {
       "name": "level_2",
       "type": "string",
-      "description": "11 distinct values."
+      "description": "11 distinct values; most frequent `Arable land`, `Permanent crops`, `Scrub and/or herbaceous associations`."
     },
     {
       "name": "level_3",
       "type": "string",
-      "description": "15 distinct values."
+      "description": "15 distinct values; most frequent `Non-irrigated arable land`, `Fruit trees and berry plantations`, `Transitional woodland-scrub`."
     },
     {
       "name": "geometry",
@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1120,
-      "file:checksum": "1220a80b65793d8d739d85ac69c7afbfdcbbf0cb42fa06c38fe6377d4e25bb4a95c7",
+      "file:size": 1121,
+      "file:checksum": "1220f07577a02aebf160740137cd5ee778cd17355332fed117136fc00c02ddee8eeb",
       "description": "MapLibre style for Land cover change 2000-2018, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -159,8 +159,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 768589,
-      "file:checksum": "1220026c13a35348b8f6d9b45e672d95a48f83f1c2e4e80ff17e4764a57119d662cd",
+      "file:size": 3158409,
+      "file:checksum": "12208fcdf25dc95ee69d640094a5605a5a1972cff6407612b7d071857b8d39eadd42",
       "description": "Land cover change 2000-2018 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "corine_change_2018_2000_aggregate-tiles-thumbnail": {
@@ -173,6 +173,17 @@
       "file:size": 106215,
       "file:checksum": "1220d109eedf03d785bb38ffaa356903717215e963ccf3cb77142386c0822b149b68",
       "description": "Preview image of Land cover change 2000-2018, rendered with the default style."
+    },
+    "styles/level-1": {
+      "href": "./styles/level-1.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "CORINE level-1 class",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Corine Change 2018 2000 Aggregate by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1847,
+      "file:checksum": "122055f4e2f86422284d074e423f3cf50ab6f4c61acb37902853bea4050aff967443"
     }
   },
   "portolan:styles": [

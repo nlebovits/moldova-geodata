@@ -60,12 +60,12 @@
     {
       "name": "intreprinderea_silvica",
       "type": "string",
-      "description": "24 distinct values."
+      "description": "24 distinct values; most frequent `Tighina`, `Hincesti-Silva`, `Silva-Centru Ungheni`."
     },
     {
       "name": "trupul",
       "type": "string",
-      "description": "3,143 distinct values."
+      "description": "3,143 distinct values; most frequent `TR. La Iaz`, `Tr. La Iaz`, `Tr. Ponoare`."
     },
     {
       "name": "proprietate",
@@ -75,7 +75,7 @@
     {
       "name": "suprafata",
       "type": "string",
-      "description": "2,895 distinct values."
+      "description": "2,895 distinct values; most frequent `1 ha`, `12 ha`, `7.7 ha`."
     },
     {
       "name": "geometry",
@@ -133,7 +133,7 @@
         "default"
       ],
       "file:size": 2169,
-      "file:checksum": "122000c1492ddea7542aab14e4fea6620809a742adfc9ce8b310d6d12b9ea82111fa",
+      "file:checksum": "12203d74d99e66c8d800b5275ceee6063e8e0dab63acb6811f553b87ba7ceb039d88",
       "description": "MapLibre style for Forest fund (ICAS), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -154,8 +154,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1602359,
-      "file:checksum": "1220876c6b01c2c968525f0e275d6f07e6128f1f0ef2f9a882374c92b6f221aba6e5",
+      "file:size": 4400065,
+      "file:checksum": "1220f77d133cf0e735886d7361aa981e3ed98466d7038fc01b04df969e31c752692d",
       "description": "Forest fund (ICAS) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "moldsilva_fondul_silvic-tiles-thumbnail": {

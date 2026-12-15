@@ -57,6 +57,15 @@ municipality, `sat.` for village, `or.` for town, `str.` for street. The
 source does not publish this as a schema — it is a pattern observed across the
 data, so parse defensively and expect exceptions.
 
+<!-- geometry:start -->
+## Geometry
+
+Measured over every row of the published file by `tools/measure_geometry.py`.
+
+- Types: 855,851 `POINT`.
+- Extent (EPSG:4026): x 72,738 to 332,309 m, y 37,213 to 372,064 m (259.6 × 334.9 km).
+<!-- geometry:end -->
+
 ## Data quality
 
 - **There is no separate street or locality column.** Splitting `gfullname` is

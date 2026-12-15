@@ -65,7 +65,7 @@
     {
       "name": "manholeType",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `manhole`, `handhole`."
     },
     {
       "name": "manholeCoverOpeningType",
@@ -163,7 +163,7 @@
         "default"
       ],
       "file:size": 480,
-      "file:checksum": "1220cd9a8a7e45d6eb4802030c4dced61e32d57c4cc2b05c803953ac1d112f0b3044",
+      "file:checksum": "1220c7f1f8059b81b5456f01c359c492a1b0748334b14af55ad57b34307891b3838f",
       "description": "MapLibre style for Water Manhole, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -184,8 +184,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 59909,
-      "file:checksum": "12204ae14c100e37bd39bbc74c31a3467f2df149f8623f1d62cc311b9e7b3acb93fd",
+      "file:size": 134509,
+      "file:checksum": "12204b17cee19e302b34aee22133730b06d6df441240f76d1f67ea02deae4bc5b11b",
       "description": "Water Manhole as PMTiles vector tiles in Web Mercator, for map display."
     },
     "utilities_watermanhole-tiles-thumbnail": {
@@ -198,6 +198,17 @@
       "file:size": 49899,
       "file:checksum": "1220ca6b356ef0e4503b826a5fbb19cde69af32db92ec42c2b64772de10ae9b87e40",
       "description": "Preview image of Water Manhole, rendered with the default style."
+    },
+    "styles/type": {
+      "href": "./styles/type.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Manhole or handhole",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Water Manhole by `manholeType`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1200,
+      "file:checksum": "1220e94465821ad09b3d7889c7e3e96034eed91733f924e23fae24febbdf18826b29"
     }
   },
   "portolan:styles": [

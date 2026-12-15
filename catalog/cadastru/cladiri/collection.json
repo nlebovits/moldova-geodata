@@ -83,7 +83,7 @@
       "description": "Per-row bounding box (xmin, ymin, xmax, ymax) in EPSG:4026, the GeoParquet 1.1 covering column. Filter on it before an exact spatial predicate."
     }
   ],
-  "portolan:total_size_bytes": 150957976,
+  "portolan:total_size_bytes": 150954998,
   "portolan:asset_count": 2,
   "portolan:styles": [
     "styles/default"

@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../caroiaj_caroiaj_mr99_retea_500_lch.pmtiles",
       "minzoom": 0,
-      "maxzoom": 8
+      "maxzoom": 13
     }
   },
   "layers": [

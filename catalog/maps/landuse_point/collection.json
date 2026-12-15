@@ -67,27 +67,27 @@
     {
       "name": "height",
       "type": "int64",
-      "description": "15 distinct values."
+      "description": "15 distinct values; range 2 to 22."
     },
     {
       "name": "width",
       "type": "string",
-      "description": "18 distinct values."
+      "description": "18 distinct values; most frequent `0,2`, `0,12`, `0,15`."
     },
     {
       "name": "distance",
       "type": "int64",
-      "description": "3 distinct values."
+      "description": "3 distinct values; range 2 to 4."
     },
     {
       "name": "species",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `дуб`, `дуб клен`, `акация`."
     },
     {
       "name": "species_rum",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `stj.`, `stj. arţ.`, `slcm.`."
     },
     {
       "name": "geometry",
@@ -144,8 +144,8 @@
         "style",
         "default"
       ],
-      "file:size": 2554,
-      "file:checksum": "1220b3d7d32baabccfe5e1da1308f5988036cab8a4e89cbb361a939fbd7092534c2c",
+      "file:size": 2555,
+      "file:checksum": "12203f4a45d9c5a4ea381a4d6d481905e4adcacddcde75b8a426a85e403fc5ea876b",
       "description": "MapLibre style for Map 1:50 000: Landuse (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -166,8 +166,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 71458,
-      "file:checksum": "12207b1b61bb97759ada79afaccf2127c04a39ec06b1de50c1145be3e2dbae8abd10",
+      "file:size": 442069,
+      "file:checksum": "1220b633f64da63af4a530c53d0ec672392c91ac48f889a704804b881a57f94d6975",
       "description": "Map 1:50 000: Landuse (point) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_landuse_point-tiles-thumbnail": {

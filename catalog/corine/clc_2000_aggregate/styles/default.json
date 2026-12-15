@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../corine_clc_2000_aggregate.pmtiles",
       "minzoom": 0,
-      "maxzoom": 9
+      "maxzoom": 13
     }
   },
   "layers": [

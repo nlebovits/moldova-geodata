@@ -46,7 +46,6 @@ TERENURI = {
     "file:size": 432481838,
     "file:checksum": "1220d0f1375f2fdb265a3605d5856831d1cd6619125172049d3f3964bc12316642d2",
 }
-TERENURI_PMTILES_SIZE = 710433421
 
 S3_BASE = "s3://us-west-2.opendata.source.coop/nlebovits/moldova-geodata/"
 HTTPS_BASE = "https://data.source.coop/nlebovits/moldova-geodata/"
@@ -128,7 +127,12 @@ def main() -> None:
         if doc["id"] == "cadastru/terenuri":
             data = doc["assets"]["cadastru_data_terenuri"]
             data.update(TERENURI)
-            doc["portolan:total_size_bytes"] = TERENURI["file:size"] + TERENURI_PMTILES_SIZE
+        # 64 of 67 collections set this to the data asset's size. Two did not:
+        # terenuri, whose data asset was the PMTiles, and cladiri, 2,978 bytes
+        # off its own data asset.
+        if doc["id"] in ("cadastru/terenuri", "cadastru/cladiri"):
+            data = next(a for a in doc["assets"].values() if "data" in a.get("roles", []))
+            doc["portolan:total_size_bytes"] = data["file:size"]
 
         glob = doc.get("partition:glob")
         if isinstance(glob, str) and glob.startswith(HTTPS_BASE):

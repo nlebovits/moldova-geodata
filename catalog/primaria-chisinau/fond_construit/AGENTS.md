@@ -22,10 +22,9 @@ the `primaria_chisinau` workspace of geodata.gov.md over WFS 2.0.0 on
 `630` features extracted from `primaria_chisinau:fond_construit` on the geodata.gov.md GeoServer over
 WFS 2.0.0 on 2026-08-16, and verified against the server's own feature count.
 
-Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**: projected, in metres, and
-the source's own system. They are not reprojected. `ST_Area` returns square metres
-directly, and a spatial predicate written against a WGS84 envelope will match
-nothing without raising an error.
+Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**, in metres, as the source
+serves them. A WGS84 envelope matches nothing and raises no error; see the
+catalog guide's [Data access](../../AGENTS.md#data-access) section to transform.
 
 ## Access
 
@@ -41,30 +40,30 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `fid` | BIGINT | 630 distinct values |
-| `codcadastr` | VARCHAR | 309 distinct values |
-| `nr_constru` | DOUBLE | 18 distinct values |
-| `aria` | VARCHAR | 213 distinct values |
-| `perioada` | VARCHAR | 4 distinct values |
-| `nivele_supraterane` | BIGINT | 13 distinct values |
-| `nivele_subterane` | BIGINT | 2 distinct values |
-| `tip_acoperis` | VARCHAR | 5 distinct values |
+| `fid` | BIGINT | 630 distinct values; range 70 to 17,604 |
+| `codcadastr` | VARCHAR | 309 distinct values; most frequent `01002080175.02`, `01002080175.01`, `01002080159.01` |
+| `nr_constru` | DOUBLE | 18 distinct values; range 1 to 18 |
+| `aria` | VARCHAR | 213 distinct values; most frequent `267 m2`, `193 m2`, `418 m2` |
+| `perioada` | VARCHAR | 4 distinct values; most frequent `post 91`, `ante 44`, `44-91` |
+| `nivele_supraterane` | BIGINT | 13 distinct values; range 0 to 24 |
+| `nivele_subterane` | BIGINT | 2 distinct values; range 0 to 1 |
+| `tip_acoperis` | VARCHAR | 5 distinct values; most frequent `acoperis in pante`, `incert`, `terasat` |
 | `amplasament_parcela` | VARCHAR | 4 distinct values |
-| `functie` | VARCHAR | 12 distinct values |
-| `apartenenta_stilistica` | VARCHAR | 8 distinct values |
-| `valoare_accent` | VARCHAR | 3 distinct values |
-| `calitati_imateriale` | VARCHAR | 3 distinct values |
-| `integrare_context` | VARCHAR | 4 distinct values |
-| `terenul_monumentului` | VARCHAR | 2 distinct values |
-| `sursa` | VARCHAR | 3 distinct values |
+| `functie` | VARCHAR | 12 distinct values; most frequent `incertă`, `rezidențială`, `auxiliară` |
+| `apartenenta_stilistica` | VARCHAR | 8 distinct values; most frequent `Eclectic`, `Incert`, `Realism socialist` |
+| `valoare_accent` | VARCHAR | 3 distinct values; most frequent `nu`, `arhitectural`, `urbanistic` |
+| `calitati_imateriale` | VARCHAR | 3 distinct values; most frequent ``, `Modificat`, `Placa comemorativa` |
+| `integrare_context` | VARCHAR | 4 distinct values; most frequent `Neutră în raport cu contextul`, `Incert`, `Reper în raport cu contextul` |
+| `terenul_monumentului` | VARCHAR | 2 distinct values; most frequent `ложь`, `истина` |
+| `sursa` | VARCHAR | 3 distinct values; most frequent `cadastru`, `topo500`, `investigatii teren` |
 | `lastmodifieddatetime` | TIMESTAMP | 82 distinct values |
-| `stare_generala` | VARCHAR | 2 distinct values |
-| `stare_acoperis` | VARCHAR | 4 distinct values |
-| `stare_fatade` | VARCHAR | 4 distinct values |
+| `stare_generala` | VARCHAR | 2 distinct values; most frequent `exista`, `demolat` |
+| `stare_acoperis` | VARCHAR | 4 distinct values; most frequent `Incert`, `Autentic`, `Mutilat` |
+| `stare_fatade` | VARCHAR | 4 distinct values; most frequent `Incert`, `Mutilat`, `Degradat` |
 | `note` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
-| `componenta_artistica` | VARCHAR | 2 distinct values |
-| `imprejmuire` | VARCHAR | 2 distinct values |
-| `uuid` | VARCHAR | 563 distinct values |
+| `componenta_artistica` | VARCHAR | 2 distinct values; most frequent `ложь`, `истина` |
+| `imprejmuire` | VARCHAR | 2 distinct values; most frequent `ложь`, `истина` |
+| `uuid` | VARCHAR | 563 distinct values; most frequent `bf404604-0d22-4edd-b078-b181b6`, `2296b47c-2f1c-4275-a9c6-897ce0`, `277579d9-dca5-4074-b051-ddae5c` |
 | `zona_urbana` | VARCHAR | A single value throughout: `None` |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
@@ -114,8 +113,20 @@ LIMIT 10;
 | `None` | 89 |
 | `1` | 26 |
 
+<!-- geometry:start -->
+## Geometry
+
+Measured over every row of the published file by `tools/measure_geometry.py`.
+
+- Types: 630 `MULTIPOLYGON`.
+- Extent (EPSG:4026): x 232,108 to 233,636 m, y 208,156 to 210,442 m (1.5 × 2.3 km).
+- Polygon area: median 43 m², range 0 m² to 4,395 m².
+<!-- geometry:end -->
+
 ## Data quality
 
+- Every row has a geometry: the Parquet footer statistics record no nulls
+  in `geometry`.
 - Feature count matches the server's `resultType=hits` exactly, so nothing was
   lost to a capped WFS response.
 - `note` are empty in every row. The source publishes the columns and no
@@ -140,64 +151,15 @@ FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/primaria-c
 GROUP BY 1 ORDER BY n DESC;
 ```
 
-Rows carrying geometry. Some layers hold null geometries, so filter before a
-spatial predicate:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
-SELECT count(*)
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/primaria-chisinau/fond_construit/primaria_chisinau_fond_construit.parquet')
-WHERE geometry IS NOT NULL;
-```
-
 ## Spatial filtering
 
-This file is Hilbert-ordered and carries a `bbox` struct with GeoParquet 1.1
-covering metadata. That combination makes row groups spatially coherent, so a
-bounding-box predicate lets the reader skip most of the file unread.
-
-DuckDB does not apply it for you. Writing it yourself is worth 3-7x on a spatial
-query, measured on this catalog:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
--- bbox first, then the exact test on what survives
-SELECT count(*)
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/primaria-chisinau/fond_construit/primaria_chisinau_fond_construit.parquet')
-WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
-  AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
-  AND ST_Within(geometry, ST_MakeEnvelope(200000, 180000, 210000, 190000));
-```
-
-Coordinates are metres, so those bounds are a 10 km box.
+The file is Hilbert-ordered and has a `bbox` covering column. Filter on `bbox`
+before the exact predicate. The query and its measured speed-up are in the
+catalog guide's [Spatial filtering](../../AGENTS.md#spatial-filtering) section.
 
 ## Related collections
 
-`cadastru/uat2` holds the 35 second-level administrative units and is the join
-target for anything aggregated by raion or municipality. Both sides are EPSG:4026,
-so a spatial join needs no transform. Prefilter on each raion's bounds so the
-expensive predicate runs on a fraction of the rows:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
-WITH units AS (
-  SELECT name, geometry,
-         ST_XMin(geometry) x0, ST_YMin(geometry) y0,
-         ST_XMax(geometry) x1, ST_YMax(geometry) y1
-  FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/uat2/cadastru_data_uat2.parquet')
-)
-SELECT u.name, count(*) AS n
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/primaria-chisinau/fond_construit/primaria_chisinau_fond_construit.parquet') x
-JOIN units u
-  ON x.bbox.xmin BETWEEN u.x0 AND u.x1
- AND x.bbox.ymin BETWEEN u.y0 AND u.y1
- AND ST_Within(ST_Centroid(x.geometry), u.geometry)
-GROUP BY u.name
-ORDER BY n DESC;
-```
-
-The catalog's own [AGENTS.md](../../AGENTS.md) covers the join keys and the quirks
-that apply across every collection here.
+The other collections in `primaria-chisinau` are listed in the [subcatalog guide](../AGENTS.md).
+To aggregate by raion or municipality, join to `cadastru/uat2`, which is also
+EPSG:4026. The bbox-prefiltered join is in the catalog guide's
+[Joins](../../AGENTS.md#joins) section.

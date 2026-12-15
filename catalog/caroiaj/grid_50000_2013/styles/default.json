@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../caroiaj_caroiaj_50000_2013.pmtiles",
       "minzoom": 0,
-      "maxzoom": 1
+      "maxzoom": 13
     }
   },
   "layers": [

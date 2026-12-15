@@ -60,17 +60,17 @@
     {
       "name": "name",
       "type": "string",
-      "description": "1,466 distinct values."
+      "description": "1,466 distinct values; most frequent `r-nul Dondușeni, `, `r-nul Drochia, `, `UTA Găgăuzia,  com. Congazcicul de Sus`."
     },
     {
       "name": "name_up",
       "type": "string",
-      "description": "1,466 distinct values."
+      "description": "1,466 distinct values; most frequent `R-NUL DONDUȘENI, `, `R-NUL DROCHIA, `, `MUN. BĂLȚI, `."
     },
     {
       "name": "aria",
       "type": "string",
-      "description": "482 distinct values."
+      "description": "482 distinct values; most frequent `121 ha`, `5 ha`, `33 ha`."
     },
     {
       "name": "geometry",
@@ -159,7 +159,7 @@
         "default"
       ],
       "file:size": 500,
-      "file:checksum": "1220a008846758fcc4081cbbb417a07754b453cb0b4d3216a783678a166ffdb9fe24",
+      "file:checksum": "122015fc1c23e064f084d9358f4f40c2e5b447e9ffb497250c6f6bcb665dbfad9a06",
       "description": "MapLibre style for ATU-1 (locality built-up area), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -180,8 +180,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1740027,
-      "file:checksum": "1220bc1506df7bdeafaaddb8c2b4ca75b09fdc81c5d91b0dce3bc265252fb7935f28",
+      "file:size": 3569977,
+      "file:checksum": "12207edb1b5a8099da9830f37103a82879b782b1c5364acca6b83c7e276d626d0e23",
       "description": "ATU-1 (locality built-up area) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_uat1_intravelan-tiles-thumbnail": {

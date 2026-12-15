@@ -60,22 +60,22 @@
     {
       "name": "unitatea_amenajistica",
       "type": "string",
-      "description": "9,091 distinct values."
+      "description": "9,091 distinct values; most frequent `1A`, `23A`, `24A`."
     },
     {
       "name": "virsta",
       "type": "int64",
-      "description": "151 distinct values."
+      "description": "151 distinct values; range 0 to 197."
     },
     {
       "name": "specia",
       "type": "string",
-      "description": "73 distinct values."
+      "description": "73 distinct values; most frequent `SC`, `ST`, `FR`."
     },
     {
       "name": "suprafata",
       "type": "string",
-      "description": "3,810 distinct values."
+      "description": "3,810 distinct values; most frequent `0.27 ha`, `0.33 ha`, `0.37 ha`."
     },
     {
       "name": "geometry",
@@ -133,7 +133,7 @@
         "default"
       ],
       "file:size": 3848,
-      "file:checksum": "1220fe3f03b0a6aaed287d2e3cd92c3dfb3ccd898576ce8db693df1db3d4cbb107e5",
+      "file:checksum": "122018b193c7da50941f79563404701ba14c2a356ce6b7259238459d7de57366b812",
       "description": "MapLibre style for Principal tree species (forest fund), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -154,8 +154,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 15387653,
-      "file:checksum": "122054fd1e6dee9ec165feade1e30a091feee94cdf835a83526ca9db9c6f41589cfa",
+      "file:size": 27012323,
+      "file:checksum": "1220093542b126e91d83321e094808d0fd5d52d77a224b43a10998cbd3273ca439c3",
       "description": "Principal tree species (forest fund) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "moldsilva_specii_de_baza-tiles-thumbnail": {
@@ -168,6 +168,17 @@
       "file:size": 77841,
       "file:checksum": "12209aeee5441060c73193e02565de334becceacaddbb1ed27ee517f6b27b908dfc7",
       "description": "Preview image of Principal tree species (forest fund), rendered with the default style."
+    },
+    "styles/age": {
+      "href": "./styles/age.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Stand age (virsta)",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Specii de baza (Fond silvic) by `virsta`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
+      "file:size": 2324,
+      "file:checksum": "12209c4d80d6a61e20cd5c8dbdcf44aacfd05794f866400262d689b46cd282e6576f"
     }
   },
   "portolan:styles": [

@@ -60,12 +60,12 @@
     {
       "name": "trupul",
       "type": "string",
-      "description": "3,132 distinct values."
+      "description": "3,132 distinct values; most frequent `Tr. La Iaz`, `Tr. La Izvor`, `Tr. Ponoare`."
     },
     {
       "name": "suprafata",
       "type": "double",
-      "description": "3,601 distinct values."
+      "description": "3,601 distinct values; range 0.0120033 to 5,574.27."
     },
     {
       "name": "proprietat",
@@ -75,12 +75,12 @@
     {
       "name": "up",
       "type": "string",
-      "description": "83 distinct values."
+      "description": "83 distinct values; most frequent `UP Fălești`, `UP Cimișlia`, `UP Leova`."
     },
     {
       "name": "data",
       "type": "string",
-      "description": "11 distinct values."
+      "description": "11 distinct values; most frequent `2015-12-31Z`, `2019-12-31Z`, `2014-12-31Z`."
     },
     {
       "name": "geometry",
@@ -138,7 +138,7 @@
         "default"
       ],
       "file:size": 542,
-      "file:checksum": "12202fa6f0bfe5999ae6db6230706a51b8eaff87e85e588c69021197fbaf8184d28f",
+      "file:checksum": "122012d73210e17826f10bc80279d958b4201e49a6bca8fc8b95984738adc6bf819a",
       "description": "MapLibre style for State Forest Fund boundary, corrected, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -159,8 +159,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1760995,
-      "file:checksum": "12207698c2fddb586d016a955300769fb793af85a22499dc4c22d07678b7a154f8e7",
+      "file:size": 4739467,
+      "file:checksum": "12208a2fa85c778fe10873f5256395c24529e460be390df82eea74d26f812441e9d4",
       "description": "State Forest Fund boundary, corrected as PMTiles vector tiles in Web Mercator, for map display."
     },
     "moldsilva_hotarul_fondului_silvic_de_stat_corectat-tiles-thumbnail": {

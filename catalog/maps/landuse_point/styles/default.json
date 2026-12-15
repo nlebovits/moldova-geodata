@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../maps_landuse_point.pmtiles",
       "minzoom": 0,
-      "maxzoom": 8
+      "maxzoom": 13
     }
   },
   "layers": [

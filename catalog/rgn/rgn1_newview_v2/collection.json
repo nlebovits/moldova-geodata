@@ -60,22 +60,22 @@
     {
       "name": "id",
       "type": "int64",
-      "description": "77 distinct values."
+      "description": "77 distinct values; range 1 to 77."
     },
     {
       "name": "Nr. d/o",
       "type": "int64",
-      "description": "77 distinct values."
+      "description": "77 distinct values; range 6 to 82."
     },
     {
       "name": "Denumirea",
       "type": "string",
-      "description": "77 distinct values."
+      "description": "77 distinct values; most frequent `Alexandru cel Bun`, `Alexeevca`, `Badicul Moldovenesc 1`."
     },
     {
       "name": "Număr de lucru",
       "type": "int64",
-      "description": "77 distinct values."
+      "description": "77 distinct values; range 1 to 88."
     },
     {
       "name": "Ordinului rețelei",
@@ -85,42 +85,42 @@
     {
       "name": "Numărul mărcii",
       "type": "int64",
-      "description": "31 distinct values."
+      "description": "31 distinct values; range 1,375 to 59,567."
     },
     {
       "name": "Tipul centrului",
       "type": "string",
-      "description": "12 distinct values."
+      "description": "12 distinct values; most frequent `2оп`, `1оп`, `Г.р. 1`."
     },
     {
       "name": "Starea punctului",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `bună`, `distrus`."
     },
     {
       "name": "N99",
       "type": "double",
-      "description": "77 distinct values."
+      "description": "77 distinct values; range 42,644.1 to 366,741."
     },
     {
       "name": "E99",
       "type": "double",
-      "description": "77 distinct values."
+      "description": "77 distinct values; range 73,799.5 to 306,603."
     },
     {
       "name": "Cota ellipsoidală",
       "type": "double",
-      "description": "77 distinct values."
+      "description": "77 distinct values; range 102.096 to 460.737."
     },
     {
       "name": "Cota Baltică  a.1977",
       "type": "double",
-      "description": "77 distinct values."
+      "description": "77 distinct values; range 70.4 to 428.221."
     },
     {
       "name": "Ordinul nivelmentului",
       "type": "string",
-      "description": "7 distinct values."
+      "description": "7 distinct values; most frequent `IV`, `după modelul quasigeoidului`, `II`."
     },
     {
       "name": "descriere",
@@ -182,8 +182,8 @@
         "style",
         "default"
       ],
-      "file:size": 794,
-      "file:checksum": "12204746959e50f8995f96eadf2c4bcdc018000ae342099e35b468e4c2102b8a44e7",
+      "file:size": 795,
+      "file:checksum": "1220498a56e46d97e55befd2c5d3d3b112927aadfac593981d76492e9efc7fb40046",
       "description": "MapLibre style for National geodetic network points, order 1, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -204,8 +204,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 20124,
-      "file:checksum": "12200a77f76a28f7cce52aa1c40907e66131e1fab80417d53138df2f6d0bfbb06850",
+      "file:size": 357945,
+      "file:checksum": "122051dcc515b8069351d8ab3b081291854d52eba836b10219be33da681029ab847f",
       "description": "National geodetic network points, order 1 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "rgn_rgn1_newview_v2-tiles-thumbnail": {
@@ -218,6 +218,17 @@
       "file:size": 83938,
       "file:checksum": "1220eff0ada045f60bfe3d229a3091f1098b1d5395d2270d228092a0cf97f68fc7d6",
       "description": "Preview image of National geodetic network points, order 1, rendered with the default style."
+    },
+    "styles/condition": {
+      "href": "./styles/condition.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Mark condition",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Puncte ale retelei geodezice nationale de ordinul 1 by `Starea punctului`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1231,
+      "file:checksum": "1220163bcf1a1e112b2d2844d937a4ed8c1b3674ab5a6a017795bf3a181e856b1dd4"
     }
   },
   "portolan:styles": [

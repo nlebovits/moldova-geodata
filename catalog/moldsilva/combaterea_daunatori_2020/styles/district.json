@@ -1,0 +1,84 @@
+{
+  "version": 8,
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../moldsilva_combaterea_daunatori_2020.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "moldsilva_combaterea_daunatori_2020",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "ocolul_silvic"
+          ],
+          "OS Anenii Noi",
+          "#0072B2",
+          "OS Căpriana",
+          "#D55E00",
+          "OS Cărpineni",
+          "#009E73",
+          "RN Plaiul Fagului",
+          "#CC79A7",
+          "#b0b0b0"
+        ],
+        "fill-opacity": 0.8
+      }
+    },
+    {
+      "id": "outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "moldsilva_combaterea_daunatori_2020",
+      "paint": {
+        "line-color": "#444444",
+        "line-width": 0.4,
+        "line-opacity": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          0,
+          12,
+          0.6
+        ]
+      }
+    }
+  ],
+  "name": "Combatere daunatorilio pentru 2020 (aerian): Forest district (ocolul_silvic)",
+  "metadata": {
+    "portolan:column": "ocolul_silvic",
+    "portolan:classification": "categorical",
+    "portolan:classes": [
+      {
+        "value": "OS Anenii Noi",
+        "color": "#0072B2"
+      },
+      {
+        "value": "OS Căpriana",
+        "color": "#D55E00"
+      },
+      {
+        "value": "OS Cărpineni",
+        "color": "#009E73"
+      },
+      {
+        "value": "RN Plaiul Fagului",
+        "color": "#CC79A7"
+      }
+    ]
+  }
+}

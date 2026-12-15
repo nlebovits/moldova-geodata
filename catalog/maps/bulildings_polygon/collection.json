@@ -62,7 +62,7 @@
     {
       "name": "text",
       "type": "string",
-      "description": "9 distinct values."
+      "description": "9 distinct values; most frequent `cresc.anim.`, `fer.`, `şc.`."
     },
     {
       "name": "geometry",
@@ -120,7 +120,7 @@
         "default"
       ],
       "file:size": 3089,
-      "file:checksum": "122005389b496b961ba2a4fc37f81df3549ea08fd369a3ea2c2b0ae126c810aa6534",
+      "file:checksum": "1220cda94f5d064c84a93bfe40430834cdf0fc05ea3f819f1dbfb4e83bc6f04a98bf",
       "description": "MapLibre style for Map 1:50 000: Bulildings (polygon), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -141,8 +141,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 3699258,
-      "file:checksum": "122041507a9835385fa364da047a7933f9a0950ad865fa72f2262151ead640e16e65",
+      "file:size": 7182485,
+      "file:checksum": "12203c1a3e5109185e6908c79ec3f4c150516c2c3e118283a870a7ac091f6bfe1b3a",
       "description": "Map 1:50 000: Bulildings (polygon) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_bulildings_polygon-tiles-thumbnail": {

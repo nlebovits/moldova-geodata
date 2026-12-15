@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../caroiaj_caroiaj_5k_gk42.pmtiles",
       "minzoom": 0,
-      "maxzoom": 4
+      "maxzoom": 13
     }
   },
   "layers": [

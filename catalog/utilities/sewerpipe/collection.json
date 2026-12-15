@@ -60,7 +60,7 @@
     {
       "name": "utilityDeliveryType",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `collection`, `transport`."
     },
     {
       "name": "warningType",
@@ -70,7 +70,7 @@
     {
       "name": "pipeDiameter",
       "type": "int64",
-      "description": "26 distinct values."
+      "description": "26 distinct values; range 0 to 1,200."
     },
     {
       "name": "pressure",
@@ -80,7 +80,7 @@
     {
       "name": "sewerWaterType",
       "type": "string",
-      "description": "3 distinct values."
+      "description": "3 distinct values; most frequent `combined`, `sanitary`, `storm`."
     },
     {
       "name": "sewerPipeType",
@@ -105,7 +105,7 @@
     {
       "name": "pipeMaterialType",
       "type": "string",
-      "description": "9 distinct values."
+      "description": "9 distinct values; most frequent `PVC`, `terracota`, `asbestos`."
     },
     {
       "name": "pipeShapeType",
@@ -168,7 +168,7 @@
         "default"
       ],
       "file:size": 460,
-      "file:checksum": "12208ad6c2eddd75ec3445053f223521278d64026b963d0e27f5860a5f53e2c14196",
+      "file:checksum": "1220871523ee28c0b4053a7aed6124e53023d9e3f1eac7d4ba3eb0b6a252cde1f67c",
       "description": "MapLibre style for Sewer Pipe, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -189,8 +189,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 367329,
-      "file:checksum": "1220dbf959e6b46553f6fa501161e19f9d87b99034f931fa1280e8cfe6fdc0751dbf",
+      "file:size": 455139,
+      "file:checksum": "12201c3d300dfd7267f049593bd9b40b647e3678714ee57d4d0bbd00af60cb987393",
       "description": "Sewer Pipe as PMTiles vector tiles in Web Mercator, for map display."
     },
     "utilities_sewerpipe-tiles-thumbnail": {
@@ -203,6 +203,28 @@
       "file:size": 45809,
       "file:checksum": "122016d2e043bb4a006a9b72ff9f46b662ae5d3b5ba5d50492647fb31d4d088145ad",
       "description": "Preview image of Sewer Pipe, rendered with the default style."
+    },
+    "styles/material": {
+      "href": "./styles/material.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Pipe material",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Sewer Pipe by `pipeMaterialType`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1904,
+      "file:checksum": "12207277688931942aae181416ae607bdd20090de7dc6c4007c50d2407bf58033d29"
+    },
+    "styles/diameter": {
+      "href": "./styles/diameter.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Pipe diameter",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Sewer Pipe by `pipeDiameter`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
+      "file:size": 2081,
+      "file:checksum": "1220c3ccd6da86ad8b380ae6f33bdc5986866e33c8a75b76aacca75c6788a7c3524b"
     }
   },
   "portolan:styles": [

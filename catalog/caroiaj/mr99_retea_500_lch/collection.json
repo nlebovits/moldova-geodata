@@ -75,7 +75,7 @@
     {
       "name": "color",
       "type": "int64",
-      "description": "7 distinct values."
+      "description": "7 distinct values; range 1 to 40."
     },
     {
       "name": "linetype",
@@ -105,7 +105,7 @@
     {
       "name": "nom",
       "type": "string",
-      "description": "13,003 distinct values."
+      "description": "13,003 distinct values; most frequent `71-36`, `71-41`, `71-42`."
     },
     {
       "name": "path",
@@ -167,8 +167,8 @@
         "style",
         "default"
       ],
-      "file:size": 1617,
-      "file:checksum": "122004b1df21f3c900651be40896e47208a8c5e0acaccb47ce6545ab6577a88f8285",
+      "file:size": 1618,
+      "file:checksum": "1220176643277488450d0e9ee97c93bd46ec25688b94ec62ef1417ba5a761a8cdbf1",
       "description": "MapLibre style for Grid MOLDREF99, 500 m spacing, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -189,8 +189,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 441722,
-      "file:checksum": "1220de2af4dc20c8b7dd36ac6e15b0cdb151bfbca972fe7cac41795df0acf0fdb186",
+      "file:size": 1412067,
+      "file:checksum": "12206b3588b5545ba0098c4a7ab59bf3c2b27f603fb6753a1b8969b5c023363f8768",
       "description": "Grid MOLDREF99, 500 m spacing as PMTiles vector tiles in Web Mercator, for map display."
     },
     "caroiaj_caroiaj_mr99_retea_500_lch-tiles-thumbnail": {

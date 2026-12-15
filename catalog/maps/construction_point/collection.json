@@ -67,7 +67,7 @@
     {
       "name": "angle",
       "type": "double",
-      "description": "13,040 distinct values."
+      "description": "13,040 distinct values; range -90 to 180."
     },
     {
       "name": "geometry",
@@ -124,8 +124,8 @@
         "style",
         "default"
       ],
-      "file:size": 3627,
-      "file:checksum": "12206de6334b6a0dff3d7841e932caefeba93fbfe8b0bef9d0d2cc0b561751ec9e07",
+      "file:size": 3628,
+      "file:checksum": "122079c73135a9593824c422d19a29a2aff33307db34add3bff1f8cb4f7111c14ee9",
       "description": "MapLibre style for Map 1:50 000: Construction (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -146,8 +146,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 399800,
-      "file:checksum": "12208f2969de8e3e1c9a68f0881d639faa59baaade2085c0e01b0795a11920f3c6f6",
+      "file:size": 2290722,
+      "file:checksum": "1220a648628b5e7eba07342e54f45b6fb3722b751358e1737e90005df2a517f0ef2e",
       "description": "Map 1:50 000: Construction (point) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_construction_point-tiles-thumbnail": {

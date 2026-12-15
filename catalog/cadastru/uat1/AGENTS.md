@@ -29,6 +29,16 @@ from the `cadastru_data` workspace of geodata.gov.md over WFS 2.0.0 on
 
 <!-- Field names, types, meanings, and any coded or sentinel values. -->
 
+<!-- geometry:start -->
+## Geometry
+
+Measured over every row of the published file by `tools/measure_geometry.py`.
+
+- Types: 895 `MULTIPOLYGON`.
+- Extent (EPSG:4026): x 67,616 to 335,583 m, y 36,597 to 373,131 m (268.0 × 336.5 km).
+- Polygon area: median 29.88 km², range 1.88 km² to 164.15 km².
+<!-- geometry:end -->
+
 ## Data quality
 
 <!-- Privacy suppressions, known quirks, CRS/units, and other caveats. -->

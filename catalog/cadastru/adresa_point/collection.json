@@ -136,8 +136,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 31590649,
-      "file:checksum": "122069d8c9618f70ce91e57caf1fc4ae1b4fcfd4a665393cb51991078aa420980949",
+      "file:size": 86080336,
+      "file:checksum": "122003659dbd1a4a619c747f5c0717bc29caff3920a8cbb4cd2bac7405a1a746ed42",
       "description": "Addresses (reference point) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_adresa_point-tiles-thumbnail": {
@@ -160,7 +160,7 @@
         "default"
       ],
       "file:size": 506,
-      "file:checksum": "12208507bb1571b40143177715bde0511cff980155e4b3d1cdd076311e179ab6f8da",
+      "file:checksum": "12207f6b6ace10472d7f5ed13471d40f74606a5af54f09b230b5b9eff89ffd9b04de",
       "description": "MapLibre style for Addresses (reference point), converted from the publisher's GeoServer SLD where one exists."
     }
   },

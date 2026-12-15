@@ -60,7 +60,7 @@
     {
       "name": "entitatea",
       "type": "string",
-      "description": "23 distinct values."
+      "description": "23 distinct values; most frequent `RN Codrii`, `RN Plaiul Fagului`, `RN Prutul de Jos`."
     },
     {
       "name": "adresa",
@@ -75,7 +75,7 @@
     {
       "name": "contacte",
       "type": "string",
-      "description": "23 distinct values."
+      "description": "23 distinct values; most frequent `0 22 74 69 29`, `0 230 2 61 52`, `0 231 4 37 82`."
     },
     {
       "name": "geometry",
@@ -132,8 +132,8 @@
         "style",
         "default"
       ],
-      "file:size": 539,
-      "file:checksum": "122046dbf35d351963248b12675f10a3c6afa1ad7a05353eb9b9f98d857a17859b4c",
+      "file:size": 540,
+      "file:checksum": "1220502b1bf53703ee3a3218f5f5045979440dbde60431d39f93efe8abb79b3ff903",
       "description": "MapLibre style for Management boundaries of Moldovan forestry entities, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -154,8 +154,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 161113,
-      "file:checksum": "1220c7b7ef2a5caa41a642c76857a6cedfe24d3c8b0b6e69e9a9a6a16a0e00a34bc6",
+      "file:size": 1164075,
+      "file:checksum": "1220554cc2cb403e5fe78339295c3b99a5691a45bbd491e92655db472eb9fa03afb4",
       "description": "Management boundaries of Moldovan forestry entities as PMTiles vector tiles in Web Mercator, for map display."
     },
     "moldsilva_limitele_de_gestiune_entitatilor_silvice_rm-tiles-thumbnail": {

@@ -1,0 +1,81 @@
+{
+  "version": 8,
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgn_pgtgeo_old.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "point",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "rgn_pgtgeo_old",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "starea"
+          ],
+          "Не обследован",
+          "#9e9e9e",
+          "Сохранен",
+          "#1a9850",
+          "Не найден",
+          "#fc8d59",
+          "Утрачен",
+          "#d73027",
+          "Сохранен. Только нижний центр",
+          "#91cf60",
+          "#b0b0b0"
+        ],
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          6,
+          2.5,
+          14,
+          6
+        ],
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.8
+      }
+    }
+  ],
+  "name": "Rgn Pgtgeo Old: Mark condition (starea)",
+  "metadata": {
+    "portolan:column": "starea",
+    "portolan:classification": "categorical",
+    "portolan:classes": [
+      {
+        "value": "Не обследован",
+        "color": "#9e9e9e"
+      },
+      {
+        "value": "Сохранен",
+        "color": "#1a9850"
+      },
+      {
+        "value": "Не найден",
+        "color": "#fc8d59"
+      },
+      {
+        "value": "Утрачен",
+        "color": "#d73027"
+      },
+      {
+        "value": "Сохранен. Только нижний центр",
+        "color": "#91cf60"
+      }
+    ]
+  }
+}

@@ -57,7 +57,7 @@
     {
       "name": "nam",
       "type": "string",
-      "description": "107 distinct values."
+      "description": "107 distinct values; most frequent `Nistru`, `Răut`, `Camenca`."
     },
     {
       "name": "geometry",
@@ -124,8 +124,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 114442,
-      "file:checksum": "1220c2edf5d6706a1c8e6962b253f6761f483bea0a447e83c33423a9f47820d05d51",
+      "file:size": 661909,
+      "file:checksum": "1220979c586b8c47a2b3214600a16c24ad80396e46c6e534c2c48bf4ac02d2a1aecd",
       "description": "Map 1:50 000: Hydrography names as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_hidro_line_names-tiles-thumbnail": {
@@ -147,8 +147,8 @@
         "style",
         "default"
       ],
-      "file:size": 479,
-      "file:checksum": "122076028eec5ea3b28a353ecce4c1214e7a4674c1da2cc991aedfa654dbe4aa938f",
+      "file:size": 480,
+      "file:checksum": "12205c19a289f0e7049b4c75a8e3b60915374b4017c29fffebe7a740f6be8bf45d6c",
       "description": "MapLibre style for Map 1:50 000: Hydrography names, converted from the publisher's GeoServer SLD where one exists."
     }
   },

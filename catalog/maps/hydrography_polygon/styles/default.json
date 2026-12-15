@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../maps_hydrography_polygon.pmtiles",
       "minzoom": 0,
-      "maxzoom": 11
+      "maxzoom": 13
     }
   },
   "layers": [

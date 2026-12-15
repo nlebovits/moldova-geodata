@@ -21,10 +21,9 @@ Coordinates are kept in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 `21,374` features extracted from `cadastru_data:sector_cadastral` on the geodata.gov.md GeoServer over
 WFS 2.0.0 on 2026-08-16, and verified against the server's own feature count.
 
-Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**: projected, in metres, and
-the source's own system. They are not reprojected. `ST_Area` returns square metres
-directly, and a spatial predicate written against a WGS84 envelope will match
-nothing without raising an error.
+Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**, in metres, as the source
+serves them. A WGS84 envelope matches nothing and raises no error; see the
+catalog guide's [Data access](../../AGENTS.md#data-access) section to transform.
 
 ## Access
 
@@ -40,18 +39,18 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `codcadastral` | DOUBLE | 21,374 distinct values |
-| `codcolect` | BIGINT | 10 distinct values |
+| `codcadastral` | DOUBLE | 21,374 distinct values; range 100,101 to 9.63632e+06 |
+| `codcolect` | BIGINT | 10 distinct values; range 0 to 808 |
 | `mi_style` | VARCHAR | A single value throughout: `None` |
-| `tco` | DOUBLE | 41 distinct values |
+| `tco` | DOUBLE | 41 distinct values; range 100 to 9,603 |
 | `registerdate` | TIMESTAMP | 2,418 distinct values |
-| `username` | VARCHAR | 13 distinct values |
+| `username` | VARCHAR | 13 distinct values; most frequent `USBABALICIA`, `EFREMENCO`, `USBARACP` |
 | `lastchangedate` | TIMESTAMP | 1,518 distinct values |
-| `lastchangeuser` | VARCHAR | 7 distinct values |
+| `lastchangeuser` | VARCHAR | 7 distinct values; most frequent `USISACL`, `EFREMENCO`, `USBABALICIA` |
 | `canmodifiyuser` | VARCHAR | A single value throughout: `USISACL` |
-| `approved_status` | BIGINT | 2 distinct values |
+| `approved_status` | BIGINT | 2 distinct values; range 1 to 2 |
 | `approved_date` | TIMESTAMP | 376 distinct values |
-| `approved_user` | VARCHAR | 3 distinct values |
+| `approved_user` | VARCHAR | 3 distinct values; most frequent `USISACL`, `EFREMENCO`, `EFREMENCON` |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 
@@ -103,8 +102,20 @@ LIMIT 10;
 | `1` | 21,371 |
 | `2` | 3 |
 
+<!-- geometry:start -->
+## Geometry
+
+Measured over every row of the published file by `tools/measure_geometry.py`.
+
+- Types: 21,322 `POLYGON`, 43 `MULTIPOLYGON`, 9 `GEOMETRYCOLLECTION`.
+- Extent (EPSG:4026): x 67,616 to 335,580 m, y 36,481 to 373,131 m (268.0 × 336.7 km).
+- Polygon area: median 1.10 km², range 4,950 m² to 51.93 km².
+<!-- geometry:end -->
+
 ## Data quality
 
+- Every row has a geometry: the Parquet footer statistics record no nulls
+  in `geometry`.
 - Feature count matches the server's `resultType=hits` exactly, so nothing was
   lost to a capped WFS response.
 - `mi_style`, `canmodifiyuser` carry one value throughout, so they cannot discriminate.
@@ -127,64 +138,15 @@ FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/s
 GROUP BY 1 ORDER BY n DESC;
 ```
 
-Rows carrying geometry. Some layers hold null geometries, so filter before a
-spatial predicate:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
-SELECT count(*)
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/sector_cadastral/cadastru_data_sector_cadastral.parquet')
-WHERE geometry IS NOT NULL;
-```
-
 ## Spatial filtering
 
-This file is Hilbert-ordered and carries a `bbox` struct with GeoParquet 1.1
-covering metadata. That combination makes row groups spatially coherent, so a
-bounding-box predicate lets the reader skip most of the file unread.
-
-DuckDB does not apply it for you. Writing it yourself is worth 3-7x on a spatial
-query, measured on this catalog:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
--- bbox first, then the exact test on what survives
-SELECT count(*)
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/sector_cadastral/cadastru_data_sector_cadastral.parquet')
-WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
-  AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
-  AND ST_Within(geometry, ST_MakeEnvelope(200000, 180000, 210000, 190000));
-```
-
-Coordinates are metres, so those bounds are a 10 km box.
+The file is Hilbert-ordered and has a `bbox` covering column. Filter on `bbox`
+before the exact predicate. The query and its measured speed-up are in the
+catalog guide's [Spatial filtering](../../AGENTS.md#spatial-filtering) section.
 
 ## Related collections
 
-`cadastru/uat2` holds the 35 second-level administrative units and is the join
-target for anything aggregated by raion or municipality. Both sides are EPSG:4026,
-so a spatial join needs no transform. Prefilter on each raion's bounds so the
-expensive predicate runs on a fraction of the rows:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
-WITH units AS (
-  SELECT name, geometry,
-         ST_XMin(geometry) x0, ST_YMin(geometry) y0,
-         ST_XMax(geometry) x1, ST_YMax(geometry) y1
-  FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/uat2/cadastru_data_uat2.parquet')
-)
-SELECT u.name, count(*) AS n
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/sector_cadastral/cadastru_data_sector_cadastral.parquet') x
-JOIN units u
-  ON x.bbox.xmin BETWEEN u.x0 AND u.x1
- AND x.bbox.ymin BETWEEN u.y0 AND u.y1
- AND ST_Within(ST_Centroid(x.geometry), u.geometry)
-GROUP BY u.name
-ORDER BY n DESC;
-```
-
-The catalog's own [AGENTS.md](../../AGENTS.md) covers the join keys and the quirks
-that apply across every collection here.
+The other collections in `cadastru` are listed in the [subcatalog guide](../AGENTS.md).
+To aggregate by raion or municipality, join to `cadastru/uat2`, which is also
+EPSG:4026. The bbox-prefiltered join is in the catalog guide's
+[Joins](../../AGENTS.md#joins) section.

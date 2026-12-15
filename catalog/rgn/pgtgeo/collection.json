@@ -60,32 +60,32 @@
     {
       "name": "idpct",
       "type": "int64",
-      "description": "39,008 distinct values."
+      "description": "39,008 distinct values; range 1 to 183,318."
     },
     {
       "name": "nrservtemp",
       "type": "string",
-      "description": "21,081 distinct values."
+      "description": "21,081 distinct values; most frequent `Б/№`, `1`, `2`."
     },
     {
       "name": "denumproprom",
       "type": "string",
-      "description": "1,689 distinct values."
+      "description": "1,689 distinct values; most frequent `Bic`, `Podis Dumbrava Noua`, `Budai`."
     },
     {
       "name": "nrmarc",
       "type": "string",
-      "description": "1,426 distinct values."
+      "description": "1,426 distinct values; most frequent `0`, `0 `, `11640`."
     },
     {
       "name": "tipcent",
       "type": "string",
-      "description": "165 distinct values."
+      "description": "165 distinct values; most frequent `5г.р.`, `M1`, `6г.р.`."
     },
     {
       "name": "starea",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `Necercetat`, `Păstrat`, `Nedepistat`."
     },
     {
       "name": "clasa",
@@ -100,52 +100,52 @@
     {
       "name": "abris",
       "type": "string",
-      "description": "12,817 distinct values."
+      "description": "12,817 distinct values; most frequent `11285_2679.bmp`, `11285_2681.bmp`, `11285_2682.bmp`."
     },
     {
       "name": "e",
       "type": "double",
-      "description": "33,097 distinct values."
+      "description": "33,097 distinct values; range -37,867.1 to 6.2839e+06."
     },
     {
       "name": "n",
       "type": "double",
-      "description": "33,727 distinct values."
+      "description": "33,727 distinct values; range -0 to 5.37665e+06."
     },
     {
       "name": "hn",
       "type": "double",
-      "description": "31,728 distinct values."
+      "description": "31,728 distinct values; range -33.424 to 428.221."
     },
     {
       "name": "codclasnivhn",
       "type": "int64",
-      "description": "27 distinct values."
+      "description": "27 distinct values; range 1 to 229."
     },
     {
       "name": "codlucru",
       "type": "int64",
-      "description": "10,301 distinct values."
+      "description": "10,301 distinct values; range 0 to 978,038."
     },
     {
       "name": "n99",
       "type": "double",
-      "description": "36,912 distinct values."
+      "description": "36,912 distinct values; range 31,843.6 to 3.55991e+06."
     },
     {
       "name": "e99",
       "type": "double",
-      "description": "36,754 distinct values."
+      "description": "36,754 distinct values; range 64,573 to 337,308."
     },
     {
       "name": "he",
       "type": "double",
-      "description": "23,228 distinct values."
+      "description": "23,228 distinct values; range -0 to 1,095.5."
     },
     {
       "name": "hemet",
       "type": "int64",
-      "description": "4 distinct values."
+      "description": "4 distinct values; range 1 to 4."
     },
     {
       "name": "codclasne99",
@@ -160,7 +160,7 @@
     {
       "name": "username",
       "type": "string",
-      "description": "6 distinct values."
+      "description": "6 distinct values; most frequent `IMONIN`, `COTOROBAI`, `CASTORNAIA`."
     },
     {
       "name": "lastchangedate",
@@ -170,7 +170,7 @@
     {
       "name": "lastchangeuser",
       "type": "string",
-      "description": "7 distinct values."
+      "description": "7 distinct values; most frequent `GEODEZYREG`, `AVERBUHS`, `SYS`."
     },
     {
       "name": "name",
@@ -185,12 +185,12 @@
     {
       "name": "nrserv_ucase",
       "type": "string",
-      "description": "21,000 distinct values."
+      "description": "21,000 distinct values; most frequent `Б/№`, `1`, `2`."
     },
     {
       "name": "denumpropr_ucase",
       "type": "string",
-      "description": "1,688 distinct values."
+      "description": "1,688 distinct values; most frequent `BIC`, `PODIS DUMBRAVA NOUA`, `BUDAI`."
     },
     {
       "name": "description",
@@ -252,8 +252,8 @@
         "style",
         "default"
       ],
-      "file:size": 2044,
-      "file:checksum": "1220fe3c6728ff52812874ac860166e58d76b4d6ef6215b43fb094775cc694aaaaf1",
+      "file:size": 2045,
+      "file:checksum": "1220402401fae8c22ff337276dd072a7cb243f78fafc5e410b6f55b0feabad66e40d",
       "description": "MapLibre style for pgtgeo, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -274,8 +274,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 13255039,
-      "file:checksum": "1220bde451bb442e56ead4881267be881f2a130bb4a3040c985f774474fd2d280e87",
+      "file:size": 48765343,
+      "file:checksum": "1220dfa312ab357b0b26e061d8ab9e9601f548f2d96378edc6ec44cf394dbb123d3e",
       "description": "pgtgeo as PMTiles vector tiles in Web Mercator, for map display."
     },
     "rgn_pgtgeo-tiles-thumbnail": {
@@ -288,6 +288,17 @@
       "file:size": 90996,
       "file:checksum": "1220daaae98879cb49e3248d6230f656513974ebe286815f6b186f3e4d32815bdd90",
       "description": "Preview image of pgtgeo, rendered with the default style."
+    },
+    "styles/condition": {
+      "href": "./styles/condition.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Mark condition (starea)",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Rgn Pgtgeo by `starea`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1561,
+      "file:checksum": "12200647c03b06d5a1613f2351dcb4dae2bd72efacd4637406eb39d68417f1b96445"
     }
   },
   "portolan:styles": [

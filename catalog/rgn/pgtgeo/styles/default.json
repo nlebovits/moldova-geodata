@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../rgn_pgtgeo.pmtiles",
       "minzoom": 0,
-      "maxzoom": 9
+      "maxzoom": 13
     }
   },
   "layers": [

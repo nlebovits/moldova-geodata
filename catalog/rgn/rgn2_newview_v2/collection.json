@@ -60,22 +60,22 @@
     {
       "name": "id",
       "type": "int64",
-      "description": "394 distinct values."
+      "description": "394 distinct values; range 1 to 394."
     },
     {
       "name": "Nr. d/o",
       "type": "int64",
-      "description": "394 distinct values."
+      "description": "394 distinct values; range 83 to 476."
     },
     {
       "name": "Denumirea",
       "type": "string",
-      "description": "386 distinct values."
+      "description": "386 distinct values; most frequent `Alexandreni`, `Cainari`, `Firladeni`."
     },
     {
       "name": "Număr de lucru",
       "type": "string",
-      "description": "394 distinct values."
+      "description": "394 distinct values; most frequent `100`, `101`, `102`."
     },
     {
       "name": "Ordinului rețelei",
@@ -85,42 +85,42 @@
     {
       "name": "Numărul mărcii",
       "type": "string",
-      "description": "225 distinct values."
+      "description": "225 distinct values; most frequent `10132`, `10428`, `10521`."
     },
     {
       "name": "Tipul centrului",
       "type": "string",
-      "description": "22 distinct values."
+      "description": "22 distinct values; most frequent `2оп`, `Г.р. 1`, `53оп`."
     },
     {
       "name": "Starea punctului",
       "type": "string",
-      "description": "3 distinct values."
+      "description": "3 distinct values; most frequent `bună`, `distrus`, `nedepistat`."
     },
     {
       "name": "N99",
       "type": "double",
-      "description": "394 distinct values."
+      "description": "394 distinct values; range 43,729.2 to 371,278."
     },
     {
       "name": "E99",
       "type": "double",
-      "description": "394 distinct values."
+      "description": "394 distinct values; range 69,790.9 to 320,466."
     },
     {
       "name": "Cota ellipsoidală",
       "type": "double",
-      "description": "393 distinct values."
+      "description": "393 distinct values; range 39.936 to 422.416."
     },
     {
       "name": "Cota Baltică  a.1977",
       "type": "double",
-      "description": "394 distinct values."
+      "description": "394 distinct values; range 8.967 to 390.013."
     },
     {
       "name": "Ordinul nivelmentului",
       "type": "string",
-      "description": "13 distinct values."
+      "description": "13 distinct values; most frequent `IV`, `după modelul quasigeoidului`, `II`."
     },
     {
       "name": "descriere",
@@ -182,8 +182,8 @@
         "style",
         "default"
       ],
-      "file:size": 793,
-      "file:checksum": "1220d4a28f267ae17495b2b02e2b00e6f7a8c02215124534e21b5e3f3224f9e81991",
+      "file:size": 794,
+      "file:checksum": "1220df8b4978beef4e9b1f7b363e5a2d0384a8026180e3ea91333f643e97f200e931",
       "description": "MapLibre style for National geodetic network points, order 2, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -204,8 +204,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 88373,
-      "file:checksum": "1220883c083a3f575b7778823b6f7367da0a1cb9ab7b3133af368a5cf6b88e1d50f8",
+      "file:size": 1405204,
+      "file:checksum": "1220922354f94da9ce5837641888a87684a284bad0f490b2d448a4bebc94b01ec17a",
       "description": "National geodetic network points, order 2 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "rgn_rgn2_newview_v2-tiles-thumbnail": {
@@ -218,6 +218,17 @@
       "file:size": 123072,
       "file:checksum": "1220b4d86b81bd8261e68b88cf6a5bbb00a0a99148765c0eb4ed539e299d2f40ce6e",
       "description": "Preview image of National geodetic network points, order 2, rendered with the default style."
+    },
+    "styles/condition": {
+      "href": "./styles/condition.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Mark condition",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Puncte ale retelei geodezice nationale de ordinul 2 by `Starea punctului`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1351,
+      "file:checksum": "1220e656a2c42aeb61aa600ca50e4b3610915f93e0936dbc8601b7f456f839beb6a5"
     }
   },
   "portolan:styles": [

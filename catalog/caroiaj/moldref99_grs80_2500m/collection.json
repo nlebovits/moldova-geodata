@@ -60,7 +60,7 @@
     {
       "name": "nomencl",
       "type": "string",
-      "description": "25,600 distinct values."
+      "description": "25,600 distinct values; most frequent `0.00-0.00-0050`, `0.00-10.00-0050`, `0.00-100.00-0050`."
     },
     {
       "name": "geometry",
@@ -117,8 +117,8 @@
         "style",
         "default"
       ],
-      "file:size": 504,
-      "file:checksum": "1220f395c4b181fac243f93127200fb242edd3971a8a1bd34b5e1e5cfaf08bcb2dbd",
+      "file:size": 505,
+      "file:checksum": "1220f17660e3e536078d0f15dff5e2a783b77cba76de1d69ff55e1a353ce0e68a189",
       "description": "MapLibre style for Grid MOLDREF99-GRS80, 2500 m, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -139,8 +139,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 587613,
-      "file:checksum": "12205cebe96207df57f630b58feca9a9537fa15a39cdfe61b69c1887fdf19e153586",
+      "file:size": 9033119,
+      "file:checksum": "122030b9a67cbfcfaa1d5738a2131c620dda1f874822e7f3d99f442e86118644f507",
       "description": "Grid MOLDREF99-GRS80, 2500 m as PMTiles vector tiles in Web Mercator, for map display."
     },
     "caroiaj_caroiaj_moldref99_grs80_2500m-tiles-thumbnail": {

@@ -67,12 +67,12 @@
     {
       "name": "elevation",
       "type": "double",
-      "description": "481 distinct values."
+      "description": "481 distinct values; range 9.026 to 428.221."
     },
     {
       "name": "h",
       "type": "string",
-      "description": "665 distinct values."
+      "description": "665 distinct values; most frequent `126.7`, `139.3`, `197.3`."
     },
     {
       "name": "geometry",
@@ -129,8 +129,8 @@
         "style",
         "default"
       ],
-      "file:size": 2238,
-      "file:checksum": "1220bb8fc1418bc295367d0f687d01c2251ca6aa60297f8931b01177f2235c85849b",
+      "file:size": 2239,
+      "file:checksum": "12202045f0d9dff4c287c8910e945b6a75c0f7ddc994d237fc5e57875e31a09ef4cb",
       "description": "MapLibre style for Map 1:50 000: Control (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -151,8 +151,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 18703,
-      "file:checksum": "12206afa7b5f913fd2cafbba799e62b0bb16b16e298aa8e62d30084741f3b127a3f4",
+      "file:size": 304791,
+      "file:checksum": "12203490bc49c27765578a2d48aadd5d8c290b28704e29f9346dd42fe06cdb1090fe",
       "description": "Map 1:50 000: Control (point) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_control_point-tiles-thumbnail": {
@@ -165,6 +165,17 @@
       "file:size": 52728,
       "file:checksum": "122099e5d29264c837eab9b82343afb036b2ffecaabcdc59c37ccc60a6bdd66c44e9",
       "description": "Preview image of Map 1:50 000: Control (point), rendered with the default style."
+    },
+    "styles/elevation": {
+      "href": "./styles/elevation.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Spot elevation",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Map 1:50 000: Control (point) by `elevation`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
+      "file:size": 2180,
+      "file:checksum": "1220b1a8a656f3dfac551fc219a4dad27144703fa0d31947775e55b29ac803cd164b"
     }
   },
   "portolan:styles": [

@@ -59,32 +59,32 @@
     {
       "name": "idpct",
       "type": "int64",
-      "description": "36,673 distinct values."
+      "description": "36,673 distinct values; range 1 to 134,459."
     },
     {
       "name": "nrserv",
       "type": "string",
-      "description": "19,573 distinct values."
+      "description": "19,573 distinct values; most frequent `Б/№`, `1`, `2`."
     },
     {
       "name": "denumpropr",
       "type": "string",
-      "description": "1,636 distinct values."
+      "description": "1,636 distinct values; most frequent `Recea`, `Budai`, `Hirtop`."
     },
     {
       "name": "nrmarc",
       "type": "string",
-      "description": "1,370 distinct values."
+      "description": "1,370 distinct values; most frequent `0`, `14329`, `10730`."
     },
     {
       "name": "tipcent",
       "type": "string",
-      "description": "159 distinct values."
+      "description": "159 distinct values; most frequent `М1`, `5г.р.`, `8г.р.`."
     },
     {
       "name": "starea",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `Не обследован`, `Сохранен`, `Не найден`."
     },
     {
       "name": "clasa",
@@ -99,52 +99,52 @@
     {
       "name": "abris",
       "type": "string",
-      "description": "11,731 distinct values."
+      "description": "11,731 distinct values; most frequent `10003_2256.bmp`, `10003_2257.bmp`, `10003_2258.bmp`."
     },
     {
       "name": "e",
       "type": "double",
-      "description": "31,318 distinct values."
+      "description": "31,318 distinct values; range -37,867.1 to 6.2839e+06."
     },
     {
       "name": "n",
       "type": "double",
-      "description": "31,958 distinct values."
+      "description": "31,958 distinct values; range -0 to 5.37665e+06."
     },
     {
       "name": "hn",
       "type": "double",
-      "description": "30,647 distinct values."
+      "description": "30,647 distinct values; range -33.424 to 428.221."
     },
     {
       "name": "codclasniv",
       "type": "int64",
-      "description": "24 distinct values."
+      "description": "24 distinct values; range 1 to 25."
     },
     {
       "name": "codlucru",
       "type": "int64",
-      "description": "9,542 distinct values."
+      "description": "9,542 distinct values; range 0 to 523,992."
     },
     {
       "name": "n99",
       "type": "double",
-      "description": "35,731 distinct values."
+      "description": "35,731 distinct values; range 31,843.6 to 376,263."
     },
     {
       "name": "e99",
       "type": "double",
-      "description": "35,578 distinct values."
+      "description": "35,578 distinct values; range 64,573 to 337,308."
     },
     {
       "name": "he",
       "type": "double",
-      "description": "22,166 distinct values."
+      "description": "22,166 distinct values; range -0 to 460.737."
     },
     {
       "name": "hemet",
       "type": "int64",
-      "description": "3 distinct values."
+      "description": "3 distinct values; range 1 to 3."
     },
     {
       "name": "codclasne9",
@@ -154,22 +154,22 @@
     {
       "name": "registerda",
       "type": "string",
-      "description": "144 distinct values."
+      "description": "144 distinct values; most frequent `2006/11/22 00:00:00.000`, `2004/06/24 00:00:00.000`, `2004/03/17 00:00:00.000`."
     },
     {
       "name": "username",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `IMONIN`, `COTOROBAI`, `CASTORNAIA`."
     },
     {
       "name": "lastchange",
       "type": "string",
-      "description": "82 distinct values."
+      "description": "82 distinct values; most frequent `2007/07/19 00:00:00.000`, `2009/12/01 00:00:00.000`, `2008/10/29 00:00:00.000`."
     },
     {
       "name": "lastchan_1",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `GEODEZYREG`, `CASTORNAIA`, `MARCOVA`."
     },
     {
       "name": "name",
@@ -184,12 +184,12 @@
     {
       "name": "nrserv_ucase",
       "type": "string",
-      "description": "19,494 distinct values."
+      "description": "19,494 distinct values; most frequent `Б/№`, `1`, `2`."
     },
     {
       "name": "denumpropr_ucase",
       "type": "string",
-      "description": "1,635 distinct values."
+      "description": "1,635 distinct values; most frequent `RECEA`, `BUDAI`, `HIRTOP`."
     },
     {
       "name": "description",
@@ -251,8 +251,8 @@
         "style",
         "default"
       ],
-      "file:size": 2049,
-      "file:checksum": "122013a7544c3e9f888904cf4f24b15e5d9eb4f9dc52d61dea9e1ac646ec4e2dbf26",
+      "file:size": 2050,
+      "file:checksum": "122084a1e7299c565b3c7c88e951aef98184050fa735e7332280199568bf89643ba3",
       "description": "MapLibre style for pgtgeo-old, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -273,8 +273,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 11451170,
-      "file:checksum": "1220e55ab0ad0b3e8ebc623ae667a30d488979286bd56349454c2e302ba169e21bb0",
+      "file:size": 43257303,
+      "file:checksum": "122050b9fb12783b98759940db755c0cea06097b83b6c10eb4284e990ccfaa0d61cc",
       "description": "pgtgeo-old as PMTiles vector tiles in Web Mercator, for map display."
     },
     "rgn_pgtgeo_old-tiles-thumbnail": {
@@ -287,6 +287,17 @@
       "file:size": 84252,
       "file:checksum": "1220f0fcb30bba72a0e1e0c0993a0203aa66a04b9f0081f9076af0567383a9a09da5",
       "description": "Preview image of pgtgeo-old, rendered with the default style."
+    },
+    "styles/condition": {
+      "href": "./styles/condition.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Mark condition (starea)",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Rgn Pgtgeo Old by `starea`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1701,
+      "file:checksum": "1220d745148d14fe5ab1537225ec50c0edd2b575fa9828fb70664ced526984d73c60"
     }
   },
   "portolan:styles": [

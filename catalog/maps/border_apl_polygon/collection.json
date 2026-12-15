@@ -57,12 +57,12 @@
     {
       "name": "gid",
       "type": "int64",
-      "description": "35 distinct values."
+      "description": "35 distinct values; range 1 to 35."
     },
     {
       "name": "gname",
       "type": "string",
-      "description": "35 distinct values."
+      "description": "35 distinct values; most frequent `UTA Gagauzia`, `mun. Balti`, `mun. Chisinau`."
     },
     {
       "name": "geometry",
@@ -129,8 +129,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 175941,
-      "file:checksum": "12205d52fefc82c00992a717800c4c552efedaf592e770ba62db8b2199b7fc9db7ca",
+      "file:size": 1004745,
+      "file:checksum": "1220293c48a0654277d22b99df41a123d729c0395cb49ff69c2b5410f35c3b7ef479",
       "description": "Map 1:50 000: Administrative borders (polygon) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_border_apl_polygon-tiles-thumbnail": {
@@ -152,8 +152,8 @@
         "style",
         "default"
       ],
-      "file:size": 501,
-      "file:checksum": "1220c09d3708f45a4ee4ef30cd515fc9f799e26e9f68edb02d208d35fdbbb5586c2e",
+      "file:size": 502,
+      "file:checksum": "12209db4288844611fe7077d42fce2fde438c85bd133e989eff594121cd642c33b37",
       "description": "MapLibre style for Map 1:50 000: Administrative borders (polygon), converted from the publisher's GeoServer SLD where one exists."
     }
   },

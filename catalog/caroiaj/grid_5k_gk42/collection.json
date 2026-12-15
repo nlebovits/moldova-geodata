@@ -60,7 +60,7 @@
     {
       "name": "nomencl",
       "type": "string",
-      "description": "4 distinct values."
+      "description": "4 distinct values; most frequent `M-35-140`, `M-35-128`, `M-35-139`."
     },
     {
       "name": "geometry",
@@ -117,8 +117,8 @@
         "style",
         "default"
       ],
-      "file:size": 467,
-      "file:checksum": "12203f86d683fe17e9fd8fd0c9d9b9870862f8222bcb47bb531d4832a7cd186aa6be",
+      "file:size": 468,
+      "file:checksum": "12206c62512d0665542efa4b7544a389a1420fc6cfae31f7f8b7a04e97937f785002",
       "description": "MapLibre style for Geographic grid 1:5 000, Gauss–Krüger GK42, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -139,8 +139,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 2510,
-      "file:checksum": "1220ae7c25980acc77b1ed876932b648998feaf6d239570f3effd0dc25299b2d65e4",
+      "file:size": 27555,
+      "file:checksum": "122004d5c6e291f90120fd456c906ca73e9da7db740e517526b31d5dee1139b4b4aa",
       "description": "Geographic grid 1:5 000, Gauss–Krüger GK42 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "caroiaj_caroiaj_5k_gk42-tiles-thumbnail": {

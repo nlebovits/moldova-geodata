@@ -59,7 +59,7 @@
     {
       "name": "pipeDiameter",
       "type": "int64",
-      "description": "49 distinct values."
+      "description": "49 distinct values; range 0 to 4,000."
     },
     {
       "name": "pressure",
@@ -74,7 +74,7 @@
     {
       "name": "waterPipeType",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `LL`, `ML`."
     },
     {
       "name": "averageVolume",
@@ -94,7 +94,7 @@
     {
       "name": "pipeMaterialType",
       "type": "string",
-      "description": "7 distinct values."
+      "description": "7 distinct values; most frequent `PE`, `steel`, `castIron`."
     },
     {
       "name": "pipeShapeType",
@@ -104,7 +104,7 @@
     {
       "name": "utilityDeliveryType",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `distribution`, `transport`."
     },
     {
       "name": "geometry",
@@ -162,7 +162,7 @@
         "default"
       ],
       "file:size": 460,
-      "file:checksum": "1220e1dd500b0101d56f1fbfe094e31d0d716d1d196fde221e5f96d41ff1ce0df48a",
+      "file:checksum": "12202ee17c8773904b20a3958bf315afd6b2f2391a7cc26e8216998f3c576da9749e",
       "description": "MapLibre style for Water pipe, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -183,8 +183,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 594292,
-      "file:checksum": "1220ba28c46f23b454c4dd36a9fde0fd494130f555a06a10b92e7da6bc01ebbab4a2",
+      "file:size": 736363,
+      "file:checksum": "12202bb473fa3aff69b0ea8aad68255e31966b231419837cc77ebc17ef87f7760d5f",
       "description": "Water pipe as PMTiles vector tiles in Web Mercator, for map display."
     },
     "utilities_waterpipe-tiles-thumbnail": {
@@ -197,6 +197,28 @@
       "file:size": 50347,
       "file:checksum": "12203a4cabaa0e7a9acca7575bc9a67bff62feb480490e76ff2f1968ccbc6d0240e4",
       "description": "Preview image of Water pipe, rendered with the default style."
+    },
+    "styles/material": {
+      "href": "./styles/material.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Pipe material",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring WaterPipe by `pipeMaterialType`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1679,
+      "file:checksum": "1220684639018979aabb9459527c8b2809cd667b42229b2526c5310b80e8579f8b16"
+    },
+    "styles/diameter": {
+      "href": "./styles/diameter.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Pipe diameter",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring WaterPipe by `pipeDiameter`, five classes at the measured quintiles. The publisher's cartography is the `default` style.",
+      "file:size": 2070,
+      "file:checksum": "12207000b860a52a51e991449180df9d9cabb6887360c7fc3c26b46a4d28392091a0"
     }
   },
   "portolan:styles": [

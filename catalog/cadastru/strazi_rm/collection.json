@@ -70,7 +70,7 @@
     {
       "name": "streetname",
       "type": "string",
-      "description": "7,927 distinct values."
+      "description": "7,927 distinct values; most frequent `str. Mihai Eminescu`, `str. Ion Creangă`, `str. Păcii`."
     },
     {
       "name": "geometry",
@@ -159,7 +159,7 @@
         "default"
       ],
       "file:size": 1200,
-      "file:checksum": "1220e114296ce3b5e78b9374928436fc67741c1a982a667836d7eed3b4a80d86484c",
+      "file:checksum": "12202f23d0c108dd02ed9f397d049583bd308e4e33e2f01018664462ffe1f28396cc",
       "description": "MapLibre style for Streets (street segments), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -180,8 +180,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 13827720,
-      "file:checksum": "12202d76919aede26b3d22500200eb04a96f52c123690be8a3ad0a8e1fc9037a9840",
+      "file:size": 23587531,
+      "file:checksum": "12201aff24bb64006527b32b92a887668dddd551a332bac12b6983ac03f151e2db74",
       "description": "Streets (street segments) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_strazi_rm-tiles-thumbnail": {

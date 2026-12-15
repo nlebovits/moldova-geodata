@@ -115,7 +115,7 @@
         "default"
       ],
       "file:size": 1270,
-      "file:checksum": "12204684eec4087c6132da60f41259c28ef8a6301c34e70814d668b9c4ee08b316b2",
+      "file:checksum": "12207550ca0739e31e98fdaa32a1c7a2c657d2718e5d181fd2fdedbe552d2d3d15d7",
       "description": "MapLibre style for Map 1:50 000: Airport (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -136,8 +136,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 4689,
-      "file:checksum": "1220b553ac3bc6ea11489784e6435d9e2410bc21f5d8a485c26fee841f208533c7c6",
+      "file:size": 8060,
+      "file:checksum": "122052c7822a886ec4933a72d10b75ac566995ae2d3c3b59ac6cfc6476b7a32a969a",
       "description": "Map 1:50 000: Airport (line) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_airport_line-tiles-thumbnail": {

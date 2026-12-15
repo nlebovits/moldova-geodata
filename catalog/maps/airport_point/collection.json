@@ -119,8 +119,8 @@
         "style",
         "default"
       ],
-      "file:size": 1115,
-      "file:checksum": "122022ad606169f18ab1b1e3aad9c92628e9677fa6440488b65247e48549b25de15d",
+      "file:size": 1116,
+      "file:checksum": "1220753f4c5b55fd637842c5c2ef067213838c6b8e4f2ab6f143b6399f591c7ec97f",
       "description": "MapLibre style for Map 1:50 000: Airport (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -141,8 +141,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 955,
-      "file:checksum": "1220e6fb224bed6644787206ca3d007b7a3f79ec0aa3a5ecd368832d5949793fcee2",
+      "file:size": 6190,
+      "file:checksum": "122054d48a551defbcf0605b5fe19980c4801ab130920b067c7aa4146d52a10b5272",
       "description": "Map 1:50 000: Airport (point) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_airport_point-tiles-thumbnail": {

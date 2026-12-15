@@ -60,7 +60,7 @@
     {
       "name": "id",
       "type": "int64",
-      "description": "1,308 distinct values."
+      "description": "1,308 distinct values; range 1 to 1,308."
     },
     {
       "name": "code",
@@ -70,17 +70,17 @@
     {
       "name": "level_1",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `AGRICULTURAL AREAS`, `FOREST AND SEMI-NATURAL AREAS`, `WATER BODIES`."
     },
     {
       "name": "level_2",
       "type": "string",
-      "description": "9 distinct values."
+      "description": "9 distinct values; most frequent `Permanent crops`, `Arable land`, `Scrub and/or herbaceous associations`."
     },
     {
       "name": "level_3",
       "type": "string",
-      "description": "11 distinct values."
+      "description": "11 distinct values; most frequent `Fruit trees and berry plantations`, `Non-irrigated arable land`, `Vineyards`."
     },
     {
       "name": "geometry",
@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 976,
-      "file:checksum": "122008ad14ca874576fdc8a385fdee6dfdf733e25fa9c9afc88bc0c12a17ba4a583f",
+      "file:size": 977,
+      "file:checksum": "1220c2edc9520e8b141ce2d43c69ef59ed206cb4826195a98c24decc37d4e10793bf",
       "description": "MapLibre style for Land Cover Change 2018-2023, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -159,8 +159,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 186502,
-      "file:checksum": "1220d93a099b31febb48e454640b6e877dea6e2b027028900e7b096a49a56e775fb3",
+      "file:size": 894991,
+      "file:checksum": "1220e4d6aa02acd0476a2f9aba555876c28c10f9808235138279a591ec12327f1463",
       "description": "Land Cover Change 2018-2023 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "corine_change_2018_2023_aggregate-tiles-thumbnail": {
@@ -173,6 +173,17 @@
       "file:size": 75760,
       "file:checksum": "12200958777a8e38e90139a97820b1234aa6b29b528f22172a8c7deb2e71f9bc5098",
       "description": "Preview image of Land Cover Change 2018-2023, rendered with the default style."
+    },
+    "styles/level-1": {
+      "href": "./styles/level-1.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "CORINE level-1 class",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Land Cover Change 2018-2023 by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1841,
+      "file:checksum": "1220e76c0dc47acce6880c4bc8787156006405848a2929e6d5d9de887dd7eb239999"
     }
   },
   "portolan:styles": [

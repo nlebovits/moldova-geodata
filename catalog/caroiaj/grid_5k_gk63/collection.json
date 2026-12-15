@@ -60,7 +60,7 @@
     {
       "name": "nomencl",
       "type": "string",
-      "description": "2,772 distinct values."
+      "description": "2,772 distinct values; most frequent `X-29-52-(10)`, `X-29-52-(102)`, `X-29-52-(103)`."
     },
     {
       "name": "geometry",
@@ -117,8 +117,8 @@
         "style",
         "default"
       ],
-      "file:size": 467,
-      "file:checksum": "1220ed81090e2f85a156c0a0b7b883b3ccea8b3e7b1264df8d29c3b8e15a65ca0fee",
+      "file:size": 468,
+      "file:checksum": "1220571a1dec8ef7cf5c196089a840f41314b99fc505488a091f628c9031418dad3e",
       "description": "MapLibre style for Geographic grid 1:5 000, Gauss–Krüger GK63, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -139,8 +139,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 57068,
-      "file:checksum": "12205e4b01d3e9f7554b517c007476e7d1b0e38b4293f3b63125b18a13ebd8b9ee09",
+      "file:size": 677948,
+      "file:checksum": "12208b08a240e5b84dcb6d2138c2ddbe0a9d3e7de80c3fa221326a16b26b08107458",
       "description": "Geographic grid 1:5 000, Gauss–Krüger GK63 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "caroiaj_caroiaj_5k_gk63-tiles-thumbnail": {

@@ -20,10 +20,9 @@ in the source system, MOLDREF99 / Moldova TM (EPSG:4026).
 `10,614` features extracted from `utilities:SewerPipe` on the geodata.gov.md GeoServer over
 WFS 2.0.0 on 2026-08-16, and verified against the server's own feature count.
 
-Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**: projected, in metres, and
-the source's own system. They are not reprojected. `ST_Area` returns square metres
-directly, and a spatial predicate written against a WGS84 envelope will match
-nothing without raising an error.
+Coordinates are **MOLDREF99 / Moldova TM (EPSG:4026)**, in metres, as the source
+serves them. A WGS84 envelope matches nothing and raises no error; see the
+catalog guide's [Data access](../../AGENTS.md#data-access) section to transform.
 
 ## Access
 
@@ -39,16 +38,16 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `utilityDeliveryType` | VARCHAR | 2 distinct values |
+| `utilityDeliveryType` | VARCHAR | 2 distinct values; most frequent `collection`, `transport` |
 | `warningType` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
-| `pipeDiameter` | BIGINT | 26 distinct values |
+| `pipeDiameter` | BIGINT | 26 distinct values; range 0 to 1,200 |
 | `pressure` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
-| `sewerWaterType` | VARCHAR | 3 distinct values |
+| `sewerWaterType` | VARCHAR | 3 distinct values; most frequent `combined`, `sanitary`, `storm` |
 | `sewerPipeType` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `averageVolume` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `maxCapacity` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `pipeCoatingType` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
-| `pipeMaterialType` | VARCHAR | 9 distinct values |
+| `pipeMaterialType` | VARCHAR | 9 distinct values; most frequent `PVC`, `terracota`, `asbestos` |
 | `pipeShapeType` | VARCHAR | A single value throughout: `circle` |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
@@ -85,8 +84,30 @@ LIMIT 10;
 | `steel` | 56 |
 | `reinforcedConcrete` | 19 |
 
+<!-- geometry:start -->
+## Geometry
+
+Measured over every row of the published file by `tools/measure_geometry.py`.
+
+- Types: 10,613 `MULTILINESTRING`, 1 `POINT`.
+- Extent (EPSG:4026): x 116,860 to 234,326 m, y 80,702 to 339,540 m (117.5 × 258.8 km).
+- Line length: median 19 m, range 0 m to 9,666 m.
+<!-- geometry:end -->
+
+<!-- styles:start -->
+## Styles
+
+`styles/default.json` is the default style, converted from the publisher's
+GeoServer SLD where one exists.
+
+- `styles/material.json` colours by `pipeMaterialType`, one colour per value.
+- `styles/diameter.json` colours by `pipeDiameter`, five classes at the measured quintiles.
+<!-- styles:end -->
+
 ## Data quality
 
+- Every row has a geometry: the Parquet footer statistics record no nulls
+  in `geometry`.
 - Feature count matches the server's `resultType=hits` exactly, so nothing was
   lost to a capped WFS response.
 - `warningType`, `pressure`, `sewerPipeType`, `averageVolume`, `maxCapacity`, `pipeCoatingType` are empty in every row. The source publishes the columns and no
@@ -111,64 +132,15 @@ FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/utilities/
 GROUP BY 1 ORDER BY n DESC;
 ```
 
-Rows carrying geometry. Some layers hold null geometries, so filter before a
-spatial predicate:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
-SELECT count(*)
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/utilities/sewerpipe/utilities_sewerpipe.parquet')
-WHERE geometry IS NOT NULL;
-```
-
 ## Spatial filtering
 
-This file is Hilbert-ordered and carries a `bbox` struct with GeoParquet 1.1
-covering metadata. That combination makes row groups spatially coherent, so a
-bounding-box predicate lets the reader skip most of the file unread.
-
-DuckDB does not apply it for you. Writing it yourself is worth 3-7x on a spatial
-query, measured on this catalog:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
--- bbox first, then the exact test on what survives
-SELECT count(*)
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/utilities/sewerpipe/utilities_sewerpipe.parquet')
-WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
-  AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
-  AND ST_Within(geometry, ST_MakeEnvelope(200000, 180000, 210000, 190000));
-```
-
-Coordinates are metres, so those bounds are a 10 km box.
+The file is Hilbert-ordered and has a `bbox` covering column. Filter on `bbox`
+before the exact predicate. The query and its measured speed-up are in the
+catalog guide's [Spatial filtering](../../AGENTS.md#spatial-filtering) section.
 
 ## Related collections
 
-`cadastru/uat2` holds the 35 second-level administrative units and is the join
-target for anything aggregated by raion or municipality. Both sides are EPSG:4026,
-so a spatial join needs no transform. Prefilter on each raion's bounds so the
-expensive predicate runs on a fraction of the rows:
-
-```sql
-INSTALL spatial; LOAD spatial;
-
-WITH units AS (
-  SELECT name, geometry,
-         ST_XMin(geometry) x0, ST_YMin(geometry) y0,
-         ST_XMax(geometry) x1, ST_YMax(geometry) y1
-  FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/uat2/cadastru_data_uat2.parquet')
-)
-SELECT u.name, count(*) AS n
-FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/utilities/sewerpipe/utilities_sewerpipe.parquet') x
-JOIN units u
-  ON x.bbox.xmin BETWEEN u.x0 AND u.x1
- AND x.bbox.ymin BETWEEN u.y0 AND u.y1
- AND ST_Within(ST_Centroid(x.geometry), u.geometry)
-GROUP BY u.name
-ORDER BY n DESC;
-```
-
-The catalog's own [AGENTS.md](../../AGENTS.md) covers the join keys and the quirks
-that apply across every collection here.
+The other collections in `utilities` are listed in the [subcatalog guide](../AGENTS.md).
+To aggregate by raion or municipality, join to `cadastru/uat2`, which is also
+EPSG:4026. The bbox-prefiltered join is in the catalog guide's
+[Joins](../../AGENTS.md#joins) section.

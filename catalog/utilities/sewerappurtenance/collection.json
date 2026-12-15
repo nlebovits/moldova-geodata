@@ -60,7 +60,7 @@
     {
       "name": "appurtenanceType",
       "type": "string",
-      "description": "4 distinct values."
+      "description": "4 distinct values; most frequent `pump`, `catchBasin`, `cleanOut`."
     },
     {
       "name": "geometry",
@@ -118,7 +118,7 @@
         "default"
       ],
       "file:size": 1371,
-      "file:checksum": "122039b277ab2ac8776194c3795a710a6e67461a748b60a367e94c3108f0c9afdbff",
+      "file:checksum": "1220c532d876e1588d7f575d05b6b5011b5d1697f91e9932de984bc677893591101f",
       "description": "MapLibre style for Sewer appurtenance, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -139,8 +139,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 6659,
-      "file:checksum": "1220dca3d9b64df75ff66900c11264a20751d5541c4631474835d36313c76ec01203",
+      "file:size": 8764,
+      "file:checksum": "1220dc9a95b084c45302248c07c60106e3681c2a5b03a5e3ee04c3070f080e592575",
       "description": "Sewer appurtenance as PMTiles vector tiles in Web Mercator, for map display."
     },
     "utilities_sewerappurtenance-tiles-thumbnail": {

@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../risk_all_rivers_wd_rp1000.pmtiles",
       "minzoom": 0,
-      "maxzoom": 12
+      "maxzoom": 13
     }
   },
   "layers": [

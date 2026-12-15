@@ -1,0 +1,81 @@
+{
+  "version": 8,
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgn_pgtgeo.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "point",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "rgn_pgtgeo",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "starea"
+          ],
+          "Necercetat",
+          "#9e9e9e",
+          "Păstrat",
+          "#1a9850",
+          "Nedepistat",
+          "#fc8d59",
+          "Distrus",
+          "#d73027",
+          "S-a păstrat centrul de jos",
+          "#91cf60",
+          "#b0b0b0"
+        ],
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          6,
+          2.5,
+          14,
+          6
+        ],
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.8
+      }
+    }
+  ],
+  "name": "Rgn Pgtgeo: Mark condition (starea)",
+  "metadata": {
+    "portolan:column": "starea",
+    "portolan:classification": "categorical",
+    "portolan:classes": [
+      {
+        "value": "Necercetat",
+        "color": "#9e9e9e"
+      },
+      {
+        "value": "Păstrat",
+        "color": "#1a9850"
+      },
+      {
+        "value": "Nedepistat",
+        "color": "#fc8d59"
+      },
+      {
+        "value": "Distrus",
+        "color": "#d73027"
+      },
+      {
+        "value": "S-a păstrat centrul de jos",
+        "color": "#91cf60"
+      }
+    ]
+  }
+}

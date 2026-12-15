@@ -60,7 +60,7 @@
     {
       "name": "appurtenanceType",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `storageBasin`, `pumpStation`, `well`."
     },
     {
       "name": "geometry",
@@ -118,7 +118,7 @@
         "default"
       ],
       "file:size": 1462,
-      "file:checksum": "1220f3f3dcb903297cc026faf96d4bf1f9e0a3847df0556ee51fd28fb4c7a76ede9f",
+      "file:checksum": "12203d34ffd769efdefd6dda7b06a2c9267d075b9aa2043c6a6fda04bf9db5f8098a",
       "description": "MapLibre style for Water appurtenance, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -139,8 +139,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 7956,
-      "file:checksum": "12204d3b0f4c475b7d444f63b8047c7d47685e206f3128d2a50a3ddc09f85f58081f",
+      "file:size": 14867,
+      "file:checksum": "122071b7d7b8b38c525a8308d2b38e3971f3f520e7af655c46ae13be23a1f0b709e2",
       "description": "Water appurtenance as PMTiles vector tiles in Web Mercator, for map display."
     },
     "utilities_water_appurtenance-tiles-thumbnail": {

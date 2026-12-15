@@ -59,7 +59,7 @@
     {
       "name": "id",
       "type": "int64",
-      "description": "15,581 distinct values."
+      "description": "15,581 distinct values; range 1 to 15,581."
     },
     {
       "name": "code",
@@ -69,17 +69,17 @@
     {
       "name": "level_1",
       "type": "string",
-      "description": "5 distinct values."
+      "description": "5 distinct values; most frequent `AGRICULTURAL AREAS`, `FOREST AND SEMI-NATURAL AREAS`, `ARTIFICIAL SURFACES`."
     },
     {
       "name": "level_2",
       "type": "string",
-      "description": "13 distinct values."
+      "description": "13 distinct values; most frequent `Permanent crops`, `Pastures`, `Scrub and/or herbaceous associations`."
     },
     {
       "name": "level_3",
       "type": "string",
-      "description": "23 distinct values."
+      "description": "23 distinct values; most frequent `Pastures`, `Transitional woodland-scrub`, `Non-irrigated arable land`."
     },
     {
       "name": "geometry",
@@ -136,8 +136,8 @@
         "style",
         "default"
       ],
-      "file:size": 1392,
-      "file:checksum": "122060411253ba59bf9ca5274efd288517eca2c45aa842846235afa80816a01988a8",
+      "file:size": 1393,
+      "file:checksum": "12209b3df70f59fb18b019c9d877579989c77dfdbc2aa8d933d6bd062f597b9a850e",
       "description": "MapLibre style for Corine Land Cover 2000, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -158,8 +158,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 5569139,
-      "file:checksum": "1220a91327387e38f7c306ebcdb8b6e34f2d30ecd14db032efe42deb871a95daa5d5",
+      "file:size": 20797012,
+      "file:checksum": "122072f916cf02b7c7f2437f87b817a63d6b05f0510269646a3ba1878f3c63544be7",
       "description": "Corine Land Cover 2000 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "corine_clc_2000_aggregate-tiles-thumbnail": {
@@ -172,6 +172,17 @@
       "file:size": 321118,
       "file:checksum": "12208b7159e21164fadf8e6ce7067f7fa310d977fcc732cb5b96e4fa6a738bcb775f",
       "description": "Preview image of Corine Land Cover 2000, rendered with the default style."
+    },
+    "styles/level-1": {
+      "href": "./styles/level-1.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "CORINE level-1 class",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Corine Clc 2000 Aggregate by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1815,
+      "file:checksum": "12200e64af6abb2459b6ca9843fdf6cdff90ad7f81d739c0f9e285dfa6a2cae2e400"
     }
   },
   "portolan:styles": [

@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../maps_hidro_line_names.pmtiles",
       "minzoom": 0,
-      "maxzoom": 8
+      "maxzoom": 13
     }
   },
   "layers": [

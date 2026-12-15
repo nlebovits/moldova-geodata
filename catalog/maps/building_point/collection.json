@@ -67,12 +67,12 @@
     {
       "name": "text",
       "type": "string",
-      "description": "14 distinct values."
+      "description": "14 distinct values; most frequent `tract.`, `cresc.anim.`, `şc.`."
     },
     {
       "name": "angle",
       "type": "double",
-      "description": "55,254 distinct values."
+      "description": "55,254 distinct values; range -90 to 90."
     },
     {
       "name": "geometry",
@@ -129,8 +129,8 @@
         "style",
         "default"
       ],
-      "file:size": 6749,
-      "file:checksum": "1220622bc1e4ca6a0ec43f292664b0b9879802d0a70beb7c017a741d70f2e0e68b22",
+      "file:size": 6750,
+      "file:checksum": "1220f3757289bb2f8c022256ee237e3e34c6953ba1ff941eef687abec5d207152ed5",
       "description": "MapLibre style for Map 1:50 000: Building (point), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -151,8 +151,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1919595,
-      "file:checksum": "12204d44b55caa124acd0b0ec612efc361505d51d381dd6ed12ea4108714e8d38f6a",
+      "file:size": 6815228,
+      "file:checksum": "1220e2ce4d1adcc0a02c9986ec24206ddba37fb678c2e5a4ced77d501ecaf06f6abc",
       "description": "Map 1:50 000: Building (point) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_building_point-tiles-thumbnail": {

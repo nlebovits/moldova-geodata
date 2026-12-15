@@ -1,0 +1,115 @@
+{
+  "version": 8,
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../utilities_sewerpipe.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 13
+    }
+  },
+  "layers": [
+    {
+      "id": "line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "utilities_sewerpipe",
+      "paint": {
+        "line-color": [
+          "case",
+          [
+            "any",
+            [
+              "==",
+              [
+                "get",
+                "pipeDiameter"
+              ],
+              null
+            ],
+            [
+              "<=",
+              [
+                "to-number",
+                [
+                  "get",
+                  "pipeDiameter"
+                ]
+              ],
+              0
+            ]
+          ],
+          "#b0b0b0",
+          [
+            "step",
+            [
+              "to-number",
+              [
+                "get",
+                "pipeDiameter"
+              ]
+            ],
+            "#fde725",
+            150,
+            "#5ec962",
+            160,
+            "#21918c",
+            192,
+            "#3b528b",
+            200,
+            "#440154"
+          ]
+        ],
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          1,
+          16,
+          4
+        ]
+      }
+    }
+  ],
+  "name": "Sewer Pipe: Pipe diameter",
+  "metadata": {
+    "portolan:column": "pipeDiameter",
+    "portolan:classification": "graduated",
+    "portolan:classes": [
+      {
+        "from": 25,
+        "to": 150,
+        "color": "#fde725"
+      },
+      {
+        "from": 150,
+        "to": 160,
+        "color": "#5ec962"
+      },
+      {
+        "from": 160,
+        "to": 192,
+        "color": "#21918c"
+      },
+      {
+        "from": 192,
+        "to": 200,
+        "color": "#3b528b"
+      },
+      {
+        "from": 200,
+        "to": 1200,
+        "color": "#440154"
+      },
+      {
+        "value": "0 or missing",
+        "color": "#b0b0b0"
+      }
+    ]
+  }
+}

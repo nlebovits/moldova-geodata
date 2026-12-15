@@ -62,7 +62,7 @@
     {
       "name": "species",
       "type": "string",
-      "description": "2 distinct values."
+      "description": "2 distinct values; most frequent `тута`, `тут.`."
     },
     {
       "name": "geometry",
@@ -120,7 +120,7 @@
         "default"
       ],
       "file:size": 3293,
-      "file:checksum": "1220dc15c72ceb0c9394c38e1bf431d52ef0855e722eed91e2c518cf157bee68c902",
+      "file:checksum": "12203d470168bc98bf2a57bedcde3026e4e882c294a1da3f806873f5c0bc65fac089",
       "description": "MapLibre style for Map 1:50 000: Landuse (area), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -141,8 +141,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 10818243,
-      "file:checksum": "1220948c679fd24b560236b7001372de3908615d4ffd2c84ea4c44d793102a10a237",
+      "file:size": 20499789,
+      "file:checksum": "1220ced815137587269c4d485c4fb7dbdeede5cca3c0094e815c12b707c996e8dc5b",
       "description": "Map 1:50 000: Landuse (area) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_landuse_polygon-tiles-thumbnail": {

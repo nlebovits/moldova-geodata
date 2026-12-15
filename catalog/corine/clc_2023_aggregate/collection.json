@@ -137,8 +137,8 @@
         "style",
         "default"
       ],
-      "file:size": 1392,
-      "file:checksum": "12201218fd8f3d0ce8801a1eafac78f28da98bc7819447e246cbb20a2ff9b4c6029f",
+      "file:size": 1393,
+      "file:checksum": "122092b79dccef80d625623d61e307fb0a6cb5d09730f264f460dcf6369bd0eb9ef0",
       "description": "MapLibre style for Corine Land Cover 2023, converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -159,8 +159,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 5573951,
-      "file:checksum": "12208141784e20c2a5764a54480dc82bbdcf14526a277cf9c08f0a50a7f056103111",
+      "file:size": 20769401,
+      "file:checksum": "1220ad1dd794877cda7c5876031578c4c9327000d49e6f1742a99fc28e2ef0519680",
       "description": "Corine Land Cover 2023 as PMTiles vector tiles in Web Mercator, for map display."
     },
     "corine_clc_2023_aggregate-tiles-thumbnail": {
@@ -173,6 +173,17 @@
       "file:size": 318876,
       "file:checksum": "1220f2cf72b822f42f29d43d49708b401b159936a92c190ffdecdab81229e3e7c3dd",
       "description": "Preview image of Corine Land Cover 2023, rendered with the default style."
+    },
+    "styles/level-1": {
+      "href": "./styles/level-1.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "CORINE level-1 class",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Corine Land Cover 2023 by `level_1`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1812,
+      "file:checksum": "1220ec609a0f14caa2e5546316a97aaebab92a0004cd29831b897094a6596e857324"
     }
   },
   "portolan:styles": [

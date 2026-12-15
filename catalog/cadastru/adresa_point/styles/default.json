@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../cadastru_data_adresa_point.pmtiles",
       "minzoom": 0,
-      "maxzoom": 10
+      "maxzoom": 13
     }
   },
   "layers": [

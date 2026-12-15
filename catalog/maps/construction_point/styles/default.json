@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../maps_construction_point.pmtiles",
       "minzoom": 0,
-      "maxzoom": 7
+      "maxzoom": 13
     }
   },
   "layers": [

@@ -60,12 +60,12 @@
     {
       "name": "id",
       "type": "int64",
-      "description": "62,665 distinct values."
+      "description": "62,665 distinct values; range 1 to 62,665."
     },
     {
       "name": "fid",
       "type": "int64",
-      "description": "62,665 distinct values."
+      "description": "62,665 distinct values; range 1 to 62,665."
     },
     {
       "name": "codcadastr",
@@ -80,17 +80,17 @@
     {
       "name": "nrtitul",
       "type": "string",
-      "description": "1,252 distinct values."
+      "description": "1,252 distinct values; most frequent `1`, `2`, `3`."
     },
     {
       "name": "codtip",
       "type": "int64",
-      "description": "2 distinct values."
+      "description": "2 distinct values; range 20 to 25."
     },
     {
       "name": "suprafata",
       "type": "double",
-      "description": "47,827 distinct values."
+      "description": "47,827 distinct values; range 0.004 to 3,604.85."
     },
     {
       "name": "type_style",
@@ -184,7 +184,7 @@
         "default"
       ],
       "file:size": 865,
-      "file:checksum": "1220ae3c06fc32186f4530d650a92fe5d91199e3918b25fb048f4b83395eee3ee56a",
+      "file:checksum": "122078bc46a1124c3ed838dcc7aa6462d1f23f09287da5924d060e310f0d815d7991",
       "description": "MapLibre style for Delimitation (2003), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -205,8 +205,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 21139184,
-      "file:checksum": "1220c8e5392cbb5e9f7bc815839b7222e9de6841c263925f6fbb1d75de485d9b673c",
+      "file:size": 36371978,
+      "file:checksum": "1220a995149f4a90f7823ebb23ce1cb8a66f1fd1176fe1d955605b5d9f7373c7a587",
       "description": "Delimitation (2003) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "cadastru_data_delimitarea2003-tiles-thumbnail": {

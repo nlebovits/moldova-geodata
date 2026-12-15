@@ -115,7 +115,7 @@
         "default"
       ],
       "file:size": 1474,
-      "file:checksum": "1220561dccadeebbeefc73a3ef4e125ace63851dd7dfcf82d3aa07a97fd4e355b7f4",
+      "file:checksum": "12201a0fe0955f4b3d0d5c9427dc314c1149225b270f7f36dddb5eb0167bd3f2c80f",
       "description": "MapLibre style for Map 1:50 000: Landuse (line), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -136,8 +136,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 6904236,
-      "file:checksum": "1220c875aa17dda84e9e8ba976c01d1849fe1d356df40b510a5a3fc7ebc612008db4",
+      "file:size": 14376250,
+      "file:checksum": "122099fd5375124f97f8cbea2b4af5b55407fa7311e98e0300ff321f3cf35686493a",
       "description": "Map 1:50 000: Landuse (line) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "maps_landuse_line-tiles-thumbnail": {

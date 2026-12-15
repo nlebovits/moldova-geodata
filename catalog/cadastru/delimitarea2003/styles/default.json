@@ -6,7 +6,7 @@
       "type": "vector",
       "url": "pmtiles://../cadastru_data_delimitarea2003.pmtiles",
       "minzoom": 0,
-      "maxzoom": 11
+      "maxzoom": 13
     }
   },
   "layers": [

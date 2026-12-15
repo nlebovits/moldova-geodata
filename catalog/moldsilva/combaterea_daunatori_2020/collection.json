@@ -60,22 +60,22 @@
     {
       "name": "ocolul_silvic",
       "type": "string",
-      "description": "4 distinct values."
+      "description": "4 distinct values; most frequent `OS Anenii Noi`, `OS Căpriana`, `OS Cărpineni`."
     },
     {
       "name": "parcela",
       "type": "int64",
-      "description": "53 distinct values."
+      "description": "53 distinct values; range 6 to 67."
     },
     {
       "name": "suprafata",
       "type": "string",
-      "description": "91 distinct values."
+      "description": "91 distinct values; most frequent `100.3 ha`, `102.19 ha`, `103.43 ha`."
     },
     {
       "name": "amenintare",
       "type": "int64",
-      "description": "8 distinct values."
+      "description": "8 distinct values; range 33 to 140."
     },
     {
       "name": "geometry",
@@ -132,8 +132,8 @@
         "style",
         "default"
       ],
-      "file:size": 1419,
-      "file:checksum": "1220bd95719e08aec6e28e7aba9a61b7b97f5690eee000ae634f7562584fb58d75e7",
+      "file:size": 1420,
+      "file:checksum": "1220436eb7f1737a0d4dcc1557f1a9c1763db531b6539e17fcccd5cbf7418433a46b",
       "description": "MapLibre style for Pest control, 2020 (aerial), converted from the publisher's GeoServer SLD where one exists."
     },
     "legends/source": {
@@ -154,8 +154,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 25154,
-      "file:checksum": "12205ff7a78443970a5518bae56451c90be52490def4e12e549d8fc7f2cb820617a3",
+      "file:size": 74694,
+      "file:checksum": "12203e722cc02eb2c90efafcac82e8243790732b2e1240b772aaf50e8bf0a1057808",
       "description": "Pest control, 2020 (aerial) as PMTiles vector tiles in Web Mercator, for map display."
     },
     "moldsilva_combaterea_daunatori_2020-tiles-thumbnail": {
@@ -168,6 +168,17 @@
       "file:size": 65820,
       "file:checksum": "12209a620555818378d45540210c92f1c9eae1fcb66b9396a73e6a9b593410f88c92",
       "description": "Preview image of Pest control, 2020 (aerial), rendered with the default style."
+    },
+    "styles/district": {
+      "href": "./styles/district.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Forest district (ocolul_silvic)",
+      "roles": [
+        "style"
+      ],
+      "description": "MapLibre style colouring Combatere daunatorilio pentru 2020 (aerian) by `ocolul_silvic`, one colour per value. The publisher's cartography is the `default` style.",
+      "file:size": 1724,
+      "file:checksum": "1220fe3bf482ac44eaea83ce064e525b2e9b2097bd1f21dfc9c19d77190b4b01c9d3"
     }
   },
   "portolan:styles": [
