@@ -47,7 +47,7 @@ INSTALL httpfs; LOAD httpfs;
 SELECT *
 FROM read_parquet(
   'https://data.source.coop/nlebovits/moldova-geodata/'
-  || 'cadastru_data_uat2/cadastru_data_uat2.parquet'
+  || 'cadastru/uat2/cadastru_data_uat2.parquet'
 )
 LIMIT 10;
 ```

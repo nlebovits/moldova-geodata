@@ -25,7 +25,7 @@ INSTALL httpfs; LOAD httpfs;
 SELECT *
 FROM read_parquet(
   'https://data.source.coop/nlebovits/moldova-geodata/'
-  || 'cadastru_data_uat2/cadastru_data_uat2.parquet'
+  || 'cadastru/uat2/cadastru_data_uat2.parquet'
 )
 LIMIT 10;
 ```
@@ -37,7 +37,7 @@ for longitude-latitude order, or set `geometry_always_xy = true`.
 SET geometry_always_xy = true;
 
 SELECT ST_Transform(geometry, 'EPSG:4026', 'OGC:CRS84')
-FROM read_parquet('cadastru_data_uat2/cadastru_data_uat2.parquet');
+FROM read_parquet('cadastru/uat2/cadastru_data_uat2.parquet');
 ```
 
 ## Spatial filtering
@@ -48,7 +48,7 @@ Apply it before the exact spatial predicate:
 
 ```sql
 SELECT count(*)
-FROM read_parquet('cadastru_data_cladiri/cadastru_data_cladiri.parquet')
+FROM read_parquet('cadastru/cladiri/cadastru_data_cladiri.parquet')
 WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
   AND bbox.ymin >= 180000 AND bbox.ymax <= 190000
   AND ST_Within(
@@ -76,10 +76,10 @@ WITH units AS (
   SELECT name, geometry,
          ST_XMin(geometry) AS x0, ST_YMin(geometry) AS y0,
          ST_XMax(geometry) AS x1, ST_YMax(geometry) AS y1
-  FROM read_parquet('cadastru_data_uat2/cadastru_data_uat2.parquet')
+  FROM read_parquet('cadastru/uat2/cadastru_data_uat2.parquet')
 )
 SELECT u.name, count(*) AS buildings
-FROM read_parquet('cadastru_data_cladiri/cadastru_data_cladiri.parquet') AS b
+FROM read_parquet('cadastru/cladiri/cadastru_data_cladiri.parquet') AS b
 JOIN units AS u
   ON b.bbox.xmin BETWEEN u.x0 AND u.x1
  AND b.bbox.ymin BETWEEN u.y0 AND u.y1
@@ -96,7 +96,7 @@ It has separate point, line, and area assets.
 
 ```sql
 SELECT layer_name, count(*) AS features
-FROM read_parquet('maps_base_map_2017/line/*/*.parquet')
+FROM read_parquet('maps/base_map_2017/line/*/*.parquet')
 GROUP BY layer_name
 ORDER BY features DESC;
 ```
