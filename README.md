@@ -20,18 +20,17 @@ stored outside git.
 
 ## Catalog contents
 
-The catalog contains 75 collections. Downloadable vector data comes from
-workspace-specific WFS 2.0.0 endpoints. It includes cadastral data, the 2017
-base map, CORINE land cover, forestry data, flood models, utility networks,
-map grids, and the national geodetic network.
+The catalog contains 67 collections in nine thematic subcatalogs. Downloadable
+vector data comes from workspace-specific WFS 2.0.0 endpoints. It includes
+cadastral data, the 2017 base map, CORINE land cover, forestry data, flood
+models, utility networks, map grids, and the national geodetic network.
 
 Source coordinates are preserved as MOLDREF99 / Moldova TM (EPSG:4026).
 PMTiles are reprojected to Web Mercator for display.
 
-Some portal layers cannot be downloaded. WFS is disabled for several
-workspaces, and WCS is disabled across the server. These layers are represented
-by `wms_*` collections that link to the live WMS service. They contain no
-mirrored data.
+The portal also serves 147 layers only as WMS images. WFS is disabled for their
+workspaces and WCS is disabled across the server, so they cannot be mirrored.
+[docs/wms-only-layers.json](docs/wms-only-layers.json) lists them.
 
 ## License and attribution
 
@@ -49,7 +48,7 @@ indicate endorsement of this mirror.
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install 'rashid==0.5.2' stac-check
+.venv/bin/pip install 'rashid==0.5.2' 'stac-check==2.1.0'
 python3 tests/run_all.py
 python3 tools/publish.py             # dry run
 python3 tools/publish.py --confirm   # requires AWS credentials

@@ -15,8 +15,6 @@ Romanian is authoritative; Russian and English are translations.
 
 Downloadable collections contain GeoParquet in MOLDREF99 / Moldova TM
 (EPSG:4026). This CRS is projected and uses metres. PMTiles are Web Mercator.
-Collections whose names start with `wms_` contain service links and previews,
-not downloadable source data.
 
 ```sql
 INSTALL spatial; LOAD spatial;
@@ -63,7 +61,7 @@ varies by collection and query.
 
 ## Joins
 
-Use `cadastru_data_uat2` for aggregation by second-level administrative unit.
+Use `cadastru/uat2` for aggregation by second-level administrative unit.
 It contains 35 units and uses the same CRS as the other downloadable
 collections.
 
@@ -90,7 +88,7 @@ ORDER BY buildings DESC;
 
 ## Base map
 
-`maps_base_map_2017` combines source layers that share a schema. Use
+`maps/base_map_2017` combines source layers that share a schema. Use
 `layer_name` for the feature class and `source_layer` for the exact WFS layer.
 It has separate point, line, and area assets.
 

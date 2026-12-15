@@ -44,15 +44,13 @@ three times and 475,466 bytes of imagery three times.
 
 A blank result is therefore not evidence that a layer is empty. It is evidence
 of nothing at all, and only repetition separates an empty layer from a busy
-server. `tools/translate_wms_items.py` retries until it gets pixels, and 133 of
-the 147 item thumbnails came back on some attempt.
+server. When this catalog still listed the WMS-only layers, retrying until
+pixels arrived produced previews for 133 of the 147.
 
-The remaining 14 have no thumbnail, and the reasons are known rather than
-assumed. Ten are empty at the source: probing `harta_topografica_5k_sc1942` at
-nine positions across its own declared extent, at a scale inside its declared
-limit, returned content at none of them. Four declare a bounding box in the
-wrong place, which the next section covers. Retrying these further only costs
-requests: they are listed here instead.
+Ten of the other 14 are empty at the source: probing
+`harta_topografica_5k_sc1942` at nine positions across its own declared
+extent, at a scale inside its declared limit, returned content at none of them.
+Four declare a bounding box in the wrong place, which the next section covers.
 
 This is the third silent failure mode on this server, alongside deep WFS
 offsets that time out rather than refuse and pages that cap below the requested
@@ -88,8 +86,14 @@ names a workspace.
 WCS is disabled server-wide, and WFS is disabled for the `midr`, `atlase`, and
 `rdgeografic` workspaces. 147 layers can therefore be looked at and not
 retrieved, including 53 orthophoto layers, 12 terrain layers, and 43 layers of
-national water and sanitation planning. They appear in the `wms_*` collections
-as links to the live service with no downloadable asset.
+national water and sanitation planning. They are not collections in this
+catalog, because a Portolan collection must refer to data a client can fetch
+(PORTO-CORE-082). `docs/wms-only-layers.json` names each one.
+
+On 2026-12-15 every WFS request this project sent, workspace-scoped ones
+included, returned `403 Forbidden` with `Request forbidden by administrative
+rules`. WMS still answered. The catalog cannot be re-extracted until WFS
+access returns.
 
 ### Coded columns have no code lists
 
@@ -113,7 +117,7 @@ Only the Romanian, Russian, and English alternates are spelled correctly.
 ### Five WMS layers declare a bounding box in the wrong place
 
 The extent a layer advertises is not always the extent it covers. Three of the
-147 reference items point off the continent, and two name a town and describe
+147 WMS-only layers point off the continent, and two name a town and describe
 somewhere else:
 
 | Item | Declared | Actual |
@@ -124,10 +128,9 @@ somewhere else:
 | `orthophoto_edinet_2007_20cm` | 47.52–47.60 N | Edineț is at 48.16 N, 70 km north |
 | `orthophoto_riscani_2007_20cm` | 28.09–28.19 E | Rîșcani is at 27.56 E, 40 km west |
 
-The declared values are carried through unchanged, because they are what the
-service publishes and correcting them would mean inventing an extent. The
-thumbnail generator works around them instead: it frames on the declared box,
-and falls back to the national extent when that renders nothing.
+`docs/wms-only-layers.json` keeps the declared values unchanged, because they
+are what the service publishes and correcting them would mean inventing an
+extent.
 
 The last two were found by matching each `Ortoimagini <place>` title against
 this catalog's own `cadastru_data_uat1`, which carries 895 localities with

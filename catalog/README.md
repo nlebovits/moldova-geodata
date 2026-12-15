@@ -25,8 +25,11 @@ This is a curated catalog, not a complete copy of the portal. Large renderer
 label layers and superseded linework are excluded. The reasons and measured
 counts are recorded in [known issues](https://github.com/nlebovits/moldova-geodata/blob/main/docs/known-issues.md).
 
-Collections named `wms_*` contain links to live WMS layers, not downloadable
-data. WFS or WCS access is unavailable for those layers.
+The portal also serves 147 layers only as WMS images, including the
+orthophotos and the terrain model. They cannot be downloaded, so this catalog
+does not list them as collections.
+[wms-only-layers.json](https://github.com/nlebovits/moldova-geodata/blob/main/docs/wms-only-layers.json)
+names each one.
 
 ## Coordinate system
 
@@ -63,8 +66,7 @@ The catalog uses CC-BY-4.0 with attribution to the Agenția Geodezie, Cartografi
 
 The source publishes no license text. It reports `Fees: NONE` and
 `AccessConstraints: NONE`. CC-BY-4.0 is the mirror’s assertion and has not been
-confirmed by AGCC. WMS-only collections link to material served directly by
-AGCC; the mirror claims no ownership of that material.
+confirmed by AGCC.
 
 ## Provenance and corrections
 
