@@ -41,7 +41,7 @@ LIMIT 10;
 |---|---|---|
 | `id` | BIGINT | 5 distinct values; range 1 to 5 |
 | `Nr. d/o` | BIGINT | 5 distinct values; range 1 to 5 |
-| `Denumirea` | VARCHAR | 5 distinct values; most frequent `Cheltuitorul Nou`, `Giurgiulesti`, `Otaci` |
+| `Denumirea` | VARCHAR | 5 distinct values, one per row; for example `Cheltuitorul Nou`, `Giurgiulesti`, `Otaci` |
 | `Număr de lucru` | VARCHAR | **Empty in every row.** The source publishes the column and no values |
 | `Ordinului rețelei` | BIGINT | A single value throughout: `0` |
 | `Numărul mărcii` | VARCHAR | **Empty in every row.** The source publishes the column and no values |

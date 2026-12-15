@@ -41,9 +41,10 @@ LIMIT 10;
 | Column | Type | Notes |
 |---|---|---|
 | `gid` | BIGINT | 35 distinct values; range 1 to 35 |
-| `gname` | VARCHAR | 35 distinct values; most frequent `UTA Gagauzia`, `mun. Balti`, `mun. Chisinau` |
+| `gname` | VARCHAR | 35 distinct values, one per row; for example `UTA Gagauzia`, `mun. Balti`, `mun. Chisinau` |
 | `geometry` | GEOMETRY('OGC:CRS84') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
+
 <!-- geometry:start -->
 ## Geometry
 

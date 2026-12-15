@@ -64,7 +64,7 @@
     {
       "name": "sheet_id",
       "type": "string",
-      "description": "71 distinct values; most frequent `L-35-02-2-B`, `L-35-02-2-D`, `L-35-02-3-A`."
+      "description": "71 distinct values, one per row; for example `L-35-02-2-B`, `L-35-02-2-D`, `L-35-02-3-A`."
     },
     {
       "name": "name",

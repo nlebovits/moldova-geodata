@@ -75,7 +75,7 @@
     {
       "name": "Număr de lucru",
       "type": "string",
-      "description": "394 distinct values; most frequent `100`, `101`, `102`."
+      "description": "394 distinct values, one per row; for example `100`, `101`, `102`."
     },
     {
       "name": "Ordinului rețelei",

@@ -40,7 +40,7 @@ LIMIT 10;
 | Column | Type | Notes |
 |---|---|---|
 | `objectid` | BIGINT | 17 distinct values; range 1 to 17 |
-| `river` | VARCHAR | 17 distinct values; most frequent `Bic`, `Botna`, `Calmatui` |
+| `river` | VARCHAR | 17 distinct values, one per row; for example `Bic`, `Botna`, `Calmatui` |
 | `shape_length` | DOUBLE | 17 distinct values; range 5,083.64 to 1.85294e+06 |
 | `shape_area` | DOUBLE | 17 distinct values; range 269,443 to 1.22092e+08 |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |

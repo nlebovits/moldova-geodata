@@ -40,9 +40,10 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `nomencl` | VARCHAR | 2,772 distinct values; most frequent `X-29-52-(10)`, `X-29-52-(102)`, `X-29-52-(103)` |
+| `nomencl` | VARCHAR | 2,772 distinct values, one per row; for example `X-29-52-(10)`, `X-29-52-(102)`, `X-29-52-(103)` |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
+
 <!-- geometry:start -->
 ## Geometry
 

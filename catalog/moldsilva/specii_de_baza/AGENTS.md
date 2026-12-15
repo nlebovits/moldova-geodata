@@ -45,6 +45,7 @@ LIMIT 10;
 | `suprafata` | VARCHAR | 3,810 distinct values; most frequent `0.27 ha`, `0.33 ha`, `0.37 ha` |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
+
 <!-- geometry:start -->
 ## Geometry
 

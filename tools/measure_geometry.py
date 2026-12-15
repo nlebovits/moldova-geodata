@@ -89,9 +89,10 @@ def main() -> None:
         text = guide.read_text()
         block = section(con, src)
         if START in text:
+            text = re.sub(rf"(?<!\n\n){START}", "\n" + START, text)
             text = re.sub(rf"{START}.*?{END}\n", lambda _: block, text, flags=re.S)
         elif "\n## Data quality" in text:
-            text = text.replace("\n## Data quality", "\n" + block + "\n## Data quality", 1)
+            text = text.replace("\n## Data quality", "\n\n" + block + "\n## Data quality", 1)
         else:
             continue
         guide.write_text(text)

@@ -65,7 +65,7 @@
     {
       "name": "river",
       "type": "string",
-      "description": "17 distinct values; most frequent `Bic`, `Botna`, `Calmatui`."
+      "description": "17 distinct values, one per row; for example `Bic`, `Botna`, `Calmatui`."
     },
     {
       "name": "shape_length",

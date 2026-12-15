@@ -70,7 +70,7 @@
     {
       "name": "suprafata",
       "type": "string",
-      "description": "91 distinct values; most frequent `100.3 ha`, `102.19 ha`, `103.43 ha`."
+      "description": "91 distinct values, one per row; for example `100.3 ha`, `102.19 ha`, `103.43 ha`."
     },
     {
       "name": "amenintare",

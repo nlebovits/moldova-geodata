@@ -42,7 +42,7 @@ LIMIT 10;
 | `id` | BIGINT | 394 distinct values; range 1 to 394 |
 | `Nr. d/o` | BIGINT | 394 distinct values; range 83 to 476 |
 | `Denumirea` | VARCHAR | 386 distinct values; most frequent `Alexandreni`, `Cainari`, `Firladeni` |
-| `Număr de lucru` | VARCHAR | 394 distinct values; most frequent `100`, `101`, `102` |
+| `Număr de lucru` | VARCHAR | 394 distinct values, one per row; for example `100`, `101`, `102` |
 | `Ordinului rețelei` | BIGINT | A single value throughout: `2` |
 | `Numărul mărcii` | VARCHAR | 225 distinct values; most frequent `10132`, `10428`, `10521` |
 | `Tipul centrului` | VARCHAR | 22 distinct values; most frequent `2оп`, `Г.р. 1`, `53оп` |

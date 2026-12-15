@@ -41,7 +41,7 @@ LIMIT 10;
 |---|---|---|
 | `id` | BIGINT | 77 distinct values; range 1 to 77 |
 | `Nr. d/o` | BIGINT | 77 distinct values; range 6 to 82 |
-| `Denumirea` | VARCHAR | 77 distinct values; most frequent `Alexandru cel Bun`, `Alexeevca`, `Badicul Moldovenesc 1` |
+| `Denumirea` | VARCHAR | 77 distinct values, one per row; for example `Alexandru cel Bun`, `Alexeevca`, `Badicul Moldovenesc 1` |
 | `Număr de lucru` | BIGINT | 77 distinct values; range 1 to 88 |
 | `Ordinului rețelei` | BIGINT | A single value throughout: `1` |
 | `Numărul mărcii` | BIGINT | 31 distinct values; range 1,375 to 59,567 |

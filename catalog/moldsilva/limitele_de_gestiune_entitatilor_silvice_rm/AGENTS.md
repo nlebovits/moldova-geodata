@@ -40,10 +40,10 @@ LIMIT 10;
 
 | Column | Type | Notes |
 |---|---|---|
-| `entitatea` | VARCHAR | 23 distinct values; most frequent `RN Codrii`, `RN Plaiul Fagului`, `RN Prutul de Jos` |
+| `entitatea` | VARCHAR | 23 distinct values, one per row; for example `RN Codrii`, `RN Plaiul Fagului`, `RN Prutul de Jos` |
 | `adresa` | VARCHAR | 23 distinct values |
 | `e_mail` | VARCHAR | 23 distinct values |
-| `contacte` | VARCHAR | 23 distinct values; most frequent `0 22 74 69 29`, `0 230 2 61 52`, `0 231 4 37 82` |
+| `contacte` | VARCHAR | 23 distinct values, one per row; for example `0 22 74 69 29`, `0 230 2 61 52`, `0 231 4 37 82` |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
 

@@ -30,7 +30,7 @@ import duckdb
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "catalog"
 BASE = "https://data.source.coop/nlebovits/moldova-geodata/"
-BARE = re.compile(r"^([\d,]+) distinct values\.?$")
+BARE = re.compile(r"^([\d,]+) distinct values(?:, one per row)?(?:; (?:most frequent|unique; for example|for example|range) [^\n]*)?\.?$")
 LIMIT = 100_000_000
 NUMERIC = ("TINYINT", "SMALLINT", "INTEGER", "BIGINT", "HUGEINT", "FLOAT", "DOUBLE", "DECIMAL",
            "UTINYINT", "USMALLINT", "UINTEGER", "UBIGINT")
@@ -60,6 +60,7 @@ def main() -> None:
         name = href.removeprefix("./")
         src = local / rel / name if local and (local / rel / name).exists() else f"{BASE}{rel}/{name}"
         types = {r[0]: r[1] for r in con.execute(f"DESCRIBE SELECT * FROM read_parquet('{src}')").fetchall()}
+        rows = con.execute(f"SELECT count(*) FROM read_parquet('{src}')").fetchone()[0]
         guide = cdir / "AGENTS.md"
         text = guide.read_text()
         for col in doc.get("table:columns", []):
@@ -67,13 +68,16 @@ def main() -> None:
             dtype = types.get(col["name"], "")
             if not m:
                 continue
+            unique = False
             if dtype == "VARCHAR":
                 vals = [v for (v,) in con.execute(
                     f"SELECT {q(col['name'])} v FROM read_parquet('{src}') WHERE v IS NOT NULL "
                     "GROUP BY v ORDER BY count(*) DESC, v LIMIT 3").fetchall()]
                 if not vals or any(len(v) > 40 or "`" in v or "|" in v or "\n" in v for v in vals):
                     continue
-                extra = "most frequent " + ", ".join(f"`{v}`" for v in vals)
+                unique = int(m.group(1).replace(",", "")) == rows
+                extra = ("for example " if unique else "most frequent ") + ", ".join(
+                    f"`{v}`" for v in vals)
             elif dtype.startswith(NUMERIC):
                 lo, hi = con.execute(f"SELECT min({q(col['name'])}), max({q(col['name'])}) "
                                      f"FROM read_parquet('{src}')").fetchone()
@@ -82,9 +86,11 @@ def main() -> None:
                 extra = f"range {num(lo)} to {num(hi)}"
             else:
                 continue
-            new = f"{m.group(1)} distinct values; {extra}."
+            per_row = ", one per row" if dtype == "VARCHAR" and unique else ""
+            new = f"{m.group(1)} distinct values{per_row}; {extra}."
+            old_note = col["description"].rstrip(".")
             col["description"] = new
-            row = re.compile(rf"^(\| `{re.escape(col['name'])}` \| [^|]+ \| ){re.escape(m.group(1))} distinct values \|$", re.M)
+            row = re.compile(rf"^(\| `{re.escape(col['name'])}` \| [^|]+ \| ){re.escape(old_note)} \|$", re.M)
             text = row.sub(lambda r: r.group(1) + new.rstrip(".") + " |", text)
             changed += 1
         cpath.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")

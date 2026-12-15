@@ -70,7 +70,7 @@
     {
       "name": "Denumirea",
       "type": "string",
-      "description": "77 distinct values; most frequent `Alexandru cel Bun`, `Alexeevca`, `Badicul Moldovenesc 1`."
+      "description": "77 distinct values, one per row; for example `Alexandru cel Bun`, `Alexeevca`, `Badicul Moldovenesc 1`."
     },
     {
       "name": "Număr de lucru",

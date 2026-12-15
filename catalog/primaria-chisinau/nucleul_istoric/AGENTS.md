@@ -45,6 +45,7 @@ LIMIT 10;
 | `area` | BIGINT | A single value throughout: `7067736` |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
+
 <!-- geometry:start -->
 ## Geometry
 

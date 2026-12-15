@@ -60,7 +60,7 @@
     {
       "name": "entitatea",
       "type": "string",
-      "description": "23 distinct values; most frequent `RN Codrii`, `RN Plaiul Fagului`, `RN Prutul de Jos`."
+      "description": "23 distinct values, one per row; for example `RN Codrii`, `RN Plaiul Fagului`, `RN Prutul de Jos`."
     },
     {
       "name": "adresa",
@@ -75,7 +75,7 @@
     {
       "name": "contacte",
       "type": "string",
-      "description": "23 distinct values; most frequent `0 22 74 69 29`, `0 230 2 61 52`, `0 231 4 37 82`."
+      "description": "23 distinct values, one per row; for example `0 22 74 69 29`, `0 230 2 61 52`, `0 231 4 37 82`."
     },
     {
       "name": "geometry",

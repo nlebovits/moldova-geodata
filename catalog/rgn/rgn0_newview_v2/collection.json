@@ -70,7 +70,7 @@
     {
       "name": "Denumirea",
       "type": "string",
-      "description": "5 distinct values; most frequent `Cheltuitorul Nou`, `Giurgiulesti`, `Otaci`."
+      "description": "5 distinct values, one per row; for example `Cheltuitorul Nou`, `Giurgiulesti`, `Otaci`."
     },
     {
       "name": "Număr de lucru",

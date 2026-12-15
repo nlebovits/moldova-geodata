@@ -42,6 +42,7 @@ LIMIT 10;
 | `nam` | VARCHAR | 107 distinct values; most frequent `Nistru`, `Răut`, `Camenca` |
 | `geometry` | GEOMETRY('OGC:CRS84') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
+
 <!-- geometry:start -->
 ## Geometry
 

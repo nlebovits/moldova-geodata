@@ -62,7 +62,7 @@
     {
       "name": "gname",
       "type": "string",
-      "description": "35 distinct values; most frequent `UTA Gagauzia`, `mun. Balti`, `mun. Chisinau`."
+      "description": "35 distinct values, one per row; for example `UTA Gagauzia`, `mun. Balti`, `mun. Chisinau`."
     },
     {
       "name": "geometry",

@@ -40,12 +40,13 @@ LIMIT 10;
 | Column | Type | Notes |
 |---|---|---|
 | `objectid` | BIGINT | 71 distinct values; range 1 to 71 |
-| `sheet_id` | VARCHAR | 71 distinct values; most frequent `L-35-02-2-B`, `L-35-02-2-D`, `L-35-02-3-A` |
+| `sheet_id` | VARCHAR | 71 distinct values, one per row; for example `L-35-02-2-B`, `L-35-02-2-D`, `L-35-02-3-A` |
 | `name` | VARCHAR | 70 distinct values; most frequent `COPCEAC`, `ANENII NOI`, `BASARABEASCA` |
 | `shape_leng` | DOUBLE | 67 distinct values; range 104,946 to 107,765 |
 | `shape_area` | DOUBLE | 67 distinct values; range 6.85938e+08 to 7.25132e+08 |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |
+
 <!-- geometry:start -->
 ## Geometry
 

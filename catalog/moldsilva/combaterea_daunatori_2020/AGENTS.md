@@ -41,7 +41,7 @@ LIMIT 10;
 |---|---|---|
 | `ocolul_silvic` | VARCHAR | 4 distinct values; most frequent `OS Anenii Noi`, `OS Căpriana`, `OS Cărpineni` |
 | `parcela` | BIGINT | 53 distinct values; range 6 to 67 |
-| `suprafata` | VARCHAR | 91 distinct values; most frequent `100.3 ha`, `102.19 ha`, `103.43 ha` |
+| `suprafata` | VARCHAR | 91 distinct values, one per row; for example `100.3 ha`, `102.19 ha`, `103.43 ha` |
 | `amenintare` | BIGINT | 8 distinct values; range 33 to 140 |
 | `geometry` | GEOMETRY('EPSG:4026') | EPSG:4026, projected, metres |
 | `bbox` | STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE) | Bounding box struct written by the extractor for spatial pruning |

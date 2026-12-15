@@ -60,7 +60,7 @@
     {
       "name": "nomencl",
       "type": "string",
-      "description": "25,600 distinct values; most frequent `0.00-0.00-0050`, `0.00-10.00-0050`, `0.00-100.00-0050`."
+      "description": "25,600 distinct values, one per row; for example `0.00-0.00-0050`, `0.00-10.00-0050`, `0.00-100.00-0050`."
     },
     {
       "name": "geometry",
