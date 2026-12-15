@@ -47,7 +47,8 @@ FROM read_parquet(
 LIMIT 10;
 ```
 
-547 MB. Filter or project columns before pulling it whole.
+The GeoParquet is 432,481,838 bytes (412 MiB, `file:size` in collection.json). Filter or project
+columns before pulling it whole.
 
 ## Schema
 
