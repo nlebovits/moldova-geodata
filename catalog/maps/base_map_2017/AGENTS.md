@@ -147,6 +147,7 @@ WHERE layer_name = 'roof_area';
 Contours for a window, prefiltered:
 
 ```sql
+INSTALL spatial; LOAD spatial;
 INSTALL httpfs; LOAD httpfs;
 -- A glob needs a bucket listing, which plain HTTPS cannot give. The bucket
 -- reads anonymously. Its name has dots, so use path-style addressing.

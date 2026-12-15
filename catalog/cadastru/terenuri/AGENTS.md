@@ -113,6 +113,7 @@ ORDER BY parcels DESC;
 Drop the degenerate polygons before computing a distribution:
 
 ```sql
+INSTALL spatial; LOAD spatial;
 SELECT round(median(ST_Area(geometry))) AS median_m2,
        count(*) AS parcels
 FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/terenuri/cadastru_data_terenuri.parquet')

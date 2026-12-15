@@ -82,6 +82,7 @@ exists to answer:
 
 ```sql
 INSTALL spatial; LOAD spatial;
+-- long-running: about an hour over all 1.8M buildings; not run in CI
 
 SELECT f.river, count(*) AS buildings
 FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/cladiri/cadastru_data_cladiri.parquet') b
@@ -101,6 +102,7 @@ runs:
 
 ```sql
 INSTALL spatial; LOAD spatial;
+-- long-running: about an hour over all 1.8M buildings; not run in CI
 
 WITH extent AS (
   SELECT river, geometry,

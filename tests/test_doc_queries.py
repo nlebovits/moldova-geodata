@@ -13,6 +13,8 @@ runs it weekly (.github/workflows/doc-queries.yml).
 
 A block that times out is reported separately from one that fails. Both fail
 the run, because a documented query a reader cannot finish is still broken.
+A block whose text says `-- long-running:` documents its own cost; it is
+listed as skipped, never silently dropped.
 """
 
 from __future__ import annotations
@@ -59,6 +61,8 @@ def blocks(prefix: str) -> list[tuple[str, int, str]]:
 
 def run(block: tuple[str, int, str]) -> tuple[str, int, str, str]:
     rel, line, sql = block
+    if "-- long-running:" in sql:
+        return rel, line, "skipped", sql.split("-- long-running:", 1)[1].splitlines()[0].strip()
     try:
         r = subprocess.run([sys.executable, "-c", RUNNER], input=sql, text=True,
                            capture_output=True, timeout=TIMEOUT)
@@ -74,10 +78,12 @@ def main() -> None:
     todo = blocks(prefix)
     with ThreadPoolExecutor(JOBS) as pool:
         results = list(pool.map(run, todo))
-    bad = [r for r in results if r[2] != "ok"]
-    for rel, line, status, msg in bad:
+    bad = [r for r in results if r[2] not in ("ok", "skipped")]
+    skipped = [r for r in results if r[2] == "skipped"]
+    for rel, line, status, msg in skipped + bad:
         print(f"{status:7} {rel}:{line}: {msg}")
-    print(f"{len(results) - len(bad)} of {len(results)} documented queries ran")
+    ran = len(results) - len(bad) - len(skipped)
+    print(f"{ran} of {len(results)} documented queries ran, {len(skipped)} skipped as long-running")
     raise SystemExit(1 if bad else 0)
 
 

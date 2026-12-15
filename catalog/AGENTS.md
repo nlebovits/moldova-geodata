@@ -47,6 +47,7 @@ covering metadata. DuckDB does not add the bounding-box filter automatically.
 Apply it before the exact spatial predicate:
 
 ```sql
+INSTALL spatial; LOAD spatial;
 SELECT count(*)
 FROM read_parquet('https://data.source.coop/nlebovits/moldova-geodata/cadastru/cladiri/cadastru_data_cladiri.parquet')
 WHERE bbox.xmin >= 200000 AND bbox.xmax <= 210000
@@ -72,6 +73,7 @@ a source layer. The source does not document them as foreign keys between
 layers.
 
 ```sql
+INSTALL spatial; LOAD spatial;
 WITH units AS (
   SELECT name, geometry,
          ST_XMin(geometry) AS x0, ST_YMin(geometry) AS y0,
